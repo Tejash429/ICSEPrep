@@ -3,109 +3,7 @@ import { RichContent } from '@/components/questions/rich-content';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-
-const CHEAT_SHEETS = {
-  computer: {
-    title: 'Computer Applications (Java)',
-    sections: [
-      {
-        heading: 'Essential String & Math Library Methods',
-        body: `- \`char charAt(int index)\` — returns character at \`index\`
-- \`int indexOf(char ch)\` / \`lastIndexOf(char ch)\` — returns index or \`-1\`
-- \`String substring(int start, int end)\` — \`start\` inclusive, \`end\` exclusive
-- \`int compareTo(String s)\` — lexicographical difference (\`0\` if equal)
-- \`boolean equalsIgnoreCase(String s)\` — case-insensitive equality
-- \`double Math.pow(double a, double b)\`, \`double Math.sqrt(double a)\`, \`double Math.cbrt(double a)\`
-- \`long Math.round(double a)\`, \`double Math.ceil(double a)\`, \`double Math.floor(double a)\``,
-      },
-      {
-        heading: 'Bubble Sort & Binary Search Templates',
-        body: `\`\`\`java
-// Bubble Sort (Ascending)
-for (int i = 0; i < n - 1; i++) {
-    for (int j = 0; j < n - 1 - i; j++) {
-        if (arr[j] > arr[j + 1]) {
-            int t = arr[j]; arr[j] = arr[j + 1]; arr[j + 1] = t;
-        }
-    }
-}
-
-// Binary Search (Sorted Ascending Array)
-int low = 0, high = n - 1, pos = -1;
-while (low <= high) {
-    int mid = (low + high) / 2;
-    if (arr[mid] == key) { pos = mid; break; }
-    else if (arr[mid] < key) low = mid + 1;
-    else high = mid - 1;
-}
-\`\`\``,
-      },
-    ],
-  },
-  chemistry: {
-    title: 'Chemistry Quick Reference',
-    sections: [
-      {
-        heading: 'Cation Identification (NaOH & NH4OH Precipitates)',
-        body: `- **$\\text{Ca}^{2+}$:** White ppt with $\\text{NaOH}$ (insoluble in excess); no ppt with $\\text{NH}_4\\text{OH}$.
-- **$\\text{Fe}^{2+}$:** Dirty green ppt (insoluble in excess of both).
-- **$\\text{Fe}^{3+}$:** Reddish-brown ppt (insoluble in excess of both).
-- **$\\text{Cu}^{2+}$:** Pale blue ppt with $\\text{NaOH}$; deep inky-blue solution in excess $\\text{NH}_4\\text{OH}$.
-- **$\\text{Zn}^{2+}$:** Gelatinous white ppt (soluble in excess of BOTH $\\text{NaOH}$ and $\\text{NH}_4\\text{OH}$).
-- **$\\text{Pb}^{2+}$:** Chalky white ppt (soluble in excess $\\text{NaOH}$, insoluble in excess $\\text{NH}_4\\text{OH}$).`,
-      },
-      {
-        heading: 'Common Gas Identification Tests',
-        body: `- **$\\text{H}_2$:** Burns with a pale blue flame and a **pop** sound.
-- **$\\text{CO}_2$:** Turns lime water milky; no effect on acidified $\\text{KMnO}_4$.
-- **$\\text{SO}_2$:** Suffocating smell; turns acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$ from **orange to green**.
-- **$\\text{NH}_3$:** Pungent smell; turns moist red litmus blue; dense white fumes with conc. $\\text{HCl}$.
-- **$\\text{Cl}_2$:** Greenish-yellow gas; turns moist starch-iodide paper **blue-black**.`,
-      },
-    ],
-  },
-  physics: {
-    title: 'Physics Formulas & Sign Conventions',
-    sections: [
-      {
-        heading: 'Core Formulas',
-        body: `- **Torque / Moment:** $\\tau = F \\times \\perp d$ (SI unit: $\\text{N m}$)
-- **Work & Power:** $W = F s \\cos\\theta$, $P = \\frac{W}{t} = F \\cdot v$
-- **Snell’s Law:** $\\mu = \\frac{\\sin i}{\\sin r} = \\frac{c}{v} = \\frac{1}{\\sin i_c}$
-- **Lens Formula & Power:** $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$, $m = \\frac{v}{u}$, $P = \\frac{1}{f\\text{ (in m)}}$
-- **Calorimetry:** $Q = m c \\Delta T$, $Q = m L$
-- **Electricity:** $V = IR$, $P = VI = I^2R = \\frac{V^2}{R}$, $H = I^2Rt$`,
-      },
-      {
-        heading: 'Lens Sign Conventions (Cartesian)',
-        body: `- Object distance $u$ is **always negative**.
-- Focal length $f$: **Positive** for Convex lens, **Negative** for Concave lens.
-- Real & inverted image: $v$ is **positive**, magnification $m$ is **negative**.
-- Virtual & erect image: $v$ is **negative**, magnification $m$ is **positive**.`,
-      },
-    ],
-  },
-  maths: {
-    title: 'Mathematics Formula Vault',
-    sections: [
-      {
-        heading: 'Commercial Maths & Algebra',
-        body: `- **Banking (RD):** $I = P \\cdot \\frac{n(n+1)}{2 \\times 12} \\cdot \\frac{r}{100}$
-- **Maturity Value:** $MV = P \\cdot n + I$ ($n$ in **months**)
-- **Quadratic Formula:** $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ ($D = b^2 - 4ac$)
-- **AP:** $T_n = a + (n-1)d$, $S_n = \\frac{n}{2}[2a + (n-1)d]$
-- **GP:** $T_n = ar^{n-1}$, $S_n = \\frac{a(r^n - 1)}{r - 1}$`,
-      },
-      {
-        heading: 'Trigonometry & Mensuration',
-        body: `- **Identities:** $\\sin^2\\theta + \\cos^2\\theta = 1$, $1 + \\tan^2\\theta = \\sec^2\\theta$, $1 + \\cot^2\\theta = \\csc^2\\theta$
-- **Cylinder:** $V = \\pi r^2 h$, $\\text{CSA} = 2\\pi r h$, $\\text{TSA} = 2\\pi r(r + h)$
-- **Cone:** $V = \\frac{1}{3}\\pi r^2 h$, $\\text{CSA} = \\pi r l$ where $l = \\sqrt{r^2 + h^2}$
-- **Sphere:** $V = \\frac{4}{3}\\pi r^3$, $\\text{SA} = 4\\pi r^2$`,
-      },
-    ],
-  },
-};
+import { CHEAT_SHEETS } from '@/lib/data/cheat-sheets';
 
 export default function CheatSheetsPage() {
   return (
@@ -117,31 +15,28 @@ export default function CheatSheetsPage() {
             Last-Minute Cheat Sheets
           </h1>
           <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
-            Night-before revision sheets covering Java library methods, Chemistry tests, Physics
-            sign conventions, and Maths formulas.
+            Night-before revision sheets covering every Class 10 ICSE subject — formulas, tests,
+            formats, diagrams, and high-yield exam rules.
           </p>
         </div>
         <PrintButton label="Print Active Sheet" />
       </div>
 
-      <Tabs defaultValue="computer">
-        <TabsList className="grid h-auto w-full grid-cols-2 gap-1 p-1 sm:grid-cols-4 print:hidden">
-          <TabsTrigger value="computer" className="min-h-11">
-            Computer
-          </TabsTrigger>
-          <TabsTrigger value="chemistry" className="min-h-11">
-            Chemistry
-          </TabsTrigger>
-          <TabsTrigger value="physics" className="min-h-11">
-            Physics
-          </TabsTrigger>
-          <TabsTrigger value="maths" className="min-h-11">
-            Maths
-          </TabsTrigger>
+      <Tabs defaultValue={CHEAT_SHEETS[0].key}>
+        <TabsList className="flex h-auto w-full flex-wrap justify-start gap-2 bg-transparent p-0 print:hidden">
+          {CHEAT_SHEETS.map((sheet) => (
+            <TabsTrigger
+              key={sheet.key}
+              value={sheet.key}
+              className="min-h-9 flex-none rounded-full border border-border bg-card px-4 text-sm font-medium text-muted-foreground hover:bg-secondary hover:text-foreground data-active:border-primary data-active:bg-primary data-active:text-primary-foreground dark:data-active:border-primary dark:data-active:bg-primary dark:data-active:text-primary-foreground"
+            >
+              {sheet.tabLabel}
+            </TabsTrigger>
+          ))}
         </TabsList>
 
-        {Object.entries(CHEAT_SHEETS).map(([key, sheet]) => (
-          <TabsContent key={key} value={key} className="mt-6 space-y-4">
+        {CHEAT_SHEETS.map((sheet) => (
+          <TabsContent key={sheet.key} value={sheet.key} className="mt-6 space-y-4">
             <h2 className="hidden text-xl font-bold print:block">{sheet.title}</h2>
             {sheet.sections.map((section) => (
               <Card key={section.heading}>

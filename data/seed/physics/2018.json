@@ -1,0 +1,1108 @@
+{
+  "subject_slug": "physics",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Power",
+        "SI Unit"
+      ],
+      "question_markdown": "(i) State and define the S.I. unit of power.\n(ii) How is the unit horse power related to the S.I. unit of power?",
+      "solution_markdown": "(i) S.I. unit of power is Watt (W). Power is said to be 1 Watt if 1 Joule of work is done in 1 second.\n(ii) $1 \\text{ HP} = 746 \\text{ W}$",
+      "marking_breakdown": [
+        {
+          "step": "Name and definition of SI unit",
+          "marks": 1
+        },
+        {
+          "step": "Relation between HP and Watt",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Energy Transformation"
+      ],
+      "question_markdown": "State the energy changes in the following cases while in use:\n(i) An electric iron.\n(ii) A ceiling fan.",
+      "solution_markdown": "(i) Electrical energy $\\rightarrow$ Heat energy.\n(ii) Electrical energy $\\rightarrow$ Mechanical energy (kinetic energy).",
+      "marking_breakdown": [
+        {
+          "step": "Electric iron energy change",
+          "marks": 1
+        },
+        {
+          "step": "Ceiling fan energy change",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Levers",
+        "Mechanical Advantage"
+      ],
+      "question_markdown": "The diagram below shows a lever in use:\n(i) To which class of levers does it belong?\n(ii) Without changing the dimensions of the lever, if the load is shifted towards the fulcrum what happens to the mechanical advantage of the lever?",
+      "solution_markdown": "(i) Class III lever (Effort is between Fulcrum and Load).\n(ii) Mechanical Advantage increases because $MA = \\frac{\\text{Load arm}}{\\text{Effort arm}}$, and shifting the load towards the fulcrum increases the load arm while effort arm remains constant.",
+      "marking_breakdown": [
+        {
+          "step": "Class III lever identification",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of change in MA",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Speed of Light",
+        "Frequency"
+      ],
+      "question_markdown": "(i) Why is the ratio of the velocities of light of wavelengths $4000\\text{ \\AA}$ and $8000\\text{ \\AA}$ in vacuum 1:1?\n(ii) Which of the above wavelengths has a higher frequency?",
+      "solution_markdown": "(i) All electromagnetic waves, including light of different wavelengths, travel with the same speed in vacuum ($c = 3 \\times 10^8 \\text{ ms}^{-1}$).\n(ii) $4000\\text{ \\AA}$ has a higher frequency since $c = \\nu \\lambda$ and frequency is inversely proportional to wavelength.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for velocity ratio 1:1",
+          "marks": 1
+        },
+        {
+          "step": "Identification of higher frequency wavelength",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circular Motion",
+        "Acceleration"
+      ],
+      "question_markdown": "(i) Why is the motion of a body moving with a constant speed around a circular path said to be accelerated?\n(ii) Name the unit of physical quantity obtained by the formula $\\frac{2K}{V^2}$, where K: kinetic energy, V: Linear velocity.",
+      "solution_markdown": "(i) Because the direction of motion changes continuously at every point, which changes the velocity, hence producing centripetal acceleration.\n(ii) $\\frac{2K}{V^2} = \\frac{2 (\\frac{1}{2}mv^2)}{v^2} = m$ (mass). Unit is kilogram (kg).",
+      "marking_breakdown": [
+        {
+          "step": "Reason for circular motion acceleration",
+          "marks": 1
+        },
+        {
+          "step": "Name of unit (kg)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lens Power",
+        "Focal Length"
+      ],
+      "question_markdown": "The power of a lens is $-5\\text{D}$.\n(i) Find its focal length.\n(ii) Name the type of lens.",
+      "solution_markdown": "(i) $f = \\frac{1}{P} = \\frac{1}{-5} = -0.2\\text{ m} = -20\\text{ cm}$.\n(ii) Concave lens (or diverging lens).",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of focal length with sign",
+          "marks": 1
+        },
+        {
+          "step": "Naming the type of lens",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lenses",
+        "Image Formation"
+      ],
+      "question_markdown": "State the position of the object in front of a converging lens if:\n(i) It produces a real and same size image of the object.\n(ii) It is used as a magnifying lens.",
+      "solution_markdown": "(i) At $2F_1$ (at twice the focal length).\n(ii) Between the optical center ($O$) and the principal focus ($F_1$).",
+      "marking_breakdown": [
+        {
+          "step": "Position for real same size image",
+          "marks": 1
+        },
+        {
+          "step": "Position for magnifying lens",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Critical Angle",
+        "Refractive Index"
+      ],
+      "question_markdown": "(i) State the relation between the critical angle and the absolute refractive index of a medium.\n(ii) Which colour of light has a higher critical angle? Red light or Green light.",
+      "solution_markdown": "(i) $\\mu = \\frac{1}{\\sin c}$, where $\\mu$ is the refractive index and $c$ is the critical angle.\n(ii) Red light has a higher critical angle because its refractive index is less than that of green light.",
+      "marking_breakdown": [
+        {
+          "step": "Relation between critical angle and refractive index",
+          "marks": 1
+        },
+        {
+          "step": "Correct color (Red)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "spectrum",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Scattering of Light"
+      ],
+      "question_markdown": "(i) Define scattering.\n(ii) The smoke from a fire looks white. Which of the following statements is true?\n1. Molecules of the smoke are bigger than the wavelength of light.\n2. Molecules of the smoke are smaller than the wavelength of light.",
+      "solution_markdown": "(i) Scattering is the phenomenon of absorption and re-emission of light in all random directions by dust/smoke particles or air molecules.\n(ii) Statement 1 is true (Molecules/particles of smoke are bigger than the wavelength of light, causing unselective scattering).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of scattering",
+          "marks": 1
+        },
+        {
+          "step": "Correct statement choice",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "1",
+          "option_text": "Molecules of the smoke are bigger than the wavelength of light.",
+          "is_correct": true,
+          "explanation": "Unselective scattering occurs when particle size is larger than the wavelength."
+        },
+        {
+          "label": "2",
+          "option_text": "Molecules of the smoke are smaller than the wavelength of light.",
+          "is_correct": false,
+          "explanation": "Rayleigh scattering occurs for smaller particles."
+        }
+      ]
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Total Internal Reflection",
+        "Prism"
+      ],
+      "question_markdown": "The following diagram shows a $60^\\circ, 30^\\circ, 90^\\circ$ glass prism of critical angle $42^\\circ$. Copy the diagram and complete the path of incident ray AB emerging out of the prism marking the angle of incidence on each surface.",
+      "solution_markdown": "Ray AB enters normally, goes straight, hits the hypotenuse at angle of incidence $60^\\circ$ (which is $> 42^\\circ$), suffers Total Internal Reflection, and emerges out normally from the other face.",
+      "marking_breakdown": [
+        {
+          "step": "Correct reflection at hypotenuse",
+          "marks": 1
+        },
+        {
+          "step": "Correct emergence and angles marked",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often miscalculate the angle of incidence on the internal surface.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sound Waves",
+        "Amplitude",
+        "Wavelength"
+      ],
+      "question_markdown": "Displacement distance graph of two sound waves A and B, travelling in a medium, are as shown in the diagram below. Study the two sound waves and compare their:\n(i) Amplitudes\n(ii) Wavelengths",
+      "solution_markdown": "(i) Amplitude of A = $20\\text{ cm}$, Amplitude of B = $10\\text{ cm}$. Ratio of amplitudes $A_A : A_B = 2 : 1$.\n(ii) Wavelength of A is half of the wavelength of B. Ratio of wavelengths $\\lambda_A : \\lambda_B = 1 : 2$.",
+      "marking_breakdown": [
+        {
+          "step": "Comparison of amplitudes",
+          "marks": 1
+        },
+        {
+          "step": "Comparison of wavelengths",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Resistors",
+        "Series Combination"
+      ],
+      "question_markdown": "You have three resistors of values $2\\Omega$, $3\\Omega$ and $5\\Omega$. How will you join them so that the total resistance is more than $7\\Omega$?\n(i) Draw a diagram for the arrangement.\n(ii) Calculate the equivalent resistance.",
+      "solution_markdown": "(i) All three must be connected in series.\n(ii) $R_s = R_1 + R_2 + R_3 = 2\\Omega + 3\\Omega + 5\\Omega = 10\\Omega$.",
+      "marking_breakdown": [
+        {
+          "step": "Series connection diagram",
+          "marks": 1
+        },
+        {
+          "step": "Equivalent resistance calculation ($10\\Omega$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nuclear Fusion",
+        "Nuclear Fission"
+      ],
+      "question_markdown": "(i) What do you understand by the term nuclear fusion?\n(ii) Nuclear power plants use nuclear fission reaction to produce electricity. What is the advantage of producing electricity by fusion reaction?",
+      "solution_markdown": "(i) Nuclear fusion is the process in which two lighter nuclei combine to form a heavy nucleus with the release of a large amount of energy.\n(ii) Fusion produces much more energy per nucleon and does not leave behind harmful radioactive nuclear waste compared to fission.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of nuclear fusion",
+          "marks": 1
+        },
+        {
+          "step": "Advantage of fusion over fission",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Free Vibrations",
+        "Damped Vibrations"
+      ],
+      "question_markdown": "(i) What do you understand by free vibrations of a body?\n(ii) Why does the amplitude of a vibrating body continuously decrease during damped vibrations?",
+      "solution_markdown": "(i) Free vibrations are the vibrations of a body of constant amplitude under the restoring force in the absence of any external friction/resistance.\n(ii) The amplitude decreases due to frictional force/resistance offered by the surrounding medium (air resistance).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of free vibrations",
+          "marks": 1
+        },
+        {
+          "step": "Reason for decrease in amplitude (damping)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformer"
+      ],
+      "question_markdown": "(i) How is the e.m.f. across primary and secondary coils of a transformer related with the number of turns of coil in them?\n(ii) On which type of current do transformers work?",
+      "solution_markdown": "(i) $\\frac{E_s}{E_p} = \\frac{N_s}{N_p}$\n(ii) Alternating current (A.C.).",
+      "marking_breakdown": [
+        {
+          "step": "EMF and turns relation",
+          "marks": 1
+        },
+        {
+          "step": "Type of current (Alternating Current)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Temperature Units",
+        "Specific Heat Capacity"
+      ],
+      "question_markdown": "(i) How can a temperature in degree Celsius be converted into S.I. unit of temperature?\n(ii) A liquid X has the maximum specific heat capacity and is used as a coolant in Car radiators. Name the liquid X.",
+      "solution_markdown": "(i) By adding 273 to it ($T(K) = t(^\\circ\\text{C}) + 273$).\n(ii) Water ($H_2O$).",
+      "marking_breakdown": [
+        {
+          "step": "Celsius to Kelvin conversion rule",
+          "marks": 1
+        },
+        {
+          "step": "Naming liquid X (Water)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Latent Heat",
+        "Heat Energy"
+      ],
+      "question_markdown": "A solid metal weighing $150\\text{ g}$ melts at its melting point of $800^\\circ\\text{C}$ by providing heat at the rate of $100\\text{ W}$. The time taken for it to completely melt at the same temperature is $4\\text{ min}$. What is the specific latent heat of fusion of the metal?",
+      "solution_markdown": "Power $P = 100\\text{ W} = 100\\text{ J/s}$.\nTime $t = 4\\text{ min} = 4 \\times 60 = 240\\text{ s}$.\nTotal heat $Q = P \\times t = 100 \\times 240 = 24000\\text{ J}$.\nMass $m = 150\\text{ g} = 0.15\\text{ kg}$.\nSpecific latent heat $L = \\frac{Q}{m} = \\frac{24000}{0.15} = 160000\\text{ J kg}^{-1}$ ($1.6 \\times 10^5\\text{ J kg}^{-1}$).",
+      "marking_breakdown": [
+        {
+          "step": "Total heat calculation ($Q = Pt$) dimensionless",
+          "marks": 1
+        },
+        {
+          "step": "Specific latent heat calculation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Household Wiring",
+        "Color Coding"
+      ],
+      "question_markdown": "Identify the following wires used in a household circuit:\n(i) The wire is also called as the phase wire.\n(ii) The wire is connected to the top terminal of a three pin socket.",
+      "solution_markdown": "(i) Live wire.\n(ii) Earth wire.",
+      "marking_breakdown": [
+        {
+          "step": "Live wire identification",
+          "marks": 1
+        },
+        {
+          "step": "Earth wire identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Isobars"
+      ],
+      "question_markdown": "(i) What are isobars?\n(ii) Give one example of isobars.",
+      "solution_markdown": "(i) Isobars are atoms of different elements which have the same mass number ($A$) but different atomic numbers ($Z$).\n(ii) Example: $_{11}^{24}\\text{Na}$ and $_{12}^{24}\\text{Mg}$ (or $_{6}^{14}\\text{C}$ and $_{7}^{14}\\text{N}$).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of isobars",
+          "marks": 1
+        },
+        {
+          "step": "Correct example",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Electromagnet",
+        "Permanent Magnet"
+      ],
+      "question_markdown": "State any two advantages of electromagnets over permanent magnets.",
+      "solution_markdown": "1. An electromagnet can produce a very strong magnetic field.\n2. The polarity of an electromagnet can be reversed, and its magnetism can be switched on and off as desired.",
+      "marking_breakdown": [
+        {
+          "step": "First advantage",
+          "marks": 1
+        },
+        {
+          "step": "Second advantage",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Work",
+        "SI and CGS Units"
+      ],
+      "question_markdown": "(i) Derive a relationship between S.I. and C.G.S. unit of work.\n(ii) A force acts on a body and displaces it by a distance $S$ in a direction at an angle $\\theta$ with the direction of force. What should be the value of $\\theta$ to get the maximum positive work?",
+      "solution_markdown": "(i) S.I. unit of work is Joule (J). $1\\text{ J} = 1\\text{ N} \\times 1\\text{ m}$. Since $1\\text{ N} = 10^5\\text{ dynes}$ and $1\\text{ m} = 10^2\\text{ cm}$, $1\\text{ J} = 10^5\\text{ dynes} \\times 10^2\\text{ cm} = 10^7\\text{ ergs}$.\n(ii) $\\theta = 0^\\circ$ ($\\cos 0^\\circ = 1$, giving maximum work $W = FS$).",
+      "marking_breakdown": [
+        {
+          "step": "Conversion steps for Newton to dyne and meter to cm",
+          "marks": 2
+        },
+        {
+          "step": "Angle for maximum positive work ($\\theta = 0^\\circ$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Moment of Force",
+        "Equilibrium"
+      ],
+      "question_markdown": "A half metre rod is pivoted at the centre with two weights of $20\\text{ gf}$ and $12\\text{ gf}$ suspended at a perpendicular distance of $6\\text{ cm}$ and $10\\text{ cm}$ from the pivot respectively as shown below.\n(i) Which of the two forces acting on the rigid rod causes clockwise moment?\n(ii) Is the rod in equilibrium?\n(iii) The direction of $20\\text{ gf}$ force is reversed. What is the magnitude of the resultant moment of the forces on the rod?",
+      "solution_markdown": "(i) $12\\text{ gf}$ force (on the right side) causes clockwise moment.\n(ii) Clockwise moment = $12 \\times 10 = 120\\text{ gf cm}$. Anticlockwise moment = $20 \\times 6 = 120\\text{ gf cm}$. Since both moments are equal, the rod is in equilibrium.\n(iii) If $20\\text{ gf}$ direction is reversed, both forces act in the clockwise direction. Total resultant moment = $120 + 120 = 240\\text{ gf cm}$ clockwise.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of force causing clockwise moment",
+          "marks": 1
+        },
+        {
+          "step": "Checking equilibrium (equal moments)",
+          "marks": 1
+        },
+        {
+          "step": "Resultant moment calculation upon force reversal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "machines",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pulley System",
+        "Mechanical Advantage",
+        "Velocity Ratio"
+      ],
+      "question_markdown": "(i) Draw a diagram to show a block and tackle pulley system having a velocity ratio of 3 marking the direction of load(L), effort(E) and tension(T).\n(ii) The pulley system drawn lifts a load of $150\\text{ N}$ when an effort of $60\\text{ N}$ is applied. Find its mechanical advantage.\n(iii) Is the above pulley system an ideal machine or not?",
+      "solution_markdown": "(i) Diagram of block and tackle with 3 pulleys (2 in fixed block, 1 in moving block or vice versa depending on setup).\n(ii) $MA = \\frac{\\text{Load}}{\\text{Effort}} = \\frac{150}{60} = 2.5$.\n(iii) Not an ideal machine because $MA \\neq VR$ ($2.5 \\neq 3$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram with VR=3 and directions",
+          "marks": 2
+        },
+        {
+          "step": "Mechanical advantage calculation (2.5)",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning why it's not ideal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Total Internal Reflection",
+        "Right-angled Prism"
+      ],
+      "question_markdown": "A ray of light XY passes through a right angled isosceles prism as shown below.\n(i) What is the angle through which the incident ray deviates and emerges out of the prism?\n(ii) Name the instrument where this action of prism is put into use.\n(iii) Which prism surface will behave as a mirror?",
+      "solution_markdown": "(i) Deviation is $180^\\circ$.\n(ii) Periscope or Binoculars.\n(iii) The hypotenuse surface behaves as a mirror (due to Total Internal Reflection).",
+      "marking_breakdown": [
+        {
+          "step": "Angle of deviation ($180^\\circ$)",
+          "marks": 1
+        },
+        {
+          "step": "Instrument name (Periscope)",
+          "marks": 1
+        },
+        {
+          "step": "Hypotenuse surface acting as mirror",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-lenses",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lens Ray Diagram",
+        "Converging Lens"
+      ],
+      "question_markdown": "An object AB is placed between O and $F_1$ on the principal axis of a converging lens as shown in the diagram. Copy the diagram and by using three standard rays starting from point A, obtain an image of the object AB.",
+      "solution_markdown": "Draw ray 1 parallel to principal axis passing through $F_2$, ray 2 passing through optical center $O$ un-deviated, and back-trace them to form a virtual, erect, and magnified image on the same side as the object.",
+      "marking_breakdown": [
+        {
+          "step": "Correct ray parallel to axis and passing through focus",
+          "marks": 1
+        },
+        {
+          "step": "Correct ray through optical center",
+          "marks": 1
+        },
+        {
+          "step": "Correct virtual image formation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lens Formula",
+        "Convex Lens"
+      ],
+      "question_markdown": "An object is placed at a distance of $12\\text{ cm}$ from a convex lens of focal length $8\\text{ cm}$. Find:\n(i) the position of the image\n(ii) nature of the image",
+      "solution_markdown": "Given: $u = -12\\text{ cm}$, $f = +8\\text{ cm}$.\nUsing lens formula: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$\n$\\frac{1}{8} = \\frac{1}{v} - \\frac{1}{-12} \\Rightarrow \\frac{1}{v} = \\frac{1}{8} - \\frac{1}{12} = \\frac{3-2}{24} = \\frac{1}{24}$.\n$v = +24\\text{ cm}$.\n(i) Image is formed at a distance of $24\\text{ cm}$ on the other side of the lens.\n(ii) Nature of image: Real and inverted.",
+      "marking_breakdown": [
+        {
+          "step": "Correct sign convention and lens formula substitution",
+          "marks": 2
+        },
+        {
+          "step": "Calculation of image position ($v = +24\\text{ cm}$)",
+          "marks": 1
+        },
+        {
+          "step": "Nature of image (Real and inverted)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Total Internal Reflection",
+        "Prism"
+      ],
+      "question_markdown": "Draw the diagram of a right angled isosceles prism which is used to make an inverted image erect.",
+      "solution_markdown": "Diagram showing a $90^\\circ$ deviation or total inversion setup using a right-angled isosceles prism where light enters normally and undergoes total internal reflection by $90^\\circ$ or $180^\\circ$ to erect an inverted image.",
+      "marking_breakdown": [
+        {
+          "step": "Correct prism orientation",
+          "marks": 1
+        },
+        {
+          "step": "Correct incident and emergent ray path",
+          "marks": 1
+        },
+        {
+          "step": "Correct angle markings and TIR indication",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Resonance",
+        "Vibrations"
+      ],
+      "question_markdown": "The diagram above shows a wire stretched over a sonometer... It is observed that the paper rider flies off when fork B is touched, but just vibrates when fork A is touched.\n(i) Name the phenomenon when the paper rider just vibrates.\n(ii) Name the phenomenon when the paper rider flies off.\n(iii) Why does the paper rider fly off when the stem of tuning fork B is touched to the box?",
+      "solution_markdown": "(i) Forced vibrations.\n(ii) Resonance.\n(iii) The frequency of tuning fork B matches the natural frequency of the sonometer wire, setting it into resonance, leading to large amplitude vibrations which throw off the paper rider.",
+      "marking_breakdown": [
+        {
+          "step": "Forced vibrations identification",
+          "marks": 1
+        },
+        {
+          "step": "Resonance identification",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning for resonance (frequency match)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Speed of Sound",
+        "Echo"
+      ],
+      "question_markdown": "A person is standing at the sea shore. An observer on the ship which is anchored in between a vertical cliff and the person on the shore, fires a gun. The person on the shore hears two sounds, 2 seconds and 3 seconds after seeing the smoke of the fired gun. If the speed of sound in the air is $320\\text{ ms}^{-1}$ then calculate:\n(i) the distance between the observer on the ship and the person on the shore.\n(ii) the distance between the cliff and the observer on the ship.",
+      "solution_markdown": "Speed of sound $v = 320\\text{ m/s}$.\n(i) Direct sound reaches the person on shore first in $2\\text{ s}$.\nDistance $d_1 = v \\times t_1 = 320 \\times 2 = 640\\text{ m}$.\n(ii) The echo from the cliff reaches the person in $3\\text{ s}$. Total distance traveled by echo = $320 \\times 3 = 960\\text{ m}$.\nLet distance between ship and cliff be $x$. Total distance = distance(ship to shore) + distance(ship to cliff and back) = $640 + 2x = 960 \\Rightarrow 2x = 320 \\Rightarrow x = 160\\text{ m}$.",
+      "marking_breakdown": [
+        {
+          "step": "Distance between ship and shore calculation ($640\\text{ m}$)",
+          "marks": 2
+        },
+        {
+          "step": "Distance between cliff and ship calculation ($160\\text{ m}$)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Fuse",
+        "Electrical Power"
+      ],
+      "question_markdown": "(i) A fuse is rated $8\\text{A}$. Can it be used with an electrical appliance rated $5\\text{ kW}$, $200\\text{ V}$? Give a reason.\n(ii) Name two safety devices which are connected to the live wire of a household electric circuit.",
+      "solution_markdown": "(i) Current drawn by appliance $I = \\frac{P}{V} = \\frac{5000\\text{ W}}{200\\text{ V}} = 25\\text{ A}$. Since $25\\text{ A} > 8\\text{ A}$, the fuse will melt and blow out. No, it cannot be used.\n(ii) Fuse and Switch (or MCB).",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of current ($25\\text{ A}$)",
+          "marks": 1
+        },
+        {
+          "step": "Conclusion with reason",
+          "marks": 1
+        },
+        {
+          "step": "Naming two safety devices",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Equivalent Resistance",
+        "Resistivity"
+      ],
+      "question_markdown": "(i) Find the equivalent resistance between A and B.\n(ii) State whether the resistivity of a wire changes with the change in the thickness of the wire.",
+      "solution_markdown": "(i) From diagram: Branch 1 has $6\\Omega$ and $3\\Omega$ in series $\\rightarrow R_1 = 6 + 3 = 9\\Omega$. Branch 2 has $4\\Omega$ and $12\\Omega$ in series $\\rightarrow R_2 = 4 + 12 = 16\\Omega$. (Wait, check diagram: $6\\Omega$ and $3\\Omega$ in series? Or parallel? Let's check: $6\\Omega$ and $3\\Omega$ are in series? No, let's look at the loop. $6\\Omega$ and $3\\Omega$ branch in parallel with $4\\Omega$ and $12\\Omega$ branch. $6+3 = 9\\Omega$, $4+12 = 16\\Omega$. Then $\\frac{9 \\times 16}{9 + 16} = \\frac{144}{25} = 5.76\\Omega$. Or if $6$ and $3$ are parallel: $\\frac{6\\times 3}{6+3} = 2\\Omega$, $4$ and $12$ parallel: $\\frac{4\\times 12}{4+12} = 3\\Omega$, total = $5\\Omega$). Looking closely at diagram: $6\\Omega$ and $3\\Omega$ are in series in the upper-left branch, connected in parallel with $4\\Omega$ and $12\\Omega$ in the upper-right branch? Wait, $6\\Omega$ and $3\\Omega$ are in series ($9\\Omega$), $4\\Omega$ and $12\\Omega$ are in series ($16\\Omega$), and the two branches are in parallel. Let's compute: $R = \\frac{9 \\times 16}{9+16} = 5.76\\Omega$.\n(ii) No, resistivity is a characteristic property of the material and does not change with dimensions like thickness or length.",
+      "marking_breakdown": [
+        {
+          "step": "Equivalent resistance calculation",
+          "marks": 2
+        },
+        {
+          "step": "Resistivity statement (does not change)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "household-circuits",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Electrical Energy",
+        "Cost of Electricity",
+        "Fuse"
+      ],
+      "question_markdown": "An electric iron is rated $220\\text{V}$, $2\\text{kW}$.\n(i) If the iron is used for $2\\text{h}$ daily find the cost of running it for one week if it costs $\\text{₹ } 4.25$ per $\\text{kWh}$.\n(ii) Why is the fuse absolutely necessary in a power circuit?",
+      "solution_markdown": "(i) Power $P = 2\\text{ kW} = 2000\\text{ W}$.\nEnergy consumed per day = $2\\text{ kW} \\times 2\\text{ h} = 4\\text{ kWh}$.\nEnergy for 1 week (7 days) = $4 \\times 7 = 28\\text{ kWh}$.\nCost = $28 \\times 4.25 = \\text{₹ } 119$.\n(ii) A fuse protects heavy-duty power appliances and wiring from damage due to short-circuiting or overloading by breaking the circuit when current exceeds the safe limit.",
+      "marking_breakdown": [
+        {
+          "step": "Energy calculation in kWh (28 kWh)",
+          "marks": 2
+        },
+        {
+          "step": "Total cost calculation ($\\text{₹ } 119$)",
+          "marks": 1
+        },
+        {
+          "step": "Reason for fuse in power circuit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Phase Change",
+        "Latent Heat",
+        "Kinetic Energy"
+      ],
+      "question_markdown": "(i) Heat supplied to a solid changes it into liquid. What is this change in phase called?\n(ii) During the phase change does the average kinetic energy of the molecules of the substance increase?\n(iii) What is the energy absorbed during the phase change called?",
+      "solution_markdown": "(i) Melting (or Fusion).\n(ii) No, average kinetic energy remains constant because temperature remains constant during phase change.\n(iii) Latent heat (or Specific latent heat of fusion).",
+      "marking_breakdown": [
+        {
+          "step": "Naming phase change (Melting)",
+          "marks": 1
+        },
+        {
+          "step": "Kinetic energy answer (No)",
+          "marks": 1
+        },
+        {
+          "step": "Naming absorbed energy (Latent heat)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heat Capacity",
+        "Specific Heat Capacity"
+      ],
+      "question_markdown": "(i) State two differences between \"Heat Capacity\" and \"Specific Heat Capacity\".\n(ii) Give a mathematical relation between Heat Capacity and Specific Heat Capacity.",
+      "solution_markdown": "(i) 1. Heat capacity is the heat required to raise the temperature of the entire body by $1^\\circ\\text{C}$, whereas specific heat capacity is for unit mass ($1\\text{ kg}$) of the substance.\n2. Unit of heat capacity is $\\text{J K}^{-1}$, whereas unit of specific heat capacity is $\\text{J kg}^{-1}\\text{K}^{-1}$.\n(ii) $\\text{Heat Capacity } (C) = \\text{Mass } (m) \\times \\text{Specific Heat Capacity } (c)$ ($C = mc$).",
+      "marking_breakdown": [
+        {
+          "step": "Two valid differences",
+          "marks": 2
+        },
+        {
+          "step": "Mathematical relation ($C = mc$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Principle of Calorimetry",
+        "Latent Heat",
+        "Specific Heat"
+      ],
+      "question_markdown": "The temperature of $170\\text{ g}$ of water at $50^\\circ\\text{C}$ is lowered to $5^\\circ\\text{C}$ by adding certain amount of ice to it. Find the mass of ice added.\nGiven: Specific heat capacity of water = $4200\\text{ J kg}^{-1}\\text{ }^\\circ\\text{C}^{-1}$ and Specific latent heat of ice = $336000\\text{ J kg}^{-1}$",
+      "solution_markdown": "Let mass of ice be $m$ kg.\nHeat lost by water = $m_w c_w \\Delta t = 0.170 \\times 4200 \\times (50 - 5) = 0.170 \\times 4200 \\times 45 = 32130\\text{ J}$.\nHeat gained by ice = Heat to melt ice at $0^\\circ\\text{C}$ + Heat to raise temperature of melted ice from $0^\\circ\\text{C}$ to $5^\\circ\\text{C}$.\n$Q_{\\text{gain}} = m L_f + m c_w \\Delta t_{\\text{ice}} = m \\times 336000 + m \\times 4200 \\times (5 - 0) = m(336000 + 21000) = 357000 m$.\nBy principle of calorimetry, Heat lost = Heat gained:\n$32130 = 357000 m \\Rightarrow m = \\frac{32130}{357000} = 0.09\\text{ kg} = 90\\text{ g}$.",
+      "marking_breakdown": [
+        {
+          "step": "Heat lost by water calculation",
+          "marks": 1
+        },
+        {
+          "step": "Heat gained by ice expression (melting + warming)",
+          "marks": 2
+        },
+        {
+          "step": "Final mass of ice calculation ($90\\text{ g}$ or $0.09\\text{ kg}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Electromagnet",
+        "Polarity"
+      ],
+      "question_markdown": "The diagram shows a coil wound around a U shape soft iron bar AB.\n(i) What is the polarity induced at the ends A and B when the switch is pressed?\n(ii) Suggest one way to strengthen the magnetic field in the electromagnet.\n(iii) What will be the polarities at A & B if the direction of current is reversed in the circuit?",
+      "solution_markdown": "(i) Using Clock face rule or Right hand thumb rule, determine polarities at A and B (e.g., A becomes North and B becomes South, or vice versa based on winding).\n(ii) Increase the magnitude of current or increase the number of turns in the coil.\n(iii) Polarities at A and B will be reversed.",
+      "marking_breakdown": [
+        {
+          "step": "Correct polarities at A and B",
+          "marks": 1
+        },
+        {
+          "step": "Way to strengthen magnetic field",
+          "marks": 1
+        },
+        {
+          "step": "Polarity reversal on current reversal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nuclear Fission",
+        "Alpha Decay"
+      ],
+      "question_markdown": "The ore of Uranium found in nature contains $_{92}\\text{U}^{238}$ and $_{92}\\text{U}^{235}$. Although both the isotopes are fissionable, it is found out experimentally that one of the two isotopes is more easily fissionable.\n(i) Name the isotope of Uranium which is easily fissionable.\n(ii) Give a reason for your answer.\n(iii) Write a nuclear reaction when Uranium 238 emits an alpha particle to form a Thorium (Th) nucleus.",
+      "solution_markdown": "(i) $_{92}\\text{U}^{235}$\n(ii) It undergoes fission even with slow (thermal) neutrons.\n(iii) $_{92}\\text{U}^{238} \\rightarrow _{90}\\text{Th}^{234} + _{2}\\text{He}^{4}$ (alpha particle).",
+      "marking_breakdown": [
+        {
+          "step": "Naming $_{92}\\text{U}^{235}$",
+          "marks": 1
+        },
+        {
+          "step": "Reason (fissionable with slow neutrons)",
+          "marks": 1
+        },
+        {
+          "step": "Correct alpha decay nuclear equation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "radioactivity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Radioactive Radiations",
+        "Alpha",
+        "Beta",
+        "Gamma"
+      ],
+      "question_markdown": "Radiations given out from a source when subjected to an electric field in a direction perpendicular to their path are shown below in the diagram. The arrows show the path of the radiation A, B and C. Answer the following questions in terms of A, B and C.\n(i) Name the radiation B which is unaffected by the electrostatic field.\n(ii) Why does the radiation C deflect more than A?\n(iii) Which among the three causes the least biological damage externally?\n(iv) Name the radiation which is used in carbon dating.",
+      "solution_markdown": "(i) Radiation B is Gamma ($\\gamma$) radiation.\n(ii) Radiation C ($\\beta$-particles) is much lighter than radiation A ($\\alpha$-particles), hence for the same charge-to-mass ratio or momentum, beta particles experience greater deflection.\n(iii) Gamma radiation (B) causes the least biological damage externally (due to high penetrating power and low ionizing power outside the body).\n(iv) Radiation C ($\\beta$-particles) or carbon dating uses radioactive Carbon-14 which emits beta particles.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of B (Gamma)",
+          "marks": 1
+        },
+        {
+          "step": "Reason for C deflecting more than A (mass difference)",
+          "marks": 1
+        },
+        {
+          "step": "Least biological damage externally (Gamma / B)",
+          "marks": 1
+        },
+        {
+          "step": "Radiation in carbon dating (Beta / C)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

@@ -3,20 +3,14 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
-  BarChart3,
   BookOpen,
-  ClipboardList,
   ScrollText,
-  Zap,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const NAV_LINKS = [
   { href: '/', label: 'Subjects', icon: BookOpen },
-  { href: '/practice/mcq', label: 'MCQ Sprint', icon: Zap },
-  { href: '/mock-builder', label: 'Mock Builder', icon: ClipboardList },
   { href: '/cheat-sheets', label: 'Cheat Sheets', icon: ScrollText },
-  { href: '/dashboard', label: 'Progress', icon: BarChart3 },
 ];
 
 function isNavItemActive(pathname: string, href: string) {
@@ -73,7 +67,7 @@ export function Navbar() {
         className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur supports-[backdrop-filter]:bg-card/85 md:hidden print:hidden"
         aria-label="Mobile navigation"
       >
-        <div className="grid grid-cols-5">
+        <div className="grid grid-cols-2">
           {NAV_LINKS.map((item) => {
             const isActive = isNavItemActive(pathname, item.href);
             const Icon = item.icon;

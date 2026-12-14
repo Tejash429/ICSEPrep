@@ -1,37 +1,7 @@
-import Link from 'next/link';
-import { ClipboardCheck, FileSpreadsheet, Sparkles, Timer } from 'lucide-react';
 import { GlobalSearchBar } from '@/components/subjects/global-search-bar';
 import { SubjectCard } from '@/components/subjects/subject-card';
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent } from '@/components/ui/card';
 import { getSubjectsWithCounts } from '@/lib/queries/subjects';
-
-const QUICK_LAUNCH_ITEMS = [
-  {
-    href: '/subjects/mathematics/papers/2026',
-    title: '2026 Board Papers',
-    description: 'Latest 2025–26 ICSE papers',
-    icon: Sparkles,
-  },
-  {
-    href: '/practice/mcq',
-    title: 'Section A MCQ Sprint',
-    description: '15-question timed drills',
-    icon: Timer,
-  },
-  {
-    href: '/mock-builder',
-    title: 'Custom Mock Builder',
-    description: 'Chapter-wise printable tests',
-    icon: ClipboardCheck,
-  },
-  {
-    href: '/cheat-sheets',
-    title: 'Cheat Sheets',
-    description: 'Formulas, Java & Chem tests',
-    icon: FileSpreadsheet,
-  },
-];
 
 export default async function HomePage() {
   const subjects = await getSubjectsWithCounts();
@@ -57,36 +27,8 @@ export default async function HomePage() {
         <GlobalSearchBar />
       </section>
 
-      {/* Quick-Launch Strip */}
-      <section className="mt-6" aria-label="Quick launch study modes">
-        <div className="grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-4">
-          {QUICK_LAUNCH_ITEMS.map((item) => {
-            const Icon = item.icon;
-            return (
-              <Link key={item.href} href={item.href} className="group block">
-                <Card className="h-full py-0 transition-colors group-hover:ring-primary/40 group-hover:bg-accent/30">
-                  <CardContent className="flex flex-col items-start gap-2 p-3 sm:flex-row sm:items-center sm:gap-3 sm:p-4">
-                    <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-accent text-primary sm:size-10">
-                      <Icon className="size-4 sm:size-5" />
-                    </span>
-                    <div className="min-w-0">
-                      <p className="text-xs leading-snug font-semibold text-foreground sm:text-sm">
-                        {item.title}
-                      </p>
-                      <p className="mt-0.5 text-[11px] leading-snug text-muted-foreground sm:mt-0 sm:text-xs">
-                        {item.description}
-                      </p>
-                    </div>
-                  </CardContent>
-                </Card>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
       {/* Active Subject Grid */}
-      <section className="mt-9 space-y-4">
+      <section className="mt-7 space-y-4">
         <h2 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
           Subjects
         </h2>

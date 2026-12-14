@@ -186,7 +186,11 @@ async function main() {
   );
   let parsed = null;
   for (let parseAttempt = 0; parseAttempt < 2; parseAttempt++) {
-    const payload = await callGeminiWithRetry(fallbackModels, {
+    const modelsForAttempt =
+      parseAttempt === 0
+        ? fallbackModels
+        : ['gemini-3-flash-preview', 'gemini-2.5-pro'];
+    const payload = await callGeminiWithRetry(modelsForAttempt, {
       contents: [{ role: 'user', parts }],
       generationConfig: {
         responseMimeType: 'application/json',

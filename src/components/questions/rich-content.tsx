@@ -10,7 +10,70 @@ interface RichContentProps {
   className?: string;
 }
 
+/**
+ * Normalizes markdown + LaTeX strings coming from DB/seed data:
+ * 1. Unescapes literal `\n` outside math blocks.
+ * 2. Collapses double-escaped LaTeX commands (`\\sec`, `\\theta`, `\\%`) inside math.
+ * 3. Preserves single-newline line breaks outside fenced code and `$$...$$` blocks.
+ */
+function normalizeRichContent(raw: string): string {
+  // Split by fenced code blocks first so code formatting stays untouched
+  const codeSegments = raw.split(/(```[\s\S]*?```)/g);
+
+  return codeSegments
+    .map((segment) => {
+      if (segment.startsWith('```') && segment.endsWith('```')) {
+        return segment.replace(/\\n/g, '\n');
+      }
+
+      // Split by display math ($$...$$) and inline math ($...$)
+      const mathSegments = segment.split(/(\$\$[\s\S]*?\$\$|\$[^$\n]+\$)/g);
+
+      const normalized = mathSegments
+        .map((part) => {
+          if (part.startsWith('$') && part.endsWith('$')) {
+            // Fix double-escaped LaTeX commands (e.g. \\sec, \\theta, \\frac, \\%)
+            // while preserving matrix row breaks (`\\ ` or `a\\b`).
+            let math = part.replace(/\\\\([a-zA-Z]{2,}|%)/g, '\\$1');
+            // Render inline fractions at display size (\dfrac) so numerators/denominators
+            // don't collide with the fraction bar, while keeping mixed numbers (e.g. 1\frac{1}{3}) compact.
+            if (!part.startsWith('$$')) {
+              math = math.replace(/(^|[^\d\\])\\frac(?=\{)/g, '$1\\dfrac');
+            }
+            return math;
+          }
+          return part
+            .replace(/\\n/g, '\n')
+            .replace(/([A-Za-z0-9.+-]+)?\^\s*\\circ/g, (_, prefix) => `$${prefix ?? ''}^\\circ$`)
+            .replace(
+              /\\(?:d?frac|sqrt(?:\[[^\]]+\])?)\{[^{}]*\}(?:\{[^{}]*\})?/g,
+              (match) => `$${match.replace(/^\\frac(?=\{)/, '\\dfrac')}$`
+            )
+            .replace(
+              /\\(?:theta|alpha|beta|gamma|delta|Delta|pi|sigma|omega|Omega|lambda|mu|phi|times|div|pm|mp|leq|geq|neq|approx|equiv|infty|angle|triangle|perp|parallel|therefore|because|cdot)\b/g,
+              (match) => `$${match}$`
+            );
+        })
+        .join('');
+
+      // Re-split by $$...$$ so we don't add trailing spaces inside display math blocks
+      return normalized
+        .split(/(\$\$[\s\S]*?\$\$)/g)
+        .map((part) => {
+          if (part.startsWith('$$') && part.endsWith('$$')) {
+            return part;
+          }
+          // Convert single newlines between non-empty lines into Markdown hard line breaks
+          return part.replace(/([^\n])\n(?=[^\n])/g, '$1  \n');
+        })
+        .join('');
+    })
+    .join('');
+}
+
 export function RichContent({ content, className }: RichContentProps) {
+  const normalizedContent = normalizeRichContent(content);
+
   return (
     <div
       className={cn(
@@ -43,7 +106,7 @@ export function RichContent({ content, className }: RichContentProps) {
           },
         }}
       >
-        {content}
+        {normalizedContent}
       </ReactMarkdown>
     </div>
   );

@@ -2,19 +2,11 @@
  * Syncs proper CISCE Class 10 syllabus units for ALL 10 subjects into Supabase
  * and removes any legacy grouped unit slugs safely.
  */
+import { pathToFileURL } from 'node:url';
 import { createClient } from '@supabase/supabase-js';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
-
-if (!supabaseUrl || !serviceRoleKey) {
-  console.error('Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY.');
-  process.exit(1);
-}
-
-const supabase = createClient(supabaseUrl, serviceRoleKey, {
-  auth: { persistSession: false },
-});
 
 export const UNITS_BY_SUBJECT = {
   mathematics: [
@@ -188,6 +180,15 @@ const LEGACY_UNIT_MIGRATIONS = {
 };
 
 async function main() {
+  if (!supabaseUrl || !serviceRoleKey) {
+    console.error('Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY.');
+    process.exit(1);
+  }
+
+  const supabase = createClient(supabaseUrl, serviceRoleKey, {
+    auth: { persistSession: false },
+  });
+
   const { data: subjects, error: subjErr } = await supabase
     .from('subjects')
     .select('id, slug');
@@ -249,7 +250,9 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

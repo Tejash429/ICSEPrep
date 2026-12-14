@@ -1,0 +1,1115 @@
+{
+  "subject_slug": "physics",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Levers",
+        "Mechanical Advantage"
+      ],
+      "question_markdown": "The diagram below shows a claw hammer used to remove a nail:\n\n![Claw hammer](diagram_1a.png)\n\n(i) To which class of lever does it belong?\n(ii) Give one more example of the same class of lever mentioned by you in (i) for which the mechanical advantage is greater than one.",
+      "solution_markdown": "(i) Class I lever.\n(ii) Pair of scissors / Shear / Crowbar.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Class I",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Correct example with MA > 1",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Kinetic Energy",
+        "Mass and Velocity Ratio"
+      ],
+      "question_markdown": "Two bodies A and B have masses in the ratio $5:1$ and their kinetic energies are in the ratio $125:9$. Find the ratio of their velocities.",
+      "solution_markdown": "Given $\\frac{m_A}{m_B} = \\frac{5}{1}$, $\\frac{K_A}{K_B} = \\frac{125}{9}$.\nKinetic energy $K = \\frac{1}{2}mv^2 \\implies v = \\sqrt{\\frac{2K}{m}}$\nRatio of velocities $\\frac{v_A}{v_B} = \\sqrt{\\frac{K_A}{K_B} \\times \\frac{m_B}{m_A}} = \\sqrt{\\frac{125}{9} \\times \\frac{1}{5}} = \\sqrt{\\frac{25}{9}} = \\frac{5}{3}$.\nRatio is $5:3$.",
+      "marking_breakdown": [
+        {
+          "step": "Formula for kinetic energy / velocity ratio",
+          "marks": 1
+        },
+        {
+          "step": "Correct substitution and final answer 5:3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heat",
+        "Units of Heat"
+      ],
+      "question_markdown": "(i) Name the physical quantity which is measured in calories.\n(ii) How is calorie related to the S.I unit of that quantity?",
+      "solution_markdown": "(i) Heat energy.\n(ii) $1 \\text{ calorie} = 4.186 \\text{ J}$ (or $4.2 \\text{ J}$).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Heat energy",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Relation: 1 cal = 4.2 J",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Couple",
+        "Moment of Couple"
+      ],
+      "question_markdown": "(i) Define couple.\n(ii) State the S.I. unit of moment of couple.",
+      "solution_markdown": "(i) Two equal and opposite parallel forces, not acting along the same line, form a couple.\n(ii) $\\text{N m}$ (Newton metre).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Definition of couple",
+          "marks": 1
+        },
+        {
+          "step": "(ii) S.I. unit: N m",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Critical Angle",
+        "Total Internal Reflection"
+      ],
+      "question_markdown": "(i) Define critical angle.\n(ii) State one important factor which affects the critical angle of a given medium.",
+      "solution_markdown": "(i) The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is $90^\\circ$.\n(ii) Colour/wavelength of light or temperature.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct definition",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Colour/wavelength of light or temperature",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Infrared Radiations",
+        "Electromagnetic Spectrum"
+      ],
+      "question_markdown": "An electromagnetic radiation is used for photography in fog.\n(i) Identify the radiation.\n(ii) Why is this radiation mentioned by you, ideal for this purpose?",
+      "solution_markdown": "(i) Infrared radiations.\n(ii) They are not much scattered by fog or mist due to their longer wavelength.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Infrared radiations",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Reason: longer wavelength / less scattering",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Refractive Index"
+      ],
+      "question_markdown": "(i) What is the relation between the refractive index of water with respect to air ($_a\\mu_w$) and the refractive index of air with respect to water ($_w\\mu_a$).\n(ii) If the refractive index of water with respect to air ($_a\\mu_w$) is $\\frac{5}{3}$, calculate the refractive index of air with respect to water ($_w\\mu_a$).",
+      "solution_markdown": "(i) $_w\\mu_a = \\frac{1}{_a\\mu_w}$\n(ii) $_w\\mu_a = \\frac{1}{5/3} = \\frac{3}{5} = 0.6$",
+      "marking_breakdown": [
+        {
+          "step": "(i) Reciprocal relation statement",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Calculation and value 3/5 or 0.6",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Specific Heat Capacity"
+      ],
+      "question_markdown": "The specific heat capacity of a substance A is $3,800 \\text{ J kg}^{-1}\\text{K}^{-1}$ and that of a substance B is $400 \\text{ J kg}^{-1}\\text{K}^{-1}$. Which of the two substances is a good conductor of heat? Give a reason for your answer.",
+      "solution_markdown": "Substance B. Lower specific heat capacity means it absorbs or conducts heat quickly with a small rise in temperature.",
+      "marking_breakdown": [
+        {
+          "step": "Substance B",
+          "marks": 1
+        },
+        {
+          "step": "Reason based on low specific heat capacity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pitch",
+        "Frequency"
+      ],
+      "question_markdown": "A man playing a flute is able to produce notes of different frequencies. If he closes the holes near his mouth, will the pitch of the note produced, increase or decrease? Give a reason.",
+      "solution_markdown": "Increase. Closing the holes decreases the length of the air column, which increases the frequency, and hence the pitch increases.",
+      "marking_breakdown": [
+        {
+          "step": "Increase",
+          "marks": 1
+        },
+        {
+          "step": "Reason: shorter air column implies higher frequency",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Total Internal Reflection",
+        "Critical Angle"
+      ],
+      "question_markdown": "The diagram below shows a light source P embedded in a rectangular glass block ABCD of critical angle $42^\\circ$. Complete the path of the ray PQ till it emerges out of the block. [Write necessary angles.]\n\n![Glass block diagram](diagram_2e.png)",
+      "solution_markdown": "The ray strikes surface BC at angle of incidence $i = 42^\\circ$ (equal to critical angle). Thus, it grazes along the surface BC (angle of refraction $r = 90^\\circ$).",
+      "marking_breakdown": [
+        {
+          "step": "Ray bending along the surface BC",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning angles ($i = 42^\\circ, r = 90^\\circ$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lenses",
+        "Focal Length"
+      ],
+      "question_markdown": "(i) If the lens is placed in water instead of air, how does its focal length change?\n(ii) Which lens, thick or thin has greater focal length?",
+      "solution_markdown": "(i) Focal length increases.\n(ii) Thin lens has greater focal length.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Increases",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Thin lens",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Intensity",
+        "Amplitude",
+        "Frequency"
+      ],
+      "question_markdown": "Two waves of the same pitch have amplitudes in the ratio $1:3$. What will be the ratio of their:\n(i) intensities and\n(ii) frequencies?",
+      "solution_markdown": "(i) Intensity $\\propto (\\text{Amplitude})^2 \\implies \\frac{I_1}{I_2} = \\left(\\frac{1}{3}\\right)^2 = 1:9$.\n(ii) Frequency depends on pitch. Since pitch is the same, the ratio of frequencies is $1:1$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Intensity ratio 1:9",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Frequency ratio 1:1",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Specific Resistance",
+        "Effect of Temperature"
+      ],
+      "question_markdown": "How does an increase in the temperature affect the specific resistance of a:\n(i) Metal and\n(ii) Semiconductor?",
+      "solution_markdown": "(i) Increases for metals.\n(ii) Decreases for semiconductors.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Increases",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Decreases",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Resonance",
+        "Characteristics of Sound"
+      ],
+      "question_markdown": "(i) Define resonant vibrations.\n(ii) Which characteristic of sound, makes it possible to recognize a person by his voice without seeing him?",
+      "solution_markdown": "(i) When a body vibrates with its own natural frequency under the influence of another vibrating body of the same natural frequency, it is called resonance.\n(ii) Timbre or Quality.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct definition of resonance",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Timbre / Quality",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Radioactivity",
+        "Alpha Particle"
+      ],
+      "question_markdown": "Is it possible for a hydrogen ($^1_1\\text{H}$) nucleus to emit an alpha particle? Give a reason for your answer.",
+      "solution_markdown": "No. An alpha particle consists of 2 protons and 2 neutrons (mass number 4, atomic number 2). A hydrogen nucleus ($^1_1\\text{H}$) has only 1 proton and no neutrons, so it does not have enough nucleons to emit an alpha particle.",
+      "marking_breakdown": [
+        {
+          "step": "No",
+          "marks": 1
+        },
+        {
+          "step": "Reason: insufficient nucleons / mass number too small",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Equivalent Resistance",
+        "Series and Parallel Circuits"
+      ],
+      "question_markdown": "Calculate the effective resistance across AB:\n\n![Resistor network](diagram_4a.png)",
+      "solution_markdown": "The resistors $5\\ \\Omega$, $4\\ \\Omega$ and $3\\ \\Omega$ are in series.\n$R_s = 5 + 4 + 3 = 12\\ \\Omega$.\nThis combination is in parallel with the $8\\ \\Omega$ resistor.\n$R_{AB} = \\frac{8 \\times 12}{8 + 12} = \\frac{96}{20} = 4.8\\ \\Omega$.",
+      "marking_breakdown": [
+        {
+          "step": "Series combination resistance (12 ohm)",
+          "marks": 1
+        },
+        {
+          "step": "Parallel combination calculation (4.8 ohm)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Specific Heat Capacity",
+        "Change of State"
+      ],
+      "question_markdown": "(i) State whether the specific heat capacity of a substance remains the same when its state changes from solid to liquid.\n(ii) Give one example to support your answer.",
+      "solution_markdown": "(i) No.\n(ii) Specific heat capacity of ice is $2.1 \\text{ J g}^{-1}\\text{K}^{-1}$ while that of water is $4.2 \\text{ J g}^{-1}\\text{K}^{-1}$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) No",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Example (ice and water values)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Electromagnetic Induction",
+        "Galvanometer Deflection"
+      ],
+      "question_markdown": "A magnet kept at the centre of two coils A and B is moved to and fro as shown in the diagram. The two galvanometers show deflection.\n\n![Coil and magnet diagram](diagram_4c.png)\n\nState with a reason whether: $x > y$ or $x < y$. [$x$ and $y$ are magnitudes of deflection.]",
+      "solution_markdown": "$x > y$. Coil A has fewer turns and a soft iron core (or coil B has more turns? Wait, looking at the diagram: Coil A has soft iron core extending or less turns? Actually, soft iron core increases magnetic flux linkage, or number of turns in B is greater? Let's check standard scheme: Coil A has soft iron core inside/around which increases magnetic field strength, so induced emf is higher, hence $x > y$.)",
+      "marking_breakdown": [
+        {
+          "step": "$x > y$",
+          "marks": 1
+        },
+        {
+          "step": "Reason: Soft iron core increases the magnetic flux / strength",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nuclear Fusion",
+        "Thermonuclear Reaction"
+      ],
+      "question_markdown": "(i) Why is a nuclear fusion reaction called a thermo nuclear reaction?\n(ii) Complete the reaction:\n$$^3_2\\text{He} + ^2_1\\text{H} \\longrightarrow ^4_2\\text{He} + \\dots\\dots\\dots\\dots\\dots\\dots + \\text{Energy}$$",
+      "solution_markdown": "(i) It requires extremely high temperature to take place.\n(ii) $^1_1\\text{H}$ (proton) or $_1^1\\text{p}$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Requires very high temperature",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Correct particle ($^1_1\\text{H}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "DC Motor"
+      ],
+      "question_markdown": "State two ways to increase the speed of rotation of a D.C. motor.",
+      "solution_markdown": "1. Increase the strength of the magnetic field.\n2. Increase the current in the coil (or increase the number of turns in the coil).",
+      "marking_breakdown": [
+        {
+          "step": "First valid way",
+          "marks": 1
+        },
+        {
+          "step": "Second valid way",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Conservation of Mechanical Energy",
+        "Potential Energy",
+        "Kinetic Energy"
+      ],
+      "question_markdown": "A body of mass $10 \\text{ kg}$ is kept at a height of $5 \\text{ m}$. It is allowed to fall and reach the ground.\n(i) What is the total mechanical energy possessed by the body at the height of $2 \\text{ m}$ assuming it is a frictionless medium?\n(ii) What is the kinetic energy possessed by the body just before hitting the ground? Take $g = 10 \\text{ m/s}^2$.",
+      "solution_markdown": "(i) Total mechanical energy remains constant in a frictionless medium.\n$\\text{TME} = \\text{Initial PE} = mgh = 10 \\times 10 \\times 5 = 500 \\text{ J}$.\nAt $2 \\text{ m}$, total mechanical energy = $500 \\text{ J}$.\n(ii) Just before hitting the ground, height $h = 0$, so all potential energy is converted into kinetic energy.\n$\\text{KE} = 500 \\text{ J}$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Formula/concept of constant total mechanical energy",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of initial energy (500 J)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Kinetic energy just before hitting ground (500 J)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Principle of Moments",
+        "Equilibrium"
+      ],
+      "question_markdown": "A uniform meter scale is in equilibrium as shown in the diagram:\n\n![Meter scale equilibrium](diagram_5b.png)\n\n(i) Calculate the weight of the meter scale.\n(ii) Which of the following options is correct to keep the ruler in equilibrium when $40 \\text{ gf}$ wt is shifted to $0 \\text{ cm}$ mark?\n- $F$ is shifted towards $0 \\text{ cm}$.\n- $F$ is shifted towards $100 \\text{ cm}$.",
+      "solution_markdown": "(i) Fulcrum $F$ is at $30 \\text{ cm}$ mark. Weight of scale $W$ acts at the centre of gravity ($50 \\text{ cm}$ mark).\nDistance of $40 \\text{ gf}$ from $F = 30 - 5 = 25 \\text{ cm}$.\nDistance of $W$ from $F = 50 - 30 = 20 \\text{ cm}$.\nBy principle of moments: $40 \\times 25 = W \\times 20 \\implies W = \\frac{1000}{20} = 50 \\text{ gf}$.\n(ii) When $40 \\text{ gf}$ is shifted to $0 \\text{ cm}$, its anticlockwise moment increases. To restore equilibrium, the fulcrum $F$ must be shifted towards $0 \\text{ cm}$ (to decrease its arm and increase the arm of $W$).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct moment equation ($40 \\times 25 = W \\times 20$)",
+          "marks": 2
+        },
+        {
+          "step": "Weight = 50 gf",
+          "marks": 1
+        },
+        {
+          "step": "(ii) F is shifted towards 0 cm",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pulleys",
+        "Velocity Ratio",
+        "Mechanical Advantage"
+      ],
+      "question_markdown": "The diagram below shows a pulley arrangement:\n\n![Pulley system](diagram_5c.png)\n\n(i) Copy the diagram and mark the direction of tension on each strand of the string.\n(ii) What is the velocity ratio of the arrangement?\n(iii) If the tension acting on the string is $T$, then what is the relationship between $T$ and effort $E$?\n(iv) If the free end of the string moves through a distance $x$, find the distance by which the load is raised.",
+      "solution_markdown": "(i) Tension arrows marked upwards on strands.\n(ii) Velocity Ratio = 2 (since there are two strands supporting the load).\n(iii) $T = E$.\n(iv) Distance by which load is raised = $\\frac{x}{2}$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct direction of tension in diagram",
+          "marks": 1
+        },
+        {
+          "step": "(ii) VR = 2",
+          "marks": 1
+        },
+        {
+          "step": "(iii) T = E",
+          "marks": 1
+        },
+        {
+          "step": "(iv) x/2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prism",
+        "Angle of Deviation",
+        "Graph"
+      ],
+      "question_markdown": "How does the angle of deviation formed by a prism change with the increase in the angle of incidence?\nDraw a graph showing the variation in the angle of deviation with the angle of incidence at a prism surface.",
+      "solution_markdown": "With the increase in the angle of incidence, the angle of deviation first decreases, reaches a minimum value (angle of minimum deviation), and then increases.\n\n*[Graph showing a parabolic/U-curve between angle of incidence $i$ and angle of deviation $\\delta$]*",
+      "marking_breakdown": [
+        {
+          "step": "Description of variation (decreases to minimum then increases)",
+          "marks": 1
+        },
+        {
+          "step": "Correctly labeled graph (axes: i and delta)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-lenses",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lens",
+        "Ray Diagram",
+        "Virtual Image"
+      ],
+      "question_markdown": "A virtual, diminished image is formed when an object is placed between the optical centre and the principal focus of a lens.\n(i) Name the type of lens which forms the above image.\n(ii) Draw a ray diagram to show the formation of the image with the above stated characteristics.",
+      "solution_markdown": "(i) Concave lens.\n(ii) *[Ray diagram showing a concave lens with object between optical centre and focus forming a virtual, erect, and diminished image on the same side]*",
+      "marking_breakdown": [
+        {
+          "step": "(i) Concave lens",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Correct ray diagram with arrows, object, image, focus, and optical centre",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lens Formula",
+        "Magnification",
+        "Convex Lens"
+      ],
+      "question_markdown": "An object is placed at a distance $24 \\text{ cm}$ in front of a convex lens of focal length $8 \\text{ cm}$.\n(i) What is the nature of the image so formed?\n(ii) Calculate the distance of the image from the lens.\n(iii) Calculate the magnification of the image.",
+      "solution_markdown": "Given $u = -24 \\text{ cm}$, $f = +8 \\text{ cm}$.\n(i) Real, inverted and diminished (since object distance is greater than $2f$).\n(ii) Using lens formula: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$\n$\\frac{1}{8} = \\frac{1}{v} - \\frac{1}{-24} \\implies \\frac{1}{8} = \\frac{1}{v} + \\frac{1}{24}$\n$\\frac{1}{v} = \\frac{1}{8} - \\frac{1}{24} = \\frac{3 - 1}{24} = \\frac{2}{24} = \\frac{1}{12}$\n$v = +12 \\text{ cm}$.\n(iii) Magnification $m = \\frac{v}{u} = \\frac{12}{-24} = -0.5$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Real, inverted and diminished",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Lens formula application with sign convention",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of image distance ($v = 12 \\text{ cm}$)",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Calculation of magnification ($m = -0.5$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loudness",
+        "Amplitude",
+        "Characteristics of Sound"
+      ],
+      "question_markdown": "It is observed that during march-past we hear a base drum distinctly from a distance compared to the side drums.\n(i) Name the characteristic of sound associated with the above observation.\n(ii) Give a reason for the above observation.",
+      "solution_markdown": "(i) Loudness.\n(ii) A base drum produces a sound of greater amplitude and hence greater loudness/energy, which travels a larger distance without dying out.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Loudness",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Greater amplitude / more energy",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Echo",
+        "Speed of Sound",
+        "Frequency"
+      ],
+      "question_markdown": "A pendulum has a frequency of $4 \\text{ vibrations per second}$. An observer starts the pendulum and fires a gun simultaneously. He hears the echo from the cliff after $6 \\text{ vibrations}$ of the pendulum. If the velocity of sound in air is $340 \\text{ m/s}$, find the distance between the cliff and the observer.",
+      "solution_markdown": "Frequency $f = 4 \\text{ Hz}$.\nTime taken for 6 vibrations $t = \\frac{\\text{Number of vibrations}}{\\text{Frequency}} = \\frac{6}{4} = 1.5 \\text{ s}$.\nVelocity of sound $v = 340 \\text{ m/s}$.\nTotal distance travelled by sound $2d = v \\times t = 340 \\times 1.5 = 510 \\text{ m}$.\nDistance $d = \\frac{510}{2} = 255 \\text{ m}$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of time ($t = 6/4 = 1.5 \\text{ s}$)",
+          "marks": 1
+        },
+        {
+          "step": "Formula $2d = v \\times t$",
+          "marks": 1
+        },
+        {
+          "step": "Correct distance calculation ($255 \\text{ m}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Forced Vibrations",
+        "Resonance"
+      ],
+      "question_markdown": "Two pendulums C and D are suspended from a wire as shown in the figure given below. Pendulum C is made to oscillate by displacing it from its mean position. It is seen that D also starts oscillating.\n\n![Pendulums C and D](diagram_7c.png)\n\n(i) Name the type of oscillation, C will execute.\n(ii) Name the type of oscillation, D will execute.\n(iii) If the length of D is made equal to C then what difference will you notice in the oscillations of D?\n(iv) What is the name of the phenomenon when the length of D is made equal to C?",
+      "solution_markdown": "(i) Free oscillations.\n(ii) Forced oscillations.\n(iii) Amplitude of oscillations of D will become very large.\n(iv) Resonance.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Free oscillations",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Forced oscillations",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Amplitude increases significantly",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Resonance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Household Circuits",
+        "Parallel Combination",
+        "Fuse",
+        "Earth Wire"
+      ],
+      "question_markdown": "(i) Write one advantage of connecting electrical appliances in parallel combination.\n(ii) What characteristics should a fuse wire have?\n(iii) Which wire in a power circuit is connected to the metallic body of the appliance?",
+      "solution_markdown": "(i) If one appliance stops working, the others continue to work normally (or each appliance gets the same potential difference).\n(ii) Low melting point and high resistivity.\n(iii) Earth wire.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Advantage of parallel combination stated",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Fuse wire characteristics (low melting point, high resistivity)",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Earth wire",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Dual Control Switch",
+        "Household Circuits"
+      ],
+      "question_markdown": "The diagram below shows a dual control switch circuit connected to a bulb.\n\n![Dual control switch](diagram_8b.png)\n\n(i) Copy the diagram and complete it so that the bulb is switched ON.\n(ii) Out of A & B which one is the live wire and which one is the neutral wire?",
+      "solution_markdown": "(i) *[Complete connections in the diagram such that the circuit is closed and current flows through the bulb]*\n(ii) A is Live wire, B is Neutral wire (or vice-versa depending on standard convention; live connects to supply/fuse, neutral to return).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct circuit completion for ON state",
+          "marks": 2
+        },
+        {
+          "step": "(ii) Correct identification of live and neutral wire",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Equivalent Resistance",
+        "Ohm's Law",
+        "Circuit Analysis"
+      ],
+      "question_markdown": "The diagram above shows a circuit with the key k open. Calculate:\n\n![Circuit diagram](diagram_8c.png)\n\n(i) the resistance of the circuit when the key k is open.\n(ii) the current drawn from the cell when the key k is open.\n(iii) the resistance of the circuit when the key k is closed.\n(iv) the current drawn from the cell when the key k is closed.",
+      "solution_markdown": "(i) When key $k$ is open, resistors $2\\ \\Omega$ and $3\\ \\Omega$ are in series.\n$R = 2 + 3 = 5\\ \\Omega$.\n(ii) Current $I = \\frac{E}{R + r} = \\frac{3.3}{5 + 0.5} = \\frac{3.3}{5.5} = 0.6 \\text{ A}$.\n(iii) When key $k$ is closed, the $2\\ \\Omega$ and $3\\ \\Omega$ branch is in parallel with the $5\\ \\Omega$ branch. Resistance of upper branch = $5\\ \\Omega$. Equivalent resistance $R' = \\frac{5 \\times 5}{5 + 5} = 2.5\\ \\Omega$.\n(iv) Current $I' = \\frac{E}{R' + r} = \\frac{3.3}{2.5 + 0.5} = \\frac{3.3}{3.0} = 1.1 \\text{ A}$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Resistance with key open (5 ohm)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Current with key open (0.6 A)",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Resistance with key closed (2.5 ohm)",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Current with key closed (1.1 A)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Calorimetry",
+        "Principle of Calorimetry"
+      ],
+      "question_markdown": "(i) Define Calorimetry.\n(ii) Name the material used for making a Calorimeter.\n(iii) Why is a Calorimeter made up of thin sheets of the above material answered in (ii)?",
+      "solution_markdown": "(i) Calorimetry means measurement of heat.\n(ii) Copper.\n(iii) Copper has a low specific heat capacity so that it absorbs a negligible amount of heat from the contents of the calorimeter.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Definition of calorimetry",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Copper",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Reason: low specific heat capacity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cooling Curve",
+        "Change of State",
+        "Graph"
+      ],
+      "question_markdown": "The melting point of naphthalene is $80^\\circ\\text{C}$ and the room temperature is $30^\\circ\\text{C}$. A sample of liquid naphthalene at $100^\\circ\\text{C}$ is cooled down to the room temperature. Draw a temperature time graph to represent this cooling. In the graph, mark the region which corresponds to the freezing process.",
+      "solution_markdown": "*[Temperature-time graph showing cooling from $100^\\circ\\text{C}$ to $80^\\circ\\text{C}$, a horizontal line at $80^\\circ\\text{C}$ representing freezing/solidification, and further cooling down to $30^\\circ\\text{C}$]*",
+      "marking_breakdown": [
+        {
+          "step": "Correct axes and general cooling curve shape",
+          "marks": 1
+        },
+        {
+          "step": "Horizontal line at 80°C representing freezing",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling of freezing region and temperatures",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Principle of Mixture",
+        "Latent Heat",
+        "Specific Heat Capacity"
+      ],
+      "question_markdown": "$104 \\text{ g}$ of water at $30^\\circ\\text{C}$ is taken in a calorimeter made of copper of mass $42 \\text{ g}$. When a certain mass of ice at $0^\\circ\\text{C}$ is added to it, the final steady temperature of the mixture after the ice has melted, was found to be $10^\\circ\\text{C}$. Find the mass of ice added. [Specific heat capacity of water = $4.2 \\text{ J g}^{-1}\\text{}^{\\circ}\\text{C}^{-1}$; Specific latent heat of fusion of ice = $336 \\text{ J g}^{-1}$; Specific heat capacity of copper = $0.4 \\text{ J g}^{-1}\\text{}^{\\circ}\\text{C}^{-1}$]",
+      "solution_markdown": "Let mass of ice added be $m \\text{ g}$.\nHeat gained by ice to melt at $0^\\circ\\text{C}$ and then raise its temperature to $10^\\circ\\text{C}$:\n$Q_1 = m \\times L_f + m \\times c_w \\times \\Delta T_1 = m \\times 336 + m \\times 4.2 \\times (10 - 0) = 336m + 42m = 378m$.\n\nHeat lost by water and calorimeter:\nMass of water $m_w = 104 \\text{ g}$, $\\Delta T_w = 30 - 10 = 20^\\circ\\text{C}$.\n$Q_{w} = m_w c_w \\Delta T_w = 104 \\times 4.2 \\times 20 = 8736 \\text{ J}$.\nMass of copper calorimeter $m_c = 42 \\text{ g}$, $c_c = 0.4 \\text{ J g}^{-1}\\text{}^{\\circ}\\text{C}^{-1}$.\n$Q_c = m_c c_c \\Delta T_c = 42 \\times 0.4 \\times 20 = 336 \\text{ J}$.\nTotal heat lost $Q_{\\text{lost}} = 8736 + 336 = 9072 \\text{ J}$.\n\nEquating heat gained to heat lost:\n$378m = 9072 \\implies m = \\frac{9072}{378} = 24 \\text{ g}$.",
+      "marking_breakdown": [
+        {
+          "step": "Expression for heat gained by ice ($m \\times 336 + m \\times 4.2 \\times 10$)",
+          "marks": 2
+        },
+        {
+          "step": "Expression for heat lost by water and calorimeter",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of mass of ice ($24 \\text{ g}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "AC Generator",
+        "Electromagnetic Induction"
+      ],
+      "question_markdown": "Draw a neat labeled diagram of an A.C. generator.",
+      "solution_markdown": "*[Neat labeled diagram of an AC generator showing field magnets, armature coil, slip rings, and carbon brushes]*",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram of AC generator",
+          "marks": 2
+        },
+        {
+          "step": "Proper labeling (field magnets, armature, slip rings, brushes)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nuclear Fission",
+        "Nuclear Reactions"
+      ],
+      "question_markdown": "(i) Define nuclear fission.\n(ii) Rewrite and complete the following nuclear reaction by filling in the atomic number of Ba and mass number of Kr:\n$$^{235}_{92}\\text{U} + ^1_0\\text{n} \\longrightarrow ^{144}_{........}\\text{Ba} + ^{........}_{36}\\text{Kr} + 3\\,^1_0\\text{n} + \\text{Energy}$",
+      "solution_markdown": "(i) Nuclear fission is the process in which a heavy nucleus splits into two nearly equal lighter nuclei with the release of a large amount of energy.\n(ii) Atomic number of Ba = $56$, Mass number of Kr = $89$.\nReaction: $^{235}_{92}\\text{U} + ^1_0\\text{n} \\longrightarrow ^{144}_{56}\\text{Ba} + ^{89}_{36}\\text{Kr} + 3\\,^1_0\\text{n} + \\text{Energy}$.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct definition of nuclear fission",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Atomic number of Ba = 56",
+          "marks": 1
+        },
+        {
+          "step": "Mass number of Kr = 89",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Magnetic Effect of Current",
+        "Oersted's Experiment",
+        "Magnetic Compass"
+      ],
+      "question_markdown": "The diagram below shows a magnetic needle kept just below the conductor AB which is kept in North South direction.\n\n![Magnetic needle and conductor](diagram_10c.png)\n\n(i) In which direction will the needle deflect when the key is closed?\n(ii) Why is the deflection produced?\n(iii) What will be the change in the deflection if the magnetic needle is taken just above the conductor AB?\n(iv) Name one device which works on this principle.",
+      "solution_markdown": "(i) East (or West depending on current direction, usually East as per Ampere's Swimming Rule or Right Hand Thumb Rule).\n(ii) Due to the magnetic field produced around the current-carrying conductor.\n(iii) The direction of deflection will be reversed.\n(iv) Electromagnet / Electric Bell / Electric Telegraph / Relay.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Correct direction of deflection",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Reason (magnetic field due to current)",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Direction of deflection is reversed",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Correct device name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

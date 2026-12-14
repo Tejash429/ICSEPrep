@@ -1,0 +1,1528 @@
+{
+  "subject_slug": "physics",
+  "year": 2026,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "force",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "equilibrium",
+        "dynamic equilibrium"
+      ],
+      "question_markdown": "For a body to be in **dynamic equilibrium**, its:",
+      "solution_markdown": "For dynamic equilibrium, the net force and net torque acting on the body must be zero, which implies that the acceleration must be zero. The body moves with constant velocity.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse dynamic equilibrium with rest (static equilibrium). In dynamic equilibrium, velocity is non-zero but constant, meaning acceleration is zero.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "momentum should be zero",
+          "is_correct": false,
+          "explanation": "Momentum is zero only if the body is at rest."
+        },
+        {
+          "label": "B",
+          "option_text": "acceleration should be zero",
+          "is_correct": true,
+          "explanation": "Zero acceleration ensures constant velocity, a requirement for dynamic equilibrium."
+        },
+        {
+          "label": "C",
+          "option_text": "kinetic energy should be zero",
+          "is_correct": false,
+          "explanation": "Kinetic energy is zero only if the body is at rest."
+        },
+        {
+          "label": "D",
+          "option_text": "velocity should be zero",
+          "is_correct": false,
+          "explanation": "This defines static equilibrium, not dynamic."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "work-energy-power",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "energy transformation",
+        "photosynthesis"
+      ],
+      "question_markdown": "The energy transformation taking place during **photosynthesis** in plants is:",
+      "solution_markdown": "During photosynthesis, plants capture light energy from the sun and convert it into chemical energy stored in glucose.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "heat to chemical",
+          "is_correct": false,
+          "explanation": "Heat is not the primary energy source for photosynthesis."
+        },
+        {
+          "label": "B",
+          "option_text": "chemical to light",
+          "is_correct": false,
+          "explanation": "This is the reverse process (like bioluminescence)."
+        },
+        {
+          "label": "C",
+          "option_text": "light to chemical",
+          "is_correct": true,
+          "explanation": "Solar energy (light) is converted into food (chemical energy)."
+        },
+        {
+          "label": "D",
+          "option_text": "chemical to heat",
+          "is_correct": false,
+          "explanation": "This occurs during respiration or combustion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "machines",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pulleys",
+        "velocity ratio"
+      ],
+      "question_markdown": "The Velocity Ratio (VR) of a block and tackle system of two pulleys with the **effort in the upward direction** is:",
+      "solution_markdown": "For a block and tackle system with $n$ pulleys, if the effort is applied upwards, the Velocity Ratio is $n$. Here $n=2$, so $VR = 2$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In a block and tackle system, if the effort is applied downwards, $VR = n$. If applied upwards, $VR$ is still $n$ (where $n$ is the number of pulleys), but the number of strands supporting the load changes. Some textbooks use $n+1$ for specific configurations, but for a standard 2-pulley system, $VR=2$.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1",
+          "is_correct": false,
+          "explanation": "VR of a single fixed pulley."
+        },
+        {
+          "label": "B",
+          "option_text": "2",
+          "is_correct": true,
+          "explanation": "In a system of 2 pulleys, the VR is equal to the number of pulleys."
+        },
+        {
+          "label": "C",
+          "option_text": "3",
+          "is_correct": false,
+          "explanation": "Incorrect for a 2-pulley system."
+        },
+        {
+          "label": "D",
+          "option_text": "4",
+          "is_correct": false,
+          "explanation": "Incorrect for a 2-pulley system."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refractive index",
+        "snell's law"
+      ],
+      "question_markdown": "From the figure given below, the refractive index of medium B with respect to medium A ($_A\\mu_B$) is:\n\n![Refraction Diagram](https://example.com/diagram.png)",
+      "solution_markdown": "The angle of incidence $i$ is the angle between the incident ray and the normal: $i = 90^\\circ - 45^\\circ = 45^\\circ$. The angle of refraction $r$ is the angle between the refracted ray and the normal: $r = 90^\\circ - 30^\\circ = 60^\\circ$. According to Snell's Law, $_A\\mu_B = \\frac{\\sin i}{\\sin r} = \\frac{\\sin 45^\\circ}{\\sin 60^\\circ}$.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of $i$ and $r$ from the diagram",
+          "marks": 0.5
+        },
+        {
+          "step": "Application of Snell's Law",
+          "marks": 0.5
+        }
+      ],
+      "examiner_trap_note": "The diagram provides angles with the interface ($45^\\circ$ and $30^\\circ$). Students often use these directly instead of calculating the angles with the normal.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$\\frac{\\sin 45^\\circ}{\\sin 30^\\circ}$",
+          "is_correct": false,
+          "explanation": "Uses the angle with the interface for medium B incorrectly."
+        },
+        {
+          "label": "B",
+          "option_text": "$\\frac{\\sin 30^\\circ}{\\sin 45^\\circ}$",
+          "is_correct": false,
+          "explanation": "Incorrect ratio."
+        },
+        {
+          "label": "C",
+          "option_text": "$\\frac{\\sin 45^\\circ}{\\sin 60^\\circ}$",
+          "is_correct": true,
+          "explanation": "Correctly uses $i = 45^\\circ$ and $r = 60^\\circ$."
+        },
+        {
+          "label": "D",
+          "option_text": "$\\frac{\\sin 60^\\circ}{\\sin 45^\\circ}$",
+          "is_correct": false,
+          "explanation": "This would be $_B\\mu_A$."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "spectrum",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electromagnetic spectrum",
+        "infrared"
+      ],
+      "question_markdown": "When a blackened bulb thermometer is moved beyond the red region of the visible spectrum, there is a rapid rise in the temperature. This is due to the presence of:",
+      "solution_markdown": "Infrared radiations have a strong heating effect. They are found just beyond the red end of the visible spectrum.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Infrared radiations",
+          "is_correct": true,
+          "explanation": "Infrared rays are heat-carrying radiations."
+        },
+        {
+          "label": "B",
+          "option_text": "Ultraviolet radiations",
+          "is_correct": false,
+          "explanation": "UV rays are beyond the violet end and have chemical/ionizing effects, not primary heating."
+        },
+        {
+          "label": "C",
+          "option_text": "X-rays",
+          "is_correct": false,
+          "explanation": "High energy radiations far from the visible red region."
+        },
+        {
+          "label": "D",
+          "option_text": "Radio waves",
+          "is_correct": false,
+          "explanation": "Long wavelength radiations with negligible heating effect in this context."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "work-energy-power",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "conservation of energy",
+        "mechanical energy"
+      ],
+      "question_markdown": "A fast-moving cyclist stops pedalling on reaching a hilly track. If he continues to move with the acquired energy, then assuming **no loss of energy**:",
+      "solution_markdown": "According to the law of conservation of mechanical energy, in the absence of friction or air resistance (no loss of energy), the sum of kinetic and potential energy remains constant.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students might think kinetic energy remains constant, but as the cyclist goes up the hill, KE converts to PE.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "his kinetic energy remains constant at all times.",
+          "is_correct": false,
+          "explanation": "KE decreases as he climbs the hill."
+        },
+        {
+          "label": "B",
+          "option_text": "his potential energy remains constant at all times.",
+          "is_correct": false,
+          "explanation": "PE increases as height increases."
+        },
+        {
+          "label": "C",
+          "option_text": "his total mechanical energy continuously increases.",
+          "is_correct": false,
+          "explanation": "Energy cannot be created."
+        },
+        {
+          "label": "D",
+          "option_text": "his total mechanical energy remains constant.",
+          "is_correct": true,
+          "explanation": "Total mechanical energy (KE + PE) is conserved when there are no dissipative forces."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "refraction-lenses",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "lens formula",
+        "virtual image"
+      ],
+      "question_markdown": "The distance (V) of a virtual image formed by a lens of focal length $15\\text{ cm}$ never exceeds a certain finite value, then this value will be:",
+      "solution_markdown": "For a concave lens, the virtual image is always formed between the optical center and the focus. Thus, the image distance $v$ can never exceed the focal length $f$. For $f = 15\\text{ cm}$, $v \\le 15\\text{ cm}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "A convex lens also forms virtual images, but for a convex lens, the virtual image distance can be much larger than the focal length (as $u \\to f$, $v \\to \\infty$). The 'never exceeds' condition specifically points to a concave lens.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "less than 15 cm",
+          "is_correct": false,
+          "explanation": "It can be equal to 15 cm if the object is at infinity (though image is then a point)."
+        },
+        {
+          "label": "B",
+          "option_text": "between 15 cm to 30 cm",
+          "is_correct": false,
+          "explanation": "Incorrect for concave lens."
+        },
+        {
+          "label": "C",
+          "option_text": "less than or equal to 30 cm",
+          "is_correct": false,
+          "explanation": "Incorrect limit."
+        },
+        {
+          "label": "D",
+          "option_text": "less than or equal to 15 cm",
+          "is_correct": true,
+          "explanation": "In a concave lens, the image is always within the focal length."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "spectrum",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "scattering of light",
+        "refractive index"
+      ],
+      "question_markdown": "Assertion (A): Tiny air molecules scatter blue light more than red light.\nReason (R): The refractive index of a medium is greater for blue light than red light.",
+      "solution_markdown": "Assertion is true (Rayleigh scattering). Reason is also true (Cauchy's formula), but the reason for scattering is the wavelength dependency ($I \\propto 1/\\lambda^4$), not directly the refractive index.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In many ICSE marking schemes, if both are true and related to the same physical property (wavelength), (c) is often chosen, but technically (d) is more accurate as RI isn't the cause of scattering.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true but (R) is false.",
+          "is_correct": false,
+          "explanation": "Both are true."
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false but (R) is true.",
+          "is_correct": false,
+          "explanation": "Assertion is true."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "RI is not the direct cause of scattering."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Both statements are scientifically correct, but scattering is explained by Rayleigh's law, not RI."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "current-electricity",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circuits",
+        "parallel connection"
+      ],
+      "question_markdown": "In the circuit given below, identify the lamp ($L_1, L_2, L_3$ or $L_4$) whose failure would **not** interrupt the power supply to the other lamps.\n\n![Circuit Diagram](https://example.com/circuit.png)",
+      "solution_markdown": "In the diagram, $L_2$ is in a parallel branch. If $L_2$ fails (open circuit), the current can still flow through the branch containing $L_1, L_3, L_4$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Lamps in series will interrupt the whole branch if they fail. Only a lamp in a parallel bypass will not.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$L_1$",
+          "is_correct": false,
+          "explanation": "In series with the main line."
+        },
+        {
+          "label": "B",
+          "option_text": "$L_2$",
+          "is_correct": true,
+          "explanation": "Connected in parallel; its failure doesn't break the main circuit loop."
+        },
+        {
+          "label": "C",
+          "option_text": "$L_3$",
+          "is_correct": false,
+          "explanation": "In series with $L_4$."
+        },
+        {
+          "label": "D",
+          "option_text": "$L_4$",
+          "is_correct": false,
+          "explanation": "In series with $L_3$."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "sound",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pitch",
+        "frequency",
+        "air columns"
+      ],
+      "question_markdown": "Equal volumes of water are added to three cylindrical jars A, B and C of same height and radii $r_A, r_B$ and $r_C$ respectively with $r_B < r_A < r_C$. If you blow air into the mouth of these jars, which tube will produce the shrillest note?",
+      "solution_markdown": "Shrillness depends on frequency, which is inversely proportional to the length of the air column ($f \\propto 1/l$). Since equal volumes of water are added, the height of water $h = V/(\\pi r^2)$. The jar with the smallest radius ($r_B$) will have the highest water level, and thus the shortest air column. Shortest air column produces the highest frequency (shrillest note).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students might confuse the radius of the jar with the length of the air column. Shrillness is determined by the length of the vibrating air column above the water.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "A",
+          "is_correct": false,
+          "explanation": "Intermediate radius."
+        },
+        {
+          "label": "B",
+          "option_text": "B",
+          "is_correct": true,
+          "explanation": "Smallest radius leads to highest water level and shortest air column."
+        },
+        {
+          "label": "C",
+          "option_text": "C",
+          "is_correct": false,
+          "explanation": "Largest radius leads to lowest water level and longest air column (gravest note)."
+        },
+        {
+          "label": "D",
+          "option_text": "All will produce the notes of same shrillness",
+          "is_correct": false,
+          "explanation": "Air column lengths differ."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "calorimetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "specific heat capacity"
+      ],
+      "question_markdown": "A metallic wire is stretched in such a way that its new length becomes twice the original length. How does its **specific heat capacity** change?",
+      "solution_markdown": "Specific heat capacity is a characteristic property of the material and does not depend on the dimensions (length, area, mass) of the object.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse specific heat capacity (material property) with heat capacity (which depends on mass).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "becomes double",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "becomes 4 times",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "becomes ¼",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "remains the same",
+          "is_correct": true,
+          "explanation": "Specific heat capacity is independent of dimensions."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "current-electricity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "parallel resistance"
+      ],
+      "question_markdown": "The correct formula to calculate the equivalent resistance of two resistors $R_1$ and $R_2$ when connected in **parallel**, is:",
+      "solution_markdown": "For parallel connection: $\\frac{1}{R_p} = \\frac{1}{R_1} + \\frac{1}{R_2} = \\frac{R_2 + R_1}{R_1 R_2}$. Therefore, $R_p = \\frac{R_1 R_2}{R_1 + R_2}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Option A is the reciprocal of the correct answer.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$\\frac{R_1 + R_2}{R_1 R_2}$",
+          "is_correct": false,
+          "explanation": "This is $1/R_p$."
+        },
+        {
+          "label": "B",
+          "option_text": "$\\frac{R_1 R_2}{R_1 + R_2}$",
+          "is_correct": true,
+          "explanation": "Correct product-over-sum formula."
+        },
+        {
+          "label": "C",
+          "option_text": "$\\frac{R_1 - R_2}{R_1 R_2}$",
+          "is_correct": false,
+          "explanation": "Incorrect formula."
+        },
+        {
+          "label": "D",
+          "option_text": "$\\frac{R_1 R_2}{R_1 - R_2}$",
+          "is_correct": false,
+          "explanation": "Incorrect formula."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "electromagnetism",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "magnetic field",
+        "right hand thumb rule"
+      ],
+      "question_markdown": "The diagram below shows the top view of the Wire A shown by a cross (X), carrying current **into the plane** of the paper. Which of the compasses is **correctly** aligned with the magnetic field, produced by the current carrying wire?\n\n![Magnetic Field Diagram](https://example.com/mag.png)",
+      "solution_markdown": "Using the Right-Hand Thumb Rule, if the thumb points into the paper (current direction), the fingers curl clockwise. Thus, the magnetic field lines are clockwise circles. At position 1 (top), the tangent is to the right. At position 2 (right), the tangent is downwards. Looking at the diagram, compass 1 points right and compass 2 points up. Wait, let's re-examine the diagram. Compass 1 is at the top pointing right (correct). Compass 2 is on the right pointing up (incorrect, should be down). Therefore, only 1 is aligned.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Carefully check the direction of the arrow in the compass relative to the clockwise field lines.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Only 1 is aligned",
+          "is_correct": true,
+          "explanation": "At the top, the clockwise field points right."
+        },
+        {
+          "label": "B",
+          "option_text": "Only 2 is aligned",
+          "is_correct": false,
+          "explanation": "At the right, the clockwise field should point down, but the arrow points up."
+        },
+        {
+          "label": "C",
+          "option_text": "Both 1 and 2 are aligned",
+          "is_correct": false,
+          "explanation": "Compass 2 is wrong."
+        },
+        {
+          "label": "D",
+          "option_text": "Both 1 and 2 are not aligned",
+          "is_correct": false,
+          "explanation": "Compass 1 is correct."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "calorimetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "specific latent heat"
+      ],
+      "question_markdown": "Three substances A, B and C of **same mass** are present at their respective melting points. On heating, if they melt completely in 5 minutes, 7 minutes and 3 minutes respectively, then which substance has the highest specific latent heat? (Assume heat is absorbed at the same rate)",
+      "solution_markdown": "Heat absorbed $Q = P \\times t$, where $P$ is power (rate of heating). Also $Q = mL$. Since $m$ and $P$ are constant, $L \\propto t$. The substance that takes the longest time to melt (Substance B, 7 mins) has the highest specific latent heat.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Substance A",
+          "is_correct": false,
+          "explanation": "Takes 5 minutes."
+        },
+        {
+          "label": "B",
+          "option_text": "Substance B",
+          "is_correct": true,
+          "explanation": "Takes the longest time (7 mins), implying more heat is needed to melt the same mass."
+        },
+        {
+          "label": "C",
+          "option_text": "Substance C",
+          "is_correct": false,
+          "explanation": "Takes the shortest time (lowest latent heat)."
+        },
+        {
+          "label": "D",
+          "option_text": "All the substances have same specific latent heat",
+          "is_correct": false,
+          "explanation": "Times are different."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "radioactivity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "atomic structure",
+        "mass number"
+      ],
+      "question_markdown": "An atom of lithium contains 3 electrons, 3 protons and 4 neutrons. Its **mass number** is:",
+      "solution_markdown": "Mass number ($A$) = Number of protons ($Z$) + Number of neutrons ($N$) = $3 + 4 = 7$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not include electrons in the mass number calculation.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "3",
+          "is_correct": false,
+          "explanation": "This is the atomic number."
+        },
+        {
+          "label": "B",
+          "option_text": "4",
+          "is_correct": false,
+          "explanation": "This is the neutron number."
+        },
+        {
+          "label": "C",
+          "option_text": "7",
+          "is_correct": true,
+          "explanation": "Sum of protons and neutrons."
+        },
+        {
+          "label": "D",
+          "option_text": "10",
+          "is_correct": false,
+          "explanation": "Sum of all particles (incorrect)."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 6,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circular motion",
+        "refraction",
+        "calorimetry",
+        "sound",
+        "superconductors",
+        "radioactivity"
+      ],
+      "question_markdown": "Complete the following by choosing the correct answers from the bracket:\n(a) A car is moving in uniform circular motion. The direction of **friction** between the tyres and the path is ___________ [towards the centre / tangential to the path].\n(b) When a ray of light passes from a **denser to a rarer** medium, its wavelength ___________ [decreases / increases].\n(c) The **lid** of a calorimeter minimises heat loss by __________ [convection / radiation].\n(d) **Quality** of sound depends on its ___________ [amplitude / waveform].\n(e) A substance whose **resistance** becomes almost negligible at a temperature near **absolute zero** is called a ___________ [semiconductor / superconductor].\n(f) ___________ radiation deviates **minimum** in a magnetic field. [Alpha / Beta].",
+      "solution_markdown": "(a) towards the centre (provides centripetal force)\n(b) increases (speed increases, $v = f\\lambda$, $f$ is constant)\n(c) convection (prevents air currents from carrying heat away)\n(d) waveform\n(e) superconductor\n(f) Alpha (due to its larger mass compared to Beta)",
+      "marking_breakdown": [
+        {
+          "step": "Each correct fill-in-the-blank",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In (f), Gamma radiation deviates zero, but between Alpha and Beta, Alpha deviates less because it is much heavier."
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "center of gravity"
+      ],
+      "question_markdown": "State two factors on which the position of **Center of Gravity** of a body depends.",
+      "solution_markdown": "1. The geometric shape of the body (distribution of mass).\n2. The distribution of mass within the body (whether it is uniform or non-uniform).",
+      "marking_breakdown": [
+        {
+          "step": "First factor",
+          "marks": 1
+        },
+        {
+          "step": "Second factor",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers",
+        "mechanical advantage"
+      ],
+      "question_markdown": "Case 1: Lata cuts a potato into two halves, using a cutter which belongs to a **Class II lever**. She needed effort $E_1$.\nCase 2: Then she cuts one half of this potato again, but this time she needed effort $E_2$. If $E_1 > E_2$ then:\n(a) In which case (1st or 2nd) was the potato closer to her hand applying the effort? (Assume normal reaction of the surface of the potato is same in both cases)\n(b) Give a reason for your answer in (a) above.",
+      "solution_markdown": "(a) 1st case.\n(b) In a Class II lever, the Load is between the Fulcrum and the Effort. $Effort = Load \\times \\frac{\\text{Load Arm}}{\\text{Effort Arm}}$. If $E_1 > E_2$ (and Load is same), then the Load Arm in Case 1 must be greater than in Case 2. A larger Load Arm means the potato is further from the fulcrum and thus closer to the hand (effort).",
+      "marking_breakdown": [
+        {
+          "step": "Identification of case",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning based on lever arms",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students must relate effort to the load arm. Higher effort for the same load implies a lower mechanical advantage, which means the load is further from the fulcrum."
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "convex lens",
+        "magnification"
+      ],
+      "question_markdown": "The graph below shows the variation of **image distance (v)** with the **object distance (u)** when an object is kept in front of a lens.\n\n![v-u graph](https://example.com/vugraph.png)\n\n(a) Identify the type of lens used.\n(b) What would be the magnification (more than 1 / less than 1 / equal to 1) if the object is placed between F and 2F of the above lens?",
+      "solution_markdown": "(a) Convex lens (or Converging lens). The graph shows real images (positive $v$ for negative $u$ in standard Cartesian, though here both are shown on positive axes representing magnitudes).\n(b) More than 1. When an object is between $F$ and $2F$, the image is formed beyond $2F$ and is magnified.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of lens",
+          "marks": 1
+        },
+        {
+          "step": "Magnification value",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "terminal voltage",
+        "internal resistance"
+      ],
+      "question_markdown": "A resistance R is connected across a cell with a switch and a rheostat in **series**. A voltmeter is connected parallel across the **cell**. Current in the circuit is increased using the rheostat.\n(a) How will the voltmeter reading change? (increase / decrease / remain the same)\n(b) Justify your answer stated in (a) above.",
+      "solution_markdown": "(a) Decrease.\n(b) The voltmeter measures the terminal voltage $V = \\epsilon - Ir$. As the current $I$ increases, the voltage drop across the internal resistance ($Ir$) increases, thereby decreasing the terminal voltage $V$.",
+      "marking_breakdown": [
+        {
+          "step": "Observation (decrease)",
+          "marks": 1
+        },
+        {
+          "step": "Justification using $V = \\epsilon - Ir$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often think the voltmeter measures EMF, which is constant. It measures terminal voltage when the circuit is closed."
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "natural vibrations",
+        "damped vibrations"
+      ],
+      "question_markdown": "(a) Define **natural vibrations**.\n(b) How is this vibration different from **damped vibrations** in terms of their amplitudes?",
+      "solution_markdown": "(a) The periodic vibrations of a body in the absence of any external force or resistance are called natural (or free) vibrations.\n(b) In natural vibrations, the amplitude remains constant over time. In damped vibrations, the amplitude continuously decreases due to dissipative forces (like friction or air resistance).",
+      "marking_breakdown": [
+        {
+          "step": "Definition",
+          "marks": 1
+        },
+        {
+          "step": "Comparison of amplitudes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "thermal capacity"
+      ],
+      "question_markdown": "A metal piece of **thermal capacity** $40\\text{ JK}^{-1}$, absorbs $800\\text{ J}$ of heat. Calculate the rise in the temperature of this metal piece.",
+      "solution_markdown": "Heat absorbed $Q = C \\times \\Delta T$\n$800 = 40 \\times \\Delta T$\n$\\Delta T = \\frac{800}{40} = 20\\text{ K}$ (or $20^\\circ\\text{C}$)",
+      "marking_breakdown": [
+        {
+          "step": "Formula application",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation with unit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "AC generator"
+      ],
+      "question_markdown": "In an **AC generator**, name the part which has the following functions:\n(a) intensifies the magnetic field.\n(b) maintains electrical contact between the rotating parts and the external circuit.",
+      "solution_markdown": "(a) Soft iron core (of the armature).\n(b) Slip rings and Brushes.",
+      "marking_breakdown": [
+        {
+          "step": "Part (a)",
+          "marks": 1
+        },
+        {
+          "step": "Part (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "For (b), both slip rings and brushes are needed for the complete function."
+    },
+    {
+      "question_number": "3(vi)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "nuclear fission",
+        "nuclear fusion"
+      ],
+      "question_markdown": "Give two differences between **nuclear fission** and **nuclear fusion**.",
+      "solution_markdown": "1. Fission is the splitting of a heavy nucleus into lighter nuclei, while fusion is the combining of light nuclei to form a heavy nucleus.\n2. Fission can occur at room temperature (controlled), whereas fusion requires extremely high temperatures (millions of degrees).",
+      "marking_breakdown": [
+        {
+          "step": "Difference 1",
+          "marks": 1
+        },
+        {
+          "step": "Difference 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(vii)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "prisms",
+        "refraction"
+      ],
+      "question_markdown": "A monochromatic ray strikes the surface of identical prisms (A, B and C) at different angles of incidence. The diagram below shows their refracted rays. Study the path of these refracted rays and identify in which of the diagrams:\n(a) the angle of incidence is maximum.\n(b) the angle of incidence is minimum.\n(c) the angle of incidence is equal to the angle of emergence.\n\n![Prism Refraction](https://example.com/prism.png)",
+      "solution_markdown": "(a) Diagram A (Ray bends most towards the base).\n(b) Diagram B (Ray is closer to the normal/apex).\n(c) Diagram C (Ray inside the prism is parallel to the base).",
+      "marking_breakdown": [
+        {
+          "step": "Identification (a)",
+          "marks": 1
+        },
+        {
+          "step": "Identification (b)",
+          "marks": 1
+        },
+        {
+          "step": "Identification (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In the position of minimum deviation, the ray inside the prism is parallel to the base (for an equilateral prism)."
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refraction",
+        "glass block"
+      ],
+      "question_markdown": "A ray of light enters a glass block from air and comes out from the opposite surface. If the angle of **refraction** at the first surface is **not** the same as the angle of **incidence** at the second surface, then:\n(a) What is the product of the ratio $\\frac{\\sin i}{\\sin r}$ at the first surface and at the second surface?\n(b) State whether the opposite surfaces are **parallel** or **not parallel**.\n(c) How did you reach the conclusion in (b) above?",
+      "solution_markdown": "(a) 1. (Since $_a\\mu_g \\times _g\\mu_a = 1$)\n(b) Not parallel.\n(c) For parallel surfaces, the angle of refraction at the first surface must be equal to the angle of incidence at the second surface (alternate interior angles). Since they are not equal, the surfaces are not parallel.",
+      "marking_breakdown": [
+        {
+          "step": "Product value",
+          "marks": 1
+        },
+        {
+          "step": "Parallel/Not parallel state",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "speed of light",
+        "refractive index"
+      ],
+      "question_markdown": "A type of glass block has a refractive index of 1.8.\n(a) Calculate the speed of light in this glass. (Given speed of light in air $3 \\times 10^8\\text{ ms}^{-1}$)\n(b) If the width of this block is **doubled**, then what will be the speed of light in the block?",
+      "solution_markdown": "(a) $v = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{1.8} = 1.67 \\times 10^8\\text{ ms}^{-1}$\n(b) The speed of light remains the same ($1.67 \\times 10^8\\text{ ms}^{-1}$). Speed depends on the medium's nature (refractive index), not its dimensions.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of speed",
+          "marks": 2
+        },
+        {
+          "step": "Effect of width",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students might try to use $v = d/t$ and assume speed changes with distance, but speed is a property of the medium."
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "spectrum",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UV radiation",
+        "total internal reflection"
+      ],
+      "question_markdown": "(a) Name the electromagnetic radiation used to detect fake currency.\n(b) Redraw the diagram given below and complete the path of the light ray AB through the glass prism till it emerges out of the prism. Critical angle of the glass is $42^\\circ$.\n\n![Prism Ray Diagram](https://example.com/prism_ray.png)",
+      "solution_markdown": "(a) Ultraviolet (UV) radiation.\n(b) The ray AB enters normally, goes undeviated. It strikes the hypotenuse at $60^\\circ$ (since apex is $30^\\circ$). Since $60^\\circ > 42^\\circ$, Total Internal Reflection occurs. The ray then strikes the third face and emerges.",
+      "marking_breakdown": [
+        {
+          "step": "Radiation name",
+          "marks": 1
+        },
+        {
+          "step": "Correct TIR at hypotenuse",
+          "marks": 2
+        },
+        {
+          "step": "Final emergent ray",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Check the angle of incidence at the slanted face carefully using geometry."
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "lens formula",
+        "magnification"
+      ],
+      "question_markdown": "An object placed in front of a convex lens, forms an image of **same size** on a screen. Moving the object $12\\text{ cm}$ **closer** to the lens results in the formation of a **real** image which is **three times** the size of the object. Calculate the **focal length** of the lens.",
+      "solution_markdown": "1. Initially, image is same size $\\Rightarrow u = 2f$.\n2. Object moved $12\\text{ cm}$ closer $\\Rightarrow u' = 2f - 12$.\n3. New magnification $m = -3$ (real image) $\\Rightarrow v' = -3u' = 3(2f - 12)$.\n4. Using lens formula: $\\frac{1}{v'} - \\frac{1}{u'} = \\frac{1}{f}$\n$\\frac{1}{3(2f-12)} - \\frac{1}{-(2f-12)} = \\frac{1}{f}$\n$\\frac{1+3}{3(2f-12)} = \\frac{1}{f} \\Rightarrow \\frac{4}{6f-36} = \\frac{1}{f}$\n$4f = 6f - 36 \\Rightarrow 2f = 36 \\Rightarrow f = 18\\text{ cm}$.",
+      "marking_breakdown": [
+        {
+          "step": "Initial condition $u=2f$",
+          "marks": 0.5
+        },
+        {
+          "step": "New $u$ and $v$ expressions",
+          "marks": 1
+        },
+        {
+          "step": "Lens formula substitution",
+          "marks": 1
+        },
+        {
+          "step": "Final answer",
+          "marks": 0.5
+        }
+      ],
+      "examiner_trap_note": "Remember that for a real image, magnification $m$ is negative in the formula $v/u$, but when using magnitudes, be careful with signs in the lens formula."
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "latent heat",
+        "heat capacity",
+        "principle of calorimetry"
+      ],
+      "question_markdown": "(a) Atmospheric temperature after a hailstorm is **greater** than the temperature during the hailstorm. State **True** or **False**.\n(b) Which **thermal physical quantity** of a frying pan changes by making its base heavier?\n(c) State the principle of Calorimetry.",
+      "solution_markdown": "(a) False. (It is colder after because ice absorbs latent heat from surroundings to melt).\n(b) Heat Capacity (or Thermal Capacity).\n(c) Heat lost by the hot body = Heat gained by the cold body (assuming no heat loss to surroundings).",
+      "marking_breakdown": [
+        {
+          "step": "Part (a)",
+          "marks": 1
+        },
+        {
+          "step": "Part (b)",
+          "marks": 1
+        },
+        {
+          "step": "Part (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In (b), specific heat capacity does not change as it is a material property, but heat capacity ($mc$) increases."
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "calorimetry",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cooling curve",
+        "phase change"
+      ],
+      "question_markdown": "The given graph represents the **cooling curve** of a liquid.\n\n![Cooling Curve](https://example.com/cooling.png)\n\n(a) State the freezing temperature of the liquid.\n(b) Name the phase change happening at the region QR.\n(c) In which state (**solid / liquid**) does the above substance liberate heat at a **faster rate**? Justify.",
+      "solution_markdown": "(a) $20^\\circ\\text{C}$ (the constant temperature region).\n(b) Freezing (or Solidification).\n(c) Solid state (Region RS). The slope of the curve in the solid state is steeper than in the liquid state (PQ), indicating a faster drop in temperature per unit time, hence a faster rate of heat liberation.",
+      "marking_breakdown": [
+        {
+          "step": "Freezing temperature",
+          "marks": 1
+        },
+        {
+          "step": "Phase change name",
+          "marks": 1
+        },
+        {
+          "step": "State identification",
+          "marks": 1
+        },
+        {
+          "step": "Justification (slope)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "moments",
+        "equilibrium"
+      ],
+      "question_markdown": "The diagram shows a wheel with a handle. Two forces, $F_1$ and $F_2$ of **equal magnitudes** are acting on the handle as shown in the diagram.\n\n![Wheel Forces](https://example.com/wheel.png)\n\n(a) Which force produces **negative** moment?\n(b) Is the wheel in **equilibrium**? (Yes or No)\n(c) Justify your answer stated in (b) above.",
+      "solution_markdown": "(a) $F_1$ (It tends to rotate the wheel clockwise).\n(b) No.\n(c) $F_1$ produces a clockwise moment and $F_2$ produces an anticlockwise moment. However, their perpendicular distances from the axis O are different ($d_1 < d_2$). Since magnitudes are equal but distances differ, the net torque is not zero.",
+      "marking_breakdown": [
+        {
+          "step": "Force identification",
+          "marks": 1
+        },
+        {
+          "step": "Equilibrium state",
+          "marks": 1
+        },
+        {
+          "step": "Justification (unequal moments)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Clockwise moments are taken as negative, anticlockwise as positive."
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "work done",
+        "levers"
+      ],
+      "question_markdown": "(a) Name the unit of work done, used in **subatomic** scale.\n(b) To which class of lever does a **pair of scissors** belong?\n(c) A stone is tied to a string and displaced from A to B by application of constant force F in three different ways as shown in the diagram below. Arrange the three cases in **ascending order** of the work done by the force. (Given AJB is a semi-circle, $\\theta < 90^\\circ$ and $AB = 20\\text{ m}$)\n\n![Work Cases](https://example.com/work_cases.png)",
+      "solution_markdown": "(a) electron volt (eV).\n(b) Class I lever.\n(c) Case 1 < Case 3 < Case 2.\nReason: In Case 1, displacement is perpendicular to force at all points (circular path), so $W=0$. In Case 3, $W = Fs \\cos \\theta$. In Case 2, $W = Fs$ (since $\\theta = 0$). Since $\\cos \\theta < 1$, Case 3 < Case 2.",
+      "marking_breakdown": [
+        {
+          "step": "Unit name",
+          "marks": 1
+        },
+        {
+          "step": "Lever class",
+          "marks": 1
+        },
+        {
+          "step": "Ascending order",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In Case 1, if the force is always towards the center (tension), work is zero. If the force $F$ is constant in direction, the calculation changes, but usually, these problems imply centripetal force."
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "potential energy",
+        "kinetic energy",
+        "conservation of energy"
+      ],
+      "question_markdown": "A ball of mass $20\\text{ g}$ falls from a height of $45\\text{ m}$. It rebounds from the ground to a height of $40\\text{ m}$. Calculate:\n(a) the initial potential energy of the ball.\n(b) the speed of the ball at which it hits the ground.\n(c) the loss in kinetic energy on striking the ground.\n[$g = 10\\text{ m/s}^2$]",
+      "solution_markdown": "(a) $PE = mgh = 0.02 \\times 10 \\times 45 = 9\\text{ J}$.\n(b) $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 45} = \\sqrt{900} = 30\\text{ ms}^{-1}$.\n(c) Initial $KE$ (just before hitting) = $9\\text{ J}$.\nFinal $KE$ (just after rebound) = $mgh' = 0.02 \\times 10 \\times 40 = 8\\text{ J}$.\nLoss in $KE = 9 - 8 = 1\\text{ J}$.",
+      "marking_breakdown": [
+        {
+          "step": "Initial PE calculation",
+          "marks": 1
+        },
+        {
+          "step": "Speed calculation",
+          "marks": 1.5
+        },
+        {
+          "step": "Loss in KE calculation",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": "Convert mass to kg ($20\\text{ g} = 0.02\\text{ kg}$) before calculating energy."
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "machines",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pulleys",
+        "mechanical advantage",
+        "efficiency"
+      ],
+      "question_markdown": "To lift a load of $30\\text{ kgf}$, Suhas uses a single fixed pulley, while Radha uses a single movable pulley. The **displacement of efforts** in both the cases are **equal**. In an **ideal situation** calculate the ratio of:\n(a) the efforts in the two cases.\n(b) the potential energy gained by the loads in the two cases.\n(c) the efficiencies in the two cases.",
+      "solution_markdown": "(a) For fixed pulley, $E_1 = L = 30\\text{ kgf}$. For movable pulley, $E_2 = L/2 = 15\\text{ kgf}$. Ratio $E_1:E_2 = 2:1$.\n(b) Displacement of effort $d_E$ is same. For fixed pulley, $d_{L1} = d_E$. For movable pulley, $d_{L2} = d_E/2$. $PE = L \\times d_L$. Ratio $PE_1:PE_2 = (L \\times d_E) : (L \\times d_E/2) = 2:1$.\n(c) Both are ideal, so efficiency $\\eta_1 = 100\\%$ and $\\eta_2 = 100\\%$. Ratio $1:1$.",
+      "marking_breakdown": [
+        {
+          "step": "Effort ratio",
+          "marks": 1
+        },
+        {
+          "step": "PE ratio",
+          "marks": 1
+        },
+        {
+          "step": "Efficiency ratio",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Note that the displacement of the load is different for the same displacement of effort in the two pulley types."
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "vibrations",
+        "frequency"
+      ],
+      "question_markdown": "(a) One end of a plastic foot ruler is held tightly at the edge of a table and the other end is plucked. Name the vibrations produced in the ruler.\n(b) Now the ruler is pushed inside partially and plucked again from its free end. State **with a reason** whether the frequency of vibration increases or decreases.",
+      "solution_markdown": "(a) Natural (or Free) vibrations.\n(b) Frequency increases. Reason: By pushing the ruler inside, the length of the vibrating part decreases. Frequency is inversely proportional to the length of the vibrating body ($f \\propto 1/l$).",
+      "marking_breakdown": [
+        {
+          "step": "Vibration name",
+          "marks": 1
+        },
+        {
+          "step": "Frequency change state",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "echo",
+        "speed of sound"
+      ],
+      "question_markdown": "Two persons A and B are standing in front of a cliff in the same line $170\\text{ m}$ apart as shown in the diagram. Person B fires the gun and hears the echo in $3\\text{ s}$. Then the person A standing in front of the person B fires the gun. (The speed of sound in air is $340\\text{ m/s}$.)\n\n![Echo Diagram](https://example.com/echo.png)\n\n(a) Calculate:\n1. the distance of the person B from the cliff.\n2. the minimum time in which B hears the gunshot fired by A.\n(b) Fill in the blank. The echo is softer (less loud) than the original sound due to the decrease in __________ of the wave. (amplitude / frequency)",
+      "solution_markdown": "(a) 1. $d = \\frac{v \\times t}{2} = \\frac{340 \\times 3}{2} = 510\\text{ m}$.\n2. Distance between A and B is $170\\text{ m}$. Time for sound to travel from A to B directly is $t = \\frac{\\text{distance}}{v} = \\frac{170}{340} = 0.5\\text{ s}$.\n(b) amplitude.",
+      "marking_breakdown": [
+        {
+          "step": "Distance calculation",
+          "marks": 1.5
+        },
+        {
+          "step": "Time calculation",
+          "marks": 1.5
+        },
+        {
+          "step": "Fill in the blank",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "For (a)2, the question asks for the time B hears the *gunshot* (direct sound), not the echo of A's shot."
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrical power",
+        "series circuits"
+      ],
+      "question_markdown": "Bulb A rated $160\\text{ W, } 40\\text{ V}$ and Bulb B rated $40\\text{ W, } 40\\text{ V}$ are connected as shown in the diagram.\n\n![Bulb Circuit](https://example.com/bulbs.png)\n\n(a) Calculate the ratio $V_1 : V_2$.\n(b) If the bulb A fuses, the current in the circuit remains the same. State **True** or **False**.",
+      "solution_markdown": "(a) Resistance $R = V^2/P$. $R_A = 40^2/160 = 10\\text{ }\\Omega$. $R_B = 40^2/40 = 40\\text{ }\\Omega$. In series, $V \\propto R$. So $V_1 : V_2 = R_A : R_B = 10 : 40 = 1 : 4$.\n(b) False. If a bulb in series fuses, the circuit breaks and current becomes zero.",
+      "marking_breakdown": [
+        {
+          "step": "Resistance calculation",
+          "marks": 1
+        },
+        {
+          "step": "Voltage ratio",
+          "marks": 1
+        },
+        {
+          "step": "True/False state",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "color coding",
+        "safety"
+      ],
+      "question_markdown": "The reverse side of a three-pin plug with **incorrect** connection of wires is shown in the diagram below.\n\n![Plug Diagram](https://example.com/plug.png)\n\n(a) Identify the **fault** in the above connection.\n(b) Mention a risk factor involved, if the user operates the appliance without correcting it.\n(c) Will the appliance function in the present situation? (Yes or No)",
+      "solution_markdown": "(a) The Live wire (red) and Neutral wire (blue) are interchanged. (Red should be on the right, blue on the left when looking from the back/inside).\n(b) Risk of electric shock. The switch is usually in the live circuit; if interchanged, the appliance remains 'live' even when switched off.\n(c) Yes.",
+      "marking_breakdown": [
+        {
+          "step": "Fault identification",
+          "marks": 1
+        },
+        {
+          "step": "Risk factor",
+          "marks": 1
+        },
+        {
+          "step": "Functionality state",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Appliances still work if Live and Neutral are swapped because it's AC, but it is extremely dangerous."
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "equivalent resistance",
+        "switches"
+      ],
+      "question_markdown": "In the combinations of resistors shown below, calculate:\n(a) the resistance across AB when the switch S is **open**.\n(b) the resistance across AB when the switch S is **closed**.\n\n![Resistor Network](https://example.com/resistors.png)",
+      "solution_markdown": "(a) Switch open: Upper branch $R_{up} = 12 + 6 = 18\\text{ }\\Omega$. Lower branch $R_{low} = 6 + 12 = 18\\text{ }\\Omega$. $R_{AB} = (18 \\times 18) / (18 + 18) = 9\\text{ }\\Omega$.\n(b) Switch closed: The circuit becomes two parallel pairs in series. First pair: $12\\text{ }\\Omega || 6\\text{ }\\Omega = (12 \\times 6)/18 = 4\\text{ }\\Omega$. Second pair: $6\\text{ }\\Omega || 12\\text{ }\\Omega = 4\\text{ }\\Omega$. Total $R_{AB} = 4 + 4 = 8\\text{ }\\Omega$.",
+      "marking_breakdown": [
+        {
+          "step": "Resistance (switch open)",
+          "marks": 2
+        },
+        {
+          "step": "Resistance (switch closed)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "When the switch is closed, the junction points are at the same potential, effectively putting the first two resistors in parallel and the last two in parallel."
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrical energy",
+        "fuse rating"
+      ],
+      "question_markdown": "An electric iron rated $1100\\text{ W, } 220\\text{ V}$ is operated for $5\\text{ hours}$. Calculate:\n(a) the **minimum** rating of the fuse required.\n(b) the energy consumed in **kWh**.\n(c) the cost of the energy consumed, if the rate is ₹ 10 per unit.",
+      "solution_markdown": "(a) $I = P/V = 1100/220 = 5\\text{ A}$. Minimum fuse rating should be slightly more than $5\\text{ A}$ (e.g., $5\\text{ A}$ or $6\\text{ A}$ depending on standard values).\n(b) $E = P \\times t = 1.1\\text{ kW} \\times 5\\text{ h} = 5.5\\text{ kWh}$.\n(c) Cost $= 5.5 \\times 10 = ₹ 55$.",
+      "marking_breakdown": [
+        {
+          "step": "Fuse rating calculation",
+          "marks": 1
+        },
+        {
+          "step": "Energy calculation",
+          "marks": 1
+        },
+        {
+          "step": "Cost calculation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electromagnetic induction",
+        "lenz's law"
+      ],
+      "question_markdown": "When the magnet as shown in the diagram, is moved towards the coil at a speed of $5\\text{ ms}^{-1}$, the galvanometer shows a certain deflection to the right. How will the **direction and magnitude of deflection** change when the coil also moves with a speed of $5\\text{ ms}^{-1}$:\n(a) in the direction of the motion of the magnet?\n(b) in the opposite direction of the motion of the magnet?\n\n![Induction Diagram](https://example.com/induction.png)",
+      "solution_markdown": "(a) Deflection becomes zero. (Relative speed is $5 - 5 = 0$, so no change in magnetic flux).\n(b) Deflection remains to the right but the magnitude increases (doubles). (Relative speed is $5 + 5 = 10\\text{ ms}^{-1}$, leading to a faster rate of change of flux).",
+      "marking_breakdown": [
+        {
+          "step": "Part (a) direction and magnitude",
+          "marks": 1.5
+        },
+        {
+          "step": "Part (b) direction and magnitude",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": "Induced EMF depends on the *relative* motion between the coil and the magnet."
+    },
+    {
+      "question_number": "9(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "safety",
+        "beta decay"
+      ],
+      "question_markdown": "(a) 1. Which **element** is used in the lining of the special aprons worn by workers in nuclear power plants?\n2. Why is this element preferred?\n(b) $_{11}^{24}Na$ emits a nuclear radiation which **does not alter** the mass number but is **deflected** by a magnetic field.\n1. Name the type of nuclear radiation emitted by $_{11}^{24}Na$.\n2. Write the equation for this radioactive decay.",
+      "solution_markdown": "(a) 1. Lead.\n2. It has a high density and high atomic number, making it very effective at absorbing harmful radiations like X-rays and Gamma rays.\n(b) 1. Beta ($\\beta$) radiation. (Beta decay changes atomic number but not mass number, and beta particles are charged/deflected).\n2. $_{11}^{24}Na \\to _{12}^{24}Mg + _{-1}^{0}e + \\bar{\\nu}$",
+      "marking_breakdown": [
+        {
+          "step": "Element and reason",
+          "marks": 2
+        },
+        {
+          "step": "Radiation identification",
+          "marks": 1
+        },
+        {
+          "step": "Decay equation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Gamma radiation also does not alter mass number, but it is NOT deflected by a magnetic field. Therefore, the radiation must be Beta."
+    }
+  ]
+}

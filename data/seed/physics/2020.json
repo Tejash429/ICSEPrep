@@ -1,0 +1,1102 @@
+{
+  "subject_slug": "physics",
+  "year": 2020,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Moment of Force",
+        "Units"
+      ],
+      "question_markdown": "(i) Define moment of force.\n(ii) Write the relationship between the SI and CGS unit of moment of force.",
+      "solution_markdown": "(i) The moment of force is defined as the product of the magnitude of the force and the perpendicular distance of the line of action of the force from the axis of rotation. ($\\tau = F \\times d$)\n(ii) SI unit = $\\text{N m}$, CGS unit = $\\text{dyn cm}$. $1 \\text{ N m} = 10^5 \\text{ dyn} \\times 10^2 \\text{ cm} = 10^7 \\text{ dyn cm}$.",
+      "marking_breakdown": [
+        {
+          "step": "Definition with formula or clear explanation",
+          "marks": 1
+        },
+        {
+          "step": "Relationship between SI and CGS units",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Unit of Energy",
+        "Kilowatt hour"
+      ],
+      "question_markdown": "Define a kilowatt hour. How is it related to joule?",
+      "solution_markdown": "A kilowatt hour (kWh) is the electrical energy consumed by an electrical appliance of power 1 kilowatt used in 1 hour.\n$1 \\text{ kWh} = 1000 \\text{ W} \\times 3600 \\text{ s} = 3.6 \\times 10^6 \\text{ J}$.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of kilowatt hour",
+          "marks": 1
+        },
+        {
+          "step": "Relation to joule ($3.6 \\times 10^6 \\text{ J}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Work Done",
+        "Circular Motion"
+      ],
+      "question_markdown": "A satellite revolves around a planet in a circular orbit. What is the work done by the satellite at any instant? Give a reason.",
+      "solution_markdown": "Work done is zero ($W = 0$).\nReason: The gravitational force of attraction acts towards the center of the circular orbit, which is perpendicular to the displacement (tangent to the circular path) at any instant ($\\theta = 90^\\circ$, $W = F s \\cos 90^\\circ = 0$).",
+      "marking_breakdown": [
+        {
+          "step": "State work done is zero",
+          "marks": 1
+        },
+        {
+          "step": "Reason (force is perpendicular to displacement)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Levers",
+        "Mechanical Advantage"
+      ],
+      "question_markdown": "(i) Identify the class of the lever shown in the diagram below:\n(ii) How is it possible to increase the M.A. of the above lever without increasing its length?",
+      "solution_markdown": "(i) Class III lever (since Effort E is between Fulcrum F and Load L).\n(ii) Mechanical Advantage can be increased by shifting the load closer to the fulcrum or by shifting the effort farther from the fulcrum (within the same length, or by increasing the effort arm).",
+      "marking_breakdown": [
+        {
+          "step": "Identify Class III lever",
+          "marks": 1
+        },
+        {
+          "step": "Method to increase M.A. (increase effort arm or decrease load arm)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Energy Conversion"
+      ],
+      "question_markdown": "Give one example of each when:\n(i) Chemical energy changes into electrical energy.\n(ii) Electrical energy changes into sound energy.",
+      "solution_markdown": "(i) Electric cell / Battery during discharge.\n(ii) Loudspeaker / Electric bell / Electric buzzer.",
+      "marking_breakdown": [
+        {
+          "step": "Example for chemical to electrical (e.g., Electric cell)",
+          "marks": 1
+        },
+        {
+          "step": "Example for electrical to sound (e.g., Loudspeaker)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Power"
+      ],
+      "question_markdown": "A crane 'A' lifts a heavy load in 5 seconds, whereas another crane 'B' does the same work in 2 seconds. Compare the power of crane 'A' to that of crane 'B'.",
+      "solution_markdown": "Let the work done by both cranes be $W$.\nPower of crane A, $P_A = \\frac{W}{t_A} = \\frac{W}{5}$\nPower of crane B, $P_B = \\frac{W}{t_B} = \\frac{W}{2}$\nRatio of power, $\\frac{P_A}{P_B} = \\frac{W/5}{W/2} = \\frac{2}{5} = 2:5$.",
+      "marking_breakdown": [
+        {
+          "step": "Formula for power ($P = W/t$) and substitution",
+          "marks": 1
+        },
+        {
+          "step": "Final ratio 2:5",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Refraction",
+        "Glass Slab"
+      ],
+      "question_markdown": "A ray of light falls normally on a rectangular glass slab.\nDraw a ray diagram showing the path of the ray till it emerges out of the slab.",
+      "solution_markdown": "When a ray falls normally ($\\angle i = 0^\\circ$), it passes straight without any deviation through the rectangular glass slab ($\\angle r = 0^\\circ$, $\\angle e = 0^\\circ$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct ray passing undeviated perpendicularly",
+          "marks": 1
+        },
+        {
+          "step": "Proper labeling / arrows indicating direction",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prism",
+        "Refraction"
+      ],
+      "question_markdown": "Complete the path of the monochromatic light ray AB incident on the surface PQ of the equilateral glass prism PQR till it emerges out of the prism due to refraction.",
+      "solution_markdown": "The ray AB enters perpendicularly into the face PQ (since it is normal to PQ, angle of incidence is $0^\\circ$), so it goes straight without deviation, hits the second face PR at an angle greater than the critical angle, suffers total internal reflection, and emerges normally from the base QR.",
+      "marking_breakdown": [
+        {
+          "step": "Correct refraction/undeviated entry at PQ",
+          "marks": 1
+        },
+        {
+          "step": "Correct path inside and emergence out of the prism",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lenses",
+        "Image Formation"
+      ],
+      "question_markdown": "Where should an object be placed in front of a convex lens in order to get:\n(i) an enlarged real image\n(ii) enlarged virtual image?",
+      "solution_markdown": "(i) Between $F$ and $2F$ (or between focus and optical center for virtual, wait: between $F$ and $2F$ gives enlarged real image).\n(ii) Between optical center $C$ and focus $F$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct position for enlarged real image (between $F$ and $2F$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct position for enlarged virtual image (between optical center and focus)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Refractive Index",
+        "Real and Apparent Depth"
+      ],
+      "question_markdown": "A pond appears to be $2.7\\text{ m}$ deep. If the refractive index of water is $\\frac{4}{3}$, find the actual depth of the pond.",
+      "solution_markdown": "Given: Apparent depth ($d'$) = $2.7\\text{ m}$, Refractive index ($\\mu$) = $\\frac{4}{3}$.\n$$\\mu = \\frac{\\text{Actual depth } (d)}{\\text{Apparent depth } (d')}$$\n$$\\frac{4}{3} = \\frac{d}{2.7}$$\n$$d = \\frac{4}{3} \\times 2.7 = 4 \\times 0.9 = 3.6\\text{ m}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct formula relating refractive index, actual depth, and apparent depth",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation and unit ($3.6\\text{ m}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Speed of Light",
+        "Vacuum",
+        "Medium"
+      ],
+      "question_markdown": "The wavelengths for the light of red and blue colours are nearly $7.8 \\times 10^{-7}\\text{ m}$ and $4.8 \\times 10^{-7}\\text{ m}$ respectively.\n(i) Which colour has the greater speed in a vacuum?\n(ii) Which colour has a greater speed in glass?",
+      "solution_markdown": "(i) Both have the same speed in a vacuum ($c = 3 \\times 10^8\\text{ ms}^{-1}$). All electromagnetic waves travel at the same speed in vacuum regardless of wavelength.\n(ii) Red colour has a greater speed in glass because its wavelength is greater and refractive index for red is less than that for blue (Cauchy's relation: $\\mu$ decreases as $\\lambda$ increases, $v = c/\\mu$).",
+      "marking_breakdown": [
+        {
+          "step": "State both have the same speed in vacuum",
+          "marks": 1
+        },
+        {
+          "step": "State red colour has greater speed in glass with reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vibrations",
+        "Graphs"
+      ],
+      "question_markdown": "Draw a graph between displacement from mean position and time for a body executing free vibration in a vacuum.",
+      "solution_markdown": "A sine/cosine wave graph showing continuous undamped simple harmonic motion where the amplitude remains constant with time.",
+      "marking_breakdown": [
+        {
+          "step": "Axes properly labeled (Displacement vs Time)",
+          "marks": 1
+        },
+        {
+          "step": "Correct shape of wave showing constant amplitude (undamped oscillation)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Wave Velocity",
+        "Audible Range"
+      ],
+      "question_markdown": "A sound wave travelling in water has wavelength $0.4\\text{ m}$. Is this wave audible in air? (The speed of sound in water = $1400\\text{ ms}^{-1}$)",
+      "solution_markdown": "Frequency $f = \\frac{v}{\\lambda} = \\frac{1400\\text{ ms}^{-1}}{0.4\\text{ m}} = 3500\\text{ Hz}$.\nSince the audible frequency range for humans is $20\\text{ Hz}$ to $20,000\\text{ Hz}$, and $3500\\text{ Hz}$ lies within this range, the wave is audible.",
+      "marking_breakdown": [
+        {
+          "step": "Calculate frequency ($f = 3500\\text{ Hz}$)",
+          "marks": 1
+        },
+        {
+          "step": "State whether audible and give correct justification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Specific Heat Capacity"
+      ],
+      "question_markdown": "Why does stone lying in the sun get heated up much more than water lying for the same duration of time?",
+      "solution_markdown": "The specific heat capacity of stone is much less than that of water. Therefore, for the same amount of heat absorbed and same mass, the rise in temperature of stone is much greater than that of water.",
+      "marking_breakdown": [
+        {
+          "step": "Mention lower specific heat capacity of stone compared to water",
+          "marks": 1
+        },
+        {
+          "step": "Link with temperature rise ($\\Delta T = \\frac{Q}{mc}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Fuse Wire",
+        "Characteristics"
+      ],
+      "question_markdown": "Why is it not advisable to use a piece of copper wire as fuse wire in an electric circuit?",
+      "solution_markdown": "Copper has a very high melting point and a very low resistivity. Thus, it will not melt easily when excess current flows through the circuit, failing to protect the electrical appliances.",
+      "marking_breakdown": [
+        {
+          "step": "Mention high melting point of copper",
+          "marks": 1
+        },
+        {
+          "step": "Mention low resistivity / will not melt on overloading",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Resistance",
+        "Series and Parallel Circuits"
+      ],
+      "question_markdown": "Calculate the total resistance across AB:\n[Diagram shows $3\\,\\Omega$ and $6\\,\\Omega$ in parallel, connected in series with $5\\,\\Omega$]",
+      "solution_markdown": "First, find the equivalent resistance of $3\\,\\Omega$ and $6\\,\\Omega$ in parallel:\n$$\\frac{1}{R_p} = \\frac{1}{3} + \\frac{1}{6} = \\frac{2+1}{6} = \\frac{3}{6} = \\frac{1}{2}$$\n$$R_p = 2\\,\\Omega$$\nNow, this is in series with the $5\\,\\Omega$ resistor:\n$$R_{AB} = R_p + 5 = 2 + 5 = 7\\,\\Omega$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct parallel combination calculation ($2\\,\\Omega$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct total series resistance ($7\\,\\Omega$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Specific Heat Capacity",
+        "Heat Energy"
+      ],
+      "question_markdown": "Two metallic blocks P and Q having masses in ratio 2:1 are supplied with the same amount of heat. If their temperatures rise by same degree, compare their specific heat capacities.",
+      "solution_markdown": "Given: $m_P : m_Q = 2 : 1$, $Q_P = Q_Q = Q$, $\\Delta T_P = \\Delta T_Q = \\Delta T$.\nFormula: $Q = mc\\Delta T \\implies c = \\frac{Q}{m\\Delta T}$.\nSince $Q$ and $\\Delta T$ are same for both:\n$$\\frac{c_P}{c_Q} = \\frac{m_Q}{m_P} = \\frac{1}{2}$$\nRatio $c_P : c_Q = 1:2$.",
+      "marking_breakdown": [
+        {
+          "step": "Formula $Q = mc\\Delta T$ and inversion relationship ($c \\propto \\frac{1}{m}$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct ratio $1:2$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Magnetic Force on Conductor"
+      ],
+      "question_markdown": "When a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. What should be the angle between the magnetic field and the length of the conductor so that the force experienced is:\n(i) Zero\n(ii) Maximum?",
+      "solution_markdown": "Force $F = B I L \\sin\\theta$.\n(i) Zero when $\\theta = 0^\\circ$ or $180^\\circ$ (parallel or anti-parallel).\n(ii) Maximum when $\\theta = 90^\\circ$ (perpendicular).",
+      "marking_breakdown": [
+        {
+          "step": "Angle for zero force ($0^\\circ$ or $180^\\circ$)",
+          "marks": 1
+        },
+        {
+          "step": "Angle for maximum force ($90^\\circ$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Alpha Decay",
+        "Beta Decay",
+        "Nuclear Reactions"
+      ],
+      "question_markdown": "A nucleus $_{84}\\\\text{X}^{202}$ of an element emits an alpha particle followed by a beta particle. The final nucleus is $_a\\\\text{Y}^b$. Find a and b.",
+      "solution_markdown": "Initial nucleus: $_{84}\\text{X}^{202}$.\n1. Emission of an alpha particle ($_2\\text{He}^4$):\n   Atomic number becomes $84 - 2 = 82$, Mass number becomes $202 - 4 = 198$.\n   Intermediate nucleus: $_{82}\\text{X}'^{198}$.\n2. Emission of a beta particle ($_{-1}\\text{e}^0$):\n   Atomic number becomes $82 - (-1) = 82 + 1 = 83$, Mass number remains unchanged ($198$).\n   Final nucleus: $_{83}\\text{Y}^{198}$.\nTherefore, $a = 83$ and $b = 198$.",
+      "marking_breakdown": [
+        {
+          "step": "Effect of alpha emission ($a = 82, b = 198$)",
+          "marks": 1
+        },
+        {
+          "step": "Effect of beta emission ($a = 83, b = 198$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Magnetic Field",
+        "Current Loop",
+        "Clock Face Rule"
+      ],
+      "question_markdown": "The diagram below shows a loop of wire carrying current I:\n(i) What is the magnetic polarity of the loop that faces us?\n(ii) With respect to the diagram how can we increase the strength of the magnetic field produced by this loop?",
+      "solution_markdown": "(i) Anticlockwise current is seen, hence North (N) polarity.\n(ii) By increasing the magnitude of current ($I$) flowing through the loop, or by increasing the number of turns in the loop.",
+      "marking_breakdown": [
+        {
+          "step": "Identify North polarity",
+          "marks": 1
+        },
+        {
+          "step": "Method to increase strength (increase current / number of turns)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Conservation of Energy",
+        "Potential Energy",
+        "Kinetic Energy"
+      ],
+      "question_markdown": "The figure below shows a simple pendulum of mass $200\\text{ g}$. It is displaced from the mean position A to the extreme position B. The potential energy at the position A is zero. At the position B the pendulum bob is raised by $5\\text{ m}$.\n(i) What is the potential energy of the pendulum at the position B?\n(ii) What is the total mechanical energy at point C?\n(iii) What is the speed of the bob at the position A when released from B?\n(Take $g = 10\\text{ ms}^{-2}$ and there is no loss of energy.)",
+      "solution_markdown": "Given: $m = 200\\text{ g} = 0.2\\text{ kg}$, $h = 5\\text{ m}$, $g = 10\\text{ ms}^{-2}$.\n(i) $\\text{P.E. at B} = mgh = 0.2 \\times 10 \\times 5 = 10\\text{ J}$.\n(ii) Total mechanical energy remains conserved throughout. At point C, Total Energy = Total Energy at B = $10\\text{ J}$.\n(iii) At position A, all potential energy is converted into kinetic energy.\n$\\text{K.E. at A} = \\text{P.E. at B} \\implies \\frac{1}{2}mv^2 = 10$\n$$\\frac{1}{2} \\times 0.2 \\times v^2 = 10$$\n$$0.1 v^2 = 10 \\implies v^2 = 100 \\implies v = 10\\text{ ms}^{-1}$.",
+      "marking_breakdown": [
+        {
+          "step": "P.E. calculation at B ($10\\text{ J}$)",
+          "marks": 1
+        },
+        {
+          "step": "Total mechanical energy at C ($10\\text{ J}$)",
+          "marks": 1
+        },
+        {
+          "step": "Speed calculation at A ($10\\text{ ms}^{-1}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Centripetal Force",
+        "Centrifugal Force"
+      ],
+      "question_markdown": "(i) With reference to the direction of action, how does a centripetal force differ from a centrifugal force during uniform circular motion?\n(ii) Is centrifugal force the force of reaction of centripetal force?\n(iii) Compare the magnitudes of centripetal and centrifugal force.",
+      "solution_markdown": "(i) Centripetal force acts towards the center of the circular path, whereas centrifugal force acts away from the center (along the radius outwards).\n(ii) No, centrifugal force is not the reaction of centripetal force. (Both act on the same body; centripetal force acts towards the center while real reaction forces act on different bodies).\n(iii) Both forces are equal in magnitude ($F = \\frac{mv^2}{r}$).",
+      "marking_breakdown": [
+        {
+          "step": "Difference in direction of action",
+          "marks": 1
+        },
+        {
+          "step": "State 'No' for action-reaction pair",
+          "marks": 1
+        },
+        {
+          "step": "Compare magnitudes (equal)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "machines",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Block and Tackle System",
+        "Velocity Ratio",
+        "Pulleys"
+      ],
+      "question_markdown": "A block and tackle system of pulleys has velocity ratio 4.\n(i) Draw a neat labelled diagram of the system indicating clearly the points of application and direction of load and effort.\n(ii) What will be its V.R. if the weight of the movable block is doubled?",
+      "solution_markdown": "(i) Diagram of a block and tackle system with 4 pulleys (2 in upper fixed block, 2 in lower movable block, or 3 in fixed and 1 in movable depending on configuration, typically 2 blocks with total 4 pulleys). Effort downwards, Load downwards.\n(ii) The Velocity Ratio (V.R.) of a pulley system depends only on the number of strands of tackle supporting the movable block (or number of pulleys), not on the weight of the movable block. Therefore, V.R. remains 4.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram with 4 pulleys and proper string threading",
+          "marks": 2
+        },
+        {
+          "step": "Labeling of Load, Effort, and their directions",
+          "marks": 1
+        },
+        {
+          "step": "State V.R. remains 4",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Refraction",
+        "Apparent Height"
+      ],
+      "question_markdown": "A diver in water looks obliquely at an object AB in air.\n(i) Does the object appear taller, shorter or of the same size to the diver?\n(ii) Show the path of two rays AC & AD starting from the tip of the object as it travels towards the diver in water and hence obtain the image of the object.",
+      "solution_markdown": "(i) The object appears taller.\n(ii) Rays AC and AD traveling from rarer medium (air) to denser medium (water) bend towards the normal. When produced backwards, they meet at a higher point, forming a virtual image of increased height.",
+      "marking_breakdown": [
+        {
+          "step": "State 'taller'",
+          "marks": 1
+        },
+        {
+          "step": "Correct ray diagram showing bending towards normal",
+          "marks": 1
+        },
+        {
+          "step": "Locate virtual image above the object",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Total Internal Reflection",
+        "Prism"
+      ],
+      "question_markdown": "Complete the path of the ray AB through the glass prism in PQR till it emerges out of the prism. Given the critical angle of the glass as $42^\\circ$.",
+      "solution_markdown": "Ray AB enters normally to QR, so it goes straight without deviation and strikes the face PQ at an angle of incidence equal to $60^\\circ$ (or $45^\\circ$ based on geometry). Since $i > c$ ($60^\\circ > 42^\\circ$), it suffers Total Internal Reflection downwards towards base or PR and emerges out accordingly.",
+      "marking_breakdown": [
+        {
+          "step": "Normal incidence at base QR without deviation",
+          "marks": 1
+        },
+        {
+          "step": "Total internal reflection at face PQ (since $i > 42^\\circ$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct final emergence out of the prism",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lenses",
+        "Lens Formula",
+        "Magnification"
+      ],
+      "question_markdown": "A lens of focal length $20\\text{ cm}$ forms an inverted image at a distance $60\\text{ cm}$ from the lens.\n(i) Identify the lens.\n(ii) How far is the lens present in front of the object?\n(iii) Calculate the magnification of the image.",
+      "solution_markdown": "Since the image is inverted, it is a real image formed by a convex lens.\nGiven: $f = +20\\text{ cm}$ (convex lens), $v = +60\\text{ cm}$ (real image).\n(i) Convex lens (converging lens).\n(ii) Using lens formula: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$\n$$\\frac{1}{20} = \\frac{1}{60} - \\frac{1}{u}$$\n$$\\frac{1}{u} = \\frac{1}{60} - \\frac{1}{20} = \\frac{1 - 3}{60} = \\frac{-2}{60} = \\frac{-1}{30}$$\n$$u = -30\\text{ cm}$$.\nThe lens is placed $30\\text{ cm}$ in front of the object.\n(iii) Magnification $m = \\frac{v}{u} = \\frac{60}{-30} = -2$.",
+      "marking_breakdown": [
+        {
+          "step": "Identify convex lens",
+          "marks": 1
+        },
+        {
+          "step": "Lens formula substitution and object distance $u = -30\\text{ cm}$",
+          "marks": 2
+        },
+        {
+          "step": "Magnification calculation ($m = -2$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Scattering of Light"
+      ],
+      "question_markdown": "Give reasons for the following:\nDuring the day:\n(i) Clouds appear white.\n(ii) Sky appears blue.",
+      "solution_markdown": "(i) Clouds contain water droplets of size much larger than the wavelength of light. These large particles scatter all wavelengths of white light equally (non-selective scattering), making the reflected light appear white.\n(ii) Molecules of air (nitrogen and oxygen) in the atmosphere have size smaller than the wavelength of light. According to Rayleigh's scattering law, scattering is inversely proportional to $\\lambda^4$. Hence, blue light (shorter wavelength) is scattered much more strongly than red light, making the sky appear blue.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for clouds white (large water droplets, equal scattering of all colours)",
+          "marks": 1.5
+        },
+        {
+          "step": "Reason for sky blue (air molecules smaller than wavelength, Rayleigh scattering of blue light)",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ultrasound",
+        "Characteristics of Sound"
+      ],
+      "question_markdown": "(i) Name the system which enables us to locate underwater objects by transmitting ultrasonic waves and detecting the reflecting impulse.\n(ii) What are acoustically measurable quantities related to pitch and loudness?",
+      "solution_markdown": "(i) SONAR (Sound Navigation And Ranging).\n(ii) Pitch is related to Frequency; Loudness is related to Amplitude.",
+      "marking_breakdown": [
+        {
+          "step": "Name SONAR",
+          "marks": 1
+        },
+        {
+          "step": "Pitch related to Frequency",
+          "marks": 1
+        },
+        {
+          "step": "Loudness related to Amplitude",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Echo",
+        "Resonance / Forced Vibrations"
+      ],
+      "question_markdown": "(i) When a tuning fork [vibrating] is held close to ear, one hears a faint hum. The same [vibrating tuning fork] is held such that its stem is in contact with the table surface, then one hears a loud sound. Explain.\n(ii) A man standing in front of a vertical cliff fires a gun. He hears the echo after $3.5\\text{ seconds}$. On moving closer to the cliff by $84\\text{ m}$, he hears the echo after $3\\text{ seconds}$. Calculate the distance of the cliff from the initial position of the man.",
+      "solution_markdown": "(i) When the tuning fork is held in air, forced vibrations are set up in a small volume of air, producing a faint sound. When its stem is placed on the table surface, a large surface area of the table is set into forced vibrations, transferring energy to a larger volume of air, resulting in a much louder sound due to increased amplitude.\n(ii) Let the initial distance of the man from the cliff be $d$, and speed of sound be $v$.\nCase 1: $2d = v \\times 3.5$\nCase 2: New distance $= d - 84$, Time $= 3\\text{ s}$.\n$2(d - 84) = v \\times 3$\nDividing the two equations:\n$$\\frac{2d}{2(d - 84)} = \\frac{3.5v}{3v}$$\n$$\\frac{d}{d - 84} = \\frac{3.5}{3} = \\frac{7}{6}$$\n$$6d = 7(d - 84)$$\n$$6d = 7d - 588 \\implies d = 588\\text{ m}$.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of forced vibrations on table surface (larger surface area)",
+          "marks": 2
+        },
+        {
+          "step": "Equation setup for echo distances ($2d = 3.5v$ and $2(d-84) = 3v$)",
+          "marks": 1
+        },
+        {
+          "step": "Solve for initial distance $d = 588\\text{ m}$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformer"
+      ],
+      "question_markdown": "The diagram below shows the core of a transformer and its input and output connections\n(i) State the material used for the core.\n(ii) Copy and complete the diagram of the transformer by drawing input and output coils.",
+      "solution_markdown": "(i) Soft iron.\n(ii) Input coil drawn on the primary side (left limb) with more turns (since input is $220\\text{ V}$ and output is $44\\text{ V}$, it's a step-down transformer, so primary turns > secondary turns) and output coil on the secondary side (right limb) with fewer turns.",
+      "marking_breakdown": [
+        {
+          "step": "State soft iron core",
+          "marks": 1
+        },
+        {
+          "step": "Correct input coil on primary limb",
+          "marks": 1
+        },
+        {
+          "step": "Correct output coil on secondary limb (fewer turns for step-down)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Superconductors",
+        "Electric Power",
+        "Thermistor"
+      ],
+      "question_markdown": "(i) What are superconductors?\n(ii) Calculate the current drawn by an appliance rated $110\\text{ W}$, $220\\text{ V}$ when connected across $220\\text{ V}$ supply.\n(iii) Name a substance whose resistance decreases with the increase in temperature.",
+      "solution_markdown": "(i) Superconductors are substances whose electrical resistance becomes zero at very low temperatures.\n(ii) Power $P = V \\times I \\implies I = \\frac{P}{V} = \\frac{110\\text{ W}}{220\\text{ V}} = 0.5\\text{ A}$.\n(iii) Semiconductors (e.g., Carbon, Germanium, Silicon) or Electrolytes / Thermistors.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of superconductors",
+          "marks": 1
+        },
+        {
+          "step": "Current calculation ($I = 0.5\\text{ A}$)",
+          "marks": 1
+        },
+        {
+          "step": "Name semiconductor / carbon",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Internal Resistance",
+        "Ohm's Law",
+        "Circuits"
+      ],
+      "question_markdown": "The diagram above shows three resistors connected across a cell of e.m.f. $1.8\\text{ V}$ and internal resistance $r$. Calculate:\n(i) Current through $3\\,\\Omega$ resistor.\n(ii) The internal resistance $r$.",
+      "solution_markdown": "From circuit diagram:\nTotal current leaving cell is $0.3\\text{ A}$.\nThe parallel combination consists of $3\\,\\Omega$ and $1.5\\,\\Omega$.\nEquivalent resistance of parallel combination $R_p = \\frac{3 \\times 1.5}{3 + 1.5} = \\frac{4.5}{4.5} = 1\\,\\Omega$.\nTotal external resistance $R = R_p + 4\\,\\Omega = 1 + 4 = 5\\,\\Omega$.\n(i) Current through $3\\,\\Omega$ resistor: Total current $0.3\\text{ A}$ divides between $3\\,\\Omega$ and $1.5\\,\\Omega$.\nCurrent through $3\\,\\Omega$ resistor ($I_3$) = $I_{\\text{total}} \\times \\frac{1.5}{3 + 1.5} = 0.3 \\times \\frac{1.5}{4.5} = 0.3 \\times \\frac{1}{3} = 0.1\\text{ A}$.\n(ii) Using EMF formula: $E = I(R + r)$\n$1.8 = 0.3(5 + r)$\n$\\frac{1.8}{0.3} = 5 + r$\n$6 = 5 + r \\implies r = 1\\,\\Omega$.",
+      "marking_breakdown": [
+        {
+          "step": "Parallel resistance calculation ($1\\,\\Omega$) and current through $3\\,\\Omega$ resistor ($0.1\\text{ A}$)",
+          "marks": 2
+        },
+        {
+          "step": "Total external resistance calculation ($5\\,\\Omega$)",
+          "marks": 1
+        },
+        {
+          "step": "Internal resistance calculation ($r = 1\\,\\Omega$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heat Capacity",
+        "Specific Heat Capacity"
+      ],
+      "question_markdown": "(i) Define heat capacity of a substance.\n(ii) Write the SI unit of heat capacity.\n(iii) What is the relationship between heat capacity and specific heat capacity of a substance?",
+      "solution_markdown": "(i) Heat capacity of a substance is defined as the amount of heat energy required to raise the temperature of the entire body by $1^\\circ\\text{C}$ or $1\\text{ K}$.\n(ii) SI unit = $\\text{J K}^{-1}$ (or $\\text{J }^\\circ\\text{C}^{-1}$).  \n(iii) $\\text{Heat Capacity } (C) = \\text{Mass } (m) \\times \\text{Specific Heat Capacity } (c)$.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of heat capacity",
+          "marks": 1
+        },
+        {
+          "step": "SI unit ($\\text{J K}^{-1}$)",
+          "marks": 1
+        },
+        {
+          "step": "Relationship ($C = mc$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Phase Change",
+        "Heating Curve",
+        "Specific Heat"
+      ],
+      "question_markdown": "The diagram below shows the change of phases of a substance on a temperature vs time graph on heating the substance at a constant rate.\n(i) Why is the slope of CD less than slope of AB?\n(ii) What is the boiling and melting point of the substance?",
+      "solution_markdown": "(i) The slope of the temperature-time graph is inversely proportional to the specific heat capacity of that phase ($slope \\propto \\frac{1}{c}$). Since the specific heat capacity in liquid phase (CD) is greater than in solid phase (AB), the slope of CD is less than the slope of AB.\n(ii) Melting point $= t_1$, Boiling point $= t_2$.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for slope difference (higher specific heat capacity in liquid state than solid state)",
+          "marks": 1.5
+        },
+        {
+          "step": "Melting point ($t_1$) and Boiling point ($t_2$)",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Principle of Calorimetry",
+        "Latent Heat",
+        "Phase Change"
+      ],
+      "question_markdown": "A piece of ice of mass $60\\text{ g}$ is dropped into $140\\text{ g}$ of water at $50^\\circ\\text{C}$. Calculate the final temperature of water when all the ice has melted. (Assume no heat is lost to the surrounding)\nSpecific heat capacity of water $= 4.2\\text{ Jg}^{-1}\\text{K}^{-1}$\nSpecific latent heat of fusion of ice $= 336\\text{ Jg}^{-1}$",
+      "solution_markdown": "Let final temperature be $T^\\circ\\text{C}$.\nMass of ice $m_1 = 60\\text{ g}$, Mass of water $m_2 = 140\\text{ g}$, Initial temp of water $T_2 = 50^\\circ\\text{C}$.\n1. Heat gained by ice to melt into water at $0^\\circ\\text{C}$:\n   $$Q_1 = m_1 L = 60 \\times 336 = 20160\\text{ J}$$\n2. Heat gained by melted ice (water at $0^\\circ\\text{C}$) to reach temperature $T$:\n   $$Q_2 = m_1 c_w (T - 0) = 60 \\times 4.2 \\times T = 252 T$$\nTotal heat gained $= 20160 + 252 T$.\n3. Heat lost by water in cooling from $50^\\circ\\text{C}$ to $T^\\circ\\text{C}$:\n   $$Q_{\\text{lost}} = m_2 c_w (50 - T) = 140 \\times 4.2 \\times (50 - T) = 588 \\times (50 - T) = 29400 - 588 T$$\nBy Principle of Calorimetry (Heat Lost = Heat Gained):\n$$29400 - 588 T = 20160 + 252 T$$\n$$29400 - 20160 = 588 T + 252 T$$\n$$9240 = 840 T$$\n$$T = \\frac{9240}{840} = 11^\\circ\\text{C}$.",
+      "marking_breakdown": [
+        {
+          "step": "Heat required for ice to melt ($m_1 L = 20160\\text{ J}$)",
+          "marks": 1
+        },
+        {
+          "step": "Heat required for melted ice to reach temp $T$",
+          "marks": 1
+        },
+        {
+          "step": "Heat lost by water ($m_2 c \\Delta T$)",
+          "marks": 1
+        },
+        {
+          "step": "Equating heat lost = heat gained and final temperature $11^\\circ\\text{C}$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "DC Motor",
+        "Electromagnetism"
+      ],
+      "question_markdown": "(i) Draw a neat labeled diagram of a d.c. motor.\n(ii) Write any one use of a d.c. motor.",
+      "solution_markdown": "(i) Diagram of DC motor showing permanent magnets/field poles, armature coil (ABCD), split rings (commutator halves), and carbon brushes connected to a DC source.\n(ii) Used in electric fans, electric cars, water pumps, toys, hair dryers, etc.",
+      "marking_breakdown": [
+        {
+          "step": "Neat labeled diagram of DC motor (magnets, armature, split rings, brushes)",
+          "marks": 2
+        },
+        {
+          "step": "One correct use of DC motor",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nuclear Fission",
+        "Nuclear Fusion",
+        "Nuclear Waste Safety"
+      ],
+      "question_markdown": "(i) Differentiate between nuclear fusion and nuclear fission.\n(ii) State one safety precaution in the disposal of nuclear waste.",
+      "solution_markdown": "(i) Nuclear Fission: Heavy nucleus splits into two or more lighter nuclei with release of energy. Nuclear Fusion: Two lighter nuclei combine to form a heavier nucleus with release of immense energy.\n(ii) Nuclear waste should be packed in thick lead casks and buried deep underground in safe isolated locations.",
+      "marking_breakdown": [
+        {
+          "step": "Difference between nuclear fusion and fission (splitting vs combining)",
+          "marks": 2
+        },
+        {
+          "step": "One safety precaution for nuclear waste disposal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "radioactivity",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Radioactive Decay",
+        "Composition of Nucleus",
+        "Alpha Beta Gamma"
+      ],
+      "question_markdown": "An atomic nucleus A is composed of 84 protons and 128 neutrons. The nucleus A emits an alpha particle and is transformed into a nucleus B.\n(i) What is the composition of B?\n(ii) The nucleus B emits a beta particle and is transformed into a nucleus C. What is the composition of C?\n(iii) What is mass number of the nucleus A?\n(iv) Does the composition of C change if it emits gamma radiations?",
+      "solution_markdown": "Given: Nucleus A has $p = 84$, $n = 128$.\n(i) Nucleus A emits an alpha particle ($_2\\text{He}^4$, i.e., 2 protons and 2 neutrons).\n   Protons in B $= 84 - 2 = 82$.\n   Neutrons in B $= 128 - 2 = 126$.\n   Composition of B: 82 protons and 126 neutrons.\n(ii) Nucleus B emits a beta particle ($_{-1}\\text{e}^0$, i.e., a neutron converts into a proton + electron).\n   Protons in C $= 82 + 1 = 83$.\n   Neutrons in C $= 126 - 1 = 125$.\n   Composition of C: 83 protons and 125 neutrons.\n(iii) Mass number of A $=$ Protons $+$ Neutrons $= 84 + 128 = 212$.\n(iv) No, emission of gamma radiation does not change the number of protons or neutrons in the nucleus (it only releases energy from an excited nucleus).",
+      "marking_breakdown": [
+        {
+          "step": "Composition of B (82 protons, 126 neutrons)",
+          "marks": 1
+        },
+        {
+          "step": "Composition of C (83 protons, 125 neutrons)",
+          "marks": 1
+        },
+        {
+          "step": "Mass number of A ($212$)",
+          "marks": 1
+        },
+        {
+          "step": "State composition does not change on gamma emission",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

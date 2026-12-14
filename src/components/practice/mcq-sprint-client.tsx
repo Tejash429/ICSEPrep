@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, CheckCircle2, RotateCcw, Timer, XCircle } from 'lucide-react';
+import { ArrowRight, CheckCircle2, RotateCcw, Square, Timer, XCircle } from 'lucide-react';
 import { RichContent } from '@/components/questions/rich-content';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
@@ -223,9 +223,21 @@ export function McqSprintClient({ subjects, mcqs }: McqSprintClientProps) {
             Question {currentIdx + 1} of {pool.length}
           </span>
         </div>
-        <div className="flex items-center gap-1.5 font-mono text-sm font-semibold text-primary">
-          <Timer className="size-4" />
-          {formatTime(elapsedSeconds)}
+        <div className="flex items-center gap-3">
+          <div className="flex items-center gap-1.5 font-mono text-sm font-semibold text-primary">
+            <Timer className="size-4" />
+            {formatTime(elapsedSeconds)}
+          </div>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => setFinished(true)}
+            className="gap-1.5 text-muted-foreground hover:border-destructive/40 hover:text-destructive"
+          >
+            <Square className="size-3.5 fill-current" />
+            End
+          </Button>
         </div>
       </div>
 

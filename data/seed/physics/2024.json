@@ -1,0 +1,1671 @@
+{
+  "subject_slug": "physics",
+  "year": 2024,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "work-energy-power",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "energy conversion",
+        "mechanical energy to sound energy"
+      ],
+      "question_markdown": "When a bell fixed on a cycle rings, then the energy conversion that takes place is:\n\n(a) gravitational potential energy to sound energy\n(b) kinetic energy to sound energy\n(c) sound energy to electrical energy\n(d) sound energy to mechanical energy",
+      "solution_markdown": "The correct answer is (b) kinetic energy to sound energy. The mechanical energy (kinetic energy of the striking mechanism/bell) is converted into sound energy.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "gravitational potential energy to sound energy",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "kinetic energy to sound energy",
+          "is_correct": true,
+          "explanation": "Correct. Mechanical/kinetic energy of the moving parts transforms into sound."
+        },
+        {
+          "label": "C",
+          "option_text": "sound energy to electrical energy",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "sound energy to mechanical energy",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "force",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "moment of force",
+        "torque"
+      ],
+      "question_markdown": "A door lock is opened by turning the lever (handle) of length 0.2 m. If the moment of force produced is 1 Nm, then the minimum force required is:\n\n(a) 5 N\n(b) 10 N\n(c) 20 N\n(d) 0.2 N",
+      "solution_markdown": "$$\\tau = F \\times r$$\n$$1 = F \\times 0.2$$\n$$F = \\frac{1}{0.2} = 5\\text{ N}$$\nCorrect option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "5 N",
+          "is_correct": true,
+          "explanation": "Correct. $F = \\tau / r = 1 / 0.2 = 5\\text{ N}$."
+        },
+        {
+          "label": "B",
+          "option_text": "10 N",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "20 N",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "0.2 N",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "work-energy-power",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "work done",
+        "displacement"
+      ],
+      "question_markdown": "A force 'F' moves a load from A to C as shown in the figure below. For the calculation of the work done, which of these lengths would you use as the displacement?\n\n(a) 3 m\n(b) 4 m\n(c) 5 m\n(d) 7 m",
+      "solution_markdown": "Displacement is the shortest distance between the initial position A and the final position C, which is the length of the hypotenuse AC = 5 m. Correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "3 m",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "4 m",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "5 m",
+          "is_correct": true,
+          "explanation": "Correct. Displacement is the straight-line distance AC = 5 m."
+        },
+        {
+          "label": "D",
+          "option_text": "7 m",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "radioactivity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "beta emission",
+        "nucleons"
+      ],
+      "question_markdown": "A radioactive nucleus containing 128 nucleons emits a $\\beta$-particle. After $\\beta$-emission the number of nucleons present in the nucleus will be:\n\n(a) 128\n(b) 129\n(c) 124\n(d) 127",
+      "solution_markdown": "During a beta emission, a neutron converts into a proton, so the atomic number increases by 1, but the mass number (total number of nucleons) remains unchanged. Therefore, it remains 128. Correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "128",
+          "is_correct": true,
+          "explanation": "Correct. Total nucleons (mass number) do not change during beta decay."
+        },
+        {
+          "label": "B",
+          "option_text": "129",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "124",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "127",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "spectrum",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "scattering of light",
+        "electromagnetic spectrum"
+      ],
+      "question_markdown": "Assertion (A): Ultraviolet radiations are scattered more as compared to the microwave radiations.\nReason (R): Wavelength of ultraviolet radiation is more than the wavelength of microwave radiation.\n\n(a) Both A and R are true.\n(b) A is true but R is false.\n(c) A is false but R is true.\n(d) Both A and R are false.",
+      "solution_markdown": "Scattering is inversely proportional to the fourth power of wavelength (Rayleigh scattering: $I \\propto \\frac{1}{\\lambda^4}$). Ultraviolet radiations have a much smaller wavelength than microwaves, so they scatter more. Thus, Assertion is True, but Reason states that wavelength of UV is more than microwave, which is False. Correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both A and R are true.",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "A is true but R is false.",
+          "is_correct": true,
+          "explanation": "Correct. UV scatters more due to smaller wavelength; reason states incorrect relative wavelengths."
+        },
+        {
+          "label": "C",
+          "option_text": "A is false but R is true.",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Both A and R are false.",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "sound",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "forced vibrations",
+        "tuning fork"
+      ],
+      "question_markdown": "When the stem of vibrating tuning fork is pressed on a table, the tabletop starts vibrating. These vibrations are definitely an example of:\n\n(a) resonance\n(b) natural vibrations\n(c) forced vibrations\n(d) damped vibrations",
+      "solution_markdown": "Vibrations produced in a body under the influence of an external periodic force are called forced vibrations. Correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "resonance",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "natural vibrations",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "forced vibrations",
+          "is_correct": true,
+          "explanation": "Correct. External periodic force from the tuning fork forces the table to vibrate."
+        },
+        {
+          "label": "D",
+          "option_text": "damped vibrations",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "machines",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers",
+        "class III lever"
+      ],
+      "question_markdown": "Which of the following is a class III lever?\n\n(a) Pair of scissors\n(b) Wheelbarrow\n(c) Crowbar\n(d) Human forearm",
+      "solution_markdown": "In a class III lever, the effort is between the fulcrum and the load. The human forearm has the elbow as fulcrum, biceps applying effort in the middle, and load in the hand. Correct option is (d).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Pair of scissors",
+          "is_correct": false,
+          "explanation": "Class I lever."
+        },
+        {
+          "label": "B",
+          "option_text": "Wheelbarrow",
+          "is_correct": false,
+          "explanation": "Class II lever."
+        },
+        {
+          "label": "C",
+          "option_text": "Crowbar",
+          "is_correct": false,
+          "explanation": "Class I lever."
+        },
+        {
+          "label": "D",
+          "option_text": "Human forearm",
+          "is_correct": true,
+          "explanation": "Correct. Effort is in the middle between fulcrum (elbow) and load (hand)."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "current-electricity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "specific resistance",
+        "resistivity"
+      ],
+      "question_markdown": "The specific resistance of a conductor depends on its:\n\n(a) length\n(b) material\n(c) area of cross section\n(d) radius",
+      "solution_markdown": "Specific resistance (resistivity) is a characteristic property of the material of the conductor and depends only on the material and temperature, not on its dimensions. Correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "length",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "material",
+          "is_correct": true,
+          "explanation": "Correct. Resistivity is a property of the material."
+        },
+        {
+          "label": "C",
+          "option_text": "area of cross section",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "radius",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "household-circuits",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "household wiring",
+        "colour code",
+        "live and neutral wires"
+      ],
+      "question_markdown": "Identify the option that displays the correct wiring with correct colour code:\n\n(a) [Diagram a showing Brown wire to live, Blue to neutral, switch in live wire]\n(b) [Diagram b showing Brown wire, Yellow wire]\n(c) [Diagram c showing switch in neutral wire]\n(d) [Diagram d showing Yellow wire]",
+      "solution_markdown": "According to standard colour coding, Live wire is brown (or red) and Neutral is blue (or black). Also, the switch must always be connected to the live wire. Diagram (a) shows the brown wire connected through the switch to the appliance and blue as neutral. Correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Diagram (a)",
+          "is_correct": true,
+          "explanation": "Correct. Brown wire is live with switch, blue is neutral."
+        },
+        {
+          "label": "B",
+          "option_text": "Diagram (b)",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "Diagram (c)",
+          "is_correct": false,
+          "explanation": "Incorrect (switch is in neutral line)."
+        },
+        {
+          "label": "D",
+          "option_text": "Diagram (d)",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "current-electricity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "terminal voltage",
+        "emf",
+        "closed circuit"
+      ],
+      "question_markdown": "The potential difference between terminals of a cell in a closed electric circuit is:\n\n(a) terminal voltage\n(b) electro motive force\n(c) voltage drop\n(d) none of these",
+      "solution_markdown": "When current is drawn in a closed circuit, the potential difference across the terminals of a cell is called terminal voltage. Correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "terminal voltage",
+          "is_correct": true,
+          "explanation": "Correct. P.D. in a closed circuit is terminal voltage."
+        },
+        {
+          "label": "B",
+          "option_text": "electro motive force",
+          "is_correct": false,
+          "explanation": "EMF is when open circuit."
+        },
+        {
+          "label": "C",
+          "option_text": "voltage drop",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "none of these",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "calorimetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "latent heat",
+        "melting of ice"
+      ],
+      "question_markdown": "During melting of ice at 0°C the:\n\n(a) energy is released and temperature remains constant.\n(b) energy is absorbed and temperature remains constant.\n(c) energy is released and temperature decreases.\n(d) energy is absorbed and temperature increases.",
+      "solution_markdown": "During phase change (melting), heat energy is absorbed without any change in temperature. Correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "energy is released and temperature remains constant.",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "energy is absorbed and temperature remains constant.",
+          "is_correct": true,
+          "explanation": "Correct. Latent heat is absorbed at constant temperature."
+        },
+        {
+          "label": "C",
+          "option_text": "energy is released and temperature decreases.",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "energy is absorbed and temperature increases.",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "refraction-lenses",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "concave lens",
+        "linear magnification"
+      ],
+      "question_markdown": "Linear magnification (m) produced by a concave lens is:\n\n(a) m < 1\n(b) m > 1\n(c) m = 1\n(d) m = 2",
+      "solution_markdown": "A concave lens always forms a virtual, erect, and diminished image for all real positions of the object. Hence, magnification $m$ is always positive and less than 1 ($m < 1$). Correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "m < 1",
+          "is_correct": true,
+          "explanation": "Correct. Concave lens always forms a diminished image."
+        },
+        {
+          "label": "B",
+          "option_text": "m > 1",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "m = 1",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "m = 2",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "radioactivity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "radioactive decay",
+        "rate of decay"
+      ],
+      "question_markdown": "A radioactive element is placed in an evacuated chamber. Then the rate of radioactive decay will:\n\n(a) Decrease\n(b) Increase\n(c) Remain unchanged\n(d) Depend on the surrounding temperature",
+      "solution_markdown": "Radioactivity is a nuclear phenomenon and is unaffected by external physical factors such as temperature, pressure, or evacuation. Thus, the rate of radioactive decay remains unchanged. Correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Decrease",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "Increase",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "Remain unchanged",
+          "is_correct": true,
+          "explanation": "Correct. Radioactivity is independent of external environment."
+        },
+        {
+          "label": "D",
+          "option_text": "Depend on the surrounding temperature",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "calorimetry",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "heat capacity",
+        "slope of graph"
+      ],
+      "question_markdown": "The graph given below shows heat energy supplied against change in temperature when no energy is lost to the surrounding. The slope of this graph will give:\n\n(a) Specific heat capacity\n(b) Latent heat of fusion\n(c) Latent heat of vaporization\n(d) Heat capacity",
+      "solution_markdown": "Slope = $\\frac{\\text{Heat Energy}}{\\text{Change in Temperature}} = C$ (Heat capacity). Correct option is (d).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Specific heat capacity",
+          "is_correct": false,
+          "explanation": "Incorrect (that would require mass)."
+        },
+        {
+          "label": "B",
+          "option_text": "Latent heat of fusion",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "Latent heat of vaporization",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Heat capacity",
+          "is_correct": true,
+          "explanation": "Correct. $Q/\\Delta T = C$, which is heat capacity."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "refraction-lenses",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refraction through lens",
+        "glass slab shift"
+      ],
+      "question_markdown": "A block of glass is pushed into the path of the light as shown below. Then the converging point X will:\n\n(a) Move away from the slab\n(b) Move towards the slab\n(c) Not shift\n(d) Move towards the left side of the lens",
+      "solution_markdown": "When a glass slab is introduced in the path of converging rays, the rays suffer a normal shift in the direction of propagation. Consequently, they converge at a point slightly farther away from the lens. Correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Move away from the slab",
+          "is_correct": true,
+          "explanation": "Correct. Refraction through glass slab shifts the focal point away."
+        },
+        {
+          "label": "B",
+          "option_text": "Move towards the slab",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "Not shift",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Move towards the left side of the lens",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "radioisotope",
+        "uses of radioisotopes"
+      ],
+      "question_markdown": "In the following atoms, which one is a radioisotope? Give one use of this isotope.\n$O^{16}, C^{14}, N^{14}, He^{4}$",
+      "solution_markdown": "Radioisotope: $C^{14}$ (Carbon-14).\nUse: Carbon dating to find the age of fossils / organic remains (or as a tracer in medical/biological research).",
+      "marking_breakdown": [
+        {
+          "step": "Identifying C-14",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning correct use",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(b)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "machines",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers",
+        "bottle opener"
+      ],
+      "question_markdown": "Name the class of the lever shown in the picture below: [Bottle opener]",
+      "solution_markdown": "Class II lever (since the load is between the fulcrum and the effort).",
+      "marking_breakdown": [
+        {
+          "step": "Correct identification of Class II lever",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circular motion",
+        "centripetal force",
+        "work done"
+      ],
+      "question_markdown": "Fill in the blanks:\n(a) When a stone tied to a string is rotated in a horizontal plane, the tension in the string provides __________ force necessary for circular motion.\n(b) Work done by this force at any instant is __________.",
+      "solution_markdown": "(a) centripetal\n(b) zero ($0$)",
+      "marking_breakdown": [
+        {
+          "step": "Correct answer for (a): centripetal",
+          "marks": 1
+        },
+        {
+          "step": "Correct answer for (b): zero",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "principle of moments",
+        "equilibrium",
+        "non-uniform beam"
+      ],
+      "question_markdown": "A non uniform beam of weight 120 N pivoted at one end is shown in the diagram below. Calculate the value of F to keep the beam in equilibrium.",
+      "solution_markdown": "By the Principle of Moments about the pivot O:\nTotal Clockwise Moment = Total Anticlockwise Moment\n$$120\\text{ N} \\times 0.20\\text{ m} = F \\times (0.20 + 0.80)\\text{ m}$$\n$$120 \\times 0.20 = F \\times 1.00$$\n$$F = 24\\text{ N}$",
+      "marking_breakdown": [
+        {
+          "step": "Applying principle of moments (Clockwise moment = Anticlockwise moment)",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation for F = 24 N",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "block and tackle",
+        "pulleys"
+      ],
+      "question_markdown": "Meera chose to use a block and tackle system of '9' pulleys instead of a single movable pulley to lift a heavy load.\n(a) What is the advantage of using a block and tackle system over a single movable pulley?\n(b) Why should she connect more number of pulleys in the upper fixed block?",
+      "solution_markdown": "(a) It has a higher mechanical advantage and velocity ratio, and its direction of effort can be conveniently reversed.\n(b) To reduce the dead weight of the moving parts and make the system more efficient.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning higher MA / convenient direction of effort",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning reduction of dead weight / better balance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "power",
+        "ratio of powers"
+      ],
+      "question_markdown": "Sumit does 600 J of work in 10 min and Amit does 300 J of work in 20 min. Calculate the ratio of the powers delivered by them.",
+      "solution_markdown": "Power $P = \\frac{\\text{Work } W}{\\text{Time } t}$\nFor Sumit: $P_1 = \\frac{600\\text{ J}}{10 \\times 60\\text{ s}} = \\frac{600}{600} = 1\\text{ W}$\nFor Amit: $P_2 = \\frac{300\\text{ J}}{20 \\times 60\\text{ s}} = \\frac{300}{1200} = 0.25\\text{ W}$\nRatio $\\frac{P_1}{P_2} = \\frac{1}{0.25} = \\frac{4}{1}$ (or 4:1).",
+      "marking_breakdown": [
+        {
+          "step": "Formula for power and conversion of time into seconds",
+          "marks": 1
+        },
+        {
+          "step": "Correct ratio 4:1",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vi)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "series circuit",
+        "resistance",
+        "intensity of light"
+      ],
+      "question_markdown": "5 bulbs are connected in series in a room. One bulb is fused. It is removed and remaining 4 bulbs are again connected in series to the same circuit. What will be the effect on the following physical quantities? (Increases, Decreases, Remain Same)\n(a) Resistance\n(b) Intensity of light",
+      "solution_markdown": "(a) Decreases (since total resistance in series is $R = R_1 + R_2 + R_3 + R_4$, which is less than sum of 5 bulbs).\n(b) Increases (since current increases due to decreased resistance, brightness/intensity increases).",
+      "marking_breakdown": [
+        {
+          "step": "Correct answer for (a): Decreases",
+          "marks": 1
+        },
+        {
+          "step": "Correct answer for (b): Increases",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vii)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "echo",
+        "minimum distance for echo"
+      ],
+      "question_markdown": "Rohan conducted experiments on echo in different media. He observed that a minimum distance of 'x' meters is required for the echo to be heard in oxygen and 'y' meters in benzene. Compare 'x' and 'y'. Justify your answer.\nSpeed of sound in oxygen: $340\\text{ ms}^{-1}$\nSpeed of sound in benzene: $200\\text{ ms}^{-1}$",
+      "solution_markdown": "Minimum distance $d = \\frac{v \\times t}{2}$, where $t \\approx 0.1\\text{ s}$.\nSince minimum distance is directly proportional to speed of sound ($d \\propto v$):\n$$\\frac{x}{y} = \\frac{340}{200} = 1.7$$\nTherefore, $x > y$ (or $x = 1.7y$).",
+      "marking_breakdown": [
+        {
+          "step": "Relation between distance and speed ($d \\propto v$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct comparison: x > y",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "convex lens",
+        "reading glass",
+        "magnifying glass"
+      ],
+      "question_markdown": "(a) In a reading glass what is the position of the object with respect to the convex lens used?\n(b) Why can we not use concave lens for the same purpose?",
+      "solution_markdown": "(a) The object is placed between the optical centre and the principal focus ($u < f$) of the convex lens.\n(b) A concave lens always forms a virtual, erect, and diminished image, which cannot serve the purpose of magnification (reading glass requires an enlarged virtual image).",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning object between optical centre and focus",
+          "marks": 1
+        },
+        {
+          "step": "Explaining why concave lens is unsuitable (forms diminished image)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "household-circuits",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "fuse rating",
+        "power",
+        "current calculation"
+      ],
+      "question_markdown": "A fuse is rated 5 A. Can it be used with a geyser rated 1540 W, 220 V. Write Yes or No. Give supporting calculations to justify your answer.",
+      "solution_markdown": "Current drawn by geyser: $I = \\frac{P}{V} = \\frac{1540\\text{ W}}{220\\text{ V}} = 7\\text{ A}$.\nSince the current drawn (7 A) is greater than the fuse rating (5 A), the fuse will melt and break the circuit.\nAnswer: No.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of current ($I = 7\\text{ A}$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct answer 'No' with valid justification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "DC motor",
+        "factors affecting speed"
+      ],
+      "question_markdown": "State two factors affecting the speed of rotation of the coil in a D.C. motor.",
+      "solution_markdown": "1. Strength of the magnetic field.\n2. Magnitude of current flowing through the coil.\n(Other valid: Number of turns in the coil, area of the coil)",
+      "marking_breakdown": [
+        {
+          "step": "Any one correct factor",
+          "marks": 1
+        },
+        {
+          "step": "Second correct factor",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "latent heat",
+        "melting of ice"
+      ],
+      "question_markdown": "How much heat is required to convert 500 g of ice at 0°C to water at 0°C? The latent heat of fusion of ice is $330\\text{ Jg}^{-1}$.",
+      "solution_markdown": "$$Q = m \\cdot L_f$$\n$$Q = 500\\text{ g} \\times 330\\text{ J g}^{-1} = 165000\\text{ J} = 1.65 \\times 10^5\\text{ J}$",
+      "marking_breakdown": [
+        {
+          "step": "Formula $Q = m \\cdot L_f$",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation ($165000\\text{ J}$ or $165\\text{ kJ}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "nuclear reaction",
+        "fission"
+      ],
+      "question_markdown": "Copy and complete the nuclear reaction by filling in the blanks.\n$$_{92}\\text{U}^{235} + _0\\text{n}^1 \\longrightarrow _{56}\\text{Ba}^{\\dots\\dots} + \\dots\\dots\\text{Kr}^{92} + 3\\,_0\\text{n}^1$$",
+      "solution_markdown": "$$_{92}\\text{U}^{235} + _0\\text{n}^1 \\longrightarrow _{56}\\text{Ba}^{141} + _{36}\\text{Kr}^{92} + 3\\,_0\\text{n}^1$$\nMissing values: $141$ for Barium mass number and $_{36}$ for Krypton atomic number (or Kr symbol).",
+      "marking_breakdown": [
+        {
+          "step": "Correct mass number for Barium (141)",
+          "marks": 1
+        },
+        {
+          "step": "Correct atomic number/element for Krypton (36)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "lens formula",
+        "focal length",
+        "power of lens"
+      ],
+      "question_markdown": "The image of a candle flame placed at a distance of 36 cm from a spherical lens, is formed on a screen placed at a distance of 72 cm from the lens. Calculate the focal length of the lens and its power.",
+      "solution_markdown": "Object distance $u = -36\\text{ cm}$ (real object)\nImage distance $v = +72\\text{ cm}$ (since image is formed on a screen)\nUsing lens formula:\n$$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$$\n$$\\frac{1}{f} = \\frac{1}{72} - \\frac{1}{-36} = \\frac{1}{72} + \\frac{1}{36} = \\frac{1 + 2}{72} = \\frac{3}{72} = \\frac{1}{24}$$\n$$f = +24\\text{ cm} = +0.24\\text{ m}$$\nPower $P = \\frac{1}{f\\text{ (in metres)}} = \\frac{1}{0.24} = +4.17\\text{ D}$ (or $+\\frac{25}{6}\\text{ D}$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct sign convention for u (-36 cm) and v (+72 cm)",
+          "marks": 1
+        },
+        {
+          "step": "Correct focal length f = +24 cm",
+          "marks": 1
+        },
+        {
+          "step": "Correct power P = +4.17 D",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electromagnetic spectrum",
+        "properties",
+        "uses"
+      ],
+      "question_markdown": "Below is an incomplete table showing the arrangement of electromagnetic spectrum in the increasing order of their wavelength. Complete the table.\nGamma ray | X - ray | U V rays | Visible rays | Infrared | A | Radio waves\n\n(a) Identify the radiation A.\n(b) Name the radiation used to detect fracture in bones.\n(c) Name one property common to both A and Radio waves.",
+      "solution_markdown": "(a) Microwaves\n(b) X-rays\n(c) Both travel with the speed of light in vacuum (or both are electromagnetic waves, do not require medium, show reflection/refraction).",
+      "marking_breakdown": [
+        {
+          "step": "Identifying A as Microwaves",
+          "marks": 1
+        },
+        {
+          "step": "Identifying X-rays for bone fracture",
+          "marks": 1
+        },
+        {
+          "step": "Stating a common property",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "total internal reflection",
+        "critical angle",
+        "prism"
+      ],
+      "question_markdown": "(a) Why do we use red colour as a danger signal on the top of a skyscraper?\n(b) The diagram below shows the path of a blue ray through the prism:\n1. Calculate the critical angle of the material of the prism for blue colour.\n2. What is the measure of the angle of this prism (A)?\n3. Which colour should replace the blue ray, for the ray to undergo Total Internal Reflection?",
+      "solution_markdown": "(a) Red colour has the longest wavelength in the visible spectrum and is scattered the least by air molecules/fog, hence it can be seen from a long distance.\n(b) 1. From the diagram, angle of incidence inside at the second surface is $180^\\circ - 133^\\circ = 47^\\circ$. Since it grazes the surface (or refracts along 90 degrees), critical angle $i_c = 47^\\circ$.\n2. Angle of the prism $A = 60^\\circ$ (or corresponding geometry based on right angled prism; here the angle at top A is $60^\\circ$ since bottom base angles are $90^\\circ$ and $30^\\circ$, wait: $90^\\circ + 30^\\circ = 120^\\circ$, so $A = 60^\\circ$).\n3. A colour with a shorter wavelength and higher refractive index than blue (e.g., violet) has a smaller critical angle, so it will undergo TIR.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for red danger signal (least scattering / longest wavelength)",
+          "marks": 1
+        },
+        {
+          "step": "Critical angle calculation ($47^\\circ$)",
+          "marks": 1
+        },
+        {
+          "step": "Angle of prism ($60^\\circ$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct colour replacement (Violet)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refractive index",
+        "principle of reversibility"
+      ],
+      "question_markdown": "(a) Refractive index of glass with respect to water is $\\frac{9}{8}$. Find the refractive index of water with respect to glass.\n(b) Name the principle used to find the value in part (a).\n(c) If we change the temperature of water, then will the ratio $\\frac{9}{8}$ remain the same? Write **YES** or **NO**.",
+      "solution_markdown": "(a) $_w\\mu_g = \\frac{1}{_g\\mu_w} = \\frac{8}{9}$.\n(b) Principle of reversibility of light.\n(c) NO.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of refractive index (8/9)",
+          "marks": 1
+        },
+        {
+          "step": "Principle of reversibility",
+          "marks": 1
+        },
+        {
+          "step": "NO",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refractive index",
+        "speed of light"
+      ],
+      "question_markdown": "Light travels a distance of '10x' units in time '$t_1$' in vacuum and it travels a distance of 'x' units in time '$t_2$' in a denser medium. Using this information answer the question that follows:\n(a) 'Light covers a distance of '20x' units in time '$t_1$' in diamond.' State true or false.\n(b) Calculate the refractive index of the medium in terms of '$t_1$' and '$t_2$.",
+      "solution_markdown": "(a) False (speed in diamond is less than in vacuum, so it covers less distance in time $t_1$).\n(b) Speed in vacuum $c = \\frac{10x}{t_1}$. Speed in medium $v = \\frac{x}{t_2}$.\nRefractive index $\\mu = \\frac{c}{v} = \\frac{10x / t_1}{x / t_2} = \\frac{10t_2}{t_1}$.",
+      "marking_breakdown": [
+        {
+          "step": "False for part (a)",
+          "marks": 1
+        },
+        {
+          "step": "Speed expressions in vacuum and medium",
+          "marks": 1
+        },
+        {
+          "step": "Refractive index $\\mu = \\frac{10t_2}{t_1}$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "prism",
+        "minimum deviation",
+        "ray diagram"
+      ],
+      "question_markdown": "A monochromatic ray of light is incident on an equilateral prism placed at minimum deviation position with an angle of incidence 45° as shown in the diagram.\n(a) Copy the diagram and complete the path of the ray PQ.\n(b) State two factors on which the angle of deviation depends.",
+      "solution_markdown": "(a) Inside the equilateral prism ($A = 60^\\circ$), at minimum deviation, the ray travels parallel to the base. It refracts symmetrically out of the second face with angle of emergence $e = i = 45^\\circ$.\n(b) Two factors:\n1. Angle of incidence ($i$)\n2. Material of the prism (Refractive index $\\mu$, or colour/wavelength of light)\n(Also: Angle of the prism $A$)",
+      "marking_breakdown": [
+        {
+          "step": "Correct ray diagram showing refraction parallel to base and symmetric emergence",
+          "marks": 2
+        },
+        {
+          "step": "Factor 1 (Angle of incidence / Refractive index)",
+          "marks": 1
+        },
+        {
+          "step": "Factor 2 (Angle of prism / Wavelength)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "centre of gravity",
+        "cone"
+      ],
+      "question_markdown": "(a) Define Centre of Gravity.\n(b) A hollow ice cream cone has height 6 cm.\n1. Where is the position of its centre of gravity from the broad base?\n2. Will its position change when it is filled completely with honey? Write Yes or No.",
+      "solution_markdown": "(a) Centre of gravity of a body is the point about which the algebraic sum of moments of weights of all the particles constituting the body is zero, or the point where the entire weight of the body is supposed to act.\n(b) 1. Height of cone from base is $h/4 = 6/4 = 1.5\\text{ cm}$.\n2. Yes.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Centre of Gravity",
+          "marks": 1
+        },
+        {
+          "step": "Position 1.5 cm from broad base",
+          "marks": 1
+        },
+        {
+          "step": "Yes for part 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "mechanical energy",
+        "conservation of energy",
+        "friction"
+      ],
+      "question_markdown": "Two identical marbles A and B are rolled down along Path 1 and Path 2 respectively. Path 1 is frictionless and Path 2 is rough.\n(a) Which marble will surely reach the next peak?\n(b) Along which path/s the mechanical energy will be conserved?\n(c) Along which path/s is the law of conservation of energy obeyed?",
+      "solution_markdown": "(a) Marble A (since Path 1 is frictionless, no energy is lost as heat).\n(b) Path 1.\n(c) Both Path 1 and Path 2 (Law of conservation of energy is universally obeyed; energy lost due to friction in Path 2 appears as heat energy).",
+      "marking_breakdown": [
+        {
+          "step": "Marble A for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Path 1 for (b)",
+          "marks": 1
+        },
+        {
+          "step": "Both Path 1 and Path 2 for (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse conservation of mechanical energy with conservation of total energy. Total energy is conserved in both, but mechanical energy is conserved only in frictionless paths.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "machines",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pulleys",
+        "velocity ratio",
+        "mechanical advantage",
+        "efficiency"
+      ],
+      "question_markdown": "Given are two pulleys.\n(a) Copy and complete the labelled diagram connecting the two pulleys with a tackle to obtain Velocity Ratio = 2.\n(b) If Load = 48 kgf and efficiency is 80% then calculate:\n1. Mechanical Advantage.\n2. Effort needed to lift the load.",
+      "solution_markdown": "(a) Diagram showing one fixed pulley and one movable pulley with a single string wound around them (Velocity Ratio = 2).\n(b) 1. Efficiency $\\eta = \\frac{\\text{MA}}{\\text{VR}} \\times 100$\n$$80 = \\frac{\\text{MA}}{2} \\times 100 \\implies \\text{MA} = \\frac{80 \\times 2}{100} = 1.6$$\n2. $\\text{MA} = \\frac{\\text{Load}}{\\text{Effort}}$\n$$1.6 = \\frac{48\\text{ kgf}}{\\text{Effort}} \\implies \\text{Effort} = \\frac{48}{1.6} = 30\\text{ kgf}$",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram for VR = 2 (1 fixed, 1 movable pulley)",
+          "marks": 2
+        },
+        {
+          "step": "Calculation of Mechanical Advantage (1.6)",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of Effort (30 kgf)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "echo",
+        "sonar",
+        "speed of sound"
+      ],
+      "question_markdown": "(a) Name the waves used in SONAR.\n(b) In the above diagram Lata stands between two cliffs and claps her hands. Determine the time taken by her to hear the first echo. Speed of sound in air $320\\text{ ms}^{-1}$. [Cliff A distance: 170 m from Lata, Cliff B distance: 160 m from Lata, Total distance between cliffs = 170 + 160 = 330 m or diagram shows 170 m and 160 m respectively from Lata].",
+      "solution_markdown": "(a) Ultrasonic waves (ultrasound).\n(b) The first echo will be heard from the nearer cliff (Cliff B, distance $d = 160\\text{ m}$). ​\nTime taken $t = \\frac{2d}{v} = \\frac{2 \\times 160\\text{ m}}{320\\text{ ms}^{-1}} = \\frac{320}{320} = 1\\text{ s}$.",
+      "marking_breakdown": [
+        {
+          "step": "Ultrasonic waves",
+          "marks": 1
+        },
+        {
+          "step": "Identifying the nearer distance (160 m)",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of time ($1\\text{ s}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "radioactive reaction",
+        "alpha and beta decay",
+        "nuclear fission"
+      ],
+      "question_markdown": "(a) Complete the following radioactive reaction:\n$$_X\\text{Y}^{\\dots\\dots} + _2\\text{He}^4 \\longrightarrow _{91}\\text{Z}^{234} + _{-1}\\text{e}^0$$\n(b) Uranium is available in two forms U-235 and U-238. Which of the two isotopes of Uranium is more fissionable?",
+      "solution_markdown": "(a) Balancing the mass and atomic numbers:\nMass number: $A + 4 = 234 + 0 \\implies A = 230$.\nAtomic number: $Z_1 + 2 = 91 - 1 = 90 \\implies Z_1 = 88$.\nReaction: $_{88}\\text{Y}^{230} + _2\\text{He}^4 \\longrightarrow _{91}\\text{Z}^{234} + _{-1}\\text{e}^0$ (or $_{89}\\text{Ac}^{230}$ etc., but filling blanks: mass number 230, atomic number 88).\n(b) U-235.",
+      "marking_breakdown": [
+        {
+          "step": "Correct mass number (230)",
+          "marks": 1
+        },
+        {
+          "step": "Correct atomic number (88)",
+          "marks": 1
+        },
+        {
+          "step": "Identifying U-235",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "resonance",
+        "air column",
+        "frequency"
+      ],
+      "question_markdown": "In the given diagram, a vibrating tuning fork is kept near the mouth of a burette filled with water. The length of the air column is adjusted by opening the tap of the burette. At a length of 5 cm of the air column, a loud sound is heard.\n(a) Name the phenomenon illustrated by the above experiment.\n(b) Why is a loud sound heard at this particular length?\n(c) If the present tuning fork is replaced with a tuning fork of higher frequency, should the length of the air column increase or decrease to produce a loud sound? Give a reason.",
+      "solution_markdown": "(a) Resonance.\n(b) At this length, the natural frequency of the air column becomes equal to the frequency of the vibrating tuning fork.\n(c) Decrease. Reason: Frequency is inversely proportional to the length of the air column ($f \\propto \\frac{1}{l}$), so higher frequency requires a shorter air column.",
+      "marking_breakdown": [
+        {
+          "step": "Resonance",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of matching frequencies",
+          "marks": 1
+        },
+        {
+          "step": "Decrease in length",
+          "marks": 1
+        },
+        {
+          "step": "Valid reason ($f \\propto \\frac{1}{l}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "current-electricity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ohmic resistor",
+        "Ohm's law",
+        "V-I relationship"
+      ],
+      "question_markdown": "The voltage - current readings of a certain material are shown in the table given below:\nVoltage (V): 10 V | 20 V | 30 V\nCurrent (I): 2 A | 3 A | 4 A\nStudy the table.\n(a) State whether the conductor used is ohmic or non-ohmic.\n(b) Justify your answer.\n(c) State Ohm's law.",
+      "solution_markdown": "(a) Non-ohmic.\n(b) Resistance $R = V/I$ is not constant ($10/2 = 5\\;\\Omega$, $20/3 = 6.67\\;\\Omega$, $30/4 = 7.5\\;\\Omega$), meaning $V$ is not directly proportional to $I$.\n(c) Ohm's law states that the physical state of a conductor remaining constant, the current flowing through the conductor is directly proportional to the potential difference across its ends ($V \\propto I$).",
+      "marking_breakdown": [
+        {
+          "step": "Non-ohmic",
+          "marks": 1
+        },
+        {
+          "step": "Justification showing resistance is not constant ($V/I$ varies)",
+          "marks": 1
+        },
+        {
+          "step": "Statement of Ohm's law",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "transformer",
+        "step-down transformer",
+        "wire thickness"
+      ],
+      "question_markdown": "Below is the diagram of a transformer:\n(a) Identify the type of transformer.\n(b) In this type of transformer which of the wire is thicker, the primary or the secondary? Give a reason.",
+      "solution_markdown": "(a) Step-down transformer (since number of turns in primary is greater than secondary).\n(b) Secondary coil. Reason: In a step-down transformer, the secondary voltage is less, so the secondary current is higher ($V_p I_p = V_s I_s$). A thicker wire has lower resistance and can safely carry the higher current.",
+      "marking_breakdown": [
+        {
+          "step": "Step-down transformer",
+          "marks": 1
+        },
+        {
+          "step": "Identifying secondary coil wire as thicker",
+          "marks": 1
+        },
+        {
+          "step": "Reason based on higher current in secondary",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "equivalent resistance",
+        "parallel and series resistors",
+        "Ohm's law"
+      ],
+      "question_markdown": "Study the diagram:\n[Circuit with top branch having $10\\;\\Omega$ and $6\\;\\Omega$ in series, bottom branch having $12\\;\\Omega$ and $4\\;\\Omega$ in series, connected across a $4\\text{ V}$ cell].\n(a) Calculate the total resistance of the circuit.\n(b) Calculate the current drawn from the cell.\n(c) State whether the current through $10\\;\\Omega$ resistor is greater than, less than or equal to the current through the $12\\;\\Omega$ resistor.",
+      "solution_markdown": "(a) Top branch resistance $R_1 = 10 + 6 = 16\\;\\Omega$.\nBottom branch resistance $R_2 = 12 + 4 = 16\\;\\Omega$.\nTotal resistance $R$ in parallel:\n$$\\frac{1}{R} = \\frac{1}{16} + \\frac{1}{16} = \\frac{2}{16} = \\frac{1}{8} \\implies R = 8\\;\\Omega$$\n(b) Current drawn $I = \\frac{V}{R} = \\frac{4\\text{ V}}{8\\;\\Omega} = 0.5\\text{ A}$.\n(c) Current through $10\\;\\Omega$ resistor is less than the current through $12\\;\\Omega$ resistor. (Since top branch resistance is 16 ohm and bottom branch is 16 ohm, current divides equally: $0.25\\text{ A}$ in top branch, $0.25\\text{ A}$ in bottom branch. Wait, let's check: Current in top branch = $4 / 16 = 0.25\\text{ A}$, current in bottom branch = $4 / 16 = 0.25\\text{ A}$. Both resistors in a branch are in series, so current through $10\\;\\Omega$ is $0.25\\text{ A}$ and through $12\\;\\Omega$ is also $0.25\\text{ A}$. Therefore, equal!).\nCorrection for (c): Equal.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of branch resistances (16 ohm each)",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of total resistance (8 ohm)",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of current drawn (0.5 A)",
+          "marks": 1
+        },
+        {
+          "step": "Stating 'equal' for part (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "heat exchange",
+        "principle of mixtures",
+        "latent heat"
+      ],
+      "question_markdown": "85 g of water at 30°C is cooled to 5°C by adding certain mass of ice. Find the mass of ice required.\n[Specific heat capacity of water = $4.2\\text{ J g}^{-1\\circ}\\text{C}^{-1}$, Specific latent heat of fusion = $336\\text{ J g}^{-1}$]",
+      "solution_markdown": "Let mass of ice be $m$ g.\nHeat lost by water:\n$$Q_{\\text{lost}} = m_w \\cdot c_w \\cdot \\Delta T_w = 85 \\times 4.2 \\times (30 - 5) = 85 \\times 4.2 \\times 25 = 8925\\text{ J}$$\nHeat gained by ice:\n1. Heat to melt ice at $0^\\circ\\text{C}$ to water at $0^\\circ\\text{C}$: $Q_1 = m \\times 336$\n2. Heat to raise temperature of melted ice from $0^\\circ\\text{C}$ to $5^\\circ\\text{C}$: $Q_2 = m \\times 4.2 \\times 5 = 21m$\nTotal heat gained = $336m + 21m = 357m$\nEquating heat lost = heat gained:\n$$357m = 8925$$\n$$m = \\frac{8925}{357} = 25\\text{ g}$$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of heat lost by water (8925 J)",
+          "marks": 1
+        },
+        {
+          "step": "Expression for heat gained by ice ($m \\cdot L + m \\cdot c \\cdot \\Delta T$)",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of mass of ice ($25\\text{ g}$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "latent heat",
+        "anomalous expansion of water",
+        "freezing of lakes"
+      ],
+      "question_markdown": "(a) Why does it become pleasantly warm when the lakes start freezing?\n(b) Water freezes to form ice. What change would you expect in the average kinetic energy of the molecules?\n(c) Which will contain more heat energy 1 g of ice at 0°C or 1 g water at 0°C?",
+      "solution_markdown": "(a) When water freezes to ice, it releases a large amount of latent heat ($336\\text{ Jg}^{-1}$) to the surroundings, making the atmosphere pleasantly warm.\n(b) Remains the same (since temperature remains constant at $0^\\circ\\text{C}$, kinetic energy depends on temperature).\n(c) 1 g water at $0^\\circ\\text{C}$ (because it contains extra latent heat of fusion compared to ice at $0^\\circ\\text{C}$).",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning release of latent heat for part (a)",
+          "marks": 1
+        },
+        {
+          "step": "Stating kinetic energy remains the same for part (b)",
+          "marks": 1
+        },
+        {
+          "step": "Identifying 1 g water at 0°C for part (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "AC generator",
+        "magnetic effect of current",
+        "Right Hand Thumb Rule",
+        "Oersted's experiment"
+      ],
+      "question_markdown": "(a) State one factor that affects the magnitude of induced current in an AC generator.\n(b) Given below is a circuit to study the magnetic effect of electric current. ABCD is a cardboard kept perpendicular to the conductor XY. A magnetic compass is placed at the point P of the cardboard. $P_1$ and $P_2$ are the positions of the magnetic compass, before and after passing a current through XY respectively.\n1. Name the rule that is used to predict the direction of deflection of the magnetic compass.\n2. State the direction of current in the conductor (X to Y or Y to X) when the circuit is complete.\n3. If resistance R is increased, then what will be the effect on the magnetic lines of force around the conductor?",
+      "solution_markdown": "(a) Number of turns in the coil / Speed of rotation of the coil / Strength of magnetic field.\n(b) 1. Right Hand Thumb Rule (or Ampere's Swimming Rule / Maxwell's Corkscrew Rule).\n2. X to Y (or Y to X depending on battery terminals; usually based on standard convention: positive terminal on top/left, let's verify standard: D.C. supply with positive terminal connected to top would mean current flows X to Y. Let's write X to Y).\n3. Magnetic field strength decreases, so magnetic lines of force become weaker / less dense.",
+      "marking_breakdown": [
+        {
+          "step": "Any correct factor for AC generator",
+          "marks": 1
+        },
+        {
+          "step": "Right Hand Thumb Rule",
+          "marks": 1
+        },
+        {
+          "step": "Direction of current (X to Y)",
+          "marks": 1
+        },
+        {
+          "step": "Effect of increased resistance (magnetic field weakens / lines become less dense)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

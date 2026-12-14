@@ -2,7 +2,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
-import { AlertTriangle, ArrowLeft, ArrowRight, CheckCircle2, FileText } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  CheckCircle2,
+  FileText,
+} from 'lucide-react';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -41,11 +48,11 @@ async function SubjectHubContent({
   const { subject, papers, units } = data;
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <div className="mb-5">
+    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+      <div className="mb-3">
         <Link
           href="/"
-          className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-foreground"
+          className="inline-flex min-h-10 items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           <ArrowLeft className="size-4" />
           All Subjects
@@ -53,17 +60,24 @@ async function SubjectHubContent({
       </div>
 
       {/* Subject Header */}
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div className="flex flex-col gap-4 rounded-xl border border-border bg-card p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
         <div className="space-y-2">
-          <div className="flex items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2">
             <Badge className="font-mono text-xs">{subject.short_code}</Badge>
-            <span className="text-sm text-muted-foreground">{papers.length} papers archived</span>
+            <Badge variant="outline" className="text-xs font-normal text-muted-foreground">
+              {papers.length} papers
+            </Badge>
+            {units.length > 0 && (
+              <Badge variant="outline" className="text-xs font-normal text-muted-foreground">
+                {units.length} chapters
+              </Badge>
+            )}
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             ICSE Class 10 {subject.name}
           </h1>
           {subject.description && (
-            <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
+            <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
               {subject.description}
             </p>
           )}
@@ -72,8 +86,9 @@ async function SubjectHubContent({
         <Button
           nativeButton={false}
           render={<Link href={`/subjects/${subject.slug}/chapters`} />}
-          className="min-h-11 gap-2 self-start sm:self-auto"
+          className="min-h-11 shrink-0 gap-2 self-start sm:self-auto"
         >
+          <BookOpen className="size-4" />
           Chapter Question Bank
           <ArrowRight className="size-4" />
         </Button>
@@ -81,7 +96,7 @@ async function SubjectHubContent({
 
       {/* Syllabus Alert Banner */}
       {subject.syllabus_notes && (
-        <Alert className="mt-6 border-amber-200 bg-amber-50/70 text-amber-950">
+        <Alert className="mt-5 border-amber-200 bg-amber-50/70 text-amber-950">
           <AlertTriangle className="size-4 text-amber-700" />
           <AlertTitle className="font-semibold">CISCE Syllabus Note</AlertTitle>
           <AlertDescription className="text-sm leading-relaxed text-amber-900">
@@ -91,105 +106,117 @@ async function SubjectHubContent({
       )}
 
       {/* Year Archive & Chapter Weightage Tabs */}
-      <Tabs defaultValue="archive" className="mt-8">
-        <TabsList className="grid h-auto w-full max-w-md grid-cols-2 p-1">
-          <TabsTrigger value="archive" className="min-h-11">
+      <Tabs defaultValue="archive" className="mt-6">
+        <TabsList className="grid h-auto w-full grid-cols-2 p-1 sm:max-w-md">
+          <TabsTrigger value="archive" className="min-h-10">
             Year Archive ({papers.length})
           </TabsTrigger>
-          <TabsTrigger value="chapters" className="min-h-11">
+          <TabsTrigger value="chapters" className="min-h-10">
             Chapter Weightage ({units.length})
           </TabsTrigger>
         </TabsList>
 
-        <TabsContent value="archive" className="mt-6">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <TabsContent value="archive" className="mt-5">
+          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
             {papers.map((paper) => {
               const paperSlug = getPaperRouteSlug(paper);
+              const hasBadges = paper.has_marking_scheme || paper.has_solutions;
               return (
-                <Card key={paper.id} className="flex flex-col justify-between">
-                  <CardHeader className="pb-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <Badge variant={paper.paper_type === 'specimen' ? 'default' : 'secondary'}>
-                        {getPaperTypeLabel(paper.paper_type)}
-                      </Badge>
-                      <span className="font-mono text-sm font-semibold text-muted-foreground">
-                        {paper.year}
-                      </span>
-                    </div>
-                    <CardTitle className="mt-2 text-base font-semibold">{paper.title}</CardTitle>
-                  </CardHeader>
-
-                  <CardContent className="space-y-4">
-                    <div className="flex flex-wrap gap-2">
-                      {paper.has_marking_scheme && (
-                        <Badge variant="outline" className="gap-1 text-xs font-normal">
-                          <CheckCircle2 className="size-3 text-emerald-600" />
-                          Marking Scheme
+                <Link
+                  key={paper.id}
+                  href={`/subjects/${subject.slug}/papers/${paperSlug}`}
+                  className="group block h-full"
+                >
+                  <Card className="flex h-full flex-col justify-between transition-colors group-hover:ring-primary/40">
+                    <CardHeader className="pb-2">
+                      <div className="flex items-center justify-between gap-2">
+                        <Badge variant={paper.paper_type === 'specimen' ? 'default' : 'secondary'}>
+                          {getPaperTypeLabel(paper.paper_type)}
                         </Badge>
-                      )}
-                      {paper.has_solutions && (
-                        <Badge variant="outline" className="gap-1 text-xs font-normal">
-                          <FileText className="size-3 text-primary" />
-                          Solutions
-                        </Badge>
-                      )}
-                    </div>
+                        <span className="font-mono text-sm font-semibold text-muted-foreground">
+                          {paper.year}
+                        </span>
+                      </div>
+                      <CardTitle className="mt-2 text-base font-semibold leading-snug">
+                        {paper.title}
+                      </CardTitle>
+                    </CardHeader>
 
-                    <Button
-                      nativeButton={false}
-                      render={<Link href={`/subjects/${subject.slug}/papers/${paperSlug}`} />}
-                      variant="secondary"
-                      className="min-h-11 w-full justify-between"
+                    {hasBadges && (
+                      <CardContent className="pt-0 pb-3">
+                        <div className="flex flex-wrap gap-1.5">
+                          {paper.has_marking_scheme && (
+                            <Badge variant="outline" className="gap-1 text-xs font-normal">
+                              <CheckCircle2 className="size-3 text-emerald-600" />
+                              Marking Scheme
+                            </Badge>
+                          )}
+                          {paper.has_solutions && (
+                            <Badge variant="outline" className="gap-1 text-xs font-normal">
+                              <FileText className="size-3 text-primary" />
+                              Solutions
+                            </Badge>
+                          )}
+                        </div>
+                      </CardContent>
+                    )}
+
+                    <div
+                      data-slot="card-footer"
+                      className="flex items-center justify-between rounded-b-xl border-t bg-muted/50 px-(--card-spacing) py-2.5 text-sm font-medium text-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground"
                     >
-                      <span>Read &amp; Download PDF</span>
-                      <ArrowRight className="size-4" />
-                    </Button>
-                  </CardContent>
-                </Card>
+                      <span>Open Paper &amp; PDF</span>
+                      <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+                    </div>
+                  </Card>
+                </Link>
               );
             })}
           </div>
         </TabsContent>
 
-        <TabsContent value="chapters" className="mt-6">
+        <TabsContent value="chapters" className="mt-5">
           {units.length === 0 ? (
             <Card className="border-dashed">
               <CardContent className="py-10 text-center text-sm text-muted-foreground">
-                Chapter weightage index will be populated in Milestone 2.
+                Chapter weightage index will be populated soon.
               </CardContent>
             </Card>
           ) : (
-            <div className="space-y-3">
+            <div className="space-y-2.5">
               {units.map((unit) => (
-                <Card key={unit.id}>
-                  <CardContent className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
-                    <div className="space-y-1">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="text-base font-semibold text-foreground">{unit.name}</h3>
-                        {unit.is_removed_from_syllabus && (
-                          <Badge variant="destructive" className="text-xs">
-                            Removed from Syllabus
-                          </Badge>
+                <Link
+                  key={unit.id}
+                  href={`/subjects/${subject.slug}/chapters?unit=${unit.slug}`}
+                  className="group block"
+                >
+                  <Card className="py-0 transition-colors group-hover:ring-primary/40 group-hover:bg-accent/20">
+                    <CardContent className="flex items-center justify-between gap-4 p-4">
+                      <div className="min-w-0 space-y-1">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <h3 className="text-sm font-semibold text-foreground sm:text-base">
+                            {unit.name}
+                          </h3>
+                          {unit.is_removed_from_syllabus && (
+                            <Badge variant="destructive" className="text-xs">
+                              Removed from Syllabus
+                            </Badge>
+                          )}
+                        </div>
+                        {unit.weightage_min !== null && unit.weightage_max !== null && (
+                          <p className="text-xs text-muted-foreground sm:text-sm">
+                            ~{unit.weightage_min}–{unit.weightage_max} marks/year
+                          </p>
                         )}
                       </div>
-                      {unit.weightage_min !== null && unit.weightage_max !== null && (
-                        <p className="text-sm text-muted-foreground">
-                          Historical weightage: ~{unit.weightage_min}–{unit.weightage_max} marks/year
-                        </p>
-                      )}
-                    </div>
 
-                    <Button
-                      nativeButton={false}
-                      render={<Link href={`/subjects/${subject.slug}/chapters?unit=${unit.slug}`} />}
-                      variant="outline"
-                      className="min-h-11 shrink-0 gap-2"
-                    >
-                      Practice Questions
-                      <ArrowRight className="size-4" />
-                    </Button>
-                  </CardContent>
-                </Card>
+                      <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-primary">
+                        <span className="hidden sm:inline">Practice</span>
+                        <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+                      </span>
+                    </CardContent>
+                  </Card>
+                </Link>
               ))}
             </div>
           )}

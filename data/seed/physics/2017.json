@@ -1,0 +1,1102 @@
+{
+  "subject_slug": "physics",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "tension",
+        "weight",
+        "force diagrams"
+      ],
+      "question_markdown": "A brass ball is hanging from a stiff cotton thread. Draw a neat labelled diagram showing the forces acting on the brass ball and the cotton thread.",
+      "solution_markdown": "The diagram should show:\n1. The brass ball with an arrow pointing downwards labelled 'Weight (W)'.\n2. An arrow pointing upwards from the ball along the thread labelled 'Tension (T)'.\n3. At the point of support, an arrow pointing downwards labelled 'Tension (T)'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram showing weight and tension on the ball",
+          "marks": 1
+        },
+        {
+          "step": "Correct labelling of forces and direction",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure tension is shown acting in both directions: upwards on the ball and downwards on the support.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "gravitation",
+        "inverse square law"
+      ],
+      "question_markdown": "The distance between two bodies is doubled. How is the magnitude of gravitational force between them affected?",
+      "solution_markdown": "According to Newton's Law of Gravitation, $F \\propto \frac{1}{r^2}$.\nIf the distance $r$ is doubled ($r' = 2r$),\nthe new force $F' \\propto \frac{1}{(2r)^2} = \frac{1}{4r^2}$.\nTherefore, the gravitational force becomes one-fourth ($\frac{1}{4}$) of its original magnitude.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the inverse square relationship $F \\propto 1/r^2$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating that the force becomes one-fourth",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often forget to square the factor of 2, incorrectly stating the force becomes half.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers",
+        "torque",
+        "moment of force"
+      ],
+      "question_markdown": "Why is a jack screw provided with a long arm?",
+      "solution_markdown": "A jack screw is provided with a long arm to increase the perpendicular distance from the axis of rotation. Since $\\text{Torque} = \\text{Force} \times \\text{Perpendicular Distance}$, a longer arm allows a smaller effort to produce the large torque required to lift heavy loads.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning increase in perpendicular distance",
+          "marks": 1
+        },
+        {
+          "step": "Explaining that less effort is required for the same torque",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "power",
+        "force",
+        "velocity"
+      ],
+      "question_markdown": "If the power of a motor be $100 \\text{ kW}$, at what speed can it raise a load of $50,000 \\text{ N}$?",
+      "solution_markdown": "Given:\nPower $P = 100 \\text{ kW} = 100,000 \\text{ W}$\nForce (Load) $F = 50,000 \\text{ N}$\n\nUsing the formula $P = F \times v$:\n$$100,000 = 50,000 \times v$$\n$$v = \\frac{100,000}{50,000} = 2 \\text{ m/s}$$\n\nThe motor can raise the load at a speed of $2 \\text{ m/s}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct formula $P = F \\times v$ and conversion of kW to W",
+          "marks": 1
+        },
+        {
+          "step": "Final answer with correct unit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure power is converted from kW to W before calculation.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers",
+        "mechanical advantage"
+      ],
+      "question_markdown": "Which class of lever will always have $MA > 1$ and why?",
+      "solution_markdown": "Class II levers always have a Mechanical Advantage ($MA$) greater than 1. This is because in a Class II lever, the load is located between the fulcrum and the effort, making the effort arm always longer than the load arm. Since $MA = \\frac{\\text{Effort Arm}}{\\text{Load Arm}}$, $MA$ is always $> 1$.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Class II lever",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning based on effort arm being longer than load arm",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "heat capacity",
+        "units"
+      ],
+      "question_markdown": "Define heat capacity and state its SI unit.",
+      "solution_markdown": "Heat capacity is the amount of heat energy required to raise the temperature of a body by $1^{\\circ}\\text{C}$ (or $1 \\text{ K}$). \nIts SI unit is $\\text{J/K}$ or $\\text{J K}^{-1}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of heat capacity",
+          "marks": 1
+        },
+        {
+          "step": "Correct SI unit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse heat capacity with specific heat capacity. Heat capacity does not involve 'per unit mass'.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "heat capacity",
+        "thermal conduction"
+      ],
+      "question_markdown": "Why is the base of a cooking pan generally made thick?",
+      "solution_markdown": "The base of a cooking pan is made thick so that its heat capacity becomes large. This allows it to absorb a large amount of heat and retain it for a longer time, ensuring that food is cooked uniformly and stays warm for longer.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning large heat capacity",
+          "marks": 1
+        },
+        {
+          "step": "Explaining uniform heating or heat retention",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "principle of calorimetry",
+        "specific heat capacity"
+      ],
+      "question_markdown": "A solid of mass $50 \\text{ g}$ at $150^{\\circ}\\text{C}$ is placed in $100 \\text{ g}$ of water at $11^{\\circ}\\text{C}$, when the final temperature recorded is $20^{\\circ}\\text{C}$. Find the specific heat capacity of the solid. (Specific heat capacity of water $= 4.2 \\text{ J/g}^{\\circ}\\text{C}$)",
+      "solution_markdown": "Heat lost by solid = Heat gained by water\n$m_s c_s \\Delta T_s = m_w c_w \\Delta T_w$\n\nGiven:\n$m_s = 50 \\text{ g}$, $\\Delta T_s = 150 - 20 = 130^{\\circ}\\text{C}$\n$m_w = 100 \\text{ g}$, $c_w = 4.2 \\text{ J/g}^{\\circ}\\text{C}$, $\\Delta T_w = 20 - 11 = 9^{\\circ}\\text{C}$\n\n$50 \\times c_s \\times 130 = 100 \\times 4.2 \\times 9$\n$6500 \\times c_s = 3780$\n$c_s = \\frac{3780}{6500} \\approx 0.58 \\text{ J/g}^{\\circ}\\text{C}$",
+      "marking_breakdown": [
+        {
+          "step": "Applying the principle of calorimetry formula",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation and final answer with units",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure the temperature differences ($\\Delta T$) are calculated correctly for both substances.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refractive index",
+        "real and apparent depth",
+        "velocity of light"
+      ],
+      "question_markdown": "How is the refractive index of a material related to:\n(i) real and apparent depth?\n(ii) velocity of light in vacuum or air and the velocity of light in a given medium?",
+      "solution_markdown": "(i) $\\text{Refractive Index } (\\mu) = \\frac{\\text{Real Depth}}{\\text{Apparent Depth}}$\n(ii) $\\text{Refractive Index } (\\mu) = \\frac{\\text{Velocity of light in vacuum (c)}}{\\text{Velocity of light in medium (v)}}$",
+      "marking_breakdown": [
+        {
+          "step": "Correct relation for real/apparent depth",
+          "marks": 1
+        },
+        {
+          "step": "Correct relation for velocity of light",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "total internal reflection"
+      ],
+      "question_markdown": "State the conditions required for total internal reflection of light to take place.",
+      "solution_markdown": "The two conditions for total internal reflection are:\n1. Light must travel from a denser medium to a rarer medium.\n2. The angle of incidence in the denser medium must be greater than the critical angle for that pair of media.",
+      "marking_breakdown": [
+        {
+          "step": "Condition 1: Denser to rarer medium",
+          "marks": 1
+        },
+        {
+          "step": "Condition 2: Angle of incidence > Critical angle",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "prism",
+        "minimum deviation"
+      ],
+      "question_markdown": "Draw a ray diagram to show the refraction of a monochromatic ray through a prism when it suffers minimum deviation.",
+      "solution_markdown": "The diagram should show a triangular prism with a ray entering one face, refracting such that the ray inside the prism is parallel to the base (for an equilateral prism), and emerging from the other face. The angle of incidence ($i_1$) should equal the angle of emergence ($i_2$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct ray path through the prism",
+          "marks": 1
+        },
+        {
+          "step": "Ray inside prism parallel to base and correct labelling",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The ray inside the prism must be drawn parallel to the base to represent the condition of minimum deviation.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "wavelength",
+        "frequency",
+        "speed of sound"
+      ],
+      "question_markdown": "The human ear can detect continuous sounds in the frequency range from $20 \\text{ Hz}$ to $20,000 \\text{ Hz}$. Assuming that the speed of sound in air is $330 \\text{ ms}^{-1}$ for all frequencies, calculate the wavelengths corresponding to the given extreme frequencies of the audible range.",
+      "solution_markdown": "Using the formula $v = f \\lambda \\implies \\lambda = v/f$\n\n1. For $f_1 = 20 \\text{ Hz}$:\n$$\\lambda_1 = \\frac{330}{20} = 16.5 \\text{ m}$$\n\n2. For $f_2 = 20,000 \\text{ Hz}$:\n$$\\lambda_2 = \\frac{330}{20,000} = 0.0165 \\text{ m}$$\n\nThe wavelengths are $16.5 \\text{ m}$ and $0.0165 \\text{ m}$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation for lower frequency limit",
+          "marks": 1
+        },
+        {
+          "step": "Calculation for upper frequency limit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "radar",
+        "echo",
+        "speed of light"
+      ],
+      "question_markdown": "An enemy plane is at a distance of $300 \\text{ km}$ from a radar. In how much time the radar will be able to detect the plane? Take velocity of radiowaves as $3 \\times 10^8 \\text{ ms}^{-1}$.",
+      "solution_markdown": "In radar detection, the wave travels to the object and back. Total distance $D = 2d$.\nGiven $d = 300 \\text{ km} = 300,000 \\text{ m}$\n$v = 3 \\times 10^8 \\text{ ms}^{-1}$\n\nUsing $t = \\frac{2d}{v}$:\n$$t = \\frac{2 \\times 300,000}{3 \\times 10^8}$$\n$$t = \\frac{6 \\times 10^5}{3 \\times 10^8} = 2 \\times 10^{-3} \\text{ s} = 0.002 \\text{ s}$$\n\nThe radar will detect the plane in $0.002 \\text{ seconds}$.",
+      "marking_breakdown": [
+        {
+          "step": "Using the echo formula $t = 2d/v$",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation and final answer",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often forget that the wave must travel to the plane and back, failing to use the factor of 2.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "vibrations of strings",
+        "frequency"
+      ],
+      "question_markdown": "How is the frequency of a stretched string related to:\n(i) its length?\n(ii) its tension?",
+      "solution_markdown": "(i) Frequency ($f$) is inversely proportional to the length ($l$) of the string: $f \\propto \\frac{1}{l}$.\n(ii) Frequency ($f$) is directly proportional to the square root of the tension ($T$) in the string: $f \\propto \\sqrt{T}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct relation with length",
+          "marks": 1
+        },
+        {
+          "step": "Correct relation with tension",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "specific resistance",
+        "resistivity"
+      ],
+      "question_markdown": "Define specific resistance and state its SI unit.",
+      "solution_markdown": "Specific resistance (or resistivity) of a material is the resistance of a wire of that material of unit length and unit area of cross-section. \nIts SI unit is $\\Omega \\cdot \\text{m}$ (ohm-metre).",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of specific resistance",
+          "marks": 1
+        },
+        {
+          "step": "Correct SI unit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electric power",
+        "ohm's law"
+      ],
+      "question_markdown": "An electric bulb of resistance $500 \\Omega$, draws a current of $0.4 \\text{ A}$. Calculate the power of the bulb and the potential difference at its end.",
+      "solution_markdown": "Given: $R = 500 \\Omega$, $I = 0.4 \\text{ A}$\n\n1. Potential Difference ($V$):\n$$V = I \\times R = 0.4 \\times 500 = 200 \\text{ V}$$\n\n2. Power ($P$):\n$$P = I^2 R = (0.4)^2 \\times 500 = 0.16 \\times 500 = 80 \\text{ W}$$\n(Alternatively, $P = V \\times I = 200 \\times 0.4 = 80 \\text{ W}$)\n\nPotential difference is $200 \\text{ V}$ and Power is $80 \\text{ W}$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of Potential Difference",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of Power",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "transformer",
+        "energy loss"
+      ],
+      "question_markdown": "State two causes of energy loss in a transformer.",
+      "solution_markdown": "Two causes of energy loss in a transformer are:\n1. Copper loss: Heat produced due to the resistance of the copper windings ($I^2R$ loss).\n2. Eddy current loss: Heat produced in the iron core due to induced eddy currents.",
+      "marking_breakdown": [
+        {
+          "step": "Stating first cause (e.g., Copper loss)",
+          "marks": 1
+        },
+        {
+          "step": "Stating second cause (e.g., Eddy current loss)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "thermionic emission"
+      ],
+      "question_markdown": "State two characteristics of a good thermion emitter.",
+      "solution_markdown": "A good thermion emitter should have:\n1. Low work function (so electrons are emitted easily at lower temperatures).\n2. High melting point (so it does not melt at the high temperatures required for emission).",
+      "marking_breakdown": [
+        {
+          "step": "Characteristic 1: Low work function",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic 2: High melting point",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "thermionic emission"
+      ],
+      "question_markdown": "State two factors upon which the rate of emission of thermions depends.",
+      "solution_markdown": "The rate of emission of thermions depends on:\n1. The temperature of the surface (higher temperature increases emission).\n2. The surface area of the emitter (larger area increases emission).",
+      "marking_breakdown": [
+        {
+          "step": "Factor 1: Temperature",
+          "marks": 1
+        },
+        {
+          "step": "Factor 2: Surface area",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "radioactivity",
+        "nuclear stability"
+      ],
+      "question_markdown": "When does the nucleus of an atom tend to be radioactive?",
+      "solution_markdown": "The nucleus of an atom tends to be radioactive when it is unstable. This usually occurs when the number of neutrons significantly exceeds the number of protons (high $n/p$ ratio) or when the atomic number is greater than 82.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning nuclear instability",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning high atomic number (>82) or neutron-proton imbalance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "moments",
+        "center of gravity"
+      ],
+      "question_markdown": "A uniform half metre rule balances horizontally on a knife edge at $29 \\text{ cm}$ mark when a weight of $20 \\text{ gf}$ is suspended from one end.\n(i) Draw a diagram of the arrangement.\n(ii) What is the weight of the half metre rule?",
+      "solution_markdown": "(i) The diagram should show a rule from $0$ to $50 \\text{ cm}$. The pivot (knife edge) is at $29 \\text{ cm}$. The weight of the rule ($W$) acts at its center of gravity, which is the $25 \\text{ cm}$ mark. To balance, the $20 \\text{ gf}$ weight must be at the $50 \\text{ cm}$ mark.\n\n(ii) Using the Principle of Moments:\nAnticlockwise Moment = Clockwise Moment\n$W \\times (29 - 25) = 20 \\times (50 - 29)$\n$W \\times 4 = 20 \\times 21$\n$4W = 420$\n$W = 105 \\text{ gf}$\n\nThe weight of the half metre rule is $105 \\text{ gf}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram with labels",
+          "marks": 1
+        },
+        {
+          "step": "Setting up the moment equation",
+          "marks": 1
+        },
+        {
+          "step": "Final calculation of weight",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "A common mistake is taking the center of gravity at 50 cm instead of 25 cm for a half-metre rule.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pulleys",
+        "circular motion",
+        "nuclear energy"
+      ],
+      "question_markdown": "(i) A boy uses a single fixed pulley to lift a load of $50 \\text{ Kgf}$ to some height. Another boy uses a single movable pulley to lift the same load to the same height. Compare the effort applied by them. Give a reason to support your answer.\n(ii) How does uniform circular motion differ from uniform linear motion?\n(iii) Name the process used for producing electricity using nuclear energy.",
+      "solution_markdown": "(i) For a single fixed pulley, $MA = 1$, so Effort $E_1 = \\text{Load} = 50 \\text{ Kgf}$. For a single movable pulley, $MA = 2$, so Effort $E_2 = \\text{Load}/2 = 25 \\text{ Kgf}$. The effort applied by the first boy is twice that of the second boy ($E_1 : E_2 = 2:1$).\n(ii) In uniform linear motion, both speed and direction are constant (acceleration is zero). In uniform circular motion, speed is constant but direction changes continuously, making it an accelerated motion.\n(iii) Nuclear Fission.",
+      "marking_breakdown": [
+        {
+          "step": "Comparison of effort with reason",
+          "marks": 1
+        },
+        {
+          "step": "Difference between circular and linear motion",
+          "marks": 1
+        },
+        {
+          "step": "Naming Nuclear Fission",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "machines",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pulleys",
+        "mechanical advantage",
+        "velocity ratio",
+        "efficiency"
+      ],
+      "question_markdown": "A pulley system with $VR = 4$ is used to lift a load of $175 \\text{ kgf}$ through a vertical height of $15 \\text{ m}$. The effort required is $50 \\text{ kgf}$ in the downward direction. ($g = 10 \\text{ N kg}^{-1}$)\nCalculate:\n(i) Distance moved by the effort.\n(ii) Work done by the effort.\n(iii) M.A. of the pulley system.\n(iv) Efficiency of the pulley system.",
+      "solution_markdown": "Given: $VR = 4$, $L = 175 \\text{ kgf}$, $d_L = 15 \\text{ m}$, $E = 50 \\text{ kgf}$.\n\n(i) $VR = \\frac{d_E}{d_L} \\implies 4 = \\frac{d_E}{15} \\implies d_E = 60 \\text{ m}$.\n(ii) Work done by effort $= E \\times d_E = 50 \\text{ kgf} \\times 60 \\text{ m} = 3000 \\text{ kgf-m}$.\n(In Joules: $50 \\times 10 \\times 60 = 30,000 \\text{ J}$).\n(iii) $MA = \\frac{L}{E} = \\frac{175}{50} = 3.5$.\n(iv) Efficiency $(\\eta) = \\frac{MA}{VR} = \\frac{3.5}{4} = 0.875$ or $87.5\\%$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of distance moved by effort",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of work done by effort",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of Mechanical Advantage",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of Efficiency",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "calorimeter",
+        "specific heat capacity"
+      ],
+      "question_markdown": "(i) How is the transference of heat energy by radiation prevented in a calorimeter?\n(ii) You have a choice of three metals A, B and C, of specific heat capacities $900 \\text{ Jkg}^{-1\\circ}\\text{C}^{-1}$, $380 \\text{ Jkg}^{-1\\circ}\\text{C}^{-1}$ and $460 \\text{ Jkg}^{-1\\circ}\\text{C}^{-1}$ respectively, to make a calorimeter. Which material will you select? Justify your answer.",
+      "solution_markdown": "(i) Transference of heat by radiation is prevented by polishing the inner and outer surfaces of the calorimeter to a mirror-like finish.\n(ii) Material B ($380 \\text{ Jkg}^{-1\\circ}\\text{C}^{-1}$) should be selected. A calorimeter should have low specific heat capacity so that it absorbs a negligible amount of heat from the contents, ensuring more accurate measurements of the heat exchanged between the substances inside.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining polishing of surfaces",
+          "marks": 1
+        },
+        {
+          "step": "Selecting material B",
+          "marks": 1
+        },
+        {
+          "step": "Justification based on low specific heat capacity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "latent heat",
+        "principle of calorimetry"
+      ],
+      "question_markdown": "Calculate the mass of ice needed to cool $150 \\text{ g}$ of water contained in a calorimeter of mass $50 \\text{ g}$ at $32^{\\circ}\\text{C}$ such that the final temperature is $5^{\\circ}\\text{C}$.\nSpecific heat capacity of calorimeter $= 0.4 \\text{ J/g}^{\\circ}\\text{C}$\nSpecific heat capacity of water $= 4.2 \\text{ J/g}^{\\circ}\\text{C}$\nLatent heat capacity of ice $= 330 \\text{ J/g}$",
+      "solution_markdown": "Heat lost by (water + calorimeter) = Heat gained by ice to melt + Heat gained by melted ice to reach $5^{\\circ}\\text{C}$\n$(m_w c_w + m_c c_c) \\Delta T = m_{ice} L + m_{ice} c_w (5 - 0)$\n\n$(150 \\times 4.2 + 50 \\times 0.4) \\times (32 - 5) = m_{ice} \\times 330 + m_{ice} \\times 4.2 \\times 5$\n$(630 + 20) \\times 27 = 330 m_{ice} + 21 m_{ice}$\n$650 \\times 27 = 351 m_{ice}$\n$17550 = 351 m_{ice}$\n$m_{ice} = \\frac{17550}{351} = 50 \\text{ g}$\n\nThe mass of ice needed is $50 \\text{ g}$.",
+      "marking_breakdown": [
+        {
+          "step": "Setting up the heat balance equation including calorimeter",
+          "marks": 1
+        },
+        {
+          "step": "Substitution of values",
+          "marks": 1
+        },
+        {
+          "step": "Final calculation of mass",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Don't forget to include the heat lost by the calorimeter itself.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "greenhouse effect",
+        "infrared radiations"
+      ],
+      "question_markdown": "(i) Name the radiations which are absorbed by greenhouse gases in the earth’s atmosphere.\n(ii) A radiation X is focused by a particular device on the bulb of a thermometer and mercury in the thermometer shows a rapid increase. Name the radiation X.\n(iii) Name two factors on which the heat energy liberated by a body depends.",
+      "solution_markdown": "(i) Infrared radiations (specifically long-wavelength infrared radiated by the Earth).\n(ii) Infrared radiation.\n(iii) 1. Mass of the body. 2. Specific heat capacity of the body. (Also, the change in temperature).",
+      "marking_breakdown": [
+        {
+          "step": "Naming infrared for greenhouse gases",
+          "marks": 1
+        },
+        {
+          "step": "Identifying radiation X as infrared",
+          "marks": 1
+        },
+        {
+          "step": "Stating two factors for heat liberation",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-lenses",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "concave lens",
+        "ray diagrams"
+      ],
+      "question_markdown": "A Lens forms an upright and diminished image of an object when the object is placed at the focal point of the given lens.\n(i) Name the lens.\n(ii) Draw a ray diagram to show the image formation.",
+      "solution_markdown": "(i) Concave lens (Diverging lens).\n(ii) The diagram should show a concave lens with an object at $F$. One ray parallel to the principal axis diverges and appears to come from $F$. Another ray passes through the optical center $O$ undeviated. The virtual, upright, and diminished image is formed at the intersection of these rays (between $F$ and $O$).",
+      "marking_breakdown": [
+        {
+          "step": "Identifying concave lens",
+          "marks": 1
+        },
+        {
+          "step": "Correct ray diagram with object at F",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refraction",
+        "critical angle",
+        "total internal reflection"
+      ],
+      "question_markdown": "A ray of light travels from water to air as shown in the diagram given below:\n(i) Copy the diagram and complete the path of the ray. Given the critical angle for water is $48^{\\circ}$.\n(ii) State the condition so that total internal reflection occurs in the above diagram.",
+      "solution_markdown": "(i) Since the angle of incidence is $48^{\\circ}$, which is equal to the critical angle, the refracted ray will graze the surface (angle of refraction $= 90^{\\circ}$).\n(ii) Total internal reflection will occur if the angle of incidence in water is increased to more than $48^{\\circ}$.",
+      "marking_breakdown": [
+        {
+          "step": "Completing diagram with ray grazing the surface",
+          "marks": 2
+        },
+        {
+          "step": "Stating condition for TIR (i > 48°)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "When $i = C$, the ray must be drawn along the interface, not reflected or refracted into the air at an angle.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refraction",
+        "critical angle",
+        "total internal reflection"
+      ],
+      "question_markdown": "The diagram below shows a point source P inside a water container. Four rays A, B, C, D starting from the source P are shown upto the water surface.\n(i) Show in the diagram the path of these rays after striking the water surface. The Critical Angle for water air surface is $48^{\\circ}$.\n(ii) Name the phenomenon which the rays B and D exhibit.",
+      "solution_markdown": "(i) Ray A (normal incidence): passes undeviated. Ray B (angle $< 48^{\\circ}$): refracts away from the normal into air. Ray C (angle $= 48^{\\circ}$): grazes the surface. Ray D (angle $> 48^{\\circ}$): undergoes total internal reflection back into water.\n(ii) Ray B exhibits refraction. Ray D exhibits total internal reflection.",
+      "marking_breakdown": [
+        {
+          "step": "Correct completion of all 4 ray paths",
+          "marks": 2
+        },
+        {
+          "step": "Identifying phenomenon for Ray B",
+          "marks": 1
+        },
+        {
+          "step": "Identifying phenomenon for Ray D",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "characteristics of sound"
+      ],
+      "question_markdown": "Name the factor that determines:\n(i) Loudness of the sound heard.\n(ii) Quality of the note.\n(iii) Pitch of the note.",
+      "solution_markdown": "(i) Amplitude.\n(ii) Waveform (or overtones/subsidiary vibrations).\n(iii) Frequency.",
+      "marking_breakdown": [
+        {
+          "step": "Loudness - Amplitude",
+          "marks": 1
+        },
+        {
+          "step": "Quality - Waveform",
+          "marks": 1
+        },
+        {
+          "step": "Pitch - Frequency",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "vibrations",
+        "resonance"
+      ],
+      "question_markdown": "(i) What are damped vibrations?\n(ii) Give one example of damped vibrations.\n(iii) Name the phenomenon that causes a loud sound when the stem of a vibrating tuning fork is kept pressed on the surface of a table.",
+      "solution_markdown": "(i) Damped vibrations are vibrations in which the amplitude decreases continuously with time due to the presence of resistive forces (like air friction).\n(ii) A simple pendulum vibrating in air.\n(iii) Forced vibrations (or Resonance if the frequencies match).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of damped vibrations",
+          "marks": 1
+        },
+        {
+          "step": "Example of damped vibrations",
+          "marks": 1
+        },
+        {
+          "step": "Naming Forced Vibrations",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "vibrations of strings",
+        "speed of sound"
+      ],
+      "question_markdown": "(i) A wire of length $80 \\text{ cm}$ has a frequency of $256 \\text{ Hz}$. Calculate the length of a similar wire under similar tension, which will have frequency $1024 \\text{ Hz}$.\n(ii) A certain sound has a frequency of $256 \\text{ hertz}$ and a wavelength of $1.3 \\text{ m}$.\n1. Calculate the speed with which this sound travels.\n2. What difference would be felt by a listener between the above sound and another sound travelling at the same speed, but of wavelength $2.6 \\text{ m}$?",
+      "solution_markdown": "(i) For a string, $f \\propto 1/l \\implies f_1 l_1 = f_2 l_2$\n$256 \\times 80 = 1024 \\times l_2$\n$l_2 = \\frac{256 \\times 80}{1024} = 20 \\text{ cm}$.\n\n(ii) 1. Speed $v = f \\lambda = 256 \\times 1.3 = 332.8 \\text{ ms}^{-1}$.\n2. The second sound has a longer wavelength ($2.6 \\text{ m}$), which means it has a lower frequency ($f = v/\\lambda = 332.8/2.6 = 128 \\text{ Hz}$). The listener would feel a difference in pitch; the second sound would have a lower pitch.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of new length using inverse relation",
+          "marks": 2
+        },
+        {
+          "step": "Calculation of speed of sound",
+          "marks": 1
+        },
+        {
+          "step": "Explaining difference in pitch",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "colour coding",
+        "dual control switch"
+      ],
+      "question_markdown": "(i) Name the colour code of the wire which is connected to the metallic body of an appliance.\n(ii) Draw the diagram of a dual control switch when the appliance is switched ‘ON’.",
+      "solution_markdown": "(i) Green (or Yellow-Green).\n(ii) The diagram should show two two-way switches connected by two intermediate wires. In the 'ON' position, the circuit is complete, allowing current to flow from the live wire through the switches to the appliance and back to the neutral wire.",
+      "marking_breakdown": [
+        {
+          "step": "Naming Green/Yellow-Green",
+          "marks": 1
+        },
+        {
+          "step": "Correct diagram of dual control switch in ON position",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "conductors",
+        "earthing",
+        "fuses"
+      ],
+      "question_markdown": "(i) Which particles are responsible for current in conductors?\n(ii) To which wire of a cable in a power circuit should the metal case of a geyser be connected?\n(iii) To which wire should the fuse be connected?",
+      "solution_markdown": "(i) Free electrons.\n(ii) Earth wire.\n(iii) Live wire.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying free electrons",
+          "marks": 1
+        },
+        {
+          "step": "Identifying Earth wire",
+          "marks": 1
+        },
+        {
+          "step": "Identifying Live wire",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "fuse rating",
+        "power transmission"
+      ],
+      "question_markdown": "(i) Explain the meaning of the statement 'current rating of a fuse is $5 \\text{ A}$'.\n(ii) In the transmission of power the voltage of power generated at the generating stations is stepped up from $11 \\text{ kV}$ to $132 \\text{ kV}$ before it is transmitted. Why?",
+      "solution_markdown": "(i) It means that the fuse wire can safely carry a maximum current of $5 \\text{ A}$. If the current exceeds $5 \\text{ A}$, the fuse wire will melt and break the circuit.\n(ii) Stepping up the voltage reduces the current for the same power transmission ($P = VI$). Since heat loss in transmission lines is $H = I^2Rt$, a lower current significantly reduces energy loss as heat.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of fuse rating",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of stepping up voltage to reduce current",
+          "marks": 1
+        },
+        {
+          "step": "Linking reduced current to lower heat loss ($I^2R$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cathode ray tube"
+      ],
+      "question_markdown": "Answer the following questions based on a hot cathode ray tube.\n(i) Name the charged particles.\n(ii) State the approximate voltage used to heat the filament.\n(iii) What will happen to the beam when it passes through the electric field?",
+      "solution_markdown": "(i) Electrons.\n(ii) Low voltage, approximately $6 \\text{ V}$ to $12 \\text{ V}$.\n(iii) The beam of electrons will deflect towards the positive plate of the electric field.",
+      "marking_breakdown": [
+        {
+          "step": "Naming electrons",
+          "marks": 1
+        },
+        {
+          "step": "Stating low voltage range",
+          "marks": 1
+        },
+        {
+          "step": "Describing deflection towards positive plate",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "thermionic emission"
+      ],
+      "question_markdown": "State three factors on which the rate of emission of electrons from a metal surface depends.",
+      "solution_markdown": "The rate of emission of electrons depends on:\n1. The nature of the metal surface (work function).\n2. The temperature of the surface.\n3. The surface area of the metal.",
+      "marking_breakdown": [
+        {
+          "step": "Factor 1: Nature of metal",
+          "marks": 1
+        },
+        {
+          "step": "Factor 2: Temperature",
+          "marks": 1
+        },
+        {
+          "step": "Factor 3: Surface area",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "free electrons",
+        "thermionic emission"
+      ],
+      "question_markdown": "(i) What are free electrons?\n(ii) Why do they not leave the metal surface on their own?\n(iii) How can they be made to leave the metal surface? (State any two ways)",
+      "solution_markdown": "(i) Free electrons are the loosely bound electrons in the outermost shells of metal atoms that can move randomly within the bulk of the metal.\n(ii) They do not leave the surface because of the attractive forces from the positive ions in the metal lattice (surface barrier).\n(iii) They can be made to leave by: 1. Thermionic emission (heating the metal). 2. Photoelectric emission (shining light of suitable frequency).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of free electrons",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of surface barrier/attraction",
+          "marks": 1
+        },
+        {
+          "step": "Stating two ways to emit electrons",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    }
+  ]
+}

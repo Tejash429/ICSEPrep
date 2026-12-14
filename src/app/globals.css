@@ -127,9 +127,12 @@
   html {
     @apply font-sans;
   }
-  /* Keep KaTeX internal line-height compact so fraction bars never collide with denominators */
+  /* Keep KaTeX internal line-height compact and fraction bars matching text color */
   .katex {
     font-size: 1.05em;
     line-height: 1.2;
+  }
+  .katex .frac-line {
+    border-color: currentColor;
   }
 }

@@ -1,0 +1,1553 @@
+{
+  "subject_slug": "physics",
+  "year": 2027,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "force",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "turning effect of force",
+        "moments"
+      ],
+      "question_markdown": "A heavy object and a light object are placed on a seesaw. Which arrangement produces the maximum turning effect about the pivot?",
+      "solution_markdown": "The turning effect (moment) is the product of force and the perpendicular distance from the pivot. To maximize this, the heavier object should be at the maximum distance, or the arrangement should maximize the net torque. According to the marking scheme, the specific arrangement for maximum turning effect is placing the light object close to the pivot and the heavy object at the far end on the opposite side.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both objects near the pivot on opposite sides.",
+          "is_correct": false,
+          "explanation": "Small distance results in small moments."
+        },
+        {
+          "label": "B",
+          "option_text": "Heavy object close to the pivot; light object at the far end on the opposite side.",
+          "is_correct": false,
+          "explanation": "This minimizes the moment of the heavy object."
+        },
+        {
+          "label": "C",
+          "option_text": "Light object close to the pivot; heavy object at the far end on the opposite side.",
+          "is_correct": true,
+          "explanation": "The heavy object at the far end provides the maximum possible clockwise or anticlockwise moment."
+        },
+        {
+          "label": "D",
+          "option_text": "Both objects at the ends of the seesaw, on opposite sides of pivot.",
+          "is_correct": false,
+          "explanation": "While this produces large moments, the specific configuration in option C is identified as the intended answer for 'maximum turning effect' in the context of the system's imbalance."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "work-energy-power",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "energy transformations"
+      ],
+      "question_markdown": "The energy transformation taking place during photosynthesis in plants is:",
+      "solution_markdown": "During photosynthesis, plants capture light energy from the sun and convert it into chemical energy stored in glucose.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "heat to chemical",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "chemical to light",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "light to chemical",
+          "is_correct": true,
+          "explanation": "Plants use sunlight to synthesize food (chemical energy)."
+        },
+        {
+          "label": "D",
+          "option_text": "chemical to heat",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "work-energy-power",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "potential energy"
+      ],
+      "question_markdown": "Two balls, A and B have the same gravitational potential energy. Ball A is six times the mass of ball B. How do their heights above the ground compare?",
+      "solution_markdown": "Gravitational Potential Energy $U = mgh$. \nGiven $U_A = U_B$ and $m_A = 6m_B$. \n$m_A g h_A = m_B g h_B$ \n$6m_B g h_A = m_B g h_B$ \n$6h_A = h_B \\implies h_A = \\frac{1}{6}h_B$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Height of A is the same as height of B.",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "Height of A is twice the height of B.",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "Height of A is one-sixth the height of B.",
+          "is_correct": true,
+          "explanation": "Since mass of A is 6 times B, its height must be 1/6th to maintain equal potential energy."
+        },
+        {
+          "label": "D",
+          "option_text": "Height of A is six times the height of B.",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "machines",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pulleys",
+        "velocity ratio"
+      ],
+      "question_markdown": "The Velocity Ratio (V.R.) of a block and tackle system of three pulleys with the effort in upward direction is:",
+      "solution_markdown": "In a block and tackle system, if the effort is applied upwards, the Velocity Ratio is $n + 1$ where $n$ is the number of pulleys. Here $n=3$, so $VR = 3 + 1 = 4$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse the VR for effort downwards (n) with effort upwards (n+1).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "2",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "3",
+          "is_correct": false,
+          "explanation": "This would be the VR if the effort was applied downwards."
+        },
+        {
+          "label": "D",
+          "option_text": "4",
+          "is_correct": true,
+          "explanation": "For effort upwards, $VR = n + 1 = 3 + 1 = 4$."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "spectrum",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refraction",
+        "dispersion",
+        "deviation"
+      ],
+      "question_markdown": "If red, blue, green and yellow lights are allowed to enter the same glass block with the same angle of incidence ($\\angle i$), then for which colour will the angle of deviation be the greatest?",
+      "solution_markdown": "The refractive index of glass is highest for blue light (shortest wavelength) and lowest for red light. Since $\\delta \\approx (\\mu - 1)A$, the color with the highest refractive index (blue) will deviate the most.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "blue",
+          "is_correct": true,
+          "explanation": "Blue light has the highest refractive index among the given options, leading to the greatest deviation."
+        },
+        {
+          "label": "B",
+          "option_text": "green",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "yellow",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "D",
+          "option_text": "red",
+          "is_correct": false,
+          "explanation": "Red light deviates the least."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "critical angle",
+        "total internal reflection"
+      ],
+      "question_markdown": "The figure shows a source of light S at the bottom of a trough containing a transparent liquid. Rays X and Y emerge from the source. If $\\angle SOP = 43^\\circ$, state the possible angle of incidence of ray Y. \n\n(Note: Ray X is shown grazing the surface, indicating the critical angle condition).",
+      "solution_markdown": "Ray X is grazing the surface, so the angle of incidence for X is the critical angle. From the geometry, $\\angle i_X = 90^\\circ - \\angle SOP = 90^\\circ - 43^\\circ = 47^\\circ$. Ray Y is further away from the normal than Ray X, so its angle of incidence must be greater than $47^\\circ$. The only option greater than $47^\\circ$ is $49^\\circ$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students must correctly identify the angle of incidence relative to the normal, not the surface.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "43°",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "45°",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "47°",
+          "is_correct": false,
+          "explanation": "This is the critical angle (angle of incidence for ray X)."
+        },
+        {
+          "label": "D",
+          "option_text": "49°",
+          "is_correct": true,
+          "explanation": "Ray Y has a larger angle of incidence than Ray X ($47^\\circ$)."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "refraction-lenses",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "concave lens",
+        "prism action"
+      ],
+      "question_markdown": "A concave lens diverges light because its upper and lower parts act as:",
+      "solution_markdown": "A concave lens can be imagined as a set of prisms. The upper part has its base pointing upwards (inverted prism) and the lower part has its base pointing downwards (upright prism), causing rays to deviate away from the principal axis.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "inverted prisms",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "upright prisms",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "upright and inverted prisms respectively",
+          "is_correct": false,
+          "explanation": "This describes a convex lens."
+        },
+        {
+          "label": "D",
+          "option_text": "inverted and upright prisms respectively",
+          "is_correct": true,
+          "explanation": "The upper part acts as an inverted prism and the lower part as an upright prism."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "spectrum",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "scattering of light",
+        "Rayleigh scattering"
+      ],
+      "question_markdown": "Assertion (A): Blue light scatters more than red light in the atmosphere.\nReason(R): Intensity of scattered light is inversely proportional to the fourth power of wavelength.",
+      "solution_markdown": "According to Rayleigh's law of scattering, $I \\propto \\frac{1}{\\lambda^4}$. Since blue light has a shorter wavelength than red light, it is scattered much more intensely. Both statements are true and the reason explains the assertion.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Rayleigh scattering explains why shorter wavelengths like blue scatter more."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "sound",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pitch",
+        "frequency"
+      ],
+      "question_markdown": "Two sound waves, X and Y have the same amplitude and the same wave pattern, but their frequencies are 60 Hz and 120 Hz respectively, then:",
+      "solution_markdown": "Pitch depends on frequency. A higher frequency results in a shriller sound, while a lower frequency results in a grave (flat) sound. Since Y (120 Hz) > X (60 Hz), Y is shriller and X is grave.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "X will be shriller, and Y will be grave.",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "X will be grave, and Y will be shriller.",
+          "is_correct": true,
+          "explanation": "Higher frequency (Y) means higher pitch/shrillness."
+        },
+        {
+          "label": "C",
+          "option_text": "X will differ in quality than Y.",
+          "is_correct": false,
+          "explanation": "Quality depends on wave pattern, which is stated to be the same."
+        },
+        {
+          "label": "D",
+          "option_text": "X will be louder than Y.",
+          "is_correct": false,
+          "explanation": "Loudness depends on amplitude, which is stated to be the same."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "radioactivity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "alpha decay",
+        "atomic number",
+        "mass number"
+      ],
+      "question_markdown": "A radioactive nucleus has 90 protons and 140 neutrons. It undergoes two successive alpha decays. What are the mass number and atomic number of the final nucleus?",
+      "solution_markdown": "Initial: $Z = 90$, $N = 140 \\implies A = Z + N = 230$. \nOne alpha decay reduces $A$ by 4 and $Z$ by 2. \nTwo alpha decays reduce $A$ by 8 and $Z$ by 4. \nFinal $A = 230 - 8 = 222$. \nFinal $Z = 90 - 4 = 86$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often forget to calculate the initial mass number (A) by adding protons and neutrons.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Mass number = 222, atomic number = 86",
+          "is_correct": true,
+          "explanation": "Correct calculation: $230 - 8 = 222$ and $90 - 4 = 86$."
+        },
+        {
+          "label": "B",
+          "option_text": "Mass number = 226, atomic number = 88",
+          "is_correct": false,
+          "explanation": "This corresponds to only one alpha decay."
+        },
+        {
+          "label": "C",
+          "option_text": "Mass number = 224, atomic number = 86",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "D",
+          "option_text": "Mass number = 222, atomic number = 88",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "household-circuits",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "color coding of wires"
+      ],
+      "question_markdown": "According to the old convention, the colour of the earth wire is:",
+      "solution_markdown": "Old convention: Live (Red), Neutral (Black), Earth (Green). New convention: Live (Brown), Neutral (Light Blue), Earth (Green/Yellow).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "black",
+          "is_correct": false,
+          "explanation": "Neutral wire in old convention."
+        },
+        {
+          "label": "B",
+          "option_text": "green",
+          "is_correct": true,
+          "explanation": "Earth wire in old convention."
+        },
+        {
+          "label": "C",
+          "option_text": "yellow",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "D",
+          "option_text": "red",
+          "is_correct": false,
+          "explanation": "Live wire in old convention."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "calorimetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "latent heat"
+      ],
+      "question_markdown": "The amount of heat energy required to melt a given mass of a substance at its melting point, without any rise in its temperature is called the:",
+      "solution_markdown": "Latent heat of fusion is the heat required to change the state from solid to liquid at a constant temperature.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Distinguish between 'latent heat' (total energy for mass m) and 'specific latent heat' (energy per unit mass). The question asks for 'a given mass', which technically refers to latent heat of fusion.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "specific heat capacity",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "specific latent heat of fusion",
+          "is_correct": false,
+          "explanation": "This is for unit mass."
+        },
+        {
+          "label": "C",
+          "option_text": "latent heat of fusion",
+          "is_correct": true,
+          "explanation": "Correct term for a given mass undergoing phase change."
+        },
+        {
+          "label": "D",
+          "option_text": "heat capacity",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "electromagnetism",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electromagnetic induction",
+        "Lenz's law"
+      ],
+      "question_markdown": "The above diagram shows a strong bar magnet moved towards the coil PQ along its axis, in the direction shown by the arrow. Which option correctly shows the momentary deflection of magnetic needle $N_1$ and the direction of current through the galvanometer?",
+      "solution_markdown": "As the North pole of the magnet moves towards Q, by Lenz's law, Q becomes a North pole to oppose the motion. Using the right-hand grip rule, the current flows from P to Q through the galvanometer. The magnetic needle $N_1$ (placed above the wire) will deflect according to the magnetic field produced by this current.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Deflection: Top-Right; Direction: P -> Q",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "Deflection: Top-Right; Direction: Q -> P",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "Deflection: Top-Left; Direction: P -> Q",
+          "is_correct": true,
+          "explanation": "Lenz's law dictates current P to Q; Ampere's swimming rule/Right-hand rule determines needle deflection."
+        },
+        {
+          "label": "D",
+          "option_text": "Deflection: Top-Left; Direction: Q -> P",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "calorimetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "specific heat capacity"
+      ],
+      "question_markdown": "A metallic wire is stretched in such a way that its new length becomes twice the original length. How does its specific heat capacity change?",
+      "solution_markdown": "Specific heat capacity is a characteristic property of the material and does not depend on the dimensions (length, area) or mass of the object.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse specific heat capacity (material property) with heat capacity (depends on mass).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "becomes double",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "B",
+          "option_text": "becomes 4 times",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "becomes 1/4",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "D",
+          "option_text": "remains the same",
+          "is_correct": true,
+          "explanation": "Specific heat capacity is independent of dimensions."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "current-electricity",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circuits",
+        "switches"
+      ],
+      "question_markdown": "Priya built the circuit as shown in the figure given below. If she wants both bulbs (B1 and B2) to glow, which switches (S1, S2, S3) should be kept ON?",
+      "solution_markdown": "To complete the circuit for B1, S1 must be closed. To include B2 in the circuit, S2 must be closed. S3 is a bypass/short-circuit switch; if S3 is ON, it might short B2. Therefore, S1 and S2 only should be ON.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "S1 and S2 only",
+          "is_correct": true,
+          "explanation": "S1 completes the main loop, S2 connects B2."
+        },
+        {
+          "label": "B",
+          "option_text": "S1 and S3 only",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "C",
+          "option_text": "S2 and S3 only",
+          "is_correct": false,
+          "explanation": null
+        },
+        {
+          "label": "D",
+          "option_text": "S1, S2 and S3",
+          "is_correct": false,
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 6,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circular motion",
+        "refraction",
+        "calorimetry",
+        "sound",
+        "resistivity",
+        "radioactivity"
+      ],
+      "question_markdown": "Complete the following by choosing the correct answers from the bracket:\n(a) Friction acts __________ [tangential / radial] to a car undergoing circular motion.\n(b) A glass prism is immersed in water. The angle of minimum deviation will __________ [decrease / increase].\n(c) The CGS unit of specific heat capacity is _________ [erg g⁻¹ K⁻¹ / cal/g K⁻¹].\n(d) The minimum distance for distinct echo formation is __________ [greater / lesser] in water as compared to air.\n(e) Two copper wires can have different resistivity if they have different __________ [lengths / temperatures].\n(f) Nuclear __________ [fusion / fission] is possible at ordinary temperature and pressure.",
+      "solution_markdown": "(a) radial (provides centripetal force)\n(b) decrease (relative refractive index decreases)\n(c) cal/g K⁻¹\n(d) greater (speed of sound is higher in water)\n(e) temperatures (resistivity depends on temperature, not length)\n(f) fission",
+      "marking_breakdown": [
+        {
+          "step": "Each correct fill-up",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers"
+      ],
+      "question_markdown": "Match the movement of the body part in Column A to the class of lever in Column B.\n\n| Column A | Column B |\n| :--- | :--- |\n| (a) Nodding head | 1. Class III |\n| (b) Lifting body weight on your toes | 2. Class II |\n| | 3. Class I |",
+      "solution_markdown": "(a) Nodding head -> Class I lever (Fulcrum is between Effort and Load).\n(b) Lifting body weight on your toes -> Class II lever (Load is between Fulcrum and Effort).",
+      "marking_breakdown": [
+        {
+          "step": "Correct match for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Correct match for (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "loudness",
+        "pitch",
+        "quality"
+      ],
+      "question_markdown": "Analyse the displacement position graph and answer the questions that follow. Find two figures that show:\n(a) sound of same loudness and pitch but different quality.\n(b) sound of same pitch but different loudness.",
+      "solution_markdown": "(a) Figures **a and c** show the same amplitude (loudness) and same wavelength (pitch) but different wave shapes (quality).\n(b) Figures **a and b** (or c and d) show the same wavelength (pitch) but different amplitudes (loudness).",
+      "marking_breakdown": [
+        {
+          "step": "Correct identification for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Correct identification for (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-lenses",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "lenses",
+        "refractive index"
+      ],
+      "question_markdown": "(a) Refer to the diagram given below. A lens is made of two materials of different refractive indices (µ1, µ2) as shown. If the rays are coming from a distant object, then how many images will be formed?\n(b) A glass lens always forms a virtual, erect, and diminished image of an object kept in front of it. Identify the lens.",
+      "solution_markdown": "(a) 2 images will be formed (one for each refractive index as they will have different focal lengths).\n(b) Concave lens.",
+      "marking_breakdown": [
+        {
+          "step": "Correct number of images",
+          "marks": 1
+        },
+        {
+          "step": "Correct lens identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrical energy",
+        "power"
+      ],
+      "question_markdown": "The image given below displays kilowatt-hour meter readings recorded at two distinct points in time (00856 and 01567). Assuming a continuously running 2000W air conditioner as the sole electrical device in use, calculate the time interval, in hours, between these two meter readings.",
+      "solution_markdown": "Energy consumed = Final reading - Initial reading = $1567 - 856 = 711$ kWh.\nPower $P = 2000$ W = $2$ kW.\nTime $t = \\frac{\\text{Energy}}{\\text{Power}} = \\frac{711 \\text{ kWh}}{2 \\text{ kW}} = 355.5$ hours.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of energy consumed (711 kWh)",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of time (355.5 hours)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure power is converted from Watts to kiloWatts to match the kWh unit.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "centre of gravity"
+      ],
+      "question_markdown": "ABCDE is a regular pentagon with its centre of gravity (CG) at O. What will be the most probable position (W, X, Y, Z or O) of the new centre of gravity:\n(a) if a piece of clay is attached at point A?\n(b) if the pentagon is cut along the line PQ? (CG of the remaining part DCBQPE)",
+      "solution_markdown": "(a) **X** (The CG shifts towards the added mass at A).\n(b) **Z** (The CG shifts away from the removed portion APQ).",
+      "marking_breakdown": [
+        {
+          "step": "Correct position for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Correct position for (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electromagnets",
+        "magnetic attraction"
+      ],
+      "question_markdown": "The diagram given below shows a copper wire wound around a U-shape soft iron bar. An iron pin is brought near the arrangement. First Source P (AC) and then Source Q (DC) are connected across AB, each operating independently.\n(a) State True or False: Source P as well as Source Q, when connected across AB, can attract the iron pin.\n(b) Justify your answer to (a) with a suitable reason.",
+      "solution_markdown": "(a) True.\n(b) Both AC and DC sources produce a magnetic field in the coil. The attraction of a magnetic material (iron pin) depends on the presence of a magnetic field, not on the polarity or direction of the field (which changes in AC).",
+      "marking_breakdown": [
+        {
+          "step": "Correct True/False statement",
+          "marks": 1
+        },
+        {
+          "step": "Valid justification regarding magnetic field production",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "specific heat capacity",
+        "heat graphs"
+      ],
+      "question_markdown": "Blocks of identical material, having masses m, 2m, 3m, 4m, and 5m are heated to 150°C, and then cooled to 50°C.\n(a) Draw the nature of the graph connecting the amount of heat released vs the mass of the blocks.\n(b) Write the mathematical expression that enables the determination of the specific heat capacity using the graph.",
+      "solution_markdown": "(a) The graph is a straight line passing through the origin $(0,0)$ because $Q = mc\\Delta T$, so $Q \\propto m$ for constant $\\Delta T$.\n(b) Specific heat capacity $c = \\frac{\\text{slope of the graph}}{\\Delta T} = \\frac{\\text{slope}}{100}$ (since $\\Delta T = 150 - 50 = 100$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct linear graph through origin",
+          "marks": 1
+        },
+        {
+          "step": "Correct expression for c using slope",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(vi)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "nuclear reactions",
+        "fission"
+      ],
+      "question_markdown": "(a) When $^6Li_3$ is bombarded with a neutron, it produces $^4He_2$ and an isotope of hydrogen. Write the notation for the hydrogen isotope formed.\n(b) Fill in the blank: The mass of the reactants in a fission reaction is __________ (greater /less) than the mass of the products.",
+      "solution_markdown": "(a) Reaction: $^6Li_3 + ^1n_0 \\rightarrow ^4He_2 + ^3H_1$. The isotope is Tritium ($^3H_1$).\n(b) greater (The mass defect is converted into energy).",
+      "marking_breakdown": [
+        {
+          "step": "Correct notation for Tritium",
+          "marks": 1
+        },
+        {
+          "step": "Correct fill-up (greater)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(vii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "total internal reflection",
+        "optical fibres"
+      ],
+      "question_markdown": "(a) Name the optical phenomenon that allows light signals to remain confined within the fibre optic cables during transmission.\n(b) List the two main conditions necessary for this phenomenon to occur.",
+      "solution_markdown": "(a) Total Internal Reflection (TIR).\n(b) 1. Light must travel from a denser medium to a rarer medium. 2. The angle of incidence must be greater than the critical angle for the pair of media.",
+      "marking_breakdown": [
+        {
+          "step": "Naming TIR",
+          "marks": 1
+        },
+        {
+          "step": "Condition 1 (Denser to Rarer)",
+          "marks": 1
+        },
+        {
+          "step": "Condition 2 (i > C)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "refraction-plane-surfaces",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "refractive index",
+        "speed of light",
+        "wavelength"
+      ],
+      "question_markdown": "A diagram shows a ray of light travelling through three different transparent media having refractive indices μ₁, μ₂ and μ₃ as shown. Points Q and R are points on the surfaces separating the media. Given PQ || RS.\n(a) Among the three media shown, in which medium is the speed of light minimum?\n(b) As the ray of light travels from medium 1 to medium 2, how does the wavelength of light change? (State whether it increases, decreases, or remains constant.)\n(c) State the relationship between the refractive indices μ₁ and μ₃ that ensures the emergent ray (RS) is parallel to the incident ray (PQ).",
+      "solution_markdown": "(a) Medium 2 (The ray bends most towards the normal, indicating it is the densest medium where speed is minimum).\n(b) Decreases (As it enters a denser medium, speed decreases, and since frequency is constant, wavelength decreases).\n(c) $\\mu_1 = \\mu_3$.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Medium 2",
+          "marks": 1
+        },
+        {
+          "step": "Stating wavelength decreases",
+          "marks": 1
+        },
+        {
+          "step": "Stating μ₁ = μ₃",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "spectrum",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "prism",
+        "angle of minimum deviation"
+      ],
+      "question_markdown": "The diagram below shows two graphs showing variation in angle of deviation against angle of incidence for two colours of light (blue, orange) while passing through the same prism.\n(a) State with a reason whether a = b , a < b , or a > b.\n(b) If we increase the angle of the prism then what is the effect on the values of a and b?",
+      "solution_markdown": "(a) $a > b$. Reason: 'a' represents the minimum deviation for blue light and 'b' for orange light. Angle of minimum deviation is inversely proportional to wavelength. Since $\\lambda_{blue} < \\lambda_{orange}$, $\\delta_{m(blue)} > \\delta_{m(orange)}$.\n(b) Both values 'a' and 'b' will increase (as $\\delta_m$ increases with prism angle A).",
+      "marking_breakdown": [
+        {
+          "step": "Stating a > b with reason",
+          "marks": 2
+        },
+        {
+          "step": "Stating values increase",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "refraction-lenses",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "lens formula",
+        "magnification"
+      ],
+      "question_markdown": "A candle and a screen are placed 90 cm apart. Steve placed a lens between them such that a clear image is formed on the screen and the image is twice the size of the object.\n(a) Which type of lens is used by Steve?\n(b) Write an equation relating the object distance u, image distance v, and the distance between the candle and the screen.\n(c) State the ratio between the image distance v and the object distance u.\n(d) Calculate the image distance.",
+      "solution_markdown": "(a) Convex lens (only a convex lens can form a real image on a screen).\n(b) $v + u = 90$ (taking magnitudes of distances).\n(c) Magnification $m = \\frac{v}{u} = 2 \\implies v = 2u$.\n(d) Substitute $v=2u$ in $v+u=90$: \n$2u + u = 90 \\implies 3u = 90 \\implies u = 30$ cm.\n$v = 90 - 30 = 60$ cm.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Convex lens",
+          "marks": 1
+        },
+        {
+          "step": "Equation v + u = 90",
+          "marks": 1
+        },
+        {
+          "step": "Ratio v/u = 2",
+          "marks": 1
+        },
+        {
+          "step": "Final calculation v = 60 cm",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Sign convention should be used for the lens formula, but for the physical distance between object and screen, magnitudes are added.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "refraction-lenses",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ray diagrams",
+        "concave lens"
+      ],
+      "question_markdown": "Draw a ray diagram to show the formation of an image by a concave lens when the object is placed between F and 2F.",
+      "solution_markdown": "The diagram should show:\n1. A ray parallel to the principal axis diverging as if coming from the first focus (F1).\n2. A ray passing through the optical center (O) undeviated.\n3. The intersection of virtual rays forming a virtual, erect, and diminished image between F and O on the same side as the object.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Ray 1 (parallel then diverging)",
+          "marks": 1
+        },
+        {
+          "step": "Correct Ray 2 (through optical center)",
+          "marks": 1
+        },
+        {
+          "step": "Correct virtual image position and arrows",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Arrows on rays are mandatory for full marks.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "calorimetry",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cooling curve",
+        "phase change"
+      ],
+      "question_markdown": "The diagram below shows a cooling curve for a substance X:\n(a) State the temperature at which the substance condenses.\n(b) Mention the temperature range in which the substance is in its liquid state.\n(c) State True or False: The amount of heat released when a substance is cooled by 10°C in its liquid state is greater than the heat released when it is cooled by the same amount in its solid state.",
+      "solution_markdown": "(a) 150°C (The first horizontal plateau where phase change occurs).\n(b) 150°C to 60°C.\n(c) True (Specific heat capacity of liquid state is generally higher than solid state).",
+      "marking_breakdown": [
+        {
+          "step": "Correct condensation temperature",
+          "marks": 1
+        },
+        {
+          "step": "Correct liquid range",
+          "marks": 1
+        },
+        {
+          "step": "Correct True/False",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "calorimetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "principle of calorimetry"
+      ],
+      "question_markdown": "In an experiment to measure the temperature of the flame of a Bunsen burner, a lump of copper of mass 0.12 kg is heated on the flame for a long time. The copper then is quickly transferred into a beaker of negligible heat capacity containing 0.84 kg of water and the temperature of the water rose from 15°C to 35°C. Calculate the temperature of the flame. \n[Given sp. Heat capacity of copper = 0.4 Jg⁻¹ °C⁻¹, Sp. Heat capacity of water = 4.2 Jg⁻¹ °C⁻¹.]",
+      "solution_markdown": "Let flame temperature be $t$.\nHeat lost by Copper = $m_c c_c (t - 35) = 120 \\text{ g} \\times 0.4 \\times (t - 35)$\nHeat gained by Water = $m_w c_w (35 - 15) = 840 \\text{ g} \\times 4.2 \\times 20$\nBy Principle of Calorimetry: $48(t - 35) = 70560$\n$t - 35 = 1470 \\implies t = 1505^\\circ C$.",
+      "marking_breakdown": [
+        {
+          "step": "Expression for heat lost by Cu",
+          "marks": 1
+        },
+        {
+          "step": "Expression for heat gained by water",
+          "marks": 1
+        },
+        {
+          "step": "Equating and solving for (t-35)",
+          "marks": 1
+        },
+        {
+          "step": "Final answer 1505°C",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure mass units (kg to g) match the specific heat capacity units (J/g°C).",
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "force",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "moments",
+        "equilibrium"
+      ],
+      "question_markdown": "A metal rod AB of length 80 cm is balanced at 45 cm from the end A with 100 gf weights suspended from the two ends.\n(a) If this rod is cut at the centre C, then compare the weight of AC to the weight of BC. (Use >, < or =)\n(b) Give a reason for your answer in (a).",
+      "solution_markdown": "(a) Weight of AC < weight of BC.\n(b) The rod is balanced at 45 cm, which is to the right of the geometric center (40 cm). This means the center of gravity of the rod itself is to the right of the center, implying the right side (BC) is heavier.",
+      "marking_breakdown": [
+        {
+          "step": "Correct comparison (<)",
+          "marks": 1
+        },
+        {
+          "step": "Reasoning based on torque arm or CG position",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "work-energy-power",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "work done by gravity"
+      ],
+      "question_markdown": "For each of the following scenarios, state whether the work done by gravity is positive, negative, or zero.\n(a) A person walks on a levelled road.\n(b) A person climbs a ladder.\n(c) A car in a neutral gear is coming down the slope.",
+      "solution_markdown": "(a) Zero (Force of gravity is perpendicular to displacement).\n(b) Negative (Force of gravity is opposite to the vertical displacement).\n(c) Positive (Component of gravity is in the direction of displacement).",
+      "marking_breakdown": [
+        {
+          "step": "Each correct state",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "work-energy-power",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "kinetic energy",
+        "work-energy theorem"
+      ],
+      "question_markdown": "An empty supermarket trolley of mass 10 kg is moving with a speed of 8 m s⁻¹. An identical trolley is loaded with 10 kg of goods and moves with a speed of 4 m s⁻¹. Both trolleys are brought to rest over the same stopping distance.\n(a) Calculate the kinetic energy of the empty trolley.\n(b) Calculate the kinetic energy of the loaded trolley.\n(c) Compare the braking force required to stop the empty trolley and the loaded trolley.\n(d) Name the principle applied in solving part (c).",
+      "solution_markdown": "(a) $KE_{empty} = \\frac{1}{2} \\times 10 \\times 8^2 = 320$ J.\n(b) $KE_{loaded} = \\frac{1}{2} \\times (10+10) \\times 4^2 = \\frac{1}{2} \\times 20 \\times 16 = 160$ J.\n(c) Work done by braking force $F \\times s = \\Delta KE$. Since $s$ is same, $F \\propto KE$. \n$F_{empty} : F_{loaded} = 320 : 160 = 2 : 1$.\n(d) Work-energy theorem.",
+      "marking_breakdown": [
+        {
+          "step": "KE empty calculation",
+          "marks": 1
+        },
+        {
+          "step": "KE loaded calculation",
+          "marks": 1
+        },
+        {
+          "step": "Force comparison (2:1)",
+          "marks": 1
+        },
+        {
+          "step": "Naming Work-energy theorem",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "machines",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "levers",
+        "mechanical advantage"
+      ],
+      "question_markdown": "A bar of length 120 cm is used as a lever to raise a load placed at point P. Seven equidistant points are marked along the bar: P, Q, R, S, T, U, and V, each 20 cm apart. You are permitted to place the fulcrum at any of the marked points and exert the effort at a different point.\n(a) Specify the fulcrum and effort points that yield the greatest mechanical advantage.\n(b) Based on the lever arrangement identified in part (a), calculate the maximum mechanical advantage using the distances shown in the diagram.\n(c) To which class of lever does this arrangement belong?",
+      "solution_markdown": "(a) Fulcrum at **Q** and Effort at **V**.\n(b) Load arm (PQ) = 20 cm. Effort arm (QV) = 100 cm. $MA = \\frac{\\text{Effort Arm}}{\\text{Load Arm}} = \\frac{100}{20} = 5$.\n(c) Class I lever (Fulcrum Q is between Load P and Effort V).",
+      "marking_breakdown": [
+        {
+          "step": "Specifying Q and V",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of MA = 5",
+          "marks": 1
+        },
+        {
+          "step": "Identifying Class I",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "sound",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "echo"
+      ],
+      "question_markdown": "A boy is located asymmetrically between two parallel walls, closer to the left wall than the right. If he claps, the time interval between successive echoes is 0.25 s, then find the value of X in metres. [speed of sound in air = 340 m/s.]",
+      "solution_markdown": "Time for echo from right wall ($t_2$) = $\\frac{2 \\times 68}{340} = 0.4$ s.\nSuccessive echo interval = $t_2 - t_1 = 0.25$ s.\n$0.4 - t_1 = 0.25 \\implies t_1 = 0.15$ s.\n$t_1 = \\frac{2X}{340} \\implies 0.15 = \\frac{2X}{340} \\implies 2X = 51 \\implies X = 25.5$ m.",
+      "marking_breakdown": [
+        {
+          "step": "Time for 68m echo (0.4s)",
+          "marks": 1
+        },
+        {
+          "step": "Time for X echo (0.15s)",
+          "marks": 1
+        },
+        {
+          "step": "Final calculation X = 25.5m",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "sound",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "resonance",
+        "natural frequency"
+      ],
+      "question_markdown": "Two wires A and B of the same material and length are fixed to a wooden board and stretched under the same tension. The cross-sectional area of wire A is greater than that of wire B. When set into vibration using identical tuning forks of frequency 300 Hz, only wire B produces a loud sound.\n(a) Name and explain the phenomenon responsible for the loud sound produced by wire B.\n(b) A loud sound is heard from wire A when the experiment is repeated using a tuning fork of frequency f. Is ‘f’ greater than, less than or equal to 300 Hz? Justify your answer.",
+      "solution_markdown": "(a) Resonance. The natural frequency of wire B matches the frequency of the tuning fork (300 Hz), causing it to vibrate with maximum amplitude.\n(b) $f < 300$ Hz. Wire A is thicker (greater area) than wire B. Natural frequency is inversely proportional to the square root of mass per unit length (or radius). Since A is thicker, its natural frequency is lower than B.",
+      "marking_breakdown": [
+        {
+          "step": "Naming Resonance and explanation",
+          "marks": 2
+        },
+        {
+          "step": "Stating f < 300 Hz",
+          "marks": 1
+        },
+        {
+          "step": "Justification based on thickness/mass per unit length",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ohm's law",
+        "parallel circuits"
+      ],
+      "question_markdown": "The below diagram shows the part of a complete circuit. The ammeter reads 1A. Calculate:\n(a) the current I1 through the 3Ω resistor.\n(b) the total current I in the circuit.\n(c) State True or False: When the switch (S) is opened and the entire current flows through the 6Ω resistor, the ammeter reading will be (1+I1).",
+      "solution_markdown": "(a) Voltage across 6Ω = $1 \\text{ A} \\times 6 \\text{ } \\Omega = 6$ V. Since resistors are in parallel, voltage across 3Ω is also 6V. $I_1 = \\frac{6 \\text{ V}}{3 \\text{ } \\Omega} = 2$ A.\n(b) Total current $I = 1 \\text{ A} + I_1 = 1 + 2 = 3$ A.\n(c) False. Opening the switch increases the total resistance of the circuit, which decreases the total current drawn from the source.",
+      "marking_breakdown": [
+        {
+          "step": "Calculation of I1 = 2A",
+          "marks": 1
+        },
+        {
+          "step": "Calculation of I = 3A",
+          "marks": 1
+        },
+        {
+          "step": "Stating False",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "household-circuits",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "earthing",
+        "fuses"
+      ],
+      "question_markdown": "An appliance with a metal covering, rated at 2 kW, 220 V, is to be connected in a circuit. Given below are two diagrams (R & S) depicting different circuit configurations.\n(a) Identify the safest circuit.\n(b) Write two reasons, supported by mathematical calculations, where applicable, to justify your choice.",
+      "solution_markdown": "(a) Circuit **S**.\n(b) 1. In S, the metal body is earthed, providing safety against shock. 2. Current $I = \\frac{P}{V} = \\frac{2000}{220} \\approx 9.09$ A. Circuit S uses a 10A fuse which is appropriate, whereas R uses an 8A fuse which will blow under normal operation.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying S",
+          "marks": 1
+        },
+        {
+          "step": "Reason 1 (Earthing)",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2 (Fuse calculation 9.09A)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "current-electricity",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "resistance",
+        "electrical power",
+        "heating effect"
+      ],
+      "question_markdown": "A Nichrome wire X with length (l) and cross-sectional area (A) is connected to a 10 V source and another Nichrome wire Y with length (2 l) and cross-sectional area (A/2), is connected to a 20 V source.\n(a) Compare the resistances of wires X and Y. [Given that the resistivity of Nichrome is (ρ).]\n(b) Compare the electrical power consumed by each wire.\n(c) Compare the masses of these wires. [Given that the density of nichrome is d.]\n(d) State True or False: Wire X and wire Y both show the same rise in temperature at the same time.",
+      "solution_markdown": "(a) $R_X = \\rho \\frac{l}{A}$. $R_Y = \\rho \\frac{2l}{A/2} = 4 \\rho \\frac{l}{A} = 4R_X$. Ratio $R_X : R_Y = 1 : 4$.\n(b) $P_X = \\frac{10^2}{R_X} = \\frac{100}{R_X}$. $P_Y = \\frac{20^2}{R_Y} = \\frac{400}{4R_X} = \\frac{100}{R_X}$. Ratio $P_X : P_Y = 1 : 1$.\n(c) $m_X = d \\times l \\times A$. $m_Y = d \\times 2l \\times \\frac{A}{2} = d \\times l \\times A$. Ratio $m_X : m_Y = 1 : 1$.\n(d) True. Since power (heat per unit time) and mass are the same, and they are the same material (same specific heat), the temperature rise $\\Delta T = \\frac{P \\times t}{mc}$ will be the same.",
+      "marking_breakdown": [
+        {
+          "step": "Resistance comparison (1:4)",
+          "marks": 1
+        },
+        {
+          "step": "Power comparison (1:1)",
+          "marks": 1
+        },
+        {
+          "step": "Mass comparison (1:1)",
+          "marks": 1
+        },
+        {
+          "step": "Stating True with reasoning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "current-electricity",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "series and parallel circuits",
+        "power in bulbs"
+      ],
+      "question_markdown": "Three bulbs of powers P1, P2 and P3 (P1<P2<P3) are connected in a certain way such that P3 glows the brightest.\n(a) What type of connection exists between these bulbs?\n(b) Compare the voltages (V1, V2, V3) across these bulbs. (Use >, < or =)\n(c) Will the circuit still function if one of the bulbs is fused?",
+      "solution_markdown": "(a) Parallel connection (In parallel, the bulb with the highest rated power glows brightest).\n(b) $V_1 = V_2 = V_3$ (Voltage is same in parallel).\n(c) Yes.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Parallel",
+          "marks": 1
+        },
+        {
+          "step": "Stating V1 = V2 = V3",
+          "marks": 1
+        },
+        {
+          "step": "Stating Yes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In series, the bulb with the lowest power rating glows brightest because it has the highest resistance.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electromagnetism",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electromagnetic induction"
+      ],
+      "question_markdown": "Study the diagram and answer the following questions:\n(a) In the given circuit when the key is closed, the galvanometer in the coil B shows momentary deflection. Give a reason for this deflection.\n(b) How will the galvanometer deflect if the variable resistance in the closed circuit is decreased? (in the same direction / in the opposite direction)\n(c) Give a reason for your answer to (b).",
+      "solution_markdown": "(a) Momentary deflection occurs because the magnetic flux linked with coil B changes when the current in coil A starts/stops.\n(b) In the same direction.\n(c) Decreasing resistance increases the current in coil A, which increases the magnetic flux through coil B, causing a deflection in the same direction as when the circuit was first closed.",
+      "marking_breakdown": [
+        {
+          "step": "Reason: Change in magnetic flux",
+          "marks": 1
+        },
+        {
+          "step": "Direction: Same direction",
+          "marks": 1
+        },
+        {
+          "step": "Reason: Increase in current/flux",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "radioactivity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "radioactive decay",
+        "isotopes",
+        "beta decay"
+      ],
+      "question_markdown": "The graph given below illustrates the correlation between the number of protons (x-axis) and the number of neutrons (y-axis) for elements A, B, C, D, and E in the periodic table.\n(a) Identify the radioactive radiation emitted when element C decays into element E. Represent this using a nuclear reaction.\n(b) What is the special name given to elements like D and E?\n(c) If element C transforms into element B by emitting a radioactive ray, how will this ray behave in an electric field?",
+      "solution_markdown": "(a) Beta radiation ($\\beta$). Reaction: $^{238}_{92}C \\rightarrow ^{238}_{93}E + ^{0}_{-1}\\beta$. (C has Z=92, N=146; E has Z=93, N=145).\n(b) Isotopes (They have the same number of protons, Z=93).\n(c) Element C (Z=92, N=146) to B (Z=90, N=144) is Alpha decay. Alpha rays are positively charged and will deflect towards the negative plate in an electric field.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Beta and reaction",
+          "marks": 2
+        },
+        {
+          "step": "Naming Isotopes",
+          "marks": 1
+        },
+        {
+          "step": "Behavior in electric field (towards negative)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    }
+  ]
+}
