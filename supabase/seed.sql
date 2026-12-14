@@ -8,12 +8,12 @@ values
   ('physics', 'Physics', 'PHY', 'Force, Work & Energy, Light, Sound, Electricity, Magnetism & Modern Physics.', 'Check sign conventions for lenses and mirrors; Radioactivity decay equations follow current CISCE guidelines.', true, 2),
   ('chemistry', 'Chemistry', 'CHEM', 'Periodic Table, Chemical Bonding, Acids/Bases/Salts, Mole Concept & Organic Chemistry.', 'Focus on exact precipitate colors, balanced equations, and IUPAC nomenclature.', true, 3),
   ('computer-applications', 'Computer Applications', 'COMP', 'Java OOP, Class & Objects, Constructors, Arrays, String Handling & Library Methods.', 'Every 15-mark Section B program requires a Variable Description Table for full credit.', true, 4),
-  ('biology', 'Biology', 'BIO', 'Cell Cycle, Genetics, Plant Physiology, Human Anatomy & Pollution.', null, false, 5),
-  ('english-literature', 'English Literature', 'LIT', 'Drama (Julius Caesar), Treasure Chest Short Stories & Poems.', null, false, 6),
-  ('english-language', 'English Language', 'LANG', 'Composition, Formal/Informal Letters, Notice & Email, Comprehension & Grammar.', null, false, 7),
-  ('history-civics', 'History & Civics', 'HIST', 'Union Parliament, Executive, Judiciary, Indian National Movement & Contemporary World.', null, false, 8),
-  ('geography', 'Geography', 'GEOG', 'Toposheet Interpretation, Map of India, Climate, Soils, Water, Transport & Waste.', null, false, 9),
-  ('economics', 'Economics', 'ECON', 'Productive Mechanism, Theory of Demand & Supply, Banking, Inflation & Consumer Awareness.', null, false, 10)
+  ('biology', 'Biology', 'BIO', 'Cell Cycle, Genetics, Plant Physiology, Human Anatomy & Pollution.', null, true, 5),
+  ('english-literature', 'English Literature', 'LIT', 'Drama (Julius Caesar), Treasure Chest Short Stories & Poems.', 'Current CISCE syllabus covers Julius Caesar (Acts III–V) and Treasure Chest.', true, 6),
+  ('english-language', 'English Language', 'LANG', 'Composition, Formal/Informal Letters, Notice & Email, Comprehension & Grammar.', 'Organized by writing format & grammar skill rather than chapters.', true, 7),
+  ('history-civics', 'History & Civics', 'HIST', 'Union Parliament, Executive, Judiciary, Indian National Movement & Contemporary World.', null, true, 8),
+  ('geography', 'Geography', 'GEOG', 'Toposheet Interpretation, Map of India, Climate, Soils, Water, Transport & Waste.', 'Part I (30 marks) is compulsory: Topographical Map + Map of India.', true, 9),
+  ('economics', 'Economics', 'ECON', 'Productive Mechanism, Theory of Demand & Supply, Banking, Inflation & Consumer Awareness.', null, true, 10)
 on conflict (slug) do update set
   name = excluded.name,
   short_code = excluded.short_code,
@@ -26,14 +26,29 @@ on conflict (slug) do update set
 with s as (select id, slug from public.subjects)
 insert into public.units (subject_id, slug, name, unit_type, order_index, weightage_min, weightage_max, is_removed_from_syllabus)
 values
-  -- Mathematics
-  ((select id from s where slug = 'mathematics'), 'gst', 'Goods & Services Tax (GST)', 'chapter', 1, 4, 6, false),
-  ((select id from s where slug = 'mathematics'), 'banking', 'Banking (Recurring Deposit)', 'chapter', 2, 3, 4, false),
+  -- Mathematics (22 chapters aligned with CISCE Class X / Selina Concise syllabus)
+  ((select id from s where slug = 'mathematics'), 'gst', 'Goods and Services Tax (GST)', 'chapter', 1, 4, 6, false),
+  ((select id from s where slug = 'mathematics'), 'banking', 'Banking (Recurring Deposit Accounts)', 'chapter', 2, 3, 4, false),
   ((select id from s where slug = 'mathematics'), 'shares-dividends', 'Shares and Dividends', 'chapter', 3, 4, 6, false),
-  ((select id from s where slug = 'mathematics'), 'quadratic-equations', 'Quadratic Equations', 'chapter', 4, 6, 8, false),
-  ((select id from s where slug = 'mathematics'), 'trigonometry', 'Trigonometry (Identities & Heights)', 'chapter', 5, 10, 12, false),
-  ((select id from s where slug = 'mathematics'), 'mensuration', 'Mensuration (Cylinder, Cone, Sphere)', 'chapter', 6, 8, 10, false),
-  ((select id from s where slug = 'mathematics'), 'statistics-probability', 'Statistics & Probability', 'chapter', 7, 10, 12, false),
+  ((select id from s where slug = 'mathematics'), 'linear-inequations', 'Linear Inequations', 'chapter', 4, 3, 4, false),
+  ((select id from s where slug = 'mathematics'), 'quadratic-equations', 'Quadratic Equations', 'chapter', 5, 6, 8, false),
+  ((select id from s where slug = 'mathematics'), 'ratio-proportion', 'Ratio and Proportion', 'chapter', 6, 4, 6, false),
+  ((select id from s where slug = 'mathematics'), 'factorisation', 'Remainder and Factor Theorems', 'chapter', 7, 3, 4, false),
+  ((select id from s where slug = 'mathematics'), 'matrices', 'Matrices', 'chapter', 8, 4, 6, false),
+  ((select id from s where slug = 'mathematics'), 'ap-gp', 'Arithmetic and Geometric Progressions (AP & GP)', 'chapter', 9, 6, 8, false),
+  ((select id from s where slug = 'mathematics'), 'reflection', 'Coordinate Geometry: Reflection', 'chapter', 10, 3, 4, false),
+  ((select id from s where slug = 'mathematics'), 'section-midpoint-formula', 'Section and Mid-Point Formula', 'chapter', 11, 3, 4, false),
+  ((select id from s where slug = 'mathematics'), 'equation-of-line', 'Equation of a Straight Line', 'chapter', 12, 4, 6, false),
+  ((select id from s where slug = 'mathematics'), 'similarity', 'Similarity (Triangles & Size Transformation)', 'chapter', 13, 6, 8, false),
+  ((select id from s where slug = 'mathematics'), 'loci', 'Loci (Locus and its Constructions)', 'chapter', 14, 3, 4, false),
+  ((select id from s where slug = 'mathematics'), 'circles', 'Circles (Angle & Cyclic Properties)', 'chapter', 15, 6, 8, false),
+  ((select id from s where slug = 'mathematics'), 'tangents-chords', 'Tangents and Intersecting Chords', 'chapter', 16, 4, 6, false),
+  ((select id from s where slug = 'mathematics'), 'constructions', 'Constructions (Tangents, Circumcircle & Incircle)', 'chapter', 17, 3, 4, false),
+  ((select id from s where slug = 'mathematics'), 'mensuration', 'Mensuration (Cylinder, Cone and Sphere)', 'chapter', 18, 8, 10, false),
+  ((select id from s where slug = 'mathematics'), 'trigonometry', 'Trigonometrical Identities & Tables', 'chapter', 19, 6, 8, false),
+  ((select id from s where slug = 'mathematics'), 'heights-distances', 'Heights and Distances', 'chapter', 20, 4, 6, false),
+  ((select id from s where slug = 'mathematics'), 'statistics', 'Measures of Central Tendency (Mean, Median, Mode, Ogive)', 'chapter', 21, 8, 10, false),
+  ((select id from s where slug = 'mathematics'), 'probability', 'Probability', 'chapter', 22, 3, 4, false),
 
   -- Physics
   ((select id from s where slug = 'physics'), 'force-work-power', 'Force, Work, Energy & Power', 'chapter', 1, 12, 15, false),
@@ -56,8 +71,52 @@ values
   ((select id from s where slug = 'computer-applications'), 'user-defined-methods', 'User-Defined Methods & Overloading', 'chapter', 2, 15, 18, false),
   ((select id from s where slug = 'computer-applications'), 'arrays', 'Arrays (Single & Double Dimensional)', 'chapter', 3, 20, 25, false),
   ((select id from s where slug = 'computer-applications'), 'string-handling', 'String Handling & Library Classes', 'chapter', 4, 20, 25, false),
-  ((select id from s where slug = 'computer-applications'), 'encapsulation-iteration', 'Loops, Conditionals & Encapsulation', 'chapter', 5, 12, 15, false)
-on conflict (subject_id, slug) do nothing;
+  ((select id from s where slug = 'computer-applications'), 'encapsulation-iteration', 'Loops, Conditionals & Encapsulation', 'chapter', 5, 12, 15, false),
+
+  -- Biology
+  ((select id from s where slug = 'biology'), 'cell-cycle-genetics', 'Cell Cycle, Cell Division & Genetics', 'chapter', 1, 12, 15, false),
+  ((select id from s where slug = 'biology'), 'plant-physiology', 'Plant Physiology (Absorption, Transpiration, Photosynthesis)', 'chapter', 2, 18, 22, false),
+  ((select id from s where slug = 'biology'), 'human-anatomy', 'Human Anatomy & Physiology (Circulatory, Excretory, Nervous)', 'chapter', 3, 30, 35, false),
+  ((select id from s where slug = 'biology'), 'endocrine-reproductive', 'Endocrine & Reproductive Systems', 'chapter', 4, 12, 15, false),
+  ((select id from s where slug = 'biology'), 'population-pollution', 'Human Evolution, Population & Pollution', 'chapter', 5, 8, 10, false),
+
+  -- English Literature
+  ((select id from s where slug = 'english-literature'), 'julius-caesar', 'Drama: Julius Caesar (Acts III–V)', 'section', 1, 32, 36, false),
+  ((select id from s where slug = 'english-literature'), 'treasure-chest-prose', 'Treasure Chest: Short Stories', 'section', 2, 22, 26, false),
+  ((select id from s where slug = 'english-literature'), 'treasure-chest-poetry', 'Treasure Chest: Poems', 'section', 3, 22, 26, false),
+
+  -- English Language
+  ((select id from s where slug = 'english-language'), 'composition', 'Composition (Essay Writing)', 'skill', 1, 20, 20, false),
+  ((select id from s where slug = 'english-language'), 'letter-writing', 'Formal & Informal Letters', 'skill', 2, 10, 10, false),
+  ((select id from s where slug = 'english-language'), 'notice-email', 'Notice & Email Writing', 'skill', 3, 10, 10, false),
+  ((select id from s where slug = 'english-language'), 'comprehension', 'Unseen Comprehension & Precis', 'skill', 4, 20, 20, false),
+  ((select id from s where slug = 'english-language'), 'functional-grammar', 'Functional Grammar (Tenses, Prepositions, Transformation)', 'skill', 5, 20, 20, false),
+
+  -- History & Civics
+  ((select id from s where slug = 'history-civics'), 'union-parliament-executive', 'Civics: Union Parliament & Executive', 'chapter', 1, 18, 22, false),
+  ((select id from s where slug = 'history-civics'), 'judiciary', 'Civics: Supreme Court & High Courts', 'chapter', 2, 8, 10, false),
+  ((select id from s where slug = 'history-civics'), 'indian-national-movement', 'Indian National Movement (1857–1947)', 'chapter', 3, 28, 32, false),
+  ((select id from s where slug = 'history-civics'), 'contemporary-world', 'Contemporary World (World Wars, UN & NAM)', 'chapter', 4, 18, 22, false),
+
+  -- Geography
+  ((select id from s where slug = 'geography'), 'toposheet', 'Topographical Map Interpretation', 'skill', 1, 10, 10, false),
+  ((select id from s where slug = 'geography'), 'map-of-india', 'Map of India', 'skill', 2, 10, 10, false),
+  ((select id from s where slug = 'geography'), 'climate-soils-vegetation', 'Climate, Soils & Natural Vegetation', 'chapter', 3, 20, 30, false),
+  ((select id from s where slug = 'geography'), 'water-minerals-agriculture', 'Water Resources, Minerals & Agriculture', 'chapter', 4, 20, 30, false),
+  ((select id from s where slug = 'geography'), 'industries-transport-waste', 'Manufacturing Industries, Transport & Waste Management', 'chapter', 5, 20, 30, false),
+
+  -- Economics
+  ((select id from s where slug = 'economics'), 'productive-mechanism', 'The Productive Mechanism (Factors of Production)', 'chapter', 1, 14, 18, false),
+  ((select id from s where slug = 'economics'), 'demand-supply', 'Theory of Demand & Supply', 'chapter', 2, 18, 22, false),
+  ((select id from s where slug = 'economics'), 'market-banking', 'Market Forms & Banking in India', 'chapter', 3, 18, 22, false),
+  ((select id from s where slug = 'economics'), 'public-finance-inflation', 'Public Finance & Inflation', 'chapter', 4, 16, 20, false),
+  ((select id from s where slug = 'economics'), 'consumer-awareness', 'Consumer Awareness', 'chapter', 5, 8, 12, false)
+on conflict (subject_id, slug) do update set
+  name = excluded.name,
+  unit_type = excluded.unit_type,
+  order_index = excluded.order_index,
+  weightage_min = excluded.weightage_min,
+  weightage_max = excluded.weightage_max;
 
 -- 3. Papers (2016–2026 + Specimen + 2022 Sem 1/2) for the 4 active subjects
 with active_subjects as (
@@ -65,12 +124,11 @@ with active_subjects as (
 ),
 paper_templates (year, paper_type, title, has_marking_scheme, has_solutions, syllabus_warning) as (
   values
-    (2026, 'specimen', '2026 Official Specimen Paper', true, true, null),
+    (2027, 'specimen', '2027 Official Specimen Paper', true, true, null),
+    (2026, 'board', '2026 ICSE Board Paper', true, true, null),
     (2025, 'board', '2025 ICSE Board Paper', true, true, null),
     (2024, 'board', '2024 ICSE Board Paper', true, true, null),
     (2023, 'board', '2023 ICSE Board Paper', true, true, null),
-    (2022, 'sem2_subjective', '2022 Semester 2 (Subjective)', true, true, 'Covid-era reduced syllabus format.'),
-    (2022, 'sem1_mcq', '2022 Semester 1 (MCQ)', true, true, 'Covid-era MCQ-only paper.'),
     (2020, 'board', '2020 ICSE Board Paper', true, true, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
     (2019, 'board', '2019 ICSE Board Paper', true, false, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
     (2018, 'board', '2018 ICSE Board Paper', true, false, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
@@ -82,6 +140,11 @@ select s.id, t.year, t.paper_type, t.title, t.has_marking_scheme, t.has_solution
 from active_subjects s
 cross join paper_templates t
 on conflict (subject_id, year, paper_type) do nothing;
+
+-- Remove 2026 specimen (superseded by 2027 specimen) and 2021/2022 (no papers available)
+delete from public.papers
+where (year = 2026 and paper_type = 'specimen')
+   or year in (2021, 2022);
 
 -- 4. Sample Structured Questions (so Chapter Bank, Global Search & MCQ Sprint work immediately)
 do $seed$

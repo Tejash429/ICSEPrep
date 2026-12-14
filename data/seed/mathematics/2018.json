@@ -1,0 +1,1053 @@
+{
+  "subject_slug": "mathematics",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "matrices",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "matrix-addition",
+        "matrix-equality",
+        "scalar-multiplication"
+      ],
+      "question_markdown": "Find the value of `$x$` and `$y$` if:\n$$2 \\begin{bmatrix} x & 7 \\\\ 9 & y - 5 \\end{bmatrix} + \\begin{bmatrix} 6 & -7 \\\\ 4 & 5 \\end{bmatrix} = \\begin{bmatrix} 10 & 7 \\\\ 22 & 15 \\end{bmatrix}$$",
+      "solution_markdown": "Multiplying the first matrix by 2:\n$$\\begin{bmatrix} 2x & 14 \\\\ 18 & 2y - 10 \\end{bmatrix} + \\begin{bmatrix} 6 & -7 \\\\ 4 & 5 \\end{bmatrix} = \\begin{bmatrix} 10 & 7 \\\\ 22 & 15 \\end{bmatrix}$|\nAdding the matrices on the LHS:\n$$\\begin{bmatrix} 2x + 6 & 14 - 7 \\\\ 18 + 4 & 2y - 10 + 5 \\end{bmatrix} = \\begin{bmatrix} 10 & 7 \\\\ 22 & 15 \\end{bmatrix}$|\n$$\\begin{bmatrix} 2x + 6 & 7 \\\\ 22 & 2y - 5 \\end{bmatrix} = \\begin{bmatrix} 10 & 7 \\\\ 22 & 15 \\end{bmatrix}$|\nComparing corresponding elements:\n$$2x + 6 = 10 \\Rightarrow 2x = 4 \\Rightarrow x = 2$$\n$$2y - 5 = 15 \\Rightarrow 2y = 20 \\Rightarrow y = 10$$\nThus, `$x = 2$` and `$y = 10$`.",
+      "marking_breakdown": [
+        {
+          "step": "Multiplying the matrix by 2 and adding both LHS matrices",
+          "marks": 1
+        },
+        {
+          "step": "Equating corresponding elements to form equations",
+          "marks": 1
+        },
+        {
+          "step": "Solving for x and y correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "banking",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "recurring-deposit",
+        "maturity-value",
+        "interest"
+      ],
+      "question_markdown": "Sonia had a recurring deposit account in a bank and deposited ₹600 per month for $2\\frac{1}{2}$ years. If the rate of interest was $10\\%$ p.a., find the maturity value of this account.",
+      "solution_markdown": "Given:\nMonthly deposit, `$P = 600$`\nTime, `$n = 2\\frac{1}{2}\\text{ years} = 30\\text{ months}$'\nRate, `$r = 10\\%$ p.a.\n\nTotal principal for 1 month:\n$$\\text{Equivalent Principal} = P \\times \\frac{n(n+1)}{2} = 600 \\times \\frac{30 \\times 31}{2} = 600 \\times 465 = 279000$$\n\nInterest, `$I = \\frac{P \\times n(n+1)}{2 \times 12} \\times \\frac{r}{100} = \\frac{279000}{24} \\times \\frac{10}{100} = \\frac{2790}{2.4} = \\text{₹}1162.50$`\n\nTotal deposited amount = `$P \\times n = 600 \\times 30 = \\text{₹}18000$`\n\nMaturity Value = Total Deposit + Interest = `$18000 + 1162.50 = \\text{₹}19162.50$`",
+      "marking_breakdown": [
+        {
+          "step": "Formula for interest or equivalent principal calculation",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of interest",
+          "marks": 1
+        },
+        {
+          "step": "Correct maturity value calculation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "probability",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cards-probability",
+        "prime-numbers",
+        "multiples"
+      ],
+      "question_markdown": "Cards bearing numbers 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20 are kept in a bag. A card is drawn at random from the bag. Find the probability of getting a card which is:\n(i) a prime number.\n(ii) a number divisible by 4.\n(iii) a number that is a multiple of 6.\n(iv) an odd number.",
+      "solution_markdown": "Sample space `$S = \\{2, 4, 6, 8, 10, 12, 14, 16, 18, 20\\}$`, total outcomes `$n(S) = 10$`.\n\n(i) Prime numbers in `$S$` = `{2}`. Number of outcomes = 1.\n$$\\text{Probability} = \\frac{1}{10}$$\n\n(ii) Numbers divisible by 4 = `{4, 8, 12, 16, 20}`. Number of outcomes = 5.\n$$\\text{Probability} = \\frac{5}{10} = \\frac{1}{2}$$\n\n(iii) Multiples of 6 = `{6, 12, 18}`. Number of outcomes = 3.\n$$\\text{Probability} = \\frac{3}{10}$$\n\n(iv) Odd numbers = `{}` (None). Number of outcomes = 0.\n$$\\text{Probability} = \\frac{0}{10} = 0$$",
+      "marking_breakdown": [
+        {
+          "step": "For part (i)",
+          "marks": 1
+        },
+        {
+          "step": "For part (ii)",
+          "marks": 1
+        },
+        {
+          "step": "For part (iii)",
+          "marks": 1
+        },
+        {
+          "step": "For part (iv)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cylinder",
+        "circumference",
+        "volume"
+      ],
+      "question_markdown": "The circumference of the base of a cylindrical vessel is 132 cm and its height is 25 cm. Find the\n(i) radius of the cylinder\n(ii) volume of cylinder. (use $\\pi = \\frac{22}{7}$)",
+      "solution_markdown": "Given circumference `$C = 132\\text{ cm}$', height `$h = 25\\text{ cm}$'.\n(i) Circumference = `$2\\pi r = 132$`\n$$2 \\times \\frac{22}{7} \\times r = 132 \\Rightarrow \\frac{44}{7} r = 132 \\Rightarrow r = \\frac{132 \\times 7}{44} = 21\\text{ cm}$$\n\n(ii) Volume of cylinder = `$\\pi r^2 h = \\frac{22}{7} \\times (21)^2 \\times 25 = \\frac{22}{7} \\times 441 \\times 25 = 22 \\times 63 \\times 25 = 34650\\text{ cm}^3$`",
+      "marking_breakdown": [
+        {
+          "step": "Finding radius using circumference formula",
+          "marks": 1
+        },
+        {
+          "step": "Correct formula for volume of cylinder",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of volume",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "ap-gp",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "arithmetic-progression",
+        "consecutive-terms"
+      ],
+      "question_markdown": "If `$(k – 3)$, $(2k + 1)$` and `$(4k + 3)$` are three consecutive terms of an A.P., find the value of k.",
+      "solution_markdown": "Since the terms are in A.P., the difference between consecutive terms is constant:\n$$(2k + 1) - (k - 3) = (4k + 3) - (2k + 1)$$\n$$2k + 1 - k + 3 = 4k + 3 - 2k - 1$$\n$$k + 4 = 2k + 2$$\n$$4 - 2 = 2k - k$$\n$$k = 2$$",
+      "marking_breakdown": [
+        {
+          "step": "Setting up the property of A.P. (e.g., $2b = a + c$ or $b - a = c - b$)",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying the equation correctly",
+          "marks": 1
+        },
+        {
+          "step": "Correct value of k",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "circles",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cyclic-quadrilateral",
+        "angle-properties"
+      ],
+      "question_markdown": "PQRS is a cyclic quadrilateral. Given $\\angle QPS = 73^\\circ$, $\\angle PQS = 55^\\circ$ and $\\angle PSR = 82^\\circ$, calculate:\n(i) $\\angle QRS$\n(ii) $\\angle RQS$\n(iii) $\\angle PRQ$\n\n![Diagram for 2c](https://example.com/fig2c.png)",
+      "solution_markdown": "(i) Since PQRS is a cyclic quadrilateral, opposite angles are supplementary:\n$$\\angle QRS + \\angle QPS = 180^\\circ$$\n$$\\angle QRS + 73^\\circ = 180^\\circ \\Rightarrow \\angle QRS = 107^\\circ$$\n\n(ii) In $\\triangle PQS$, sum of angles = $180^\\circ$:\n$$\\angle PSQ = 180^\\circ - (73^\\circ + 55^\\circ) = 180^\\circ - 128^\\circ = 52^\\circ$$\nSince $\\angle PSR = 82^\\circ$ and $\\angle PSQ = 52^\\circ$:\n$$\\angle RQS = \\angle RSQ$ (angles in the same segment subtended by arc RS? Wait, let's check: $\\angle RQS$ and $\\angle RPS$ or arc subtending. Actually, $\\angle RSQ = \\angle PSR - \\angle PSQ = 82^\\circ - 52^\\circ = 30^\\circ$. Angle subtended by arc RS gives $\\angle RQS = \\angle RPS$... wait, let's use cyclic quad properties or angle sum in $\\triangle QRS$.\nIn $\\triangle PQR$, or using angles in same segment: $\\angle RQS = \\angle RPS$. But $\\angle RPS = \\angle QPR$. Let's find $\\angle RQS = 30^\\circ$ via angle subtended by arc RS? No, $\\angle RQS$ and $\\angle RPS$ are in the same segment. $\\angle RPS = \\angle QPS - \\angle QPR$... Let's use $\\angle RSQ = 30^\\circ$. Then $\\angle RQS = 30^\\circ$ (angles subtended by arc RS on circumference: $\\angle RSQ$ and $\\angle RPQ$?). Wait, $\\angle RQS$ subtends arc RS, so $\\angle RQS = \\angle RPS$ (angles in same segment). But $\\angle RPS = 73^\\circ - \\angle QPR$. Let's find $\\angle RQS$ directly: In $\\triangle RQS$, $\\angle QRS = 107^\\circ$. We need another angle. Alternatively, $\\angle RQS = \\angle RPS$? No, arc SR subtends $\\angle SQR$ and $\\angle SPR$. Thus $\\angle RQS = \\angle RPS = 73^\\circ - 55^\\circ = 18^\\circ$? Let's check $\\angle PQR$: Opposite to $\\angle PSR$ ($82^\\circ$), so $\\angle PQR = 180^\\circ - 82^\\circ = 98^\\circ$. \nSince $\\angle PQS = 55^\\circ$, $\\angle RQS = \\angle PQR - \\angle PQS = 98^\\circ - 55^\\circ = 43^\\circ$.\nWait, let's re-verify: $\\angle PQR + \\angle PSR = 180^\\circ \\Rightarrow \\angle PQR = 180^\\circ - 82^\\circ = 98^\\circ$. \n$$\\angle RQS = \\angle PQR - \\angle PQS = 98^\\circ - 55^\\circ = 43^\\circ$. (Much simpler!)\n\n(iii) $\\angle PRQ$: $\\angle PRQ = \\angle PSQ$ (angles in the same segment subtended by arc PQ). \n$$\\angle PSQ = 52^\\circ$$\nSo $\\angle PRQ = 52^\\circ$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding angle QRS using opposite angles of cyclic quadrilateral",
+          "marks": 1
+        },
+        {
+          "step": "Finding angle RQS using opposite angles sum to 180 or angle subtraction",
+          "marks": 2
+        },
+        {
+          "step": "Finding angle PRQ using angles in the same segment",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "factorisation",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "factor-theorem",
+        "polynomials",
+        "simultaneous-equations"
+      ],
+      "question_markdown": "If $(x + 2)$ and $(x + 3)$ are factors of $x^3 + ax + b$, find the values of ‘a’ and ‘b’.",
+      "solution_markdown": "Let `$f(x) = x^3 + ax + b$`.\nSince `$(x + 2)$` is a factor, `$f(-2) = 0$`:\n$$(-2)^3 + a(-2) + b = 0$$\n$$-8 - 2a + b = 0 \\Rightarrow 2a - b = -8 \\quad \\text{--- (1)}$$\n\nSince `$(x + 3)$` is a factor, `$f(-3) = 0$`:\n$$(-3)^3 + a(-3) + b = 0$$\n$$-27 - 3a + b = 0 \\Rightarrow 3a - b = -27 \\quad \\text{--- (2)}$$\n\nSubtracting (1) from (2):\n$$(3a - b) - (2a - b) = -27 - (-8)$$\n$$a = -19$$\n\nSubstitute `$a = -19$` in (1):\n$$2(-19) - b = -8 \\Rightarrow -38 - b = -8 \\Rightarrow b = -30$$\nThus, `$a = -19$` and `$b = -30$`.",
+      "marking_breakdown": [
+        {
+          "step": "Using factor theorem to write $f(-2) = 0$ and $f(-3) = 0$",
+          "marks": 1
+        },
+        {
+          "step": "Forming linear equations in a and b",
+          "marks": 1
+        },
+        {
+          "step": "Solving for a and b correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "trigonometry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "trigonometric-identities",
+        "proof"
+      ],
+      "question_markdown": "Prove that $\\sqrt{\\sec^2\\theta + \\csc^2\\theta} = \\tan\\theta + \\cot\\theta$",
+      "solution_markdown": "LHS = `$\\sqrt{\\sec^2\\theta + \\csc^2\\theta}$`\nExpress in terms of sine and cosine:\n$$\\sec^2\\theta = \\frac{1}{\\cos^2\\theta}, \\quad \\csc^2\\theta = \\frac{1}{\\sin^2\\theta}$|\n$$\\text{LHS} = \\sqrt{\\frac{1}{\\cos^2\\theta} + \\frac{1}{\\sin^2\\theta}} = \\sqrt{\\frac{\\sin^2\\theta + \\cos^2\\theta}{\\cos^2\\theta \\sin^2\\theta}}$$\nSince `$\\sin^2\\theta + \\cos^2\\theta = 1$`:\n$$\\text{LHS} = \\sqrt{\\frac{1}{\\cos^2\\theta \\sin^2\\theta}} = \\frac{1}{\\cos\\theta \\sin\\theta} = \\frac{\\sin^2\\theta + \\cos^2\\theta}{\\cos\\theta \\sin\\theta}$|\n$$= \\frac{\\sin^2\\theta}{\\cos\\theta \\sin\\theta} + \\frac{\\cos^2\\theta}{\\cos\\theta \\sin\\theta} = \\frac{\\sin\\theta}{\\cos\\theta} + \\frac{\\cos\\theta}{\\sin\\theta} = \\tan\\theta + \\cot\\theta = \\text{RHS}$",
+      "marking_breakdown": [
+        {
+          "step": "Converting sec and csec to sin and cos",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying inside the square root",
+          "marks": 1
+        },
+        {
+          "step": "Obtaining the final RHS expression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "statistics",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "histogram",
+        "mode-estimation",
+        "continuous-frequency-distribution"
+      ],
+      "question_markdown": "Using a graph paper draw a histogram for the given distribution showing the number of runs scored by 50 batsmen. Estimate the mode of the data:\n\n| Runs scored | 3000-4000 | 4000-5000 | 5000-6000 | 6000-7000 | 7000-8000 | 8000-9000 | 9000-10000 |\n|---|---|---|---|---|---|---|---|\n| No. of batsmen | 4 | 18 | 9 | 6 | 7 | 2 | 4 |",
+      "solution_markdown": "1. Choose appropriate scales on the X-axis (runs) and Y-axis (number of batsmen).\n2. Plot the histogram with class intervals along the X-axis and frequency along the Y-axis.\n3. The highest rectangle corresponds to the class interval 4000-5000 with frequency 18.\n4. To estimate the mode graphically, draw cross lines from the top corners of the highest rectangle to the adjacent rectangles. From the intersection point, draw a perpendicular down to the X-axis.\n5. The value on the X-axis gives the estimated mode (approx. 4300 to 4400).",
+      "marking_breakdown": [
+        {
+          "step": "Proper axes labelling and scale selection",
+          "marks": 1
+        },
+        {
+          "step": "Correct histogram construction",
+          "marks": 2
+        },
+        {
+          "step": "Accurate estimation of mode from graph",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "linear-inequations",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "linear-inequations",
+        "solution-set",
+        "number-line"
+      ],
+      "question_markdown": "Solve the following inequation, write down the solution set and represent it on the real number line:\n$$-2 + 10x \\le 13x + 10 < 24 + 10x, \\quad x \\in Z$",
+      "solution_markdown": "Split into two inequalities:\n1) `$-2 + 10x \\le 13x + 10$`\n$$-2 - 10 \\le 13x - 10x$$\n$$-12 \\le 3x \\Rightarrow x \\ge -4$$\n\n2) `$13x + 10 < 24 + 10x$`\n$$13x - 10x < 24 - 10$$\n$$3x < 14 \\Rightarrow x < \\frac{14}{3} = 4\\frac{2}{3}$|\n\nCombining both: `$-4 \\le x < 4\\frac{2}{3}$`.\nSince `$x \\in Z$` (integers), the solution set is:\n`$\\{ -4, -3, -2, -1, 0, 1, 2, 3, 4 \\}$`.\nRepresented on the number line by darkening these integer points.",
+      "marking_breakdown": [
+        {
+          "step": "Solving both parts of the inequality separately",
+          "marks": 1
+        },
+        {
+          "step": "Writing the correct solution set for integer domain",
+          "marks": 1
+        },
+        {
+          "step": "Correct representation on the number line",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "equation-of-line",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "perpendicular-lines",
+        "slope"
+      ],
+      "question_markdown": "If the straight lines $3x - 5y = 7$ and $4x + ay + 9 = 0$ are perpendicular to one another, find the value of a.",
+      "solution_markdown": "Find the slope of the first line `$3x - 5y = 7$`:\n$$5y = 3x - 7 \\Rightarrow y = \\frac{3}{5}x - \\frac{7}{5}$|\nSlope `$m_1 = \\frac{3}{5}$|\n\nFind the slope of the second line `$4x + ay + 9 = 0$`:\n$$ay = -4x - 9 \\Rightarrow y = -\\frac{4}{a}x - \\frac{9}{a}$|\nSlope `$m_2 = -\\frac{4}{a}$|\n\nSince the lines are perpendicular, `$m_1 \\times m_2 = -1$`:\n$$\\frac{3}{5} \\times \\left(-\\frac{4}{a}\\right) = -1$$\n$$-\\frac{12}{5a} = -1 \\Rightarrow 5a = 12 \\Rightarrow a = \\frac{12}{5} = 2.4$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding the slope of both lines",
+          "marks": 1
+        },
+        {
+          "step": "Applying the condition for perpendicular lines ($m_1 m_2 = -1$)",
+          "marks": 1
+        },
+        {
+          "step": "Calculating the value of a correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "quadratic-formula",
+        "decimal-approximation"
+      ],
+      "question_markdown": "Solve $x^2 + 7x = 7$ and give your answer correct to two decimal places.",
+      "solution_markdown": "Rewrite in standard form `$ax^2 + bx + c = 0$`:\n$$x^2 + 7x - 7 = 0$$\nHere `$a = 1, b = 7, c = -7$`.\nUsing the quadratic formula `$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$`:\n$$x = \\frac{-7 \\pm \\sqrt{7^2 - 4(1)(-7)}}{2(1)}$$\n$$x = \\frac{-7 \\pm \\sqrt{49 + 28}}{2} = \\frac{-7 \\pm \\sqrt{77}}{2}$|\nSince `$\\sqrt{77} \\approx 8.7749$':\n$$x_1 = \\frac{-7 + 8.7749}{2} = \\frac{1.7749}{2} \\approx 0.89$$\n$$x_2 = \\frac{-7 - 8.7749}{2} = \\frac{-15.7749}{2} \\approx -7.89$$\nThus, `$x = 0.89$` or `$-7.89$`.",
+      "marking_breakdown": [
+        {
+          "step": "Writing equation in standard form and identifying a, b, c",
+          "marks": 1
+        },
+        {
+          "step": "Correct application of quadratic formula / discriminant",
+          "marks": 1
+        },
+        {
+          "step": "Calculating square root correctly",
+          "marks": 1
+        },
+        {
+          "step": "Final answers correct to two decimal places",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "ap-gp",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "geometric-progression",
+        "nth-term"
+      ],
+      "question_markdown": "The $4^{\\text{th}}$ term of a G.P. is 16 and the $7^{\\text{th}}$ term is 128. Find the first term and common ratio of the series.",
+      "solution_markdown": "Let the first term be `$a$` and common ratio be `$r$`.\n`$T_n = ar^{n-1}$|\nGiven `$T_4 = ar^3 = 16$` --- (1)\nGiven `$T_7 = ar^6 = 128$` --- (2)\n\nDividing (2) by (1):\n$$\\frac{ar^6}{ar^3} = \\frac{128}{16} \\Rightarrow r^3 = 8 \\Rightarrow r = 2$$\n\nSubstitute `$r = 2$` in (1):\n$$a(2)^3 = 16 \\Rightarrow 8a = 16 \\Rightarrow a = 2$$\nFirst term `$a = 2$` and common ratio `$r = 2$`.",
+      "marking_breakdown": [
+        {
+          "step": "Setting up equations for 4th and 7th terms",
+          "marks": 1
+        },
+        {
+          "step": "Finding common ratio r",
+          "marks": 1
+        },
+        {
+          "step": "Finding first term a",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "shares-dividends",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "shares",
+        "dividend",
+        "rate-of-return"
+      ],
+      "question_markdown": "A man invests ₹22,500 in ₹50 shares available at $10\\%$ discount. If the dividend paid by the company is $12\\%$, calculate:\n(i) The number of shares purchased\n(ii) The annual dividend received.\n(iii) The rate of return he gets on his investment. Give your answer correct to the nearest whole number.",
+      "solution_markdown": "Nominal value (N.V.) = ₹50\nDiscount = `$10\\% \\text{ of } 50 = \\text{₹}5$`\nMarket value (M.V.) = `$\\text{N.V.} - \\text{Discount} = 50 - 5 = \\text{₹}45$`\nTotal Investment = ₹22,500\n\n(i) Number of shares = `$\\frac{\\text{Total Investment}}{\\text{Market Value per share}} = \\frac{22500}{45} = 500$`\n\n(ii) Annual Dividend = `$\\text{Number of shares} \\times \\text{Dividend rate} \\times \\text{N.V.} = 500 \\times \\frac{12}{100} \\times 50 = 500 \\times 6 = \\text{₹}3000$`\n\n(iii) Rate of return = `$\\frac{\\text{Annual Dividend}}{\\text{Total Investment}} \\times 100 = \\frac{3000}{22500} \\times 100 = \\frac{300}{22.5} = 13.33\\%$`\nNearest whole number = `$13\\%$`.",
+      "marking_breakdown": [
+        {
+          "step": "Finding market value and number of shares",
+          "marks": 1
+        },
+        {
+          "step": "Calculating annual dividend",
+          "marks": 1
+        },
+        {
+          "step": "Calculating rate of return correct to nearest whole number",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reflection",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "reflection",
+        "y-axis",
+        "invariant-points",
+        "coordinates"
+      ],
+      "question_markdown": "Use graph paper for this question (Take 2cm = 1unit along both x and y axis).\nABCD is a quadrilateral whose vertices are A(2,2), B(2,–2), C(0,–1) and D(0,1).\n(i) Reflect quadrilateral ABCD on the y-axis and name it as A'B'CD.\n(ii) Write down the coordinates of A' and B'.\n(iii) Name two points which are invariant under the above reflection.\n(iv) Name the polygon A'B'CD.",
+      "solution_markdown": "(i) Reflecting across the y-axis changes `$x \\to -x$`.\n(ii) `$A'( -2, 2 )$`, `$B'( -2, -2 )$`.\n(iii) Points C `$(0, -1)$` and D `$(0, 1)$` lie on the y-axis, hence they are invariant.\n(iv) Polygon A'B'CD is a quadrilateral (specifically, a trapezium or rectangle/parallelogram).",
+      "marking_breakdown": [
+        {
+          "step": "Correct plotting of original quadrilateral",
+          "marks": 1
+        },
+        {
+          "step": "Correct reflection coordinates for A' and B'",
+          "marks": 1
+        },
+        {
+          "step": "Identifying invariant points correctly",
+          "marks": 1
+        },
+        {
+          "step": "Naming the resulting polygon",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "ratio-proportion",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "componendo-dividendo",
+        "proportion"
+      ],
+      "question_markdown": "Using properties of proportion, solve for x. Given that x is positive:\n$$\\frac{2x + \\sqrt{4x^2 - 1}}{2x - \\sqrt{4x^2 - 1}} = 4$$",
+      "solution_markdown": "Applying Componendo and Dividendo:\n$$\\frac{(2x + \\sqrt{4x^2 - 1}) + (2x - \\sqrt{4x^2 - 1})}{(2x + \\sqrt{4x^2 - 1}) - (2x - \\sqrt{4x^2 - 1})} = \\frac{4 + 1}{4 - 1}$|\n$$\\frac{4x}{2\\sqrt{4x^2 - 1}} = \\frac{5}{3}$|\n$$\\frac{2x}{\\sqrt{4x^2 - 1}} = \\frac{5}{3}$|\nSquaring both sides:\n$$\\frac{4x^2}{4x^2 - 1} = \\frac{25}{9}$|\nCross-multiplying:\n$$36x^2 = 25(4x^2 - 1)$$\n$$36x^2 = 100x^2 - 25$$\n$$64x^2 = 25 \\Rightarrow x^2 = \\frac{25}{64}$|\n$$x = \\pm \\frac{5}{8}$|\nSince `$x$` is positive, `$x = \\frac{5}{8$`.",
+      "marking_breakdown": [
+        {
+          "step": "Applying componendo and dividendo correctly",
+          "marks": 1
+        },
+        {
+          "step": "Squaring and simplifying the equation",
+          "marks": 1
+        },
+        {
+          "step": "Finding positive value of x",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "matrices",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "matrix-multiplication",
+        "matrix-arithmetic"
+      ],
+      "question_markdown": "If $A = \\begin{bmatrix} 2 & 3 \\\\ 5 & 7 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 & 4 \\\\ -1 & 7 \\end{bmatrix}$ and $C = \\begin{bmatrix} 1 & 0 \\\\ -1 & 4 \\end{bmatrix}$, find $AC + B^2 – 10C$.",
+      "solution_markdown": "1) Calculate `$AC$`:\n$$AC = \\begin{bmatrix} 2 & 3 \\\\ 5 & 7 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ -1 & 4 \\end{bmatrix} = \\begin{bmatrix} (2)(1) + (3)(-1) & (2)(0) + (3)(4) \\\\ (5)(1) + (7)(-1) & (5)(0) + (7)(4) \\end{bmatrix} = \\begin{bmatrix} -1 & 12 \\\\ -2 & 28 \\end{bmatrix}$|\n\n2) Calculate `$B^2$`:\n$$B^2 = \\begin{bmatrix} 0 & 4 \\\\ -1 & 7 \\end{bmatrix} \\begin{bmatrix} 0 & 4 \\\\ -1 & 7 \\end{bmatrix} = \\begin{bmatrix} (0)(0) + (4)(-1) & (0)(4) + (4)(7) \\\\ (-1)(0) + (7)(-1) & (-1)(4) + (7)(7) \\end{bmatrix} = \\begin{bmatrix} -4 & 28 \\\\ -7 & 45 \\end{bmatrix}$|\n\n3) Calculate `$10C$`:\n$$10C = \\begin{bmatrix} 10 & 0 \\\\ -10 & 40 \\end{bmatrix}$|\n\n4) Compute `$AC + B^2 - 10C$`:\n$$\\begin{bmatrix} -1 & 12 \\\\ -2 & 28 \\end{bmatrix} + \\begin{bmatrix} -4 & 28 \\\\ -7 & 45 \\end{bmatrix} - \\begin{bmatrix} 10 & 0 \\\\ -10 & 40 \\end{bmatrix}$|\n$$= \\begin{bmatrix} -1 - 4 - 10 & 12 + 28 - 0 \\\\ -2 - 7 - (-10) & 28 + 45 - 40 \\end{bmatrix} = \\begin{bmatrix} -15 & 40 \\\\ 1 & 33 \\end{bmatrix}$|",
+      "marking_breakdown": [
+        {
+          "step": "Correct calculation of AC",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of B^2",
+          "marks": 1
+        },
+        {
+          "step": "Final matrix evaluation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "trigonometry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "trigonometric-identities",
+        "proof"
+      ],
+      "question_markdown": "Prove that $(1 + \\cot\\theta - \\csc\\theta)(1 + \\tan\\theta + \\sec\\theta) = 2$",
+      "solution_markdown": "LHS = `$(1 + \\frac{\\cos\\theta}{\\sin\\theta} - \\frac{1}{\\sin\\theta})(1 + \\frac{\\sin\\theta}{\\cos\\theta} + \\frac{1}{\\cos\\theta})$`\n$$= \\left( \\frac{\\sin\\theta + \\cos\\theta - 1}{\\sin\\theta} \\right) \\left( \\frac{\\cos\\theta + \\sin\\theta + 1}{\\cos\\theta} \\right)$|\nGroup `$(\\sin\\theta + \\cos\\theta)$` as a single term `$a$`:\n$$= \\frac{[(\\sin\\theta + \\cos\\theta) - 1][(\\sin\\theta + \\cos\\theta) + 1]}{\\sin\\theta \\cos\\theta}$|\nUsing `$(a-1)(a+1) = a^2 - 1$`:\n$$= \\frac{(\\sin\\theta + \\cos\\theta)^2 - 1}{\\sin\\theta \\cos\\theta} = \\frac{\\sin^2\\theta + \\cos^2\\theta + 2\\sin\\theta\\cos\\theta - 1}{\\sin\\theta \\cos\\theta}$|\nSince `$\\sin^2\\theta + \\cos^2\\theta = 1$`:\n$$= \\frac{1 + 2\\sin\\theta\\cos\\theta - 1}{\\sin\\theta \\cos\\theta} = \\frac{2\\sin\\theta\\cos\\theta}{\\sin\\theta \\cos\\theta} = 2 = \\text{RHS}$",
+      "marking_breakdown": [
+        {
+          "step": "Converting all terms to sine and cosine",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying numerators and grouping terms",
+          "marks": 1
+        },
+        {
+          "step": "Applying algebraic identity $(a-b)(a+b)$ and trigonometric identity",
+          "marks": 1
+        },
+        {
+          "step": "Reaching final RHS = 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "quadratic-equations",
+        "discriminant",
+        "equal-roots"
+      ],
+      "question_markdown": "Find the value of k for which the following equation has equal roots.\n$$x^2 + 4kx + (k^2 - k + 2) = 0$",
+      "solution_markdown": "For equal roots, the discriminant `$D = 0$`:\n$$b^2 - 4ac = 0$$\nHere `$a = 1, b = 4k, c = k^2 - k + 2$`.\n$$(4k)^2 - 4(1)(k^2 - k + 2) = 0$$\n$$16k^2 - 4k^2 + 4k - 8 = 0$$\n$$12k^2 + 4k - 8 = 0$$\nDivide by 4:\n$$3k^2 + k - 2 = 0$$\nFactorizing:\n$$3k^2 + 3k - 2k - 2 = 0$$\n$$3k(k + 1) - 2(k + 1) = 0$$\n$$(3k - 2)(k + 1) = 0$$\nThus, `$k = \\frac{2}{3}$` or `$k = -1$`.",
+      "marking_breakdown": [
+        {
+          "step": "Writing condition for equal roots ($b^2 - 4ac = 0$)",
+          "marks": 1
+        },
+        {
+          "step": "Forming equation in terms of k",
+          "marks": 1
+        },
+        {
+          "step": "Solving for k correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "map-scale",
+        "area",
+        "diagonal"
+      ],
+      "question_markdown": "On a map drawn to a scale of 1 : 50,000, a rectangular plot of land ABCD has the following dimensions. AB = 6cm; BC = 8cm and all angles are right angles. Find:\n(i) the actual length of the diagonal distance AC of the plot in km.\n(ii) the actual area of the plot in sq km.",
+      "solution_markdown": "Scale = `1 : 50,000`\nOn map: `$AB = 6\\text{ cm}, BC = 8\\text{ cm}$|\nDiagonal on map `$AC = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = 10\\text{ cm}$|\n\n(i) Actual diagonal length:\n$$= 10 \\times 50,000\\text{ cm} = 500,000\\text{ cm} = \\frac{500,000}{100,000}\\text{ km} = 5\\text{ km}$|\n\n(ii) Area on map = `$6 \\times 8 = 48\\text{ cm}^2$`\nActual area = `$48 \\times (50,000)^2\\text{ cm}^2 = 48 \\times 2,500,000,000\\text{ cm}^2$`\nIn km²: `$(1\\text{ km} = 100,000\\text{ cm} \\Rightarrow 1\\text{ km}^2 = 10,000,000,000\\text{ cm}^2)$`\n$$\\text{Actual area} = \\frac{48 \\times 2,500,000,000}{10,000,000,000} = \\frac{120}{10} = 12\\text{ sq km}$|",
+      "marking_breakdown": [
+        {
+          "step": "Finding actual diagonal using scale",
+          "marks": 1
+        },
+        {
+          "step": "Finding actual area conversion",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "section-midpoint-formula",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "section-formula",
+        "equation-of-line"
+      ],
+      "question_markdown": "A(2, 5), B(–1, 2) and C(5, 8) are the vertices of a triangle ABC, ‘M’ is a point on AB such that AM : MB = 1 : 2. Find the co-ordinates of ‘M’. Hence find the equation of the line passing through the points C and M.",
+      "solution_markdown": "1) Coordinates of M using section formula:\n`$A(x_1, y_1) = (2, 5)$`, `$B(x_2, y_2) = (-1, 2)$`, ratio `$m:n = 1:2$`.\n$$M = \\left( \\frac{1(-1) + 2(2)}{1+2}, \\frac{1(2) + 2(5)}{1+2} \\right) = \\left( \\frac{-1 + 4}{3}, \\frac{2 + 10}{3} \\right) = \\left( \\frac{3}{3}, \\frac{12}{3} \\right) = (1, 4)$|\n\n2) Equation of line through C(5, 8) and M(1, 4):\nSlope `$m = \\frac{8 - 4}{5 - 1} = \\frac{4}{4} = 1$`.\nUsing point-slope form with `$C(5, 8)$`:\n$$y - 8 = 1(x - 5)$$\n$$y - 8 = x - 5 \\Rightarrow x - y + 3 = 0$$",
+      "marking_breakdown": [
+        {
+          "step": "Correct application of section formula",
+          "marks": 1
+        },
+        {
+          "step": "Coordinates of M found correctly as (1, 4)",
+          "marks": 1
+        },
+        {
+          "step": "Finding slope of line CM",
+          "marks": 1
+        },
+        {
+          "step": "Equation of line CM",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "word-problem",
+        "quadratic-equations"
+      ],
+      "question_markdown": "₹7500 were divided equally among a certain number of children. Had there been 20 less children, each would have received ₹100 more. Find the original number of children.",
+      "solution_markdown": "Let the original number of children be `$x$`.\nAmount each child receives = `$\\frac{7500}{x}$`\nIf children = `$x - 20$`, amount each receives = `$\\frac{7500}{x - 20}$`\nAccording to the question:\n$$\\frac{7500}{x - 20} - \\frac{7500}{x} = 100$$\nDividing by 100:\n$$\\frac{75}{x - 20} - \\frac{75}{x} = 1$$\n$$75 \\left( \\frac{x - (x - 20)}{x(x - 20)} \\right) = 1$$\n$$\\frac{75 \\times 20}{x^2 - 20x} = 1 \\Rightarrow 1500 = x^2 - 20x$$\n$$x^2 - 20x - 1500 = 0$$\nFactorizing:\n$$(x - 50)(x + 30) = 0$$\nSince `$x$` cannot be negative, `$x = 50$`.\nOriginal number of children = 50.",
+      "marking_breakdown": [
+        {
+          "step": "Forming correct quadratic equation based on the problem",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying to standard quadratic form",
+          "marks": 1
+        },
+        {
+          "step": "Solving for x and rejecting negative value",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "statistics",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "mean",
+        "frequency-distribution"
+      ],
+      "question_markdown": "If the mean of the following distribution is 24, find the value of ‘a’.\n\n| Marks | 0 – 10 | 10 – 20 | 20 – 30 | 30 – 40 | 40 – 50 |\n|---|---|---|---|---|---|\n| Number of students | 7 | a | 8 | 10 | 5 |",
+      "solution_markdown": "Class intervals, midpoints `$x_i$`, frequencies `$f_i$`, and `$f_i x_i$`:\n- 0 - 10: `$x_1 = 5, f_1 = 7 \\Rightarrow f_1x_1 = 35$`\n- 10 - 20: `$x_2 = 15, f_2 = a \\Rightarrow f_2x_2 = 15a$`\n- 20 - 30: `$x_3 = 25, f_3 = 8 \\Rightarrow f_3x_3 = 200$`\n- 30 - 40: `$x_4 = 35, f_4 = 10 \\Rightarrow f_4x_4 = 350$`\n- 40 - 50: `$x_5 = 45, f_5 = 5 \\Rightarrow f_5x_5 = 225$`\n\nSum of frequencies `$\\sum f_i = 7 + a + 8 + 10 + 5 = 30 + a$`\nSum of `$f_i x_i = 35 + 15a + 200 + 350 + 225 = 810 + 15a$`\n\nGiven Mean = 24:\n$$\\text{Mean} = \\frac{\\sum f_i x_i}{\\sum f_i} \\Rightarrow 24 = \\frac{810 + 15a}{30 + a}$$\n$$24(30 + a) = 810 + 15a$$\n$$720 + 24a = 810 + 15a$$\n$$24a - 15a = 810 - 720$$\n$$9a = 90 \\Rightarrow a = 10$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding midpoints and calculating sum of frequencies and sum of fx",
+          "marks": 1
+        },
+        {
+          "step": "Setting up the mean equation",
+          "marks": 1
+        },
+        {
+          "step": "Solving for a correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "constructions",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circum-circle",
+        "cyclic-quadrilateral",
+        "geometrical-construction"
+      ],
+      "question_markdown": "Using ruler and compass only, construct a $\\triangle ABC$ such that BC = 5 cm and AB = 6.5 cm and $\\angle ABC = 120^\\circ$\n(i) Construct a circum-circle of $\\triangle ABC$\n(ii) Construct a cyclic quadrilateral ABCD, such that D is equidistant from AB and BC.",
+      "solution_markdown": "1. Construct line segment `$BC = 5\\text{ cm}$`.\n2. At point B, construct an angle of `$120^\\circ$` and cut an arc of `$6.5\\text{ cm}$` to locate point A. Join AC.\n3. (i) Draw perpendicular bisectors of any two sides (e.g., AB and BC) to find the circumcenter O. With O as center and OA as radius, draw the circum-circle.\n4. (ii) D is equidistant from AB and BC, meaning D lies on the angle bisector of `$\\angle B$`. Extend the angle bisector of B to intersect the circum-circle at D. Join AD and CD to form cyclic quadrilateral ABCD.",
+      "marking_breakdown": [
+        {
+          "step": "Accurate construction of triangle ABC",
+          "marks": 1
+        },
+        {
+          "step": "Constructing circum-circle correctly",
+          "marks": 2
+        },
+        {
+          "step": "Locating point D and completing cyclic quadrilateral",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "banking",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "recurring-deposit",
+        "time-period",
+        "interest"
+      ],
+      "question_markdown": "Priyanka has a recurring deposit account of ₹1000 per month at 10% per annum. If she gets ₹5550 as interest at the time of maturity, find the total time for which the account was held.",
+      "solution_markdown": "Given `$P = 1000$`, `$r = 10\\%$`, `$I = 5550$`.\nLet the total time in months be `$n$`.\n$$I = \\frac{P \\times n(n+1)}{2 \\times 12} \\times \\frac{r}{100}$$\n$$5550 = \\frac{1000 \\times n(n+1)}{24} \\times \\frac{10}{100}$$\n$$5550 = \\frac{10000n(n+1)}{2400} = \\frac{100n(n+1)}{24}$|\n$$5550 \\times 24 = 100n(n+1)$$\n$$133200 = 100n^2 + 100n$$\nDivide by 100:\n$$n^2 + n - 1332 = 0$$\nFactorizing:\n$$(n - 36)(n + 37) = 0$$\nSince `$n$` must be positive, `$n = 36$` months.\nTime = `$\\frac{36}{12} = 3\\text{ years}$`.",
+      "marking_breakdown": [
+        {
+          "step": "Applying interest formula with given values",
+          "marks": 1
+        },
+        {
+          "step": "Forming quadratic equation in n",
+          "marks": 1
+        },
+        {
+          "step": "Solving for n and converting to years",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "similarity",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "similarity",
+        "basic-proportionality-theorem",
+        "areas-of-similar-triangles"
+      ],
+      "question_markdown": "In $\\triangle PQR$, MN is parallel to QR and $\\frac{PM}{MQ} = \\frac{2}{3}$\n(i) Find $\\frac{MN}{QR}$\n(ii) Prove that $\\triangle OMN$ and $\\triangle ORQ$ are similar.\n(iii) Find, Area of $\\triangle OMN$ : Area of $\\triangle ORQ$\n\n![Diagram for 9b](https://example.com/fig9b.png)",
+      "solution_markdown": "Given `$\\frac{PM}{MQ} = \\frac{2}{3}$`. Then `$\\frac{PM}{PQ} = \\frac{2}{2+3} = \\frac{2}{5}$`.\n\n(i) Since `$MN \\parallel QR$`, `$\\triangle PMN \\sim \\triangle PQR$ (AA similarity)`:\n$$\\frac{MN}{QR} = \\frac{PM}{PQ} = \\frac{2}{5}$|\n\n(ii) In `$\\triangle OMN$` and `$\\triangle ORQ$`:\n- `$\\angle OMN = \\angle OQR$` (alternate interior angles since `$MN \\parallel QR$`)\n- `$\\angle ONM = \\angle ORQ$` (alternate interior angles)\n- `$\\angle MON = \\angle ROQ$` (vertically opposite angles)\nTherefore, `$\\triangle OMN \\sim \\triangle ORQ$` by AAA similarity.\n\n(iii) Ratio of areas of similar triangles is equal to the square of the ratio of their corresponding sides:\n$$\\frac{\\text{Area}(\\triangle OMN)}{\\text{Area}(\\triangle ORQ)} = \\left(\\frac{MN}{QR}\\right)^2 = \\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$$\nRatio = `4 : 25`.",
+      "marking_breakdown": [
+        {
+          "step": "Finding ratio MN/QR",
+          "marks": 1
+        },
+        {
+          "step": "Proof of similarity between triangles OMN and ORQ",
+          "marks": 1
+        },
+        {
+          "step": "Finding area ratio as square of side ratio",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "solid-combination",
+        "cylinder",
+        "hemisphere",
+        "cone",
+        "volume"
+      ],
+      "question_markdown": "The following figure represents a solid consisting of a right circular cylinder with a hemisphere at one end and a cone at the other. Their common radius is 7 cm. The height of the cylinder and cone are each of 4 cm. Find the volume of the solid.\n\n![Diagram for 9c](https://example.com/fig9c.png)",
+      "solution_markdown": "Given radius `$r = 7\\text{ cm}$`.\nHeight of cylinder `$h_c = 4\\text{ cm}$`.\nHeight of cone `$h_1 = 4\\text{ cm}$`.\nRadius of hemisphere `$r = 7\\text{ cm}$`.\n\nTotal volume = Volume of Cone + Volume of Cylinder + Volume of Hemisphere\n\n1) Volume of Cone = `$\\frac{1}{3} \\pi r^2 h_1 = \\frac{1}{3} \\times \\frac{22}{7} \\times 7^2 \\times 4 = \\frac{1}{3} \\times \\frac{22}{7} \\times 49 \\times 4 = \\frac{3080}{3} = 1026.67\\text{ cm}^3$`\n\n2) Volume of Cylinder = `$\\pi r^2 h_c = \\frac{22}{7} \\times 7^2 \\times 4 = \\frac{22}{7} \\times 49 \\times 4 = 616\\text{ cm}^3$`\n\n3) Volume of Hemisphere = `$\\frac{2}{3} \\pi r^3 = \\frac{2}{3} \\times \\frac{22}{7} \\times 7^3 = \\frac{2}{3} \\times \\frac{22}{7} \\times 343 = \\frac{2156}{3} = 718.67\\text{ cm}^3$`\n\nTotal Volume = `$\\frac{3080}{3} + 616 + \\frac{2156}{3} = \\frac{5236}{3} + 616 = 1745.33 + 616 = 2361.33\\text{ cm}^3$` (or `$\\frac{5236 + 1848}{3} = \\frac{7084}{3} = 2361.33\\text{ cm}^3$`).",
+      "marking_breakdown": [
+        {
+          "step": "Formula and calculation for volume of cone",
+          "marks": 1
+        },
+        {
+          "step": "Formula and calculation for volume of cylinder",
+          "marks": 1
+        },
+        {
+          "step": "Formula and calculation for volume of hemisphere",
+          "marks": 1
+        },
+        {
+          "step": "Correct summation of all volumes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "factorisation",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "remainder-theorem",
+        "factor-theorem",
+        "polynomial-factorisation"
+      ],
+      "question_markdown": "Use Remainder theorem to factorize the following polynomial:\n$$2x^3 + 3x^2 - 9x - 10$$",
+      "solution_markdown": "Let `$f(x) = 2x^3 + 3x^2 - 9x - 10$`.\nFactors of constant term 10 are `$\\pm 1, \\pm 2, \\pm 5, \\pm 10$`.\nTest `$x = 2$`:\n$$f(2) = 2(2)^3 + 3(2)^2 - 9(2) - 10 = 2(8) + 3(4) - 18 - 10 = 16 + 12 - 18 - 10 = 0$$\nSince `$f(2) = 0$`, `$(x - 2)$` is a factor.\n\nNow divide `$f(x)$` by `$(x - 2)$` or use synthetic division/equating coefficients:\n$$2x^3 + 3x^2 - 9x - 10 = (x - 2)(2x^2 + 7x + 5)$|\nFactorize the quadratic `$2x^2 + 7x + 5$`:\n$$2x^2 + 5x + 2x + 5 = x(2x + 5) + 1(2x + 5) = (2x + 5)(x + 1)$|\nComplete factorization:\n$$(x - 2)(2x + 5)(x + 1)$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding first factor using factor theorem (testing values)",
+          "marks": 1
+        },
+        {
+          "step": "Dividing polynomial or finding quotient quadratic",
+          "marks": 1
+        },
+        {
+          "step": "Completely factorizing the polynomial",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circles",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "circle-theorems",
+        "angle-properties",
+        "cyclic-quadrilateral"
+      ],
+      "question_markdown": "In the figure given below ‘O’ is the centre of the circle. If QR = OP and $\\angle ORP = 20^\\circ$. Find the value of ‘x’ giving reasons.\n\n![Diagram for 10b](https://example.com/fig10b.png)",
+      "solution_markdown": "Given `$\\angle ORP = 20^\\circ$`. Since `$OP$` and `$OR$` are radii of the circle (`$OP = OR$`), `$\\triangle OPR$` is isosceles with `$OP = OR$`.\nThus, `$\\angle OPR = \\angle ORP = 20^\\circ$`.\nIn `$\\triangle OPR$`, the exterior angle at O or angle sum:\n$$\\angle POR = 180^\\circ - (20^\\circ + 20^\\circ) = 140^\\circ$$\nGiven `$QR = OP$`. Since `$OP = OQ$` (radii), `$QR = OQ$`, so `$\\triangle OQR$` is isosceles with `$OQ = QR$`.\nThus, `$\\angle QOR = \\angle ORQ = 20^\\circ$`.\nAngle `$x^\\circ$` is the angle subtended by arc at the center or straight line `\\angle TOS`.\nFrom the diagram, `$T, O, S$` is a straight line. `$\\angle POQ$` can be found, or angle `$x$` is `\\angle TOQ`.\nLet's check: `\\angle POQ = 180^\\circ - (\\angle POR + \\angle QOR) = 180^\\circ - (140^\\circ + 20^\\circ)$? Wait, `$P, O, S$` is a line? Looking at figure, `$T-O-S$` is a diameter. Let's find `$x$` which is `\\angle TOQ$`. \nSince `$T-O-S$` is a straight line, `\\angle TOQ + \\angle QOS = 180^\\circ$` or `\\angle TOQ + \\angle POQ = 180^\\circ`.\nActually, `\\angle POR = 140^\\circ$`. Since `$P-O-S$` is a diameter, `\\angle ROS = 180^\\circ - 140^\\circ = 40^\\circ$`.\nIn `\\triangle OQR`, `\\angle ORQ = 20^\\circ \\Rightarrow \\angle QOR = 20^\\circ$`. \nThen `\\angle QOS = \\angle ROS - \\angle QOR = 40^\\circ - 20^\\circ = 20^\\circ$`. \nAngle `$x$` is `\\angle TOQ`. Since `$T-O-S$` is a straight line, `$x + \\angle QOS = 180^\\circ$`? Wait, `$T-O-S$` is a line, so `\\angle TOQ + \\angle QOS = 180^\\circ` is incorrect; `\\angle TOQ` and `\\angle QOS` form linear pair? No, `$T, O, S$` is a line, so `\\angle TOQ + \\angle QOS = 180^\\circ$` is true only if they are adjacent on line TOS. Looking at the line, T-O-S is a line segment. Thus `$x = \\angle TOQ = 180^\\circ - \\angle QOS$` or `$x = 180^\\circ - 20^\\circ = 160^\\circ$`.",
+      "marking_breakdown": [
+        {
+          "step": "Using isosceles triangle properties (OP = OR)",
+          "marks": 1
+        },
+        {
+          "step": "Finding angles in triangle OPR and OQR",
+          "marks": 1
+        },
+        {
+          "step": "Calculating x using straight line / angle properties",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "heights-distances",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "heights-and-distances",
+        "angles-of-elevation",
+        "trigonometry"
+      ],
+      "question_markdown": "The angle of elevation from a point P of the top of a tower QR, 50m high is $60^\\circ$ and that of the tower PT from a point Q is $30^\\circ$. Find the height of the tower PT, correct to the nearest metre.\n\n![Diagram for 10c](https://example.com/fig10c.png)",
+      "solution_markdown": "Let distance between towers `$PQ$` (base) be `$d$`.\nTower `$QR = 50\\text{ m}$`.\nFrom point P, angle of elevation of R is `$60^\\circ$`:\n$$\\tan 60^\\circ = \\frac{QR}{PQ} \\Rightarrow \\sqrt{3} = \\frac{50}{d} \\Rightarrow d = \\frac{50}{\\sqrt{3}}\\text{ m}$|\n\nFrom point Q, angle of elevation of top of tower PT is `$30^\\circ$`:\nLet height of tower `$_PT = h$`.\n$$\\tan 30^\\circ = \\frac{PT}{PQ} \\Rightarrow \\frac{1}{\\sqrt{3}} = \\frac{h}{d} \\Rightarrow h = \\frac{d}{\\sqrt{3}}$|\nSubstitute `$d = \\frac{50}{\\sqrt{3}}$`:\n$$h = \\frac{50 / \\sqrt{3}}{\\sqrt{3}} = \\frac{50}{3} = 16.67\\text{ m}$|\nCorrect to the nearest metre: `$17\\text{ m}$`.",
+      "marking_breakdown": [
+        {
+          "step": "Finding distance between towers using triangle PQR",
+          "marks": 2
+        },
+        {
+          "step": "Using triangle QTP to find height of PT",
+          "marks": 1
+        },
+        {
+          "step": "Rounding to the nearest metre correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "ap-gp",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "arithmetic-progression",
+        "sum-of-ap"
+      ],
+      "question_markdown": "The $4^{\\text{th}}$ term of an A.P. is 22 and $15^{\\text{th}}$ term is 66. Find the first term and the common difference. Hence find the sum of the series to 8 terms.",
+      "solution_markdown": "Let first term be `$a$` and common difference be `$d$`.\n`$T_n = a + (n - 1)d$`\nGiven:\n`$T_4 = a + 3d = 22$` --- (1)\n`$T_{15} = a + 14d = 66$` --- (2)\n\nSubtracting (1) from (2):\n$$(a + 14d) - (a + 3d) = 66 - 22$$\n$$11d = 44 \\Rightarrow d = 4$$\n\nSubstitute `$d = 4$` in (1):\n$$a + 3(4) = 22 \\Rightarrow a + 12 = 22 \\Rightarrow a = 10$$\nFirst term `$a = 10$`, common difference `$d = 4$`.\n\nSum of first 8 terms (`$S_8$`):\n$$S_n = \\frac{n}{2}[2a + (n - 1)d]$$\n$$S_8 = \\frac{8}{2}[2(10) + (8 - 1)4] = 4[20 + 7(4)] = 4[20 + 28] = 4[48] = 192$$",
+      "marking_breakdown": [
+        {
+          "step": "Forming linear equations for 4th and 15th terms",
+          "marks": 1
+        },
+        {
+          "step": "Solving for a and d correctly",
+          "marks": 1
+        },
+        {
+          "step": "Using sum formula for A.P.",
+          "marks": 1
+        },
+        {
+          "step": "Calculating sum to 8 terms correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "statistics",
+      "marks": 6,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ogive",
+        "median",
+        "quartiles",
+        "cumulative-frequency"
+      ],
+      "question_markdown": "Use Graph paper for this question.\nA survey regarding height (in cm) of 60 boys belonging to Class 10 of a school was conducted. The following data was recorded:\n\n| Height in cm | 135 – 140 | 140 – 145 | 145 – 150 | 150 – 155 | 155 – 160 | 160 – 165 | 165 – 170 |\n|---|---|---|---|---|---|---|---|\n| No. of boys | 4 | 8 | 20 | 14 | 7 | 6 | 1 |\n\nTaking 2cm = height of 10 cm along one axis and 2 cm = 10 boys along the other axis draw an ogive of the above distribution. Use the graph to estimate the following:\n(i) the median\n(ii) lower Quartile\n(iii) if above 158 cm is considered as the tall boys of the class. Find the number of boys in the class who are tall.",
+      "solution_markdown": "1. Prepare cumulative frequency table:\n- 135-140: 4 (c.f. = 4)\n- 140-145: 8 (c.f. = 12)\n- 145-150: 20 (c.f. = 32)\n- 150-155: 14 (c.f. = 46)\n- 155-160: 7 (c.f. = 53)\n- 160-165: 6 (c.f. = 59)\n- 165-170: 1 (c.f. = 60)\n\n2. Plot upper class limits against cumulative frequencies: `(140, 4), (145, 12), (150, 32), (155, 46), (160, 53), (165, 59), (170, 60)` and join with a smooth ogive curve.\n\n(i) Median (`$N/2 = 30$`) -> locate 30 on y-axis, read corresponding x-value (approx. `$149\\text{ cm}$`).\n(ii) Lower Quartile (`$N/4 = 15$`) -> locate 15 on y-axis, read corresponding x-value (approx. `$146\\text{ cm}$`).\n(iii) For height above 158 cm -> locate 158 cm on x-axis, find corresponding cumulative frequency on curve (approx. 50), so number of boys above 158 cm = `$60 - 50 = 10$` boys.",
+      "marking_breakdown": [
+        {
+          "step": "Correct cumulative frequency table",
+          "marks": 1
+        },
+        {
+          "step": "Correct scale and plotting of ogive",
+          "marks": 2
+        },
+        {
+          "step": "Finding median from graph",
+          "marks": 1
+        },
+        {
+          "step": "Finding lower quartile from graph",
+          "marks": 1
+        },
+        {
+          "step": "Finding number of tall boys above 158 cm",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

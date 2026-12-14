@@ -13,6 +13,7 @@
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { UNITS_BY_SUBJECT } from './sync-all-units.mjs';
 
 const [, , subjectSlug, year, questionPdfPath, markingPdfPath] = process.argv;
 const apiKey = process.env.GEMINI_API_KEY;
@@ -38,6 +39,10 @@ async function toInlinePdfPart(filePath) {
     },
   };
 }
+
+const VALID_UNIT_SLUGS = Object.fromEntries(
+  Object.entries(UNITS_BY_SUBJECT).map(([slug, units]) => [slug, units.map((u) => u.slug)])
+);
 
 const SYSTEM_PROMPT = `You are an expert CISCE Class 10 ICSE exam parser.
 Extract every question from the provided Question Paper PDF (and optional Official Marking Scheme / Pupil Performance PDF) into a JSON array.
@@ -69,9 +74,105 @@ Rules:
   ]
 }`;
 
+async function callGeminiWithRetry(models, body, maxRetries = 2) {
+  let lastError = null;
+  for (const model of models) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+    for (let attempt = 0; attempt <= maxRetries; attempt++) {
+      let response;
+      try {
+        response = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+          signal: AbortSignal.timeout(150_000),
+        });
+      } catch (networkErr) {
+        lastError = networkErr;
+        if (attempt === maxRetries) {
+          console.warn(`Model ${model} timed out / failed (${networkErr.message}); trying next fallback model...`);
+          break;
+        }
+        const delayMs = 3000 * 2 ** attempt;
+        console.warn(
+          `${model} network/timeout (${networkErr.message}); retrying in ${delayMs / 1000}s (attempt ${attempt + 1}/${maxRetries})...`
+        );
+        await new Promise((r) => setTimeout(r, delayMs));
+        continue;
+      }
+
+      if (response.ok) {
+        return response.json();
+      }
+
+      const errText = await response.text();
+      lastError = new Error(`Gemini API error (${model} ${response.status}): ${errText}`);
+
+      if (response.status === 404) {
+        console.warn(`Model ${model} unavailable (404); trying next fallback model...`);
+        break;
+      }
+
+      const isTransient = response.status === 429 || response.status === 503 || response.status === 500;
+      if (!isTransient) {
+        throw lastError;
+      }
+
+      if (attempt === maxRetries) {
+        console.warn(`Model ${model} returned ${response.status} after retries; trying next fallback model...`);
+        break;
+      }
+
+      const delayMs = 3000 * 2 ** attempt;
+      console.warn(
+        `${model} returned ${response.status}; retrying in ${delayMs / 1000}s (attempt ${attempt + 1}/${maxRetries})...`
+      );
+      await new Promise((r) => setTimeout(r, delayMs));
+    }
+  }
+  throw lastError ?? new Error('All Gemini fallback models failed.');
+}
+
+function safeJsonParse(rawText) {
+  const cleaned = rawText
+    .trim()
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/\s*```$/i, '');
+
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    // Consume valid JSON escape pairs first so `\\underline` isn't misread at the second backslash
+    const repaired = cleaned.replace(
+      /\\(\\|["/bfnrt]|u[0-9a-fA-F]{4}|.)/g,
+      (match, next) => {
+        if (
+          next === '\\' ||
+          next === '"' ||
+          next === '/' ||
+          'bfnrt'.includes(next) ||
+          /^u[0-9a-fA-F]{4}$/.test(next)
+        ) {
+          return match;
+        }
+        return `\\\\${next}`;
+      }
+    );
+    return JSON.parse(repaired);
+  }
+}
+
 async function main() {
+  const allowedUnits = VALID_UNIT_SLUGS[subjectSlug];
+  const unitHint = allowedUnits
+    ? `\nValid unit_slug values (pick the closest exact match from this list): ${allowedUnits.join(', ')}.`
+    : '';
+
   const parts = [
-    { text: `${SYSTEM_PROMPT}\n\nTarget subject_slug: "${subjectSlug}", year: ${Number(year)}.` },
+    {
+      text: `${SYSTEM_PROMPT}${unitHint}\n\nTarget subject_slug: "${subjectSlug}", year: ${Number(year)}.`,
+    },
     await toInlinePdfPart(questionPdfPath),
   ];
 
@@ -79,40 +180,63 @@ async function main() {
     parts.push(await toInlinePdfPart(markingPdfPath));
   }
 
-  const response = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.1,
-        },
-      }),
-    }
+  const primaryModel = process.env.GEMINI_MODEL ?? 'gemini-3.5-flash-lite';
+  const fallbackModels = [primaryModel, 'gemini-3-flash-preview', 'gemini-2.5-pro'].filter(
+    (m, i, arr) => arr.indexOf(m) === i
   );
+  let parsed = null;
+  for (let parseAttempt = 0; parseAttempt < 2; parseAttempt++) {
+    const payload = await callGeminiWithRetry(fallbackModels, {
+      contents: [{ role: 'user', parts }],
+      generationConfig: {
+        responseMimeType: 'application/json',
+        temperature: 0.1,
+        maxOutputTokens: 65536,
+      },
+    });
+    const rawJson = payload?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!rawJson) {
+      throw new Error('Empty response from Gemini API.');
+    }
 
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`Gemini API error (${response.status}): ${errText}`);
+    try {
+      parsed = safeJsonParse(rawJson);
+      break;
+    } catch (err) {
+      if (parseAttempt === 1) throw err;
+      console.warn('JSON parse failed; retrying Gemini extraction once...');
+    }
   }
 
-  const payload = await response.json();
-  const rawJson = payload?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawJson) {
-    throw new Error('Empty response from Gemini API.');
+  // Normalize top-level fields and handle [{ questions: [...] }] or bare array responses
+  const unwrapped = Array.isArray(parsed) && parsed[0]?.questions ? parsed[0] : parsed;
+  const rawQuestions = Array.isArray(unwrapped) ? unwrapped : (unwrapped.questions ?? []);
+  const seenNumbers = new Set();
+  const dedupedQuestions = [];
+  for (const q of rawQuestions) {
+    const key = String(q.question_number ?? '').trim();
+    if (!key || seenNumbers.has(key)) continue;
+    seenNumbers.add(key);
+    dedupedQuestions.push({ ...q, question_number: key });
   }
 
-  const parsed = JSON.parse(rawJson);
+  if (dedupedQuestions.length === 0) {
+    throw new Error(`No questions extracted for ${subjectSlug} ${year}.`);
+  }
+
+  const normalizedOutput = {
+    subject_slug: subjectSlug,
+    year: Number(year),
+    questions: dedupedQuestions,
+  };
+
   const outDir = path.join(process.cwd(), 'data', 'seed', subjectSlug);
   await fs.mkdir(outDir, { recursive: true });
   const outPath = path.join(outDir, `${year}.json`);
-  await fs.writeFile(outPath, JSON.stringify(parsed, null, 2), 'utf8');
+  await fs.writeFile(outPath, JSON.stringify(normalizedOutput, null, 2), 'utf8');
 
   console.log(
-    `Extracted ${parsed.questions?.length ?? 0} questions to ${path.relative(process.cwd(), outPath)}`
+    `Extracted ${dedupedQuestions.length} questions to ${path.relative(process.cwd(), outPath)}`
   );
 }
 

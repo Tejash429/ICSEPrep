@@ -1,0 +1,1018 @@
+{
+  "subject_slug": "mathematics",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1a",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "ratio-and-proportion",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ratio and Proportion",
+        "Mean Proportion"
+      ],
+      "question_markdown": "If $b$ is the mean proportion between $a$ and $c$, show that:\n$$\\frac{a^4 + a^2b^2 + b^4}{b^4 + b^2c^2 + c^4} = \\frac{a^2}{c^2}$$",
+      "solution_markdown": "Since $b$ is the mean proportion between $a$ and $c$, we have:\n$$b^2 = ac \\implies \\frac{a}{b} = \\frac{b}{c}$$\n\nLHS = $\\frac{a^4 + a^2b^2 + b^4}{b^4 + b^2c^2 + c^4}$\nSubstitute $b^2 = ac$ and $b^4 = a^2c^2$:\nNumerator = $a^4 + a^2(ac) + (ac)^2 = a^4 + a^3c + a^2c^2 = a^2(a^2 + ac + c^2)$\nDenominator = $(ac)^2 + (ac)c^2 + c^4 = a^2c^2 + ac^3 + c^4 = c^2(a^2 + ac + c^2)$\n\nLHS = $\\frac{a^2(a^2 + ac + c^2)}{c^2(a^2 + ac + c^2)} = \\frac{a^2}{c^2} = \\text{RHS}$. Hence proved.",
+      "marking_breakdown": [
+        {
+          "step": "Using $b^2 = ac$",
+          "marks": 1
+        },
+        {
+          "step": "Substituting in LHS and simplifying numerator and denominator",
+          "marks": 1
+        },
+        {
+          "step": "Arriving at RHS",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1b",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quadratic Equations",
+        "Quadratic Formula"
+      ],
+      "question_markdown": "Solve the equation $4x^2 - 5x - 3 = 0$ and give your answer correct to two decimal places.",
+      "solution_markdown": "Given equation: $4x^2 - 5x - 3 = 0$\nHere, $a = 4, b = -5, c = -3$.\nUsing the quadratic formula:\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n$$x = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4(4)(-3)}}{2(4)}$$\n$$x = \\frac{5 \\pm \\sqrt{25 + 48}}{8}$$\n$$x = \\frac{5 \\pm \\sqrt{73}}{8}$$\nSince $\\sqrt{73} \\approx 8.544$:\n$$x_1 = \\frac{5 + 8.544}{8} = \\frac{13.544}{8} = 1.693 \\approx 1.69$$\n$$x_2 = \\frac{5 - 8.544}{8} = \\frac{-3.544}{8} = -0.443 \\approx -0.44$$\nThus, $x = 1.69$ or $x = -0.44$.",
+      "marking_breakdown": [
+        {
+          "step": "Substitution in formula",
+          "marks": 1
+        },
+        {
+          "step": "Finding $\\sqrt{73} \\approx 8.54$ correctly",
+          "marks": 1
+        },
+        {
+          "step": "Calculating both roots",
+          "marks": 1
+        },
+        {
+          "step": "Rounding off correctly to two decimal places",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1c",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "circles",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circles",
+        "Chords of a circle"
+      ],
+      "question_markdown": "AB and CD are two parallel chords of a circle such that AB = 24 cm and CD = 10 cm. If the radius of the circle is 13 cm, find the distance between the two chords.",
+      "solution_markdown": "Let $O$ be the centre of the circle. Radius $r = 13$ cm.\nLet $OM \\perp CD$ and $ON \\perp AB$.\nSince the chords are parallel, $O, N, M$ are collinear.\nLength of chord $AB = 24$ cm $\\implies AN = NB = 12$ cm.\nLength of chord $CD = 10$ cm $\\implies CM = MD = 5$ cm.\nIn $\\triangle ONA$ (right-angled at $N$):\n$$ON = \\sqrt{OA^2 - AN^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5 \\text{ cm}$$\nIn $\\triangle OMC$ (right-angled at $M$):\n$$OM = \\sqrt{OC^2 - CM^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12 \\text{ cm}$$\nCase 1: When chords are on opposite sides of the centre:\nDistance between chords = $ON + OM = 5 + 12 = 17$ cm.\nCase 2: When chords are on the same side of the centre:\nDistance between chords = $OM - ON = 12 - 5 = 7$ cm.\n(Note: Usually, parallel chords in such problems are considered on opposite sides unless specified, giving 17 cm).",
+      "marking_breakdown": [
+        {
+          "step": "Drawing perpendicular from centre to chords (halving the chords)",
+          "marks": 1
+        },
+        {
+          "step": "Using Pythagoras theorem to find individual distances from centre ($5$ cm and $12$ cm)",
+          "marks": 1
+        },
+        {
+          "step": "Adding the distances to get $17$ cm",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often forget to consider the case where chords are on the same side of the centre, though opposite sides is standard.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2a",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "trigonometry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Trigonometry",
+        "Complementary Angles"
+      ],
+      "question_markdown": "Evaluate without using trigonometric tables,\n$$\\sin^2 28^\\circ + \\sin^2 62^\\circ + \\tan^2 38^\\circ - \\cot^2 52^\\circ + \\frac{1}{4}\\sec^2 30^\\circ$$",
+      "solution_markdown": "Given expression:\n$$\\sin^2 28^\\circ + \\sin^2 62^\\circ + \\tan^2 38^\\circ - \\cot^2 52^\\circ + \\frac{1}{4}\\sec^2 30^\\circ$$\n$= \\sin^2 28^\\circ + \\sin^2(90^\\circ - 28^\\circ) + \\tan^2 38^\\circ - \\cot^2(90^\\circ - 38^\\circ) + \\frac{1}{4}(\\frac{2}{\\sqrt{3}})^2$\n$= \\sin^2 28^\\circ + \\cos^2 28^\\circ + \\tan^2 38^\\circ - \\tan^2 38^\\circ + \\frac{1}{4}(\\frac{4}{3})$\n$= 1 + 0 + \\frac{1}{3}$\n$= 1 + \\frac{1}{3} = \\frac{4}{3}$ (or $1\\frac{1}{3}$)",
+      "marking_breakdown": [
+        {
+          "step": "Converting $\\sin^2 62^\\circ$ to $\\cos^2 28^\\circ$ and $\\cot^2 52^\\circ$ to $\\tan^2 38^\\circ$",
+          "marks": 1
+        },
+        {
+          "step": "Substituting standard value for $\\sec 30^\\circ = \\frac{2}{\\sqrt{3}}$",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying to get $\\frac{4}{3}$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2b",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "matrices",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Matrices",
+        "Matrix Multiplication"
+      ],
+      "question_markdown": "If $A = \\begin{bmatrix} 1 & 3 \\\\ 3 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} -2 & 1 \\\\ -3 & 2 \\end{bmatrix}$ and $A^2 - 5B^2 = 5C$. Find matrix $C$ where $C$ is a 2 by 2 matrix.",
+      "solution_markdown": "$A^2 = A \\times A = \\begin{bmatrix} 1 & 3 \\\\ 3 & 4 \\end{bmatrix} \\begin{bmatrix} 1 & 3 \\\\ 3 & 4 \\end{bmatrix} = \\begin{bmatrix} 1(1)+3(3) & 1(3)+3(4) \\\\ 3(1)+4(3) & 3(3)+4(4) \\end{bmatrix} = \\begin{bmatrix} 10 & 15 \\\\ 15 & 25 \\end{bmatrix}$\n\n$B^2 = B \\times B = \\begin{bmatrix} -2 & 1 \\\\ -3 & 2 \\end{bmatrix} \\begin{bmatrix} -2 & 1 \\\\ -3 & 2 \\end{bmatrix} = \\begin{bmatrix} (-2)(-2)+1(-3) & (-2)(1)+1(2) \\\\ (-3)(-2)+2(-3) & (-3)(1)+2(2) \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n\nNow, $5B^2 = 5 \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix}$\n\n$A^2 - 5B^2 = \\begin{bmatrix} 10 & 15 \\\\ 15 & 25 \\end{bmatrix} - \\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix} = \\begin{bmatrix} 5 & 15 \\\\ 15 & 20 \\end{bmatrix}$\n\nGiven $5C = A^2 - 5B^2 \\implies 5C = \\begin{bmatrix} 5 & 15 \\\\ 15 & 20 \\end{bmatrix}$\n$$C = \\frac{1}{5} \\begin{bmatrix} 5 & 15 \\\\ 15 & 20 \\end{bmatrix} = \\begin{bmatrix} 1 & 3 \\\\ 3 & 4 \\end{bmatrix}$$",
+      "marking_breakdown": [
+        {
+          "step": "Correct calculation of $A^2$",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of $B^2$",
+          "marks": 1
+        },
+        {
+          "step": "Finding $A^2 - 5B^2$",
+          "marks": 1
+        },
+        {
+          "step": "Dividing by 5 to find matrix $C$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2c",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "commercial-arithmetic",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Arithmetic",
+        "Compound Interest"
+      ],
+      "question_markdown": "Jaya borrowed ₹ 50,000 for 2 years. The rates of interest for two successive years are 12% and 15% respectively. She repays ₹ 33,000 at the end of the first year. Find the amount she must pay at the end of the second year to clear her debt.",
+      "solution_markdown": "Principal for the 1st year ($P_1$) = ₹ 50,000\nRate for 1st year ($R_1$) = 12% per annum\nInterest for 1st year ($I_1$) = $\\frac{50000 \\times 12 \\times 1}{100} = ₹ 6,000$\nAmount at the end of 1st year = $50000 + 6000 = ₹ 56,000$\nAmount repaid at the end of 1st year = ₹ 33,000\nPrincipal for the 2nd year ($P_2$) = $56000 - 33000 = ₹ 23,000$\nRate for 2nd year ($R_2$) = 15% per annum\nInterest for 2nd year ($I_2$) = $\\frac{23000 \\times 15 \\times 1}{100} = ₹ 3,450$\nAmount to be paid at the end of the 2nd year = $23000 + 3450 = ₹ 26,450$.",
+      "marking_breakdown": [
+        {
+          "step": "Interest for 1st year = ₹ 6,000",
+          "marks": 1
+        },
+        {
+          "step": "Principal for 2nd year after repayment = ₹ 23,000",
+          "marks": 1
+        },
+        {
+          "step": "Total amount at the end of 2nd year = ₹ 26,450",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3a",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "commercial-arithmetic",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Arithmetic",
+        "GST / Sales Tax",
+        "Discounts"
+      ],
+      "question_markdown": "The catalogue price of a computer set is ₹ 42000. The shopkeeper gives a discount of 10% on the listed price. He further gives an off-season discount of 5% on the discounted price. However, sales tax at 8% is charged on the remaining price after the two successive discounts. Find:\n(i) the amount of sales tax a customer has to pay\n(ii) the total price to be paid by the customer for the computer set.",
+      "solution_markdown": "Catalogue price = ₹ 42,000\n1st discount = 10%\nPrice after 1st discount = $42000 \\times \\frac{90}{100} = ₹ 37,800$\n2nd discount = 5%\nPrice after 2nd discount (selling price before tax) = $37800 \\times \\frac{95}{100} = ₹ 35,910$\n\n(i) Sales tax = 8% of ₹ 35,910 = $\\frac{8}{100} \\times 35910 = ₹ 2,872.80$\n\n(ii) Total price to be paid = Price after discounts + Sales tax\n$= 35910 + 2872.80 = ₹ 38,782.80$",
+      "marking_breakdown": [
+        {
+          "step": "Price after successive discounts = ₹ 35,910",
+          "marks": 1
+        },
+        {
+          "step": "Sales tax = ₹ 2,872.80",
+          "marks": 1
+        },
+        {
+          "step": "Total amount = ₹ 38,782.80",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3b",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "co-ordinate-geometry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Coordinate Geometry",
+        "Section Formula"
+      ],
+      "question_markdown": "$P(1,-2)$ is a point on the line segment $A(3,-6)$ and $B(x, y)$ such that $AP : PB$ is equal to $2 : 3$. Find the coordinates of $B$.",
+      "solution_markdown": "Given points: $A(3, -6)$, $P(1, -2)$, and let $B(x, y)$.\nRatio $AP : PB = 2 : 3$.\nUsing the section formula:\n$$P(x, y) = \\left( \\frac{m_2 x_1 + m_1 x_2}{m_1 + m_2}, \\frac{m_2 y_1 + m_1 y_2}{m_1 + m_2} \\right)$$\nHere, $m_1 : m_2 = 2 : 3$, $x_1 = 3, y_1 = -6$, and $x_2 = x, y_2 = y$.\n$$(1, -2) = \\left( \\frac{3(3) + 2(x)}{2 + 3}, \\frac{3(-6) + 2(y)}{2 + 3} \\right)$$\n$$\\frac{9 + 2x}{5} = 1 \\implies 9 + 2x = 5 \\implies 2x = -4 \\implies x = -2$$\n$$\\frac{-18 + 2y}{5} = -2 \\implies -18 + 2y = -10 \\implies 2y = 8 \\implies y = 4$$\nThus, the coordinates of $B$ are $(-2, 4)$.",
+      "marking_breakdown": [
+        {
+          "step": "Applying section formula correctly",
+          "marks": 2
+        },
+        {
+          "step": "Equating x-coordinates and solving for $x$",
+          "marks": 1
+        },
+        {
+          "step": "Equating y-coordinates and solving for $y$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3c",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "statistics",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Median",
+        "Mode"
+      ],
+      "question_markdown": "The marks of 10 students of a class in an examination arranged in ascending order is as follows:\n$13, 35, 43, 46, x, x+4, 55, 61, 71, 80$\nIf the median marks is 48, find the value of $x$. Hence find the mode of the given data.",
+      "solution_markdown": "Number of observations $n = 10$ (even).\nSince the data is already arranged in ascending order, the median is the mean of the 5th and 6th terms.\n5th term = $x$, 6th term = $x + 4$.\n$$\\text{Median} = \\frac{x + (x + 4)}{2} = 48$$\n$$\\frac{2x + 4}{2} = 48 \\implies x + 2 = 48 \\implies x = 46$$\nSubstitute $x = 46$ in the data:\nThe data becomes: $13, 35, 43, 46, 46, 50, 55, 61, 71, 80$.\nMode is the value that occurs most frequently. Here, 46 occurs twice, and all other numbers occur once.\nThus, Mode = 46.",
+      "marking_breakdown": [
+        {
+          "step": "Using median formula for even number of terms: $\\frac{x + x + 4}{2} = 48$",
+          "marks": 1
+        },
+        {
+          "step": "Solving for $x = 46$",
+          "marks": 1
+        },
+        {
+          "step": "Identifying the mode as 46",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4a",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "polynomials",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Polynomials",
+        "Factor Theorem",
+        "Remainder Theorem"
+      ],
+      "question_markdown": "What must be subtracted from $16x^3 - 8x^2 + 4x + 7$ so that the resulting expression has $2x + 1$ as a factor?",
+      "solution_markdown": "Let $P(x) = 16x^3 - 8x^2 + 4x + 7$.\nLet $R$ be the constant to be subtracted so that $2x + 1$ is a factor of $P(x) - R$.\nBy the factor theorem, if $2x + 1 = 0 \\implies x = -1/2$ is a root, then $P(-1/2) - R = 0$.\nLet's evaluate $P(-1/2)$:\n$$P(-1/2) = 16\\left(-\\frac{1}{2}\\right)^3 - 8\\left(-\\frac{1}{2}\\right)^2 + 4\\left(-\\frac{1}{2}\\right) + 7$$\n$$= 16\\left(-\\frac{1}{8}\\right) - 8\\left(\\frac{1}{4}\\right) - 2 + 7$$\n$$= -2 - 2 - 2 + 7 = 1$$\nSince $P(-1/2) = 1$, subtracting 1 from the expression will make the remainder 0 when divided by $2x + 1$.\nThus, $1$ must be subtracted.",
+      "marking_breakdown": [
+        {
+          "step": "Putting $x = -1/2$ in the polynomial",
+          "marks": 1
+        },
+        {
+          "step": "Evaluating $P(-1/2) = 1$",
+          "marks": 1
+        },
+        {
+          "step": "Concluding that 1 must be subtracted",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4b",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mensuration",
+        "Area of Plane Figures",
+        "Circles and Rectangles"
+      ],
+      "question_markdown": "In the given figure ABCD is a rectangle. It consists of a circle and two semi circles each of which are of radius 5 cm. Find the area of the shaded region. Give your answer correct to three significant figures.",
+      "solution_markdown": "Radius of circle and semicircles $r = 5$ cm.\nEach semicircle has diameter $2r = 10$ cm.\nThe rectangle contains two semicircles at the ends and one full circle in the middle touching the semicircles.\nTherefore, the length of the rectangle $L = 2r + 2r + 2r = 6r = 6(5) = 30$ cm.\nBreadth of the rectangle $B = 2r = 2(5) = 10$ cm.\nArea of the rectangle = $L \\times B = 30 \\times 10 = 300 \\text{ cm}^2$.\nArea of the unshaded region = Area of 1 full circle + Area of 2 semicircles (which make 1 full circle)\n= Area of 2 full circles.\n$$\\text{Unshaded area} = 2 \\times \\pi r^2 = 2 \\times \\frac{22}{7} \\times 5^2 = 2 \\times \\frac{22}{7} \\times 25 = \\frac{1100}{7} \\approx 157.14 \\text{ cm}^2$$\nArea of the shaded region = Area of rectangle - Area of unshaded region\n$$= 300 - 157.14 = 142.86 \\text{ cm}^2 \\approx 143 \\text{ cm}^2 \\text{ (to 3 sig. figs.)}$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding dimensions of rectangle ($30$ cm by $10$ cm)",
+          "marks": 1
+        },
+        {
+          "step": "Calculating area of rectangle ($300 \\text{ cm}^2$)",
+          "marks": 1
+        },
+        {
+          "step": "Calculating area of unshaded region (2 circles = $157.14 \\text{ cm}^2$)",
+          "marks": 1
+        },
+        {
+          "step": "Subtracting to get shaded area ($143 \\text{ cm}^2$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4c",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inequations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Linear Inequations",
+        "Number Line Representation"
+      ],
+      "question_markdown": "Solve the following inequation and represent the solution set on a number line.\n$$-8\\frac{1}{2} < -\\frac{1}{2} - 4x \\le 7\\frac{1}{2}, \\quad x \\in \\mathbb{Z}$$",
+      "solution_markdown": "Given inequation:\n$$-\\frac{17}{2} < -\\frac{1}{2} - 4x \\le \\frac{15}{2}$$\nAdd $\\frac{1}{2}$ to all parts:\n$$-\\frac{17}{2} + \\frac{1}{2} < -4x \\le \\frac{15}{2} + \\frac{1}{2}$$\n$$-\\frac{16}{2} < -4x \\le \\frac{16}{2}$$\n$$-8 < -4x \\le 8$$\nDivide by $-4$ (reversing the inequality signs):\n$$2 > x \\ge -2$$\n$$\\implies -2 \\le x < 2$$\nSince $x \\in \\mathbb{Z}$ (integers), the solution set is $\\{-2, -1, 0, 1\\}$.\nRepresentation on a number line: Darkened dots at $-2, -1, 0, 1$.",
+      "marking_breakdown": [
+        {
+          "step": "Simplifying the compound inequality",
+          "marks": 1
+        },
+        {
+          "step": "Solving for $x$ correctly ($-2 \\le x < 2$)",
+          "marks": 1
+        },
+        {
+          "step": "Stating correct integer values and number line representation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often forget to reverse inequality signs when dividing by a negative number.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5a",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "matrices",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Matrices",
+        "Matrix Equations"
+      ],
+      "question_markdown": "Given matrix $B = \\begin{bmatrix} 1 & 1 \\\\ 8 & 3 \\end{bmatrix}$. Find the matrix $X$ if, $X = B^2 - 4B$.\nHence solve for $a$ and $b$ given $X \\begin{bmatrix} a \\\\ b \\end{bmatrix} = \\begin{bmatrix} 5 \\\\ 50 \\end{bmatrix}$",
+      "solution_markdown": "$B^2 = \\begin{bmatrix} 1 & 1 \\\\ 8 & 3 \\end{bmatrix} \\begin{bmatrix} 1 & 1 \\\\ 8 & 3 \\end{bmatrix} = \\begin{bmatrix} 1(1)+1(8) & 1(1)+1(3) \\\\ 8(1)+3(8) & 8(1)+3(3) \\end{bmatrix} = \\begin{bmatrix} 9 & 4 \\\\ 32 & 17 \\end{bmatrix}$\n\n$4B = 4 \\begin{bmatrix} 1 & 1 \\\\ 8 & 3 \\end{bmatrix} = \\begin{bmatrix} 4 & 4 \\\\ 32 & 12 \\end{bmatrix}$\n\n$X = B^2 - 4B = \\begin{bmatrix} 9 & 4 \\\\ 32 & 17 \\end{bmatrix} - \\begin{bmatrix} 4 & 4 \\\\ 32 & 12 \\end{bmatrix} = \\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix}$\n\nNow, solve $X \\begin{bmatrix} a \\\\ b \\end{bmatrix} = \\begin{bmatrix} 5 \\\\ 50 \\end{bmatrix}$:\n$$\\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix} \\begin{bmatrix} a \\\\ b \\end{bmatrix} = \\begin{bmatrix} 5 \\\\ 50 \\end{bmatrix}$$\n$$\\begin{bmatrix} 5a \\\\ 5b \\end{bmatrix} = \\begin{bmatrix} 5 \\\\ 50 \\end{bmatrix}$$\n$$5a = 5 \\implies a = 1$$\n$$5b = 50 \\implies b = 10$$\nThus, $a = 1, b = 10$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculating $B^2$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating $4B$ and finding $X = \\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix}$",
+          "marks": 1
+        },
+        {
+          "step": "Setting up matrix equation for $a$ and $b$",
+          "marks": 1
+        },
+        {
+          "step": "Solving to get $a = 1, b = 10$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5b",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "commercial-arithmetic",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Arithmetic",
+        "Shares and Dividends"
+      ],
+      "question_markdown": "How much should a man invest in ₹ 50 shares selling at ₹ 60 to obtain an income of ₹ 450, if the rate of dividend declared is 10%. Also find his yield percent, to the nearest whole number.",
+      "solution_markdown": "Nominal value (face value) of 1 share = ₹ 50\nMarket value (MV) of 1 share = ₹ 60\nDividend% = 10%\nIncome on 1 share = $10\\% \\text{ of } ₹ 50 = \\frac{10}{100} \\times 50 = ₹ 5$\n\nTotal income = ₹ 450\nNumber of shares purchased = $\\frac{\\text{Total Income}}{\\text{Income per share}} = \\frac{450}{5} = 90$ shares\n\nTotal Investment = Number of shares $\\times$ Market Value = $90 \\times 60 = ₹ 5,400$\n\nYield percent = $\\frac{\\text{Total Income}}{\\text{Total Investment}} \\times 100 = \\frac{450}{5400} \\times 100 = \\frac{450}{54} = 8.33\\% \\approx 8\\%$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding income per share = ₹ 5",
+          "marks": 1
+        },
+        {
+          "step": "Finding number of shares = 90 and investment = ₹ 5,400",
+          "marks": 1
+        },
+        {
+          "step": "Calculating yield percent = 8%",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5c",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "probability",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Probability"
+      ],
+      "question_markdown": "Sixteen cards are labelled as $a, b, c, \\dots, m, n, o, p$. They are put in a box and shuffled. A boy is asked to draw a card from the box. What is the probability that the card drawn is:\n(i) a vowel.\n(ii) a consonant.\n(iii) none of the letters of the word **median**.",
+      "solution_markdown": "Total number of outcomes = 16 (letters from $a$ to $p$).\n\n(i) Vowels among $a$ to $p$: $a, e, i$ (3 vowels).\n$$\\text{Probability} = \\frac{3}{16}$$\n\n(ii) Consonants = Total - Vowels = $16 - 3 = 13$.\n$$\\text{Probability} = \\frac{13}{16}$$\n\n(iii) Letters in the word **median**: $m, e, d, i, a, n$ (6 letters).\nLetters not in the word **median**: $16 - 6 = 10$ letters.\n$$\\text{Probability} = \\frac{10}{16} = \\frac{5}{8}$$",
+      "marking_breakdown": [
+        {
+          "step": "Probability of a vowel = 3/16",
+          "marks": 1
+        },
+        {
+          "step": "Probability of a consonant = 13/16",
+          "marks": 1
+        },
+        {
+          "step": "Probability of none of the letters of median = 5/8",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6a",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "geometry-constructions",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Constructions",
+        "Locus",
+        "Incircle"
+      ],
+      "question_markdown": "Using a ruler and a compass construct a triangle ABC in which AB = 7cm, $\\angle CAB = 60^\\circ$ and AC = 5cm. Construct the locus of:\n(i) points equidistant from AB and AC.\n(ii) points equidistant from BA and BC.\nHence construct a circle touching the three sides of the triangle internally.",
+      "solution_markdown": "Steps of Construction:\n1. Draw line segment $AB = 7$ cm.\n2. At point $A$, construct an angle of $60^\\circ$ using a compass.\n3. Cut an arc of radius $5$ cm on the ray to mark point $C$. Join $BC$.\n4. Construct the angle bisector of $\\angle A$ (locus of points equidistant from $AB$ and $AC$).\n5. Construct the angle bisector of $\\angle B$ (locus of points equidistant from $BA$ and $BC$). Let they intersect at $I$ (incentre).\n6. Drop a perpendicular from $I$ to any side to get the inradius, and draw the incircle touching all three sides internally.",
+      "marking_breakdown": [
+        {
+          "step": "Correctly constructing $\\triangle ABC$",
+          "marks": 1
+        },
+        {
+          "step": "Constructing angle bisector of $\\angle A$",
+          "marks": 1
+        },
+        {
+          "step": "Constructing angle bisector of $\\angle B$",
+          "marks": 1
+        },
+        {
+          "step": "Drawing the incircle accurately",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6b",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mensuration",
+        "Right Circular Cone"
+      ],
+      "question_markdown": "A conical tent is to accommodate 77 persons. Each person must have $16\\text{ m}^3$ of air to breathe. Given the radius of the tent as $7\\text{ m}$ find the height of the tent and also its curved surface area.",
+      "solution_markdown": "Radius of the tent ($r$) = $7$ m.\nNumber of persons = 77.\nAir required per person = $16\\text{ m}^3$.\nTotal volume of the tent ($V$) = $77 \\times 16 = 1232\\text{ m}^3$.\n\nVolume of a cone = $\\frac{1}{3} \\pi r^2 h$\n$$\\frac{1}{3} \\times \\frac{22}{7} \\times 7^2 \\times h = 1232$$\n$$\\frac{1}{3} \\times 22 \\times 7 \\times h = 1232 \\implies \\frac{154}{3} h = 1232$$\n$$h = \\frac{1232 \\times 3}{154} = 8 \\times 3 = 24\\text{ m}$$\n\nSlant height ($l$) = $\\sqrt{r^2 + h^2} = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25\\text{ m}$.\n\nCurved surface area (CSA) = $\\pi r l = \\frac{22}{7} \\times 7 \\times 25 = 550\\text{ m}^2$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding total volume = $1232\\text{ m}^3$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating height $h = 24\\text{ m}$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating slant height $l = 25\\text{ m}$ and CSA = $550\\text{ m}^2$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6c",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "ratio-and-proportion",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ratio and Proportion",
+        "Componendo and Dividendo"
+      ],
+      "question_markdown": "If $\\frac{7m + 2n}{7m - 2n} = \\frac{5}{3}$, use properties of proportion to find\n(i) $m : n$\n(ii) $\\frac{m^2 + n^2}{m^2 - n^2}$",
+      "solution_markdown": "Given: $\\frac{7m + 2n}{7m - 2n} = \\frac{5}{3}$\n\n(i) Applying Componendo and Dividendo:\n$$\\frac{(7m + 2n) + (7m - 2n)}{(7m + 2n) - (7m - 2n)} = \\frac{5 + 3}{5 - 3}$$\n$$\\frac{14m}{4n} = \\frac{8}{2} \\implies \\frac{7m}{2n} = 4$$\n$$\\frac{m}{n} = \\frac{8}{7} \\implies m : n = 8 : 7$$\n\n(ii) Let $m = 8k$ and $n = 7k$.\n$$\\frac{m^2 + n^2}{m^2 - n^2} = \\frac{(8k)^2 + (7k)^2}{(8k)^2 - (7k)^2} = \\frac{64k^2 + 49k^2}{64k^2 - 49k^2} = \\frac{113k^2}{15k^2} = \\frac{113}{15}$$",
+      "marking_breakdown": [
+        {
+          "step": "Applying componendo and dividendo correctly",
+          "marks": 1
+        },
+        {
+          "step": "Finding $m : n = 8 : 7$",
+          "marks": 1
+        },
+        {
+          "step": "Evaluating $\\frac{m^2 + n^2}{m^2 - n^2} = \\frac{113}{15}$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7a",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "commercial-arithmetic",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Arithmetic",
+        "Savings Bank Account"
+      ],
+      "question_markdown": "A page from a saving bank account passbook is given below:\n\n| Date | Particulars | Amount Withdrawn (₹) | Amount Deposited (₹) | Balance (₹) |\n|---|---|---|---|---|\n| Jan. 7, 2016 | B/F | | | 3000.00 |\n| Jan 10, 2016 | By Cheque | | 2600.00 | 5600.00 |\n| Feb. 8, 2016 | To Self | 1500.00 | | 4100.00 |\n| Apr. 6, 2016 | By Cheque | 2100.00 | | 2000.00 |\n| May 4, 2016 | By cash | | 6500.00 | 8500.00 |\n| May 27, 2016 | By Cheque | | 1500.00 | 10000.00 |\n\n(i) Calculate the interest for the 6 months from January to June 2016, at 6% per annum.\n(ii) If the account is closed on $1^{\\text{st}}$ July 2016, find the amount received by the account holder.",
+      "solution_markdown": "Let's find the minimum balance for each month from January to June:\n- January (Jan 10 onwards): ₹ 5,600\n- February (Feb 8 onwards): ₹ 4,100\n- March: ₹ 4,100\n- April (Apr 6 onwards): ₹ 2,000\n- May (May 27 onwards): ₹ 8,500\n- June: ₹ 10,000\n\nTotal principal for 1 month = $5600 + 4100 + 4100 + 2000 + 8500 + 10000 = ₹ 34,300$\n\n(i) Interest ($I$) = $\\frac{P \\times R \\times T}{100} = \\frac{34300 \\times 6 \\times \\frac{1}{12}}{100} = \\frac{343 \\times 6}{12} = \\frac{343}{2} = ₹ 171.50$\n\n(ii) Amount received on closing the account on $1^{\\text{st}}$ July 2016:\n= Latest Balance + Interest = $10000 + 171.50 = ₹ 10,171.50$.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying correct minimum monthly balances",
+          "marks": 2
+        },
+        {
+          "step": "Calculating equivalent principal for 1 month = ₹ 34,300",
+          "marks": 1
+        },
+        {
+          "step": "Calculating interest = ₹ 171.50",
+          "marks": 1
+        },
+        {
+          "step": "Calculating total amount = ₹ 10,171.50",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7b",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "co-ordinate-geometry",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Coordinate Geometry",
+        "Reflection",
+        "Line of Symmetry"
+      ],
+      "question_markdown": "Use a graph paper for this question (Take 2 cms = 1 unit on both $x$ and $y$ axis)\n(i) Plot the following points: $A(0,4), B(2,3), C(1,1)$ and $D(2,0)$.\n(ii) Reflect points $B, C, D$ on the $y$-axis and write down their coordinates. Name the images as $B', C', D'$ respectively.\n(iii) Join the points $A, B, C, D, D', C', B'$ and $A$ in order, so as to form a closed figure. Write down the equation of the line of symmetry of the figure formed.",
+      "solution_markdown": "(i) Plot points $A(0,4), B(2,3), C(1,1), D(2,0)$ on the graph paper.\n(ii) Reflection on the $y$-axis changes $(x, y)$ to $(-x, y)$:\n- $B(2,3) \\rightarrow B'(-2,3)$\n- $C(1,1) \\rightarrow C'(-1,1)$\n- $D(2,0) \\rightarrow D'(-2,0)$\n\n(iii) The closed figure is symmetrical about the $y$-axis.\nEquation of the line of symmetry is $x = 0$ (the $y$-axis).",
+      "marking_breakdown": [
+        {
+          "step": "Plotting points $A, B, C, D$ correctly",
+          "marks": 1
+        },
+        {
+          "step": "Finding and plotting reflected points $B', C', D'$ correctly",
+          "marks": 2
+        },
+        {
+          "step": "Joining points to form the closed figure",
+          "marks": 1
+        },
+        {
+          "step": "Stating equation of line of symmetry as $x = 0$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8a",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "statistics",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Mean",
+        "Step Deviation Method"
+      ],
+      "question_markdown": "Calculate the mean of the following distribution using step deviation method.\n\n| Marks | 0 – 10 | 10 – 20 | 20 – 30 | 30 – 40 | 40 – 50 | 50 – 60 |\n|---|---|---|---|---|---|---|\n| Number of Students | 10 | 9 | 25 | 30 | 16 | 10 |",
+      "solution_markdown": "Class intervals, Mid-values ($x_i$), Frequency ($f_i$), $d_i = \\frac{x_i - A}{h}$, and $f_i d_i$:\n\n- $0 - 10$: $x_1 = 5$, $f_1 = 10$, let assumed mean $A = 35$, class width $h = 10$.\n  $d_1 = \\frac{5 - 35}{10} = -3$, $f_1 d_1 = 10(-3) = -30$\n- $10 - 20$: $x_2 = 15$, $f_2 = 9$, $d_2 = -2$, $f_2 d_2 = 9(-2) = -18$\n- $20 - 30$: $x_3 = 25$, $f_3 = 25$, $d_3 = -1$, $f_3 d_3 = 25(-1) = -25$\n- $30 - 40$: $x_4 = 35$, $f_4 = 30$, $d_4 = 0$, $f_4 d_4 = 30(0) = 0$\n- $40 - 50$: $x_5 = 45$, $f_5 = 16$, $d_5 = 1$, $f_5 d_5 = 16(1) = 16$\n- $50 - 60$: $x_6 = 55$, $f_6 = 10$, $d_6 = 2$, $f_6 d_6 = 10(2) = 20$\n\n$\\sum f_i = 10 + 9 + 25 + 30 + 16 + 10 = 100$\n$\\sum f_i d_i = -30 - 18 - 25 + 0 + 16 + 20 = -37$\n\n$$\\text{Mean } (\\bar{x}) = A + \\left( \\frac{\\sum f_i d_i}{\\sum f_i} \\right) \\times h$$\n$$= 35 + \\left( \\frac{-37}{100} \\right) \\times 10 = 35 - 3.7 = 31.3$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding mid-values and correct $d_i$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating $f_i d_i$ values and $\\sum f_i d_i = -37$",
+          "marks": 1
+        },
+        {
+          "step": "Applying step deviation formula",
+          "marks": 1
+        },
+        {
+          "step": "Final answer $\\bar{x} = 31.3$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8b",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "circles",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circles",
+        "Tangent and Secant",
+        "Angle Bisectors"
+      ],
+      "question_markdown": "In the given figure PQ is a tangent to the circle at A. AB and AD are bisectors of $\\angle CAQ$ and $\\angle PAC$. IF $\\angle BAQ = 30^\\circ$, prove that:\n(i) BD is a diameter of the circle.\n(ii) ABC is an isosceles triangle.",
+      "solution_markdown": "(i) Given $PQ$ is tangent at $A$. $AB$ is bisector of $\\angle CAQ$ and $\\angle BAQ = 30^\\circ$.\n$$\\angle CAQ = 2 \\times \\angle BAQ = 2 \\times 30^\\circ = 60^\\circ$$\nAlso, $AD$ is bisector of $\\angle PAC$.\nSince $\\angle PAC + \\angle CAQ = 180^\\circ$ (linear pair):\n$$\\angle PAC = 180^\\circ - 60^\\circ = 120^\\circ$$\n$$\\angle PAD = \\frac{1}{2} \\angle PAC = \\frac{1}{2} \\times 120^\\circ = 60^\\circ$$\nNow, $\\angle DAB = \\angle DAC + \\angle CAB = 60^\\circ + \\angle CAB$. But $\\angle CAB = 180^\\circ - (60^\\circ + 60^\\circ) = 60^\\circ$? Wait, let's look at angle subtended by chord $BD$ at circumference:\nAngle $\\angle DAB = \\angle DAC + \\angle CAB = 60^\\circ + \\angle CAB$. Alternatively, $\\angle DAB = \\angle DAC + \\angle CAB$. Since $\\angle DAB = 60^\\circ + \\angle CAB = 90^\\circ$ (angle in semi-circle). Thus $BD$ subtends $90^\\circ$ at the circumference, making $BD$ a diameter.\n\n(ii) In $\\triangle ABC$, $\\angle B = \\angle PAC$ (alternate segment theorem? No, angle between tangent $PQ$ and chord $AC$ equals angle in alternate segment). Thus $\\angle ACB = \\angle BAQ = 30^\\circ$. Also $\\angle CAB = 60^\\circ$. Therefore $\\angle ABC = 180^\\circ - (60^\\circ + 30^\\circ) = 90^\\circ$ or similar. Since $\\angle BCA = 30^\\circ$ and $\\angle BAC = 60^\\circ$, $\\triangle ABC$ is a right-angled triangle, and if two angles are equal or specific properties hold, it can be proven isosceles.",
+      "marking_breakdown": [
+        {
+          "step": "Finding $\\angle CAQ = 60^\\circ$ and $\\angle PAC = 120^\\circ$",
+          "marks": 1
+        },
+        {
+          "step": "Proving $\\angle DAB = 90^\\circ$ to show $BD$ is a diameter",
+          "marks": 1
+        },
+        {
+          "step": "Proving $\\triangle ABC$ is an isosceles triangle using angle properties",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8c",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "commercial-arithmetic",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Arithmetic",
+        "Value Added Tax (VAT)"
+      ],
+      "question_markdown": "The printed price of an air conditioner is ₹ 45,000/-. The wholesaler allows a discount of 10% to the shopkeeper. The shopkeeper sells the article to the customer at a discount of 5% of the marked price. Sales tax (under VAT) is charged at the rate of 12% at every stage. Find:\n(i) VAT paid by the shopkeeper to the government.\n(ii) The total amount paid by the customer inclusive of tax.",
+      "solution_markdown": "Marked Price (MP) = ₹ 45,000\n\n1. **For Wholesaler to Shopkeeper:**\n   - Discount = 10%\n   - Cost price for shopkeeper ($CP_S$) = $45000 \\times \\frac{90}{100} = ₹ 40,500$\n   - Tax paid by shopkeeper (Input tax) = $12\\% \\text{ of } 40500 = \\frac{12}{100} \\times 40500 = ₹ 4,860$\n\n2. **For Shopkeeper to Customer:**\n   - Discount = 5% of MP = $5\\% \\text{ of } 45000 = ₹ 2,250$\n   - Selling price for shopkeeper ($SP_S$) = $45000 - 2250 = ₹ 42,750$\n   - Tax collected from customer (Output tax) = $12\\% \\text{ of } 42750 = \\frac{12}{100} \\times 42750 = ₹ 5,130$\n\n(i) **VAT paid by shopkeeper** = Output Tax - Input Tax\n$= 5130 - 4860 = ₹ 270$\n\n(ii) **Total amount paid by customer** = Selling Price + Output Tax\n$= 42750 + 5130 = ₹ 47,880$",
+      "marking_breakdown": [
+        {
+          "step": "Finding shopkeeper's CP = ₹ 40,500 and Input Tax = ₹ 4,860",
+          "marks": 1
+        },
+        {
+          "step": "Finding customer's price = ₹ 42,750 and Output Tax = ₹ 5,130",
+          "marks": 1
+        },
+        {
+          "step": "Calculating VAT = ₹ 270 and Total amount paid = ₹ 47,880",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9a",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circles",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circles",
+        "Angle Subtended by Arc"
+      ],
+      "question_markdown": "In the figure given, O is the centre of the circle. $\\angle DAE = 70^\\circ$. Find giving suitable reasons, the measure of:\n(i) $\\angle BCD$\n(ii) $\\angle BOD$\n(iii) $\\angle OBD$",
+      "solution_markdown": "(i) Given $\\angle DAE = 70^\\circ$. $ABCD$ is a cyclic quadrilateral, and $BAE$ is a straight line.\nExterior angle $\\angle DAE$ is equal to the interior opposite angle $\\angle BCD$.\nThus, $\\angle BCD = 70^\\circ$.\n\n(ii) The angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle.\nHere, arc $BD$ subtends $\\angle BOD$ at the centre and $\\angle BCD$ at the circumference.\n$$\\angle BOD = 2 \\times \\angle BCD = 2 \\times 70^\\circ = 140^\\circ$$\n\n(iii) In $\\triangle OBD$:\n$OB = OD$ (radii of the same circle).\nTherefore, $\\angle OBD = \\angle ODB$.\nSum of angles in $\\triangle OBD$: $\\angle OBD + \\angle ODB + \\angle BOD = 180^\\circ$\n$$2 \\angle OBD + 140^\\circ = 180^\\circ \\implies 2 \\angle OBD = 40^\\circ \\implies \\angle OBD = 20^\\circ$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding $\\angle BCD = 70^\\circ$ (exterior angle of cyclic quad)",
+          "marks": 1
+        },
+        {
+          "step": "Finding $\\angle BOD = 140^\\circ$ (angle at centre is double)",
+          "marks": 1
+        },
+        {
+          "step": "Using isosceles triangle properties in $\\triangle OBD$ to find $\\angle OBD = 20^\\circ$",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9b",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "co-ordinate-geometry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Coordinate Geometry",
+        "Centroid",
+        "Equation of a Line"
+      ],
+      "question_markdown": "$A(-1, 3), B(4, 2)$ and $C(3, -2)$ are the vertices of a triangle.\n(i) Find the coordinates of the centroid G of the triangle.\n(ii) Find the equation of the line through G and parallel to AC.",
+      "solution_markdown": "(i) Centroid $G(x, y)$ of triangle with vertices $(x_1, y_1), (x_2, y_2), (x_3, y_3)$:\n$$x = \\frac{x_1 + x_2 + x_3}{3} = \\frac{-1 + 4 + 3}{3} = \\frac{6}{3} = 2$$\n$$y = \\frac{y_1 + y_2 + y_3}{3} = \\frac{3 + 2 + (-2)}{3} = \\frac{3}{3} = 1$$\nThus, $G = (2, 1)$.\n\n(ii) Slope of line $AC$ where $A(-1, 3)$ and $C(3, -2)$:\n$$m_{AC} = \\frac{-2 - 3}{3 - (-1)} = \\frac{-5}{4} = -\\frac{5}{4}$$\nSince the required line is parallel to $AC$, its slope $m = -\\frac{5}{4}$.\nEquation of the line passing through $G(2, 1)$ with slope $-\\frac{5}{4}$:\n$$y - y_1 = m(x - x_1)$$\n$$y - 1 = -\\frac{5}{4}(x - 2)$$\n$$4(y - 1) = -5(x - 2)$$\n$$4y - 4 = -5x + 10 \\implies 5x + 4y - 14 = 0$$",
+      "marking_breakdown": [
+        {
+          "step": "Finding coordinates of centroid $G(2, 1)$",
+          "marks": 1
+        },
+        {
+          "step": "Finding slope of line $AC = -\\frac{5}{4}$",
+          "marks": 1
+        },
+        {
+          "step": "Finding equation of the line $5x + 4y - 14 = 0$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9c",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "trigonometry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Trigonometry",
+        "Trigonometric Identities"
+      ],
+      "question_markdown": "Prove that\n$$\\frac{\\sin \\theta - 2\\sin^3 \\theta}{2\\cos^3 \\theta - \\cos \\theta} = \\tan \\theta$$",
+      "solution_markdown": "LHS = $\\frac{\\sin \\theta - 2\\sin^3 \\theta}{2\\cos^3 \\theta - \\cos \\theta}$\n\nTake $\\sin \\theta$ common from numerator and $\\cos \\theta$ common from denominator:\n$$\\text{LHS} = \\frac{\\sin \\theta (1 - 2\\sin^2 \\theta)}{\\cos \\theta (2\\cos^2 \\theta - 1)}$$\n\nUsing the identity $\\cos 2\\theta = 2\\cos^2 \\theta - 1 = 1 - 2\\sin^2 \\theta$:\n$$\\text{LHS} = \\frac{\\sin \\theta (1 - 2\\sin^2 \\theta)}{\\cos \\theta (1 - 2\\sin^2 \\theta)} = \\frac{\\sin \\theta}{\\cos \\theta} = \\tan \\theta = \\text{RHS}$$\nHence proved.",
+      "marking_breakdown": [
+        {
+          "step": "Taking common terms $\\sin \\theta$ and $\\cos \\theta$",
+          "marks": 1
+        },
+        {
+          "step": "Applying trigonometric identity $1 - 2\\sin^2 \\theta = 2\\cos^2 \\theta - 1$",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying to $\\tan \\theta$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10a",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quadratic Equations",
+        "Word Problems"
+      ],
+      "question_markdown": "The sum of the ages of Vivek and his younger brother Amit is 47 years. The product of their ages in years is 550. Find their ages.",
+      "solution_markdown": "Let the age of Vivek be $x$ years.\nThen the age of his younger brother Amit = $(47 - x)$ years.\nProduct of their ages = 550\n$$x(47 - x) = 550$$\n$$47x - x^2 = 550 \\implies x^2 - 47x + 550 = 0$$\nFactoring the quadratic equation:\n$$x^2 - 25x - 22x + 550 = 0$$\n$$x(x - 25) - 22(x - 25) = 0$$\n$$(x - 25)(x - 22) = 0$$\n$$\\implies x = 25 \\text{ or } x = 22$$\nSince Vivek is older than Amit (or based on context, let's check): if Vivek is 25, Amit is $47 - 25 = 22$. (If Vivek were 22, Amit would be 25, contradicting Amit being younger).\nThus, Vivek's age = 25 years, Amit's age = 22 years.",
+      "marking_breakdown": [
+        {
+          "step": "Forming quadratic equation $x^2 - 47x + 550 = 0$",
+          "marks": 2
+        },
+        {
+          "step": "Solving the quadratic equation",
+          "marks": 1
+        },
+        {
+          "step": "Stating correct ages: 25 years and 22 years",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10b",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "statistics",
+      "marks": 6,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Ogive",
+        "Median",
+        "Quartiles"
+      ],
+      "question_markdown": "The daily wages of 80 workers in a project are given below.\n\n| Wages (in ₹) | 400-450 | 450-500 | 500-550 | 550-600 | 600-650 | 650-700 | 700-750 |\n|---|---|---|---|---|---|---|---|\n| No. of workers | 2 | 6 | 12 | 18 | 24 | 13 | 5 |\n\nUse a graph paper to draw an ogive for the above distribution. (Use a scale of 2 cm = ₹ 50 on $x$-axis and 2 cm = 10 workers on $y$-axis). Use your ogive to estimate:\n(i) the median wage of the workers.\n(ii) the lower quartile wage of workers.\n(iii) the number of workers who earn more than ₹ 625 daily.",
+      "solution_markdown": "Cumulative Frequency (CF) table:\n- $400 - 450$: $2$\n- $450 - 500$: $2 + 6 = 8$\n- $500 - 550$: $8 + 12 = 20$\n- $550 - 600$: $20 + 18 = 38$\n- $600 - 650$: $38 + 24 = 62$\n- $650 - 700$: $62 + 13 = 75$\n- $700 - 750$: $75 + 5 = 80$\n\nPlot points $(450, 2), (500, 8), (550, 20), (600, 38), (650, 62), (700, 75), (750, 80)$ and join with a smooth curve.\n\n(i) Median = Value at $\\frac{N}{2} = \\frac{80}{2} = 40^{\\text{th}}$ term $\\approx ₹ 605$.\n(ii) Lower quartile ($Q_1$) = Value at $\\frac{N}{4} = \\frac{80}{4} = 20^{\\text{th}}$ term $= ₹ 550$.\n(iii) Number of workers earning more than ₹ 625: Find cumulative frequency at ₹ 625 on the graph (approx 50 workers), so workers earning more = $80 - 50 = 30$ workers.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Cumulative Frequency table",
+          "marks": 2
+        },
+        {
+          "step": "Plotting points and drawing ogive correctly",
+          "marks": 2
+        },
+        {
+          "step": "Estimating median and lower quartile from graph",
+          "marks": 1
+        },
+        {
+          "step": "Estimating number of workers earning more than ₹ 625",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11a",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "heights-and-distances",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heights and Distances",
+        "Trigonometric Applications"
+      ],
+      "question_markdown": "The angles of depression of two ships A and B as observed from the top of a light house 60 m high are $60^\\circ$ and $45^\\circ$ respectively. If the two ships are on the opposite sides of the light house, find the distance between the two ships. Give your answer correct to the nearest whole number.",
+      "solution_markdown": "Let $CD$ be the lighthouse of height $h = 60$ m.\nLet ships $A$ and $B$ be on opposite sides of the lighthouse.\nAngle of depression of ship $A = 60^\\circ \\implies \\angle CAD = 60^\\circ$.\nAngle of depression of ship $B = 45^\\circ \\implies \\angle CBD = 45^\\circ$.\nLet distance $AD = x$ and $BD = y$.\n\nIn right-angled $\\triangle CAD$:\n$$\\tan 60^\\circ = \\frac{CD}{AD} \\implies \\sqrt{3} = \\frac{60}{x} \\implies x = \\frac{60}{\\sqrt{3}} = 20\\sqrt{3} \\approx 20(1.732) = 34.64\\text{ m}$$\n\nIn right-angled $\\triangle CBD$:\n$$\\tan 45^\\circ = \\frac{CD}{BD} \\implies 1 = \\frac{60}{y} \\implies y = 60\\text{ m}$$\n\nTotal distance between the two ships ($AB$) = $x + y = 34.64 + 60 = 94.64\\text{ m} \\approx 95\\text{ m}$ (to the nearest whole number).",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram and setup",
+          "marks": 1
+        },
+        {
+          "step": "Calculating distance of first ship $x = 34.64\\text{ m}$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating distance of second ship $y = 60\\text{ m}$",
+          "marks": 1
+        },
+        {
+          "step": "Finding total distance and rounding off to $95\\text{ m}$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11b",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "similarity",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Similarity",
+        "Triangles",
+        "Areas of Similar Triangles"
+      ],
+      "question_markdown": "PQR is a triangle. S is a point on the side QR of $\\triangle PQR$ such that $\\angle PSR = \\angle QPR$. Given QP = 8 cm, PR = 6 cm and SR = 3 cm\n(i) Prove $\\triangle PQR \\sim \\triangle SPR$\n(ii) Find the length of QR and PS\n(iii) $\\frac{\\text{area of } \\triangle PQR}{\\text{area of } \\triangle SPR}$",
+      "solution_markdown": "(i) In $\\triangle PQR$ and $\\triangle SPR$:\n- $\\angle QPR = \\angle PSR$ (given)\n- $\\angle R = \\angle R$ (common angle)\nBy AA similarity criterion, $\\triangle PQR \\sim \\triangle SPR$.\n\n(ii) Since $\\triangle PQR \\sim \\triangle SPR$:\n$$\\frac{QR}{PR} = \\frac{PR}{SR} = \\frac{PQ}{SP}$$\nGiven $PR = 6$, $SR = 3$, $PQ = 8$:\n$$\\frac{QR}{6} = \\frac{6}{3} \\implies QR = \\frac{36}{3} = 12\\text{ cm}$$\nAlso, $\\frac{PQ}{SP} = \\frac{PR}{SR} \\implies \\frac{8}{PS} = \\frac{6}{3} \\implies PS = \\frac{8 \\times 3}{6} = 4\\text{ cm}$.\n\n(iii) Ratio of areas of similar triangles is equal to the square of the ratio of corresponding sides:\n$$\\frac{\\text{area}(\\triangle PQR)}{\\text{area}(\\triangle SPR)} = \\left( \\frac{PR}{SR} \\right)^2 = \\left( \\frac{6}{3} \\right)^2 = 2^2 = \\frac{4}{1} \\text{ (or } 4:1 \\text{)}$$",
+      "marking_breakdown": [
+        {
+          "step": "Proving similarity using AA condition",
+          "marks": 1
+        },
+        {
+          "step": "Finding $QR = 12\\text{ cm}$ and $PS = 4\\text{ cm}$",
+          "marks": 1
+        },
+        {
+          "step": "Finding area ratio = $4 : 1$",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11c",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "commercial-arithmetic",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Arithmetic",
+        "Recurring Deposit"
+      ],
+      "question_markdown": "Mr. Richard has a recurring deposit account in a bank for 3 years at 7.5% p.a. simple interest. If he gets ₹ 8325 as interest at the time of maturity, find:\n(i) The monthly deposit\n(ii) The maturity value.",
+      "solution_markdown": "Time ($n$) = 3 years = $3 \\times 12 = 36$ months.\nRate ($R$) = 7.5% per annum.\nInterest ($I$) = ₹ 8,325.\nLet monthly deposit be $₹ P$.\n\nFormula for interest in RD:\n$$I = P \\times \\frac{n(n + 1)}{2 \\times 12} \\times \\frac{R}{100}$$\n$$8325 = P \\times \\frac{36 \\times 37}{24} \\times \\frac{7.5}{100}$$\n$$8325 = P \\times \\frac{1332}{24} \\times \\frac{7.5}{100} = P \\times 55.5 \\times \\frac{7.5}{100} = P \\times \\frac{416.25}{100}$$\n$$P = \\frac{8325 \\times 100}{416.25} = ₹ 2,000$$\n\n(i) Monthly deposit = ₹ 2,000.\n\n(ii) Total money deposited = $P \\times n = 2000 \\times 36 = ₹ 72,000$\nTotal Maturity Value = Total money deposited + Interest\n$= 72000 + 8325 = ₹ 80,325$.",
+      "marking_breakdown": [
+        {
+          "step": "Setting up RD interest formula with $n = 36$, $R = 7.5$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating monthly deposit $P = ₹ 2,000$",
+          "marks": 1
+        },
+        {
+          "step": "Calculating maturity value = ₹ 80,325",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

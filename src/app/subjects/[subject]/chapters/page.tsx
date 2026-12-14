@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
@@ -6,6 +7,21 @@ import { ChapterBankClient } from '@/components/questions/chapter-bank-client';
 import { Badge } from '@/components/ui/badge';
 import { getQuestionsForSubject } from '@/lib/queries/questions';
 import { getSubjectHubData } from '@/lib/queries/subjects';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ subject: string }>;
+}): Promise<Metadata> {
+  const { subject: slug } = await params;
+  const hub = await getSubjectHubData(slug);
+  if (!hub) return { title: 'Chapter Question Bank' };
+
+  return {
+    title: `ICSE Class 10 ${hub.subject.name} Chapter-Wise Question Bank`,
+    description: `Filter past CISCE ${hub.subject.name} board questions by chapter, marks weightage, and year with official marking schemes.`,
+  };
+}
 
 async function ChapterBankContent({
   params,

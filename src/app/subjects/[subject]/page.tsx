@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
@@ -9,6 +10,21 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { getPaperRouteSlug, getPaperTypeLabel } from '@/lib/papers';
 import { getSubjectHubData } from '@/lib/queries/subjects';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ subject: string }>;
+}): Promise<Metadata> {
+  const { subject: slug } = await params;
+  const data = await getSubjectHubData(slug);
+  if (!data) return { title: 'Subject Not Found' };
+
+  return {
+    title: `ICSE Class 10 ${data.subject.name} Past Papers (2016–2026) & Chapter Weightage`,
+    description: `Download free ICSE Class 10 ${data.subject.name} board & specimen PDFs, view chapter-wise marks weightage, and practice tagged questions.`,
+  };
+}
 
 async function SubjectHubContent({
   params,

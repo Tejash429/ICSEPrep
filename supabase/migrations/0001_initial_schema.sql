@@ -73,7 +73,8 @@ create table if not exists public.questions (
     setweight(to_tsvector('english', coalesce(question_markdown, '')), 'A') ||
     setweight(to_tsvector('english', coalesce(examiner_trap_note, '')), 'B')
   ) stored,
-  created_at timestamptz not null default now()
+  created_at timestamptz not null default now(),
+  unique (paper_id, question_number)
 );
 
 create index if not exists idx_questions_paper_id on public.questions (paper_id);
@@ -111,6 +112,11 @@ alter table public.papers enable row level security;
 alter table public.questions enable row level security;
 alter table public.mcq_options enable row level security;
 alter table public.user_progress enable row level security;
+
+-- Public schema grants (ensures anon/authenticated can read and service_role can manage all tables)
+grant usage on schema public to anon, authenticated, service_role;
+grant select on all tables in schema public to anon, authenticated;
+grant all on all tables in schema public to service_role;
 
 -- Public read-only access for curriculum & past-paper content (zero login wall)
 create policy "Public read subjects" on public.subjects for select using (true);

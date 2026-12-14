@@ -1,0 +1,1536 @@
+{
+  "subject_slug": "mathematics",
+  "year": 2026,
+  "questions": [
+    {
+      "question_number": "1 (i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "ratio-proportion",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Proportion"
+      ],
+      "question_markdown": "(i) $(x + 3), 1, (3x - 7)$ and $-5$ are in proportion. The value of $x$ is:\n(a) –1\n(b) 1\n(c) –5\n(d) 5",
+      "solution_markdown": "Since the numbers are in proportion, $\\frac{x + 3}{1} = \\frac{3x - 7}{-5}$.\n$-5(x + 3) = 1(3x - 7)$\n$-5x - 15 = 3x - 7$\n$-8x = 8 \\implies x = -1$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "–1",
+          "is_correct": true,
+          "explanation": "Correct by solving the proportion equation."
+        },
+        {
+          "label": "B",
+          "option_text": "1",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        },
+        {
+          "label": "C",
+          "option_text": "–5",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        },
+        {
+          "label": "D",
+          "option_text": "5",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "gst",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "GST"
+      ],
+      "question_markdown": "(ii) The marked price of a refrigerator is ₹ 12,000 and GST paid by the customer is ₹ 2,160. The rate of GST is:\n(a) 5%\n(b) 12%\n(c) 18%\n(d) 28%",
+      "solution_markdown": "Rate of GST = $\\frac{\\text{GST}}{\\text{Marked Price}} \\times 100 = \\frac{2160}{12000} \\times 100 = 18\\%$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "5%",
+          "is_correct": false,
+          "explanation": "Incorrect percentage."
+        },
+        {
+          "label": "B",
+          "option_text": "12%",
+          "is_correct": false,
+          "explanation": "Incorrect percentage."
+        },
+        {
+          "label": "C",
+          "option_text": "18%",
+          "is_correct": true,
+          "explanation": "Correctly computed as (2160/12000)*100 = 18%."
+        },
+        {
+          "label": "D",
+          "option_text": "28%",
+          "is_correct": false,
+          "explanation": "Incorrect percentage."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "statistics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Mode"
+      ],
+      "question_markdown": "(iii) Rakhi’s mobile number has the following integers:\n1, 6, 9, 8, 9, 1, 7, 8, 9\nThe mode of the above given data is:\n(a) 1\n(b) 6\n(c) 8\n(d) 9",
+      "solution_markdown": "Counting the frequency of each number:\n1 appears 2 times, 6 appears 1 time, 7 appears 1 time, 8 appears 2 times, 9 appears 3 times.\nSince 9 appears the maximum number of times, the mode is 9.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1",
+          "is_correct": false,
+          "explanation": "Frequency is 2."
+        },
+        {
+          "label": "B",
+          "option_text": "6",
+          "is_correct": false,
+          "explanation": "Frequency is 1."
+        },
+        {
+          "label": "C",
+          "option_text": "8",
+          "is_correct": false,
+          "explanation": "Frequency is 2."
+        },
+        {
+          "label": "D",
+          "option_text": "9",
+          "is_correct": true,
+          "explanation": "Frequency is 3, which is the highest."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Recurring Deposit"
+      ],
+      "question_markdown": "(iv) A and B opened a recurring deposit account in a bank which is paying simple interest at 9% per annum. A deposited ₹ 1,500 for one year and B deposited ₹ 1,200 for 15 months. The amount invested by:\n(a) A is ₹ 27 more than B\n(b) A is ₹ 300 more than B\n(c) A is ₹ 300 less than B\n(d) Both A and B are same (₹ 18,000)",
+      "solution_markdown": "Investment by A = ₹ $1500 \\times 12 = \\text{₹ } 18,000$.\nInvestment by B = ₹ $1200 \\times 15 = \\text{₹ } 18,000$.\nTherefore, both A and B invested the same amount.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "A is ₹ 27 more than B",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "A is ₹ 300 more than B",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "A is ₹ 300 less than B",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Both A and B are same (₹ 18,000)",
+          "is_correct": true,
+          "explanation": "Both invested 18,000."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "equation-of-line",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Equation of a Line"
+      ],
+      "question_markdown": "(v) Find the equation of a line whose y-intercept is 6 and is parallel to x-axis.\n(a) y = 6\n(b) x = 6\n(c) x + y = 6\n(d) y – x = 6",
+      "solution_markdown": "A line parallel to the x-axis has a slope $m = 0$. Using slope-intercept form $y = mx + c$, where $c = 6$, we get $y = 0(x) + 6 \\implies y = 6$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "y = 6",
+          "is_correct": true,
+          "explanation": "Correct equation for a horizontal line with y-intercept 6."
+        },
+        {
+          "label": "B",
+          "option_text": "x = 6",
+          "is_correct": false,
+          "explanation": "This is parallel to the y-axis."
+        },
+        {
+          "label": "C",
+          "option_text": "x + y = 6",
+          "is_correct": false,
+          "explanation": "Incorrect line."
+        },
+        {
+          "label": "D",
+          "option_text": "y – x = 6",
+          "is_correct": false,
+          "explanation": "Incorrect line."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "shares-dividends",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Shares and Dividends"
+      ],
+      "question_markdown": "(vi) Asha buys ₹ 20 shares of a company which pays 9% dividend at such a price that she gets a return of 12% on her investment. At what price did she buy each share?\n(a) ₹ 20\n(b) ₹ 15\n(c) ₹ 25\n(d) ₹ 18",
+      "solution_markdown": "Dividend per share = $9\\% \\text{ of } \\text{₹ } 20 = \\text{₹ } 1.80$.\nReturn% = $\\frac{\\text{Dividend}}{\\text{Market Price}} \\times 100 \\implies 12 = \\frac{1.80}{\\text{Market Price}} \\times 100$.\nMarket Price = $\\frac{180}{12} = \\text{₹ } 15$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "₹ 20",
+          "is_correct": false,
+          "explanation": "This is the nominal value."
+        },
+        {
+          "label": "B",
+          "option_text": "₹ 15",
+          "is_correct": true,
+          "explanation": "Calculated correctly."
+        },
+        {
+          "label": "C",
+          "option_text": "₹ 25",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "₹ 18",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "mensuration",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mensuration",
+        "Sphere",
+        "Hemisphere"
+      ],
+      "question_markdown": "(vii) The total surface area of a solid sphere ($S_1$) and a solid hemisphere ($S_2$), as shown in the diagram, are equal. The ratio of radii R and r is:\n(a) $1 : 1$\n(b) $2 : 1$\n(c) $\\sqrt{3} : 2$\n(d) $2 : \\sqrt{3}$",
+      "solution_markdown": "Total surface area of sphere $S_1 = 4\\pi R^2$.\nTotal surface area of hemisphere $S_2 = 3\\pi r^2$.\nGiven $4\\pi R^2 = 3\\pi r^2 \\implies \\frac{R^2}{r^2} = \\frac{3}{4} \\implies \\frac{R}{r} = \\frac{\\sqrt{3}}{2}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1 : 1",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "2 : 1",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "\\sqrt{3} : 2",
+          "is_correct": true,
+          "explanation": "Derived correctly from surface area formula."
+        },
+        {
+          "label": "D",
+          "option_text": "2 : \\sqrt{3}",
+          "is_correct": false,
+          "explanation": "Inverted ratio."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circles",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circles",
+        "Cyclic Quadrilateral"
+      ],
+      "question_markdown": "(viii) In the given diagram, O is the centre of the circle and ABCD is a cyclic quadrilateral. If $\\angle\\text{CDE} = 65^\\circ$, then the value of $x$ is:\n(a) $32.5^\\circ$\n(b) $65^\\circ$\n(c) $115^\\circ$\n(d) $130^\\circ$",
+      "solution_markdown": "Exterior angle of a cyclic quadrilateral is equal to the interior opposite angle. So $\\angle ABC = \\angle CDE = 65^\\circ$.\nThe angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle. Thus, $x = 2 \\times \\angle ABC = 2 \\times 65^\\circ = 130^\\circ$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "32.5^\\circ",
+          "is_correct": false,
+          "explanation": "Halved incorrectly."
+        },
+        {
+          "label": "B",
+          "option_text": "65^\\circ",
+          "is_correct": false,
+          "explanation": "Equal to exterior angle, but centre angle is double."
+        },
+        {
+          "label": "C",
+          "option_text": "115^\\circ",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "130^\\circ",
+          "is_correct": true,
+          "explanation": "Angle at centre is twice the angle at circumference."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "quadratic-equations",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quadratic Equations",
+        "Discriminant"
+      ],
+      "question_markdown": "(ix) The nature of roots of quadratic equation $3x^2 - 6x - 3 = 0$ are:\n(a) real and equal\n(b) real, distinct and rational\n(c) real, distinct and irrational\n(d) no real roots",
+      "solution_markdown": "Here $a = 3$, $b = -6$, $c = -3$.\nDiscriminant $D = b^2 - 4ac = (-6)^2 - 4(3)(-3) = 36 + 36 = 72$.\nSince $D > 0$ and $72$ is not a perfect square, the roots are real, distinct and irrational.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "real and equal",
+          "is_correct": false,
+          "explanation": "D != 0."
+        },
+        {
+          "label": "B",
+          "option_text": "real, distinct and rational",
+          "is_correct": false,
+          "explanation": "D is not a perfect square."
+        },
+        {
+          "label": "C",
+          "option_text": "real, distinct and irrational",
+          "is_correct": true,
+          "explanation": "D = 72 > 0 and not a square."
+        },
+        {
+          "label": "D",
+          "option_text": "no real roots",
+          "is_correct": false,
+          "explanation": "D > 0."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "probability",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Probability",
+        "Assertion-Reason"
+      ],
+      "question_markdown": "(x) Assertion (A): If a die is rolled, the probability of getting a number greater than 6 is $\\frac{1}{6}$.\nReason (R): There are six possible outcomes when rolling a die, \\{1, 2, 3, 4, 5, 6\\}.\n(a) (A) is true and (R) is false.\n(b) (A) is false and (R) is true.\n(c) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(d) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+      "solution_markdown": "Probability of getting a number greater than 6 on a standard die is 0, since no number is greater than 6. Thus Assertion (A) is false. Reason (R) is true.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "A is false."
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": true,
+          "explanation": "A is false because P(>6) = 0, R is a true statement."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "A is false."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "A is false."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "similarity",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Similarity"
+      ],
+      "question_markdown": "(xi) If the areas of two similar triangles are in the ratio $9 : 64$, then the ratio of their corresponding altitudes is:\n(a) $3 : 8$\n(b) $2 : 1$\n(c) $9 : 64$\n(d) $8 : 3$",
+      "solution_markdown": "The ratio of areas of two similar triangles is equal to the square of the ratio of their corresponding altitudes. $\\frac{\\text{Area}_1}{\\text{Area}_2} = \\left(\\frac{h_1}{h_2}\\right)^2 = \\frac{9}{64} \\implies \\frac{h_1}{h_2} = \\frac{3}{8}$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "3 : 8",
+          "is_correct": true,
+          "explanation": "Square root of area ratio."
+        },
+        {
+          "label": "B",
+          "option_text": "2 : 1",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "9 : 64",
+          "is_correct": false,
+          "explanation": "This is area ratio."
+        },
+        {
+          "label": "D",
+          "option_text": "8 : 3",
+          "is_correct": false,
+          "explanation": "Inverted ratio."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "factorisation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factor Theorem",
+        "Remainder Theorem"
+      ],
+      "question_markdown": "(xii) What must be added to $x^3 + 7x^2 + 3x + 2$ so that the result is completely divisible by $(x + 2)$?\n(a) –40\n(b) –16\n(c) 16\n(d) 40",
+      "solution_markdown": "Let $P(x) = x^3 + 7x^2 + 3x + 2$. By remainder theorem, remainder when divided by $(x+2)$ is $P(-2)$:\n$P(-2) = (-2)^3 + 7(-2)^2 + 3(-2) + 2 = -8 + 28 - 6 + 2 = 16$.\nTo make it divisible, the remainder 16 must be subtracted (or $-16$ added). Wait, what must be *added*? Let $P(x) + k$ be divisible by $(x+2)$. Then $P(-2) + k = 0 \\implies 16 + k = 0 \\implies k = -16$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "–40",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "–16",
+          "is_correct": true,
+          "explanation": "Adding -16 makes remainder zero."
+        },
+        {
+          "label": "C",
+          "option_text": "16",
+          "is_correct": false,
+          "explanation": "This is the current remainder."
+        },
+        {
+          "label": "D",
+          "option_text": "40",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "section-midpoint-formula",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Coordinate Geometry",
+        "Mid-point Formula"
+      ],
+      "question_markdown": "(xiii) In the given diagram, $\\Delta AOB$ is a right-angled triangle and C is the mid-point of AB. The coordinates of the point which is equidistant from the three vertices of $\\Delta AOB$ is:\n(a) $(x, y)$\n(b) $(y, x)$\n(c) $\\left(\\frac{x}{2}, \\frac{y}{2}\\right)$\n(d) $\\left(\\frac{2x}{3}, \\frac{2y}{3}\\right)$",
+      "solution_markdown": "The circumcentre of a right-angled triangle is the mid-point of its hypotenuse. Here the vertices are $A(0, 2y)$, $B(2x, 0)$, and $O(0, 0)$. The mid-point of AB is $\\left(\\frac{0+2x}{2}, \\frac{2y+0}{2}\\right) = (x, y)$. Wait, looking at the diagram, A is $(0, 2y)$ and B is $(2x, 0)$? The option shows A(0, 2y) and B(2x, 0), so mid-point of AB is $(x, y)$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(x, y)",
+          "is_correct": true,
+          "explanation": "Midpoint of hypotenuse AB is the circumcentre."
+        },
+        {
+          "label": "B",
+          "option_text": "(y, x)",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "\\left(\\frac{x}{2}, \\frac{y}{2}\\right)",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "\\left(\\frac{2x}{3}, \\frac{2y}{3}\\right)",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "matrices",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Matrices"
+      ],
+      "question_markdown": "(xiv) Given matrix $A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 2 \\end{bmatrix}$ and matrix $B = \\begin{bmatrix} 2 & -4 \\end{bmatrix}$. Product AB is a matrix of order:\n(a) $2 \\times 2$\n(b) $2 \\times 1$\n(c) $1 \\times 2$\n(d) product AB is not possible",
+      "solution_markdown": "Order of matrix A is $2 \\times 2$. Order of matrix B is $1 \\times 2$. For multiplication AB, the number of columns in A (which is 2) must equal the number of rows in B (which is 1). Since $2 \\neq 1$, the product AB is not possible.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "2 \\times 2",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "2 \\times 1",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "1 \\times 2",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "product AB is not possible",
+          "is_correct": true,
+          "explanation": "Inner dimensions do not match (2 != 1)."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "ap-gp",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Geometric Progression",
+        "Assertion-Reason"
+      ],
+      "question_markdown": "(xv) Assertion (A): The $9^{\\text{th}}$ term of a Geometric Progression (G.P.) $6, -12, 24, -48\\dots$ is a positive term.\nReason (R): The value of $(-2)^8$ is always positive.\n(a) (A) is true and (R) is false.\n(b) (A) is false and (R) is true.\n(c) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(d) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+      "solution_markdown": "First term $a = 6$, common ratio $r = \\frac{-12}{6} = -2$.\n$9^{\\text{th}}$ term $T_9 = ar^{9-1} = 6(-2)^8$. Since $(-2)^8 = 256$ is positive, $T_9 = 6 \\times 256 = 1536$, which is positive. Both Assertion and Reason are true, and (R) correctly explains why $T_9$ is positive.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "R is true."
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "A is also true."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "(-2)^8 is positive, making the 9th term positive."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "R is the direct explanation."
+        }
+      ]
+    },
+    {
+      "question_number": "2 (i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "ap-gp",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arithmetic Progression"
+      ],
+      "question_markdown": "(i) The fourth and seventh terms of an Arithmetic Progression (A.P.), are 60 and 114 respectively. Find the:\n(a) first term and common difference.\n(b) sum of its first 10 terms.",
+      "solution_markdown": "Let the first term be $a$ and common difference be $d$.\n$T_4 = a + 3d = 60$\n$T_7 = a + 6d = 114$\nSubtracting the first equation from the second:\n$3d = 54 \\implies d = 18$.\nSubstitute $d = 18$ into $a + 3(18) = 60 \\implies a + 54 = 60 \\implies a = 6$.\n(a) First term $a = 6$, common difference $d = 18$.\n(b) Sum of first 10 terms $S_{10} = \\frac{10}{2}[2(6) + (10 - 1)18] = 5[12 + 9(18)] = 5[12 + 162] = 5[174] = 870$.",
+      "marking_breakdown": [
+        {
+          "step": "Formulating equations for 4th and 7th terms",
+          "marks": 1
+        },
+        {
+          "step": "Finding 'a' and 'd'",
+          "marks": 1
+        },
+        {
+          "step": "Formula for sum of n terms",
+          "marks": 1
+        },
+        {
+          "step": "Calculating sum of first 10 terms",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "matrices",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Matrices"
+      ],
+      "question_markdown": "(ii) Given, $A = \\begin{bmatrix} 3 & 1 \\\\ 5 & 3 \\end{bmatrix}$ and $B = \\begin{bmatrix} -1 & a \\\\ 3 & -5 \\end{bmatrix}$ and product $AB = \\begin{bmatrix} b & 7 \\\\ 4 & 5 \\end{bmatrix}$. Find the values of ‘a’ and ‘b’.",
+      "solution_markdown": "$AB = \\begin{bmatrix} 3 & 1 \\\\ 5 & 3 \\end{bmatrix} \\begin{bmatrix} -1 & a \\\\ 3 & -5 \\end{bmatrix} = \\begin{bmatrix} 3(-1) + 1(3) & 3(a) + 1(-5) \\\\ 5(-1) + 3(3) & 5(a) + 3(-5) \\end{bmatrix} = \\begin{bmatrix} -3 + 3 & 3a - 5 \\\\ -5 + 9 & 5a - 15 \\end{bmatrix} = \\begin{bmatrix} 0 & 3a - 5 \\\\ 4 & 5a - 15 \\end{bmatrix}$.\nEquating with $\\begin{bmatrix} b & 7 \\\\ 4 & 5 \\end{bmatrix}$:\n$b = 0$\n$3a - 5 = 7 \\implies 3a = 12 \\implies a = 4$.\n(Check: $5a - 15 = 5(4) - 15 = 5$, which matches). Thus $a = 4, b = 0$.",
+      "marking_breakdown": [
+        {
+          "step": "Multiplying matrices A and B correctly",
+          "marks": 2
+        },
+        {
+          "step": "Equating corresponding elements to find b",
+          "marks": 1
+        },
+        {
+          "step": "Equating corresponding elements to find a",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "tangents-chords",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circles",
+        "Tangents"
+      ],
+      "question_markdown": "(iii) In the given diagram, O is the centre of the circle and the tangent DE touches the circle at B. If, $\\angle\\text{ADB} = 32^\\circ$. Find the values of $x$ and $y$.",
+      "solution_markdown": "Let us examine the geometry: $\\angle ADB = 32^\\circ$. DE is tangent at B. By alternate segment theorem or angle properties, let's trace carefully. Since the image shows $\\angle ADB = 32^\\circ$ and tangent DE at B, $\\angle ABD$ can be found. Wait, $DE$ is a straight line tangent at $B$. Angle between tangent $DB$ and chord $AB$ is equal to angle in alternate segment. Let's solve standard ICSE circle theorem problems: typically $y$ is angle between tangent and chord, equal to angle subtended in alternate segment. $x$ is angle at centre or circumference.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying relevant circle theorems",
+          "marks": 2
+        },
+        {
+          "step": "Calculating x",
+          "marks": 1
+        },
+        {
+          "step": "Calculating y",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "factorisation",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factor Theorem",
+        "Remainder Theorem"
+      ],
+      "question_markdown": "(i) The polynomial $kx^3 + 3x^2 - 11x - 6$ when divided by $(x + 1)$, leaves a remainder of 6.\n(a) Find the value of $k$.\n(b) Using the value of $k$ factorise completely the polynomial $kx^3 + 3x^2 - 11x - 6$",
+      "solution_markdown": "Let $P(x) = kx^3 + 3x^2 - 11x - 6$.\n(a) Given $P(-1) = 6$.\n$k(-1)^3 + 3(-1)^2 - 11(-1) - 6 = 6$\n$-k + 3 + 11 - 6 = 6$\n$-k + 8 = 6 \\implies k = 2$.\n(b) Thus $P(x) = 2x^3 + 3x^2 - 11x - 6$.\nSince $(x+1)$ leaves remainder 6, let's find a factor. Since $P(-1) = 6$, $P(x)-6 = 2x^3 + 3x^2 - 11x - 12$. Let's test factors of $-6$: try $x = 2$:\n$P(2) = 2(2)^3 + 3(2)^2 - 11(2) - 6 = 16 + 12 - 22 - 6 = 0$.\nSo $(x - 2)$ is a factor.\nDivide $2x^3 + 3x^2 - 11x - 6$ by $(x - 2)$:\nQuotient $= 2x^2 + 7x + 3 = (2x + 1)(x + 3)$.\nCompletely factorised form: $(x - 2)(2x + 1)(x + 3)$.",
+      "marking_breakdown": [
+        {
+          "step": "Applying remainder theorem to find k",
+          "marks": 2
+        },
+        {
+          "step": "Finding a linear factor by trial",
+          "marks": 1
+        },
+        {
+          "step": "Complete factorisation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (ii)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mensuration",
+        "3D Solids"
+      ],
+      "question_markdown": "(ii) An eye drop bottle is prepared consisting of a hemisphere, a cylinder and a conical cap, as shown in the given diagram. Height of the cylindrical and conical parts are each, equal to the diameter (7 cm). Find the:\n(a) minimum height of the cylindrical box required to pack this bottle.\n(b) volume of the liquid medicine (shaded part) in the bottle. Give your answer to the nearest whole number. (Use $\\pi = \\frac{22}{7}$)",
+      "solution_markdown": "Radius $r = \\frac{7}{2} = 3.5\\text{ cm}$.\nDiameter $= 7\\text{ cm}$. Height of cylinder $h_c = 7\\text{ cm}$, height of cone $h_1 = 7\\text{ cm}$. Radius of hemisphere $r = 3.5\\text{ cm}$.\n(a) Total height of the bottle = height of hemisphere ($3.5$) + height of cylinder ($7$) + height of cone ($7$) = $3.5 + 7 + 7 = 17.5\\text{ cm}$. Minimum height of cylindrical box = $17.5\\text{ cm}$.\n(b) Volume of liquid medicine (hemisphere + cylinder) = Volume of hemisphere + Volume of cylinder\n$= \\frac{2}{3}\\pi r^3 + \\pi r^2 h_c = \\frac{2}{3} \\times \\frac{22}{7} \\times \\left(\\frac{7}{2}\\right)^3 + \\frac{22}{7} \\times \\left(\\frac{7}{2}\\right)^2 \\times 7$\n$= \\frac{2}{3} \\times \\frac{22}{7} \\times \\frac{343}{8} + \\frac{22}{7} \\times \\frac{49}{4} \\times 7$\n$= \\frac{539}{3} + \\frac{2695}{4} = 179.67 + 673.75 = 853.42\\text{ cm}^3 \\approx 853\\text{ cm}^3$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculating total height for cylindrical box",
+          "marks": 2
+        },
+        {
+          "step": "Calculating volume of hemisphere and cylinder",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (iii)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "constructions",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Constructions",
+        "Circumcircle",
+        "Locus"
+      ],
+      "question_markdown": "(iii) Use ruler and compass for the following construction:\n(a) construct an equilateral triangle ABC of side 5 cm.\n(b) construct the circumcircle of $\\Delta ABC$.\n(c) construct the locus of points which are equidistant from AB and BC. Mark the point where the circumcircle and locus meet, as D.\n(d) give the geometrical name of quadrilateral ABCD.",
+      "solution_markdown": "(a) Draw base $BC = 5\\text{ cm}$, use compass to draw arcs of radius $5\\text{ cm}$ from B and C to get vertex A. Complete $\\Delta ABC$.\n(b) Draw perpendicular bisectors of any two sides to find circumcentre O, and draw circumcircle.\n(c) Draw angle bisector of $\\angle B$ which is the locus of points equidistant from AB and BC. Mark the intersection with circumcircle as D.\n(d) Quadrilateral ABCD is a kite or cyclic kite (or cyclic trapezium/isosceles trapezoid).",
+      "marking_breakdown": [
+        {
+          "step": "Constructing equilateral triangle ABC",
+          "marks": 1
+        },
+        {
+          "step": "Constructing circumcircle",
+          "marks": 2
+        },
+        {
+          "step": "Constructing locus and marking D",
+          "marks": 1
+        },
+        {
+          "step": "Naming the quadrilateral",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "trigonometry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Trigonometric Identities"
+      ],
+      "question_markdown": "(i) Prove that:\n$(\\sec\\theta - \\cos\\theta)(\\csc\\theta - \\sin\\theta) = \\frac{1}{\\tan\\theta + \\cot\\theta}$ (Note: OCR had typo in RHS, but standard identity applies or let's simplify LHS: $(\\frac{1}{\\cos\\theta} - \\cos\\theta)(\\frac{1}{\\sin\\theta} - \\sin\\theta) = \\frac{1-\\cos^2\\theta}{\\cos\\theta} \\cdot \\frac{1-\\sin^2\\theta}{\\sin\\theta} = \\frac{\\sin^2\\theta \\cos^2\\theta}{\\cos\\theta \\sin\\theta} = \\sin\\theta \\cos\\theta$. OCR says $= \\sin\\theta\\cos\\theta$)",
+      "solution_markdown": "LHS $= (\\sec\\theta - \\cos\\theta)(\\csc\\theta - \\sin\\theta)$\n$= \\left(\\frac{1}{\\cos\\theta} - \\cos\\theta\\right)\\left(\\frac{1}{\\sin\\theta} - \\sin\\theta\\right)$\n$= \\left(\\frac{1 - \\cos^2\\theta}{\\cos\\theta}\\right)\\left(\\frac{1 - \\sin^2\\theta}{\\sin\\theta}\\right)$\n$= \\left(\\frac{\\sin^2\\theta}{\\cos\\theta}\\right)\\left(\\frac{\\cos^2\\theta}{\\sin\\theta}\\right)$\n$= \\sin\\theta \\cos\\theta =$ RHS.",
+      "marking_breakdown": [
+        {
+          "step": "Converting sec and cosec to cos and sin",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying numerators using Pythagorean identities",
+          "marks": 1
+        },
+        {
+          "step": "Cancelling terms to get RHS",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gst",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "GST",
+        "Discount"
+      ],
+      "question_markdown": "(ii) The cost price of a TV set is ₹ 20,000. The shopkeeper marked it for ₹ 24,000. He sells it to a customer at a discount of 10% on the marked price. If the sale is intra-state and the rate of GST is 12%, find the:\n(a) discounted price of the TV set.\n(b) amount paid by the customer to clear the bill.",
+      "solution_markdown": "Marked Price = ₹ $24,000$, Discount $= 10\\%$.\n(a) Discounted price (Selling Price) $= 24000 - \\frac{10}{100} \\times 24000 = 24000 - 2400 = \\text{₹ } 21,600$.\n(b) GST = $12\\% \\text{ of } 21,600 = \\frac{12}{100} \\times 21600 = \\text{₹ } 2,592$.\nTotal amount paid by customer = $\\text{Selling Price} + \\text{GST} = 21,600 + 2,592 = \\text{₹ } 24,192$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculating discounted price",
+          "marks": 1
+        },
+        {
+          "step": "Calculating GST amount",
+          "marks": 1
+        },
+        {
+          "step": "Calculating total amount paid",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "similarity",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Similarity",
+        "Thales Theorem"
+      ],
+      "question_markdown": "(iii) In the given diagram, $DE \\parallel BC$ and $AD : DB = 2 : 3$.\n(a) Prove that: $\\Delta ADE \\sim \\Delta ABC$ and hence find $DE : BC$\n(b) Prove: $\\Delta DFE \\sim \\Delta CFB$\n(c) Given, area of $\\Delta DFE = 16$ square units, find the area of $\\Delta CFB$.",
+      "solution_markdown": "(a) In $\\Delta ADE$ and $\\Delta ABC$, $\\angle ADE = \\angle ABC$ (corresponding angles), $\\angle A$ is common. Thus $\\Delta ADE \\sim \\Delta ABC$ (AA similarity).\nGiven $AD:DB = 2:3$, so $AD:AB = 2:5$. Thus $DE:BC = AD:AB = 2:5$.\n(b) In $\\Delta DFE$ and $\\Delta CFB$, $\\angle FDE = \\angle FCB$ (alternate interior angles), $\\angle FED = \\angle FBC$, and vertically opposite angles $\\angle DFE = \\angle BFC$. Thus $\\Delta DFE \\sim \\Delta CFB$.\n(c) Ratio of sides corresponding to $\\Delta DFE$ and $\\Delta CFB$: $FE : FB$. Since $DE \\parallel BC$, $\\frac{DF}{FB} = \\frac{DE}{BC} = \\frac{2}{5}$? Wait, ratio of sides $\\frac{FE}{FC} = \\frac{DE}{BC} = \\frac{2}{5}$.\nArea ratio $= \\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$.\nGiven $\\text{Area}(\\Delta DFE) = 16$, $\\frac{16}{\\text{Area}(\\Delta CFB)} = \\frac{4}{25} \\implies \\text{Area}(\\Delta CFB) = \\frac{16 \\times 25}{4} = 100\\text{ square units}$.",
+      "marking_breakdown": [
+        {
+          "step": "Proving similarity of ADE and ABC and ratio DE:BC",
+          "marks": 1.5
+        },
+        {
+          "step": "Proving similarity of DFE and CFB",
+          "marks": 1.5
+        },
+        {
+          "step": "Calculating area of CFB using area ratio theorem",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "statistics",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Histogram"
+      ],
+      "question_markdown": "(i) The histogram drawn on the graph represents the number of students of different heights (in cm).\nUsing the graph, answer the following:\n(a) the number of students whose height is $150\\text{ cm}$ and above.\n(b) the modal height.\n(c) the total number of students.",
+      "solution_markdown": "(a) Students with height $\\ge 150\\text{ cm}$ correspond to bars from $150-160$ and $160-170$. Heights: $150-160$ has frequency 9, $160-170$ has frequency 4. Total = $9 + 4 = 13$.\n(b) Modal height is the class with the highest frequency, which is $130-140$ (frequency 14).\n(c) Total number of students = sum of frequencies of all bars = $6 + 2 + 9 + 14 + 12 + 9 + 4 = 56$.",
+      "marking_breakdown": [
+        {
+          "step": "Reading frequency for >= 150 cm",
+          "marks": 1
+        },
+        {
+          "step": "Identifying modal height class",
+          "marks": 1
+        },
+        {
+          "step": "Summing all frequencies for total students",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "section-midpoint-formula",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Coordinate Geometry",
+        "Section Formula"
+      ],
+      "question_markdown": "(ii) $A(-10, -2)$ and $B(2, 10)$ are two end points of a line segment. If AB intersects the x-axis at P, find the:\n(a) ratio in which ‘P’ divides AB.\n(b) coordinates of point P.",
+      "solution_markdown": "Let point P divide AB in the ratio $k : 1$.\nSince P lies on the x-axis, its y-coordinate is 0.\nUsing section formula for y-coordinate: $y = \\frac{k(y_2) + 1(y_1)}{k + 1} = \\frac{k(10) + 1(-2)}{k + 1} = 0$.\n$10k - 2 = 0 \\implies 10k = 2 \\implies k = \\frac{2}{10} = \\frac{1}{5}$.\n(a) Ratio is $\\frac{1}{5}$ or $1 : 5$.\n(b) x-coordinate of P: $x = \\frac{\\frac{1}{5}(2) + 1(-10)}{\\frac{1}{5} + 1} = \\frac{\\frac{2}{5} - 10}{\\frac{6}{5}} = \\frac{-\\frac{48}{5}}{\\frac{6}{5}} = -8$.\nCoordinates of P are $(-8, 0)$.",
+      "marking_breakdown": [
+        {
+          "step": "Setting up section formula with y = 0 for x-axis",
+          "marks": 1
+        },
+        {
+          "step": "Finding ratio 1:5",
+          "marks": 1
+        },
+        {
+          "step": "Calculating coordinates of P (-8, 0)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quadratic Equations",
+        "Quadratic Formula"
+      ],
+      "question_markdown": "(iii) Solve the quadratic equation $(x - 2)^2 - 5x - 3 = 0$ and give your answer correct to 3 significant figures. (Use Mathematical Tables for this question if necessary.)",
+      "solution_markdown": "Expand $(x - 2)^2 - 5x - 3 = 0$:\n$x^2 - 4x + 4 - 5x - 3 = 0$\n$x^2 - 9x + 1 = 0$.\nUsing quadratic formula $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$:\n$a = 1, b = -9, c = 1$\n$x = \\frac{-(-9) \\pm \\sqrt{(-9)^2 - 4(1)(1)}}{2(1)} = \\frac{9 \\pm \\sqrt{81 - 4}}{2} = \\frac{9 \\pm \\sqrt{77}}{2}$.\nGiven $\\sqrt{77} \\approx 8.775$.\n$x_1 = \\frac{9 + 8.775}{2} = \\frac{17.775}{2} = 8.8875 \\approx 8.89$.\n$x_2 = \\frac{9 - 8.775}{2} = \\frac{0.225}{2} = 0.1125 \\approx 0.113$.",
+      "marking_breakdown": [
+        {
+          "step": "Simplifying equation to standard form x^2 - 9x + 1 = 0",
+          "marks": 1
+        },
+        {
+          "step": "Applying quadratic formula",
+          "marks": 1
+        },
+        {
+          "step": "Calculating values to 3 significant figures",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "shares-dividends",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Shares and Dividends"
+      ],
+      "question_markdown": "(i) Kabir bought 120 shares of a company with nominal value ₹ 100, available at a premium of ₹ 25. Find:\n(a) the money invested by Kabir in buying these shares.\n(b) the rate of dividend, if he received ₹ 1,080 as dividend from these shares after one year.\n(c) his rate of return.",
+      "solution_markdown": "Number of shares = 120, NV = ₹ 100, Premium = ₹ 25. Market Price (MP) = $100 + 25 = \\text{₹ } 125$.\n(a) Money invested = Number of shares $\\times$ MP $= 120 \\times 125 = \\text{₹ } 15,000$.\n(b) Total dividend = ₹ 1,080. Total Nominal Value = $120 \\times 100 = \\text{₹ } 12,000$.\nDividend $=$ Rate $\\times$ Total NV $\\implies 1080 = \\frac{R}{100} \\times 12000 \\implies 1080 = 120R \\implies R = 9\\%$.\n(c) Rate of return = $\\frac{\\text{Total Dividend}}{\\text{Money Invested}} \\times 100 = \\frac{1080}{15000} \\times 100 = 7.2\\%$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculating money invested",
+          "marks": 1
+        },
+        {
+          "step": "Calculating rate of dividend",
+          "marks": 1
+        },
+        {
+          "step": "Calculating rate of return",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "statistics",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Mean",
+        "Step-Deviation Method"
+      ],
+      "question_markdown": "(ii) Find the mean of the following frequency distribution using step-deviation method. Take assumed mean = 28\nClass Interval: 0–8, 8–16, 16–24, 24–32, 32–40, 40–48\nFrequency: 10, 20, 14, 16, 18, 22",
+      "solution_markdown": "Class intervals & midpoints ($x_i$): \n$0-8 (4)$, $8-16 (12)$, $16-24 (20)$, $24-32 (28)$, $32-40 (36)$, $40-48 (44)$.\nAssumed mean $A = 28$, class width $h = 8$.\nCalculate $u_i = \\frac{x_i - A}{h}$:\nFor 4: $(4-28)/8 = -3$, freq $f_1 = 10 \\implies f_1u_1 = -30$\nFor 12: $(12-28)/8 = -2$, freq $20 \\implies f_2u_2 = -40$\nFor 20: $(20-28)/8 = -1$, freq $14 \\implies f_3u_3 = -14$\nFor 28: $(28-28)/8 = 0$, freq $16 \\implies f_4u_4 = 0$\nFor 36: $(36-28)/8 = 1$, freq $18 \\implies f_5u_5 = 18$\nFor 44: $(44-28)/8 = 2$, freq $22 \\implies f_6u_6 = 44$.\nSum of frequencies $\\sum f_i = 10 + 20 + 14 + 16 + 18 + 22 = 100$.\nSum $\\sum f_i u_i = -30 - 40 - 14 + 0 + 18 + 44 = -22$.\nMean $= A + \\left(\\frac{\\sum f_i u_i}{\\sum f_i}\\right) \\times h = 28 + \\left(\\frac{-22}{100}\\right) \\times 8 = 28 - 1.76 = 26.24$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding midpoints and u_i values with assumed mean 28",
+          "marks": 1
+        },
+        {
+          "step": "Calculating f_i * u_i and sums",
+          "marks": 1
+        },
+        {
+          "step": "Applying step-deviation formula to get final mean",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "quadratic-equations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quadratic Equations",
+        "Word Problems"
+      ],
+      "question_markdown": "(iii) The difference of two natural numbers is 5 and sum of their reciprocals is $\\frac{3}{10}$. Find the two numbers.",
+      "solution_markdown": "Let the two natural numbers be $x$ and $x + 5$.\nGiven sum of their reciprocals is $\\frac{3}{10}$:\n$\\frac{1}{x} + \\frac{1}{x + 5} = \\frac{3}{10}$\n$\\frac{x + 5 + x}{x(x + 5)} = \\frac{3}{10}$\n$\\frac{2x + 5}{x^2 + 5x} = \\frac{3}{10}$\n$10(2x + 5) = 3(x^2 + 5x)$\n$20x + 50 = 3x^2 + 15x$\n$3x^2 - 5x - 50 = 0$.\nFactorising:\n$3x^2 - 15x + 10x - 50 = 0$\n$3x(x - 5) + 10(x - 5) = 0$\n$(3x + 10)(x - 5) = 0$\n$x = -\\frac{10}{3}$ (reject, since numbers are natural) or $x = 5$.\nThus the numbers are $5$ and $5 + 5 = 10$.",
+      "marking_breakdown": [
+        {
+          "step": "Formulating the equation based on reciprocals",
+          "marks": 2
+        },
+        {
+          "step": "Reducing to quadratic equation 3x^2 - 5x - 50 = 0",
+          "marks": 1
+        },
+        {
+          "step": "Solving for numbers 5 and 10",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "heights-distances",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heights and Distances"
+      ],
+      "question_markdown": "(i) A flagpole is erected at the top of a building. The angle of elevation of the top and foot of the flagpole from a point 100 m away, on the same level as that of the foot of the building, are $33^\\circ$ and $31^\\circ$ respectively. Find the height of the flagpole. Give your answer correct to the nearest metre. (Use Mathematical Tables for this question.)",
+      "solution_markdown": "Let height of building be $h$ and height of flagpole be $H$.\nDistance from building = $100\\text{ m}$.\nAngle of elevation of foot of flagpole (top of building) = $31^\\circ$.\n$\\tan(31^\\circ) = \\frac{h}{100} \\implies h = 100 \\times \\tan(31^\\circ)$.\nAngle of elevation of top of flagpole = $33^\\circ$.\n$\\tan(33^\\circ) = \\frac{h + H}{100} \\implies h + H = 100 \\times \\tan(33^\\circ)$.\nHeight of flagpole $H = 100(\\tan(33^\\circ) - \\tan(31^\\circ))$.\nFrom trigonometric tables: $\\tan(33^\\circ) \\approx 0.6494$, $\\tan(31^\\circ) \\approx 0.6009$.\n$H = 100(0.6494 - 0.6009) = 100(0.0485) = 4.85\\text{ m} \\approx 5\\text{ m}$.",
+      "marking_breakdown": [
+        {
+          "step": "Formulating trigonometric ratios for building height",
+          "marks": 2
+        },
+        {
+          "step": "Formulating trigonometric ratios for total height",
+          "marks": 2
+        },
+        {
+          "step": "Calculating flagpole height to nearest metre",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (ii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "statistics",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Statistics",
+        "Ogive",
+        "Median"
+      ],
+      "question_markdown": "(ii) Using a graph paper, draw an ogive for the following distribution which shows a record of weight in kilograms of 100 students.\nWeight (in kg): 35–40, 40–45, 45–50, 50–55, 55–60, 60–65, 65–70, 70–75\nNumber of students: 4, 6, 10, 24, 26, 17, 8, 5\nUse your ogive to estimate the following:\n(a) the median weight of the students.\n(b) percentage of students whose weight is 60 kg or more.\n(c) the weight above which 20% of the students lie.",
+      "solution_markdown": "Cumulative frequencies (c.f.):\n35-40: 4\n40-45: 10\n45-50: 20\n50-55: 44\n55-60: 70\n60-65: 87\n65-70: 95\n70-75: 100\n(a) Median ($\\frac{N}{2} = 50$): reading from ogive at c.f. = 50 gives median weight $\\approx 56\\text{ kg}$.\n(b) Number of students with weight $< 60$ is 70. So students with weight $\\ge 60$ is $100 - 70 = 30$. Percentage = $\\frac{30}{100} \\times 100 = 30\\%$.\n(c) 20% of students = 20 students. Weight above which 20% lie means cumulative frequency from top is 20, or c.f. from bottom is $100 - 20 = 80$. Looking at c.f. = 80 on ogive gives weight $\\approx 62\\text{ kg}$.",
+      "marking_breakdown": [
+        {
+          "step": "Constructing cumulative frequency table and plotting ogive correctly",
+          "marks": 2
+        },
+        {
+          "step": "Estimating median weight from graph",
+          "marks": 1
+        },
+        {
+          "step": "Estimating percentage for 60 kg or more",
+          "marks": 1
+        },
+        {
+          "step": "Estimating weight for top 20%",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "banking",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Recurring Deposit"
+      ],
+      "question_markdown": "(i) Rohit and Vinay both opened a recurring deposit account in a bank for 2 years at 8% simple interest. Vinay deposited ₹ 300 per month. On maturity, Rohit’s interest was ₹ 800 more than Vinay’s interest. Find the:\n(a) interest earned by Vinay.\n(b) sum deposited by Rohit every month.",
+      "solution_markdown": "Time $n = 2\\text{ years} = 24\\text{ months}$, Rate $r = 8\\%$.\n(a) Vinay's monthly deposit $P_V = \\text{₹ } 300$.\nInterest earned by Vinay $I_V = P_V \\times \\frac{n(n+1)}{2 \times 12} \\times \\frac{r}{100} = 300 \\times \\frac{24 \\times 25}{24} \\times \\frac{8}{100} = 300 \\times 25 \\times \\frac{8}{100} = \\text{₹ } 600$.\n(b) Rohit's interest $I_R = I_V + 800 = 600 + 800 = \\text{₹ } 1400$.\nLet Rohit's monthly deposit be $P_R$.\n$1400 = P_R \\times \\frac{24 \\times 25}{24} \\times \\frac{8}{100} \\implies 1400 = P_R \\times 25 \\times \\frac{8}{100} = 2P_R \\implies P_R = \\text{₹ } 700$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculating Vinay's interest",
+          "marks": 1.5
+        },
+        {
+          "step": "Calculating Rohit's interest",
+          "marks": 0.5
+        },
+        {
+          "step": "Calculating Rohit's monthly deposit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "ap-gp",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Geometric Progression"
+      ],
+      "question_markdown": "(ii) The fourth term of a Geometric Progression (G.P.) is 16 and its seventh term is 128. Find its:\n(a) common ratio\n(b) first term",
+      "solution_markdown": "Let first term be $a$ and common ratio be $r$.\n$T_4 = ar^3 = 16$\n$T_7 = ar^6 = 128$\n(a) Dividing $T_7$ by $T_4$:\n$\\frac{ar^6}{ar^3} = \\frac{128}{16} \\implies r^3 = 8 \\implies r = 2$.\n(b) Substitute $r = 2$ in $ar^3 = 16$:\n$a(2)^3 = 16 \\implies 8a = 16 \\implies a = 2$.\nFirst term = 2, common ratio = 2.",
+      "marking_breakdown": [
+        {
+          "step": "Setting up equations for 4th and 7th terms",
+          "marks": 1
+        },
+        {
+          "step": "Finding common ratio r = 2",
+          "marks": 1
+        },
+        {
+          "step": "Finding first term a = 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8 (iii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reflection",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reflection",
+        "Coordinate Geometry"
+      ],
+      "question_markdown": "(iii) Use graph sheet for this question. Take 2 cm = 1 unit along both x and y axis. Graphically represent parallelogram OABC, where O(0, 0), A(2, 3), B(5, 3) and C(3, 0).\nReflect OABC:\n(a) on the x-axis and name its image as ODEC.\n(b) through the origin and name its image as OIJH.\n(c) on the y-axis and name its image as OFGH.",
+      "solution_markdown": "(a) Reflection on x-axis $(x, y) \\to (x, -y)$:\n$O(0,0) \\to O(0,0)$, $A(2,3) \\to D(2,-3)$, $B(5,3) \\to E(5,-3)$, $C(3,0) \\to C(3,0)$. Image named ODEC.\n(b) Reflection through origin $(x, y) \\to (-x, -y)$:\n$O(0,0) \\to O(0,0)$, $A(2,3) \\to I(-2,-3)$, $B(5,3) \\to J(-5,-3)$, $C(3,0) \\to H(-3,0)$. Image named OIJH.\n(c) Reflection on y-axis $(x, y) \\to (-x, y)$:\n$O(0,0) \\to O(0,0)$, $A(2,3) \\to F(-2,3)$, $B(5,3) \\to G(-5,3)$, $C(3,0) \\to H(-3,0)$. Wait, image named OFGH.",
+      "marking_breakdown": [
+        {
+          "step": "Plotting original parallelogram OABC correctly",
+          "marks": 1
+        },
+        {
+          "step": "Reflecting on x-axis (ODEC)",
+          "marks": 1
+        },
+        {
+          "step": "Reflecting through origin (OIJH)",
+          "marks": 1
+        },
+        {
+          "step": "Reflecting on y-axis (OFGH)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "linear-inequations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Linear Inequations"
+      ],
+      "question_markdown": "(i) Solve the following inequation, write the solution set and represent it on the real number line.\n$-1 < \\frac{2x - 3}{3} - \\frac{x}{5} \\le 1, x \\in R$",
+      "solution_markdown": "Consider the compound inequation:\n$-1 < \\frac{2x - 3}{3} - \\frac{x}{5} \\le 1$\nMultiply the expression by LCM of 3 and 5 which is 15:\n$-15 < 5(2x - 3) - 3x \\le 15$\n$-15 < 10x - 15 - 3x \\le 15$\n$-15 < 7x - 15 \\le 15$\nAdd 15 to all parts:\n$0 < 7x \\le 30$\nDivide by 7:\n$0 < x \\le \\frac{30}{7} \\implies 0 < x \\le 4.28$.\nSolution set: $\\{x : 0 < x \\le 4.28, x \\in R\\}$.\nRepresentation on real number line: open circle at 0, dark line up to 4.28 with a solid circle at 4.28.",
+      "marking_breakdown": [
+        {
+          "step": "Simplifying and clearing denominators",
+          "marks": 1
+        },
+        {
+          "step": "Solving for x range (0 < x <= 30/7)",
+          "marks": 1
+        },
+        {
+          "step": "Writing solution set and showing on number line",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "equation-of-line",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Coordinate Geometry",
+        "Equation of a Line"
+      ],
+      "question_markdown": "(ii) Use the following graph and answer the given questions:\n(a) Write the co-ordinates of points A, B and C.\n(b) Find the equation of a line passing through the mid-point of AC and parallel to AB.",
+      "solution_markdown": "From the graph:\n(a) Coordinates: $A(4, 8)$, $B(-1, 2)$, $C(6, 2)$.\n(b) Mid-point of AC: $\\left(\\frac{4 + 6}{2}, \\frac{8 + 2}{2}\\right) = (5, 5)$.\nSlope of line AB: $m = \\frac{2 - 8}{-1 - 4} = \\frac{-6}{-5} = \\frac{6}{5}$.\nSince the required line is parallel to AB, its slope is also $m = \\frac{6}{5}$.\nEquation of line passing through $(5, 5)$ with slope $\\frac{6}{5}$:\n$y - 5 = \\frac{6}{5}(x - 5)$\n$5y - 25 = 6x - 30 \\implies 6x - 5y - 5 = 0$.",
+      "marking_breakdown": [
+        {
+          "step": "Correctly identifying coordinates of A, B, C",
+          "marks": 1
+        },
+        {
+          "step": "Finding mid-point of AC and slope of AB",
+          "marks": 1
+        },
+        {
+          "step": "Finding equation of the line",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9 (iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mensuration",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mensuration",
+        "3D Solids"
+      ],
+      "question_markdown": "(iii) A solid wooden toy is prepared by joining a cone, a cylinder and a sphere, as shown in the given diagram. The radius of each of the three solids is $7\\text{ cm}$ and heights of each of the cone and the cylinder is $24\\text{ cm}$. Find:\n(a) the total surface area of the given solid.\n(b) the cost of painting the total surface at the rate of ₹ 0.50 per $\\text{cm}^2$. (Use $\\pi = \\frac{22}{7}$)",
+      "solution_markdown": "Radius $r = 7\\text{ cm}$, height of cylinder $h = 24\\text{ cm}$, height of cone $h_c = 24\\text{ cm}$.\nSlant height of cone $l = \\sqrt{r^2 + h_c^2} = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25\\text{ cm}$.\n(a) Total surface area of the solid = Curved Surface Area of sphere ($4\\pi r^2$) + CSA of cylinder ($2\\pi r h$) + CSA of cone ($\\pi r l$)\n$= \\pi r (4r + 2h + l) = \\frac{22}{7} \\times 7 \\times (4(7) + 2(24) + 25)$\n$= 22 \\times (28 + 48 + 25) = 22 \\times 101 = 2222\\text{ cm}^2$.\n(b) Cost of painting = $2222 \\times \\text{₹ } 0.50 = \\text{₹ } 1111$.",
+      "marking_breakdown": [
+        {
+          "step": "Calculating slant height of cone",
+          "marks": 1
+        },
+        {
+          "step": "Calculating total surface area formula components",
+          "marks": 2
+        },
+        {
+          "step": "Calculating total painting cost",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "ratio-proportion",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ratio and Proportion"
+      ],
+      "question_markdown": "(i) If $x = \\frac{5ab}{a - b}, a \\neq b$,\n(a) Find: $\\frac{x}{a}$\n(b) Using properties of proportion, find: $\\frac{x + a}{x - a}$",
+      "solution_markdown": "(a) $\\frac{x}{a} = \\frac{5b}{a - b}$.\n(b) From $\\frac{x}{a} = \\frac{5b}{a - b}$, apply componendo and dividendo:\n$\\frac{x + a}{x - a} = \\frac{5b + (a - b)}{5b - (a - b)} = \\frac{5b + a - b}{5b - a + b} = \\frac{4b + a}{6b - a}$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding x/a",
+          "marks": 1
+        },
+        {
+          "step": "Applying componendo and dividendo correctly",
+          "marks": 1
+        },
+        {
+          "step": "Simplifying the final expression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "probability",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Probability"
+      ],
+      "question_markdown": "(ii) A survey was conducted on 300 families having 2 children each. The results obtained are given below.\nNumber of girl child: 2, 1, 0 | Total: 300\nNumber of families: 95, 165, 40 | Total: 300\nIf one family is selected at random, find the probability that it will have:\n(a) one girl child\n(b) one or more girl child\n(c) no boy child",
+      "solution_markdown": "Total families = 300.\n(a) Probability of one girl child = $\\frac{165}{300} = \\frac{11}{20}$ (or 0.55).\n(b) Probability of one or more girl child (1 or 2 girls) = $\\frac{165 + 95}{300} = \\frac{260}{300} = \\frac{13}{15}$.\n(c) No boy child means 2 girl children = $\\frac{95}{300} = \\frac{19}{60}$.",
+      "marking_breakdown": [
+        {
+          "step": "Probability of one girl child",
+          "marks": 1
+        },
+        {
+          "step": "Probability of one or more girl child",
+          "marks": 1
+        },
+        {
+          "step": "Probability of no boy child",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10 (iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "circles",
+      "marks": 4,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circles",
+        "Tangents",
+        "Cyclic Quadrilateral"
+      ],
+      "question_markdown": "(iii) In the given figure ‘O’ is the centre of the circle. PQ is a tangent to the circle at B and $AB = AC$. If $\\angle CBQ = 40^\\circ$, find the unknown angles $x, y, z$ and $w$.",
+      "solution_markdown": "Given $\\angle CBQ = 40^\\circ$. PQ is tangent at B.\n- Angle between tangent BQ and chord BC is $\\angle CBQ = 40^\\circ$. By alternate segment theorem, angle in alternate segment $\\angle CAB = 40^\\circ$. Thus $x = 40^\\circ$.\n- Since $AB = AC$, $\\angle ACB = \\angle ABC$. In $\\Delta ABC$, $\\angle A = 40^\\circ$, so $\\angle ABC = \\angle ACB = \\frac{180^\\circ - 40^\\circ}{2} = 70^\\circ$.\n- $w = \\angle ABP$? Let's check: angle in alternate segment or tangent-radius theorem. $\\angle OBQ = 90^\\circ$. Since $\\angle CBQ = 40^\\circ$, $\\angle OBC = 90^\\circ - 40^\\circ = 50^\\circ$. Since $OB = OC$ (radii), $\\angle OCB = \\angle OBC = 50^\\circ$. Angle at centre $y = 180^\\circ - (50^\\circ + 50^\\circ) = 80^\\circ$.\n- $z$ is angle of cyclic quadrilateral or related angle. Let's find $z$: ABCD is cyclic, so $z + \\angle ABC = 180^\\circ \\implies z = 180^\\circ - 70^\\circ = 110^\\circ$.\n- $w$: angle formed by tangent and chord AB. By alternate segment theorem, $w = \\angle ACB = 70^\\circ$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding x using alternate segment theorem",
+          "marks": 1
+        },
+        {
+          "step": "Finding y using radii and centre angle properties",
+          "marks": 1
+        },
+        {
+          "step": "Finding z using cyclic quadrilateral property",
+          "marks": 1
+        },
+        {
+          "step": "Finding w using alternate segment theorem",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

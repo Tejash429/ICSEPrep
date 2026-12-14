@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
@@ -7,6 +8,21 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
 import { getPaperTypeLabel } from '@/lib/papers';
 import { getPaperByYearSlug } from '@/lib/queries/subjects';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ subject: string; year: string }>;
+}): Promise<Metadata> {
+  const { subject: slug, year } = await params;
+  const data = await getPaperByYearSlug(slug, year);
+  if (!data) return { title: 'Paper Not Found' };
+
+  return {
+    title: `ICSE ${data.subject.name} ${data.paper.title} PDF & Marking Scheme`,
+    description: `Read and download the ICSE Class 10 ${data.subject.name} ${data.paper.title} PDF and official CISCE marking scheme with zero login walls.`,
+  };
+}
 
 async function PaperViewerContent({
   params,

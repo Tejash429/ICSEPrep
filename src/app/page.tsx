@@ -8,9 +8,9 @@ import { getSubjectsWithCounts } from '@/lib/queries/subjects';
 
 const QUICK_LAUNCH_ITEMS = [
   {
-    href: '/subjects/mathematics/papers/2026-specimen',
-    title: '2026 Specimen Papers',
-    description: 'Latest CISCE sample papers',
+    href: '/subjects/mathematics/papers/2026',
+    title: '2026 Board Papers',
+    description: 'Latest 2025–26 ICSE papers',
     icon: Sparkles,
   },
   {
@@ -91,7 +91,7 @@ export default async function HomePage() {
           Subjects
         </h2>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {activeSubjects.map((subject) => (
             <SubjectCard key={subject.id} subject={subject} />
           ))}
