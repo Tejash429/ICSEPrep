@@ -1,0 +1,1484 @@
+{
+  "subject_slug": "computer-applications",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Character class",
+        "Packages"
+      ],
+      "question_markdown": "Character class methods are found in the package called:",
+      "solution_markdown": "Character class belongs to the `java.lang` package.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "java.util",
+          "is_correct": false,
+          "explanation": "java.util contains utility classes like Scanner, Date, etc."
+        },
+        {
+          "label": "B",
+          "option_text": "java.lang",
+          "is_correct": true,
+          "explanation": "java.lang contains fundamental classes including wrapper classes, String, Character, Math, etc."
+        },
+        {
+          "label": "C",
+          "option_text": "java.awt",
+          "is_correct": false,
+          "explanation": "java.awt is used for graphical user interfaces."
+        },
+        {
+          "label": "D",
+          "option_text": "java.io",
+          "is_correct": false,
+          "explanation": "java.io is used for input and output operations."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators",
+        "Type Promotion",
+        "ASCII"
+      ],
+      "question_markdown": "System.out.println('Z'+32); will display:",
+      "solution_markdown": "The ASCII value of 'Z' is 90. Adding 32 gives $90 + 32 = 122$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "z",
+          "is_correct": false,
+          "explanation": "Concatenation or character display requires explicit casting if character is expected."
+        },
+        {
+          "label": "B",
+          "option_text": "Z",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        },
+        {
+          "label": "C",
+          "option_text": "122",
+          "is_correct": true,
+          "explanation": "'Z' is promoted to its integer ASCII value 90, and $90 + 32 = 122$."
+        },
+        {
+          "label": "D",
+          "option_text": "154",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays",
+        "Memory Size"
+      ],
+      "question_markdown": "double x [ ]={2.5,4.5,5.5,6.4}; occupies __________ bytes.",
+      "solution_markdown": "The array has 4 elements of type `double`. Each `double` occupies 8 bytes. Therefore, $4 \\times 8 = 32$ bytes.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "16",
+          "is_correct": false,
+          "explanation": "This would be for 4 float values."
+        },
+        {
+          "label": "B",
+          "option_text": "4",
+          "is_correct": false,
+          "explanation": "This is the number of elements."
+        },
+        {
+          "label": "C",
+          "option_text": "8",
+          "is_correct": false,
+          "explanation": "This is the size of a single double element."
+        },
+        {
+          "label": "D",
+          "option_text": "32",
+          "is_correct": true,
+          "explanation": "4 elements $\\times$ 8 bytes per double = 32 bytes."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators",
+        "Precedence"
+      ],
+      "question_markdown": "The output of 42/6%2 is:",
+      "solution_markdown": "Division (`/`) and modulus (`%`) have same precedence and evaluate left to right. $42 / 6 = 7$, then $7 \\% 2 = 1$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1",
+          "is_correct": true,
+          "explanation": "$42 / 6 = 7$, then $7 \\% 2 = 1$."
+        },
+        {
+          "label": "B",
+          "option_text": "10",
+          "is_correct": false,
+          "explanation": "Incorrect arithmetic."
+        },
+        {
+          "label": "C",
+          "option_text": "2",
+          "is_correct": false,
+          "explanation": "Incorrect arithmetic."
+        },
+        {
+          "label": "D",
+          "option_text": "0",
+          "is_correct": false,
+          "explanation": "Incorrect arithmetic."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "2D Arrays",
+        "Indices"
+      ],
+      "question_markdown": "Consider the Two dimensional array P[2][3], of peripherals (input / output devices) given above, state the index of the device Barcode Scanner.\n\nMouse | Keyboard | Printer\nScanner | Barcode Scanner | Microphone",
+      "solution_markdown": "Row 0: Mouse [0][0], Keyboard [0][1], Printer [0][2]\nRow 1: Scanner [1][0], Barcode Scanner [1][1], Microphone [1][2]",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "P[1][1]",
+          "is_correct": true,
+          "explanation": "Barcode Scanner is in the second row (index 1) and second column (index 1)."
+        },
+        {
+          "label": "B",
+          "option_text": "P[0][1]",
+          "is_correct": false,
+          "explanation": "P[0][1] corresponds to Keyboard."
+        },
+        {
+          "label": "C",
+          "option_text": "P[1][2]",
+          "is_correct": false,
+          "explanation": "P[1][2] corresponds to Microphone."
+        },
+        {
+          "label": "D",
+          "option_text": "P[0][0]",
+          "is_correct": false,
+          "explanation": "P[0][0] corresponds to Mouse."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Data Types"
+      ],
+      "question_markdown": "Which of the following is user defined data type?\n1. array \n2. double \n3. class \n4. boolean",
+      "solution_markdown": "Classes, arrays, and interfaces are reference/user-defined data types in Java, while double and boolean are primitive data types. Among the choices, class (3) is explicitly user-defined.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "only 1",
+          "is_correct": false,
+          "explanation": "Array is a derived data type."
+        },
+        {
+          "label": "B",
+          "option_text": "1 and 3",
+          "is_correct": false,
+          "explanation": "Array is typically classified as a reference type, but class is strictly the user-defined type."
+        },
+        {
+          "label": "C",
+          "option_text": "only 2",
+          "is_correct": false,
+          "explanation": "Double is primitive."
+        },
+        {
+          "label": "D",
+          "option_text": "only 4",
+          "is_correct": false,
+          "explanation": "Boolean is primitive."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "Infinite Loop"
+      ],
+      "question_markdown": "Select the infinite loop:",
+      "solution_markdown": "In option (b), `for(int i=2; i!=0 ;i-=3)`, `i` starts at 2 and decreases by 3 each time, taking values 2, -1, -4, etc., never hitting 0, causing an infinite loop.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "for(int i=1;i<=10;i++)",
+          "is_correct": false,
+          "explanation": "Terminates when i becomes 11."
+        },
+        {
+          "label": "B",
+          "option_text": "for(int i=2; i!=0 ;i-=3)",
+          "is_correct": true,
+          "explanation": "i skips 0 and goes negative, so i!=0 remains true forever."
+        },
+        {
+          "label": "C",
+          "option_text": "for(int i=5 ;i<=5;i++)",
+          "is_correct": false,
+          "explanation": "Executes once when i=5, then i increments to 6 and terminates."
+        },
+        {
+          "label": "D",
+          "option_text": "for(int i =1;i>=1; i --)",
+          "is_correct": false,
+          "explanation": "Terminates after 1 iteration when i becomes 0."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Class",
+        "Methods"
+      ],
+      "question_markdown": "The output of Math.max(-7, Math.min(-5 ,-4)) is:",
+      "solution_markdown": "`Math.min(-5, -4)` evaluates to `-5`. Then `Math.max(-7, -5)` evaluates to `-5`.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "–5",
+          "is_correct": true,
+          "explanation": "Math.min(-5, -4) = -5, and Math.max(-7, -5) = -5."
+        },
+        {
+          "label": "B",
+          "option_text": "–4",
+          "is_correct": false,
+          "explanation": "Incorrect evaluation."
+        },
+        {
+          "label": "C",
+          "option_text": "–7",
+          "is_correct": false,
+          "explanation": "Incorrect evaluation."
+        },
+        {
+          "label": "D",
+          "option_text": "error",
+          "is_correct": false,
+          "explanation": "Valid syntax."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "encapsulation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Objects",
+        "Classes"
+      ],
+      "question_markdown": "Which of the following is true for the given object creation statement?\nGame cricket = new Game( );",
+      "solution_markdown": "`Game` is the class name and `cricket` is the object reference variable.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Game is an object of cricket class",
+          "is_correct": false,
+          "explanation": "Incorrect terminology."
+        },
+        {
+          "label": "B",
+          "option_text": "New keyword creates object Game",
+          "is_correct": false,
+          "explanation": "New allocates memory for an instance of Game."
+        },
+        {
+          "label": "C",
+          "option_text": "Game is a class and cricket is an object",
+          "is_correct": true,
+          "explanation": "Game is the class type and cricket is the instance/object."
+        },
+        {
+          "label": "D",
+          "option_text": "Game and cricket are objects",
+          "is_correct": false,
+          "explanation": "Game is the class."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "encapsulation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Access Specifiers"
+      ],
+      "question_markdown": "Post office is an example for __________ access specifier.",
+      "solution_markdown": "A post office serves everyone publicly, analogous to the `public` access specifier which is accessible from everywhere.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "public",
+          "is_correct": true,
+          "explanation": "Public means accessible from any class/package."
+        },
+        {
+          "label": "B",
+          "option_text": "local",
+          "is_correct": false,
+          "explanation": "Not an access specifier."
+        },
+        {
+          "label": "C",
+          "option_text": "protected",
+          "is_correct": false,
+          "explanation": "Restricted to package and subclasses."
+        },
+        {
+          "label": "D",
+          "option_text": "private",
+          "is_correct": false,
+          "explanation": "Restricted to the same class."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Switch Case",
+        "Control Statements"
+      ],
+      "question_markdown": "Assertion (A): In switch case break statement avoids fall through.\nReason (R): break statement helps to execute only one case at a time.",
+      "solution_markdown": "Both statements are true and R explains A.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both (A) and (R) are true and (R) is a correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Break prevents execution from falling through to subsequent cases, ensuring only one case block runs."
+        },
+        {
+          "label": "B",
+          "option_text": "Both (A) and (R) are true and (R) is not a correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "R correctly explains why break avoids fall through."
+        },
+        {
+          "label": "C",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Both are true."
+        },
+        {
+          "label": "D",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Both are true."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "For Loop"
+      ],
+      "question_markdown": "A physical education teacher asks the students to do the side stretch as shown below, 10 times. Which programming construct the teacher uses?",
+      "solution_markdown": "Doing an action a fixed number of times (10 times) represents a counting loop, i.e., a `for` loop.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "if",
+          "is_correct": false,
+          "explanation": "Conditional statement."
+        },
+        {
+          "label": "B",
+          "option_text": "switch",
+          "is_correct": false,
+          "explanation": "Multi-way branch statement."
+        },
+        {
+          "label": "C",
+          "option_text": "for",
+          "is_correct": true,
+          "explanation": "Used for a known number of repetitions."
+        },
+        {
+          "label": "D",
+          "option_text": "if else if",
+          "is_correct": false,
+          "explanation": "Conditional branching."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays",
+        "Length"
+      ],
+      "question_markdown": "The index (subscript) of the last element of an array ar[ ] is:",
+      "solution_markdown": "In Java, array length is given by `ar.length` (without parentheses). The last element's index is `ar.length - 1`.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "ar.length( )",
+          "is_correct": false,
+          "explanation": "length is a final variable, not a method."
+        },
+        {
+          "label": "B",
+          "option_text": "ar[ ].length",
+          "is_correct": false,
+          "explanation": "Invalid syntax."
+        },
+        {
+          "label": "C",
+          "option_text": "ar.length()-1",
+          "is_correct": false,
+          "explanation": "length is not a method."
+        },
+        {
+          "label": "D",
+          "option_text": "ar.length-1",
+          "is_correct": true,
+          "explanation": "ar.length gives the total number of elements, so the last index is ar.length - 1."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nested Loops"
+      ],
+      "question_markdown": "Assertion (A): A clock is a real-life example of nested loops.\nReason (R): The hour hand moves through 12 positions, while the minute hand moves through 60 positions within each hour.",
+      "solution_markdown": "Both statements are true and R correctly explains A (inner loop completes 60 iterations for every 1 iteration of the outer loop).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both (A) and (R) are true and (R) is a correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Minute hand (inner loop) cycles 60 times for each step of the hour hand (outer loop)."
+        },
+        {
+          "label": "B",
+          "option_text": "Both (A) and (R) are true and (R) is not a correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "R explains A."
+        },
+        {
+          "label": "C",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Both are true."
+        },
+        {
+          "label": "D",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Both are true."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Method Overloading"
+      ],
+      "question_markdown": "Which of the following pairs of methods will cause a compile-time error due to incorrect method overloading?",
+      "solution_markdown": "Method overloading requires different method signatures (different number or types of parameters). Changing only the return type (`void test(int a)` and `int test(int a)`) causes a compile-time error.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "void test(int a, int b) and void test(double a, double b)",
+          "is_correct": false,
+          "explanation": "Different parameter data types."
+        },
+        {
+          "label": "B",
+          "option_text": "void test(int a, double b) and void test(double a, int b)",
+          "is_correct": false,
+          "explanation": "Different parameter order."
+        },
+        {
+          "label": "C",
+          "option_text": "void test(int a, double b) and void test(int a)",
+          "is_correct": false,
+          "explanation": "Different number of parameters."
+        },
+        {
+          "label": "D",
+          "option_text": "void test(int a) and int test(int a)",
+          "is_correct": true,
+          "explanation": "Same parameter list with different return types is not valid overloading and causes a compile-time error."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Wrapper Class",
+        "Parsing"
+      ],
+      "question_markdown": "Which of the following converts “25” to 25.0?",
+      "solution_markdown": "`Double.parseDouble(\"25\")` converts a String representation of a number to a `double` primitive value (25.0).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Double.Parsedouble(“25”)",
+          "is_correct": false,
+          "explanation": "Incorrect casing ('P' should be lowercase 'p')."
+        },
+        {
+          "label": "B",
+          "option_text": "Double.parse(“25”)",
+          "is_correct": false,
+          "explanation": "Method name is parseDouble, not parse."
+        },
+        {
+          "label": "C",
+          "option_text": "Double.parseDouble(“25”)",
+          "is_correct": true,
+          "explanation": "Correct method signature and casing."
+        },
+        {
+          "label": "D",
+          "option_text": "Double.parseDouble(25)",
+          "is_correct": false,
+          "explanation": "Argument should be a String, not an int literal."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "For Loop"
+      ],
+      "question_markdown": "Consider the program segment:\nint p=0;\nfor(p=4 ; p>0 ; p- =2);\nSystem.out.print(p);\nSystem.out.println(p);\nThe above statements will display:",
+      "solution_markdown": "The semicolon immediately after the `for` header makes it an empty loop. \n- Iteration 1: `p=4`, `4>0` is true. `p` becomes $4 - 2 = 2$.\n- Iteration 2: `p=2`, `2>0` is true. `p` becomes $2 - 2 = 0$.\n- Iteration 3: `p=0`, `0>0` is false, loop terminates with `p = 0`.\nBoth print statements output `0` on the same line or separated, but here `print(p)` prints `0` and `println(p)` prints `0` on the next line.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "42",
+          "is_correct": false,
+          "explanation": "Confused with loop trace values."
+        },
+        {
+          "label": "B",
+          "option_text": "4200",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "0\n0",
+          "is_correct": true,
+          "explanation": "Final value of p is 0, printed twice (first with print, then with println)."
+        },
+        {
+          "label": "D",
+          "option_text": "00",
+          "is_correct": false,
+          "explanation": "println adds a newline after the second 0."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xviii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Escape Sequences",
+        "Strings"
+      ],
+      "question_markdown": "System.out.println(\"I said,\\“It\\'s wise to obey elders.\\”\");\nThe output of the above statement is:",
+      "solution_markdown": "The escape sequence `\\“` prints `“`, `\\'` prints `'`, and `\\”` prints `”`. Thus the output is `I said, “It's wise to obey elders.”`",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "I said,'It is wise to obey elders.'",
+          "is_correct": false,
+          "explanation": "Incorrect quotes."
+        },
+        {
+          "label": "B",
+          "option_text": "I said, “It's wise to obey elders.”",
+          "is_correct": true,
+          "explanation": "Escape sequences correctly translate to curly/straight quotes and apostrophe."
+        },
+        {
+          "label": "C",
+          "option_text": "I said,It's wise to elders.",
+          "is_correct": false,
+          "explanation": "Missing words."
+        },
+        {
+          "label": "D",
+          "option_text": "“'It's wise to obey elders.'”",
+          "is_correct": false,
+          "explanation": "Missing 'I said,' prefix."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "compareTo"
+      ],
+      "question_markdown": "What is the output of the statement given below?\n“ANGER”.compareTo(“ANGEL”)",
+      "solution_markdown": "`compareTo()` compares strings lexicographically. Comparing \"ANGER\" and \"ANGEL\", the first differing character is at index 4: 'R' vs 'E'. ASCII of 'R' is 82 and 'E' is 69. $82 - 69 = 13$ ? Wait, let's check ASCII: R (82), E (69). Wait, 'G' is same, 'E' is same, 'R' vs 'E'. Difference is $82 - 69 = 13$? Let's re-verify options: (a) 3, (b) -6, (c) 6, (d) 0. Let's look at letters: R is 18th letter, E is 5th letter. Wait! A(1) N(14) G(7) E(5) R(18). A(1) N(14) G(7) E(5) L(12). Index 4: 'R' (18) vs 'L' (12)? Wait, ANGEL has 'L' at index 4. ANGER has 'R' at index 4. 'R' is 18, 'L' is 12. $18 - 12 = 6$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "3",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "–6",
+          "is_correct": false,
+          "explanation": "Incorrect sign."
+        },
+        {
+          "label": "C",
+          "option_text": "6",
+          "is_correct": true,
+          "explanation": "'R' has ASCII 82 and 'L' has ASCII 76, or position difference $18 - 12 = 6$."
+        },
+        {
+          "label": "D",
+          "option_text": "0",
+          "is_correct": false,
+          "explanation": "Strings are not equal."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xx)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "Factorial"
+      ],
+      "question_markdown": "Consider the following program segment in which the statements are jumbled. Choose the correct order of statements to calculate and return the factorial of 4.\n1. for (k=1; k<=4; k++)\n2. return fa;\n3. long fa = 1, k;\n4. fa*=k;",
+      "solution_markdown": "Order:\n3. `long fa = 1, k;` (declaration)\n1. `for (k=1; k<=4; k++)` (loop header)\n4. `fa*=k;` (loop body)\n2. `return fa;` (return result)\nThus, 3, 1, 4, 2.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1, 2, 3, 4",
+          "is_correct": false,
+          "explanation": "Incorrect order."
+        },
+        {
+          "label": "B",
+          "option_text": "3, 1, 4, 2",
+          "is_correct": true,
+          "explanation": "Declaration (3), loop header (1), loop body (4), return statement (2)."
+        },
+        {
+          "label": "C",
+          "option_text": "3, 1, 2, 4",
+          "is_correct": false,
+          "explanation": "Incorrect order."
+        },
+        {
+          "label": "D",
+          "option_text": "1, 3, 2, 4",
+          "is_correct": false,
+          "explanation": "Incorrect order."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Class",
+        "Expressions"
+      ],
+      "question_markdown": "Write the java expression to find the product of square root of P and the square root of Q using the methods of Math class.",
+      "solution_markdown": "```java\nMath.sqrt(P) * Math.sqrt(Q)\n```\nor `Math.sqrt(P * Q)`",
+      "marking_breakdown": [
+        {
+          "step": "Correct Math.sqrt usage and product expression",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "substring",
+        "concat"
+      ],
+      "question_markdown": "Write the output of the following String method:\n```java\nString x= \"talent\" ; String y=\"matrix\" ;\nSystem.out.print(x.substring(3).concat(y.substring(3))) ;\n```",
+      "solution_markdown": "`x.substring(3)` gives `\"ent\"`.\n`y.substring(3)` gives `\"rix\"`.\nConcatenating them gives `\"entrix\"`.",
+      "marking_breakdown": [
+        {
+          "step": "Correct output string",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "constructors",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Object Creation",
+        "Constructors"
+      ],
+      "question_markdown": "Write the Java statement for creating an object named ‘sifra’ of the class ‘Robot’, which takes three double parameters.",
+      "solution_markdown": "```java\nRobot sifra = new Robot(1.0, 2.0, 3.0); \n```\n(Values can be any double literals)",
+      "marking_breakdown": [
+        {
+          "step": "Correct instantiation with new keyword and 3 double parameters",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "do-while loop"
+      ],
+      "question_markdown": "Convert the given loop into exit controlled loop.\n```java\nint a,b;\nfor ( a=10 ,b=1; a>=1 ;a-=2)\n{\nb+=a;\nb++;\n}\nSystem.out.print(b);\n```",
+      "solution_markdown": "```java\nint a, b;\na = 10; b = 1;\ndo {\n    b += a;\n    b++;\n    a -= 2;\n} while (a >= 1);\nSystem.out.print(b);\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct conversion to do-while loop with proper initialization and condition placement",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "constructors",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Constructors",
+        "Output"
+      ],
+      "question_markdown": "Consider and give the output of the following program:\n```java\nclass report\n{ int a,b;\n report()\n { a=10;\n b=15;\n }\n report(int x, int y)\n { a=x;\n b=y;\n }\n void print()\n { System.out.println(a*b);\n }\n static void main()\n { report r = new report();\n r.print();\n report p = new report(4, 5);\n p.print();\n }\n}\n```",
+      "solution_markdown": "150\n20",
+      "marking_breakdown": [
+        {
+          "step": "150 for r.print()",
+          "marks": 1
+        },
+        {
+          "step": "20 for p.print()",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vi)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods"
+      ],
+      "question_markdown": "Name one String method which results in positive integer only.",
+      "solution_markdown": "`length()`",
+      "marking_breakdown": [
+        {
+          "step": "Correct method name (e.g., length())",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vi)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods"
+      ],
+      "question_markdown": "Name one String method which results in a character.",
+      "solution_markdown": "`charAt(int index)`",
+      "marking_breakdown": [
+        {
+          "step": "Correct method name (e.g., charAt())",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "user-defined-methods",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Debugging",
+        "Compilation Error"
+      ],
+      "question_markdown": "John was asked to write a Java code to calculate the surface area of a cone, the following code was written by him:\n\nSurface area of cone is $A=\\pi rl$, $l = \\sqrt{r^2 + h^2}$\n```java\nclass area\n{ double area (double r, double h)\n { double l, a;\n a=22.0/7*r*l;\n l=Math.sqrt(r*r+h*h);\n return a;\n }\n}\n```\nSpecify the type of the error in the above program, correct and write the program to be error free.",
+      "solution_markdown": "Error type: Compile-time error (Variable `l` is used before it is initialized/calculated).\nCorrection:\n```java\nclass area {\n    double area(double r, double h) {\n        double l, a;\n        l = Math.sqrt(r * r + h * h);\n        a = 22.0 / 7 * r * l;\n        return a;\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Identify compile-time error",
+          "marks": 1
+        },
+        {
+          "step": "Correct the order of statements (calculating l before using it in a)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(viii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays"
+      ],
+      "question_markdown": "Consider the following array and answer the questions given below:\n```java\nint a[ ] = {12,10,8,4,6,2,3,5,7}\n```\nWhat is the output of `System.out.print(a[0]+a[5]);`?",
+      "solution_markdown": "`a[0]` is `12`, `a[5]` is `2`. Output: $12 + 2 = 14$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct calculation (14)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(viii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays"
+      ],
+      "question_markdown": "What is the index (subscript) of the largest element of the array `a[ ]`?",
+      "solution_markdown": "The largest element is `12`, which is at index `0`.",
+      "marking_breakdown": [
+        {
+          "step": "Correct index (0)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ix)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "2D Arrays",
+        "Initialization"
+      ],
+      "question_markdown": "Write the Java statement to initialise the first 6 odd numbers in a $3 \\times 2$ array.",
+      "solution_markdown": "```java\nint x[][] = {{1, 3}, {5, 7}, {9, 11}};\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct 3x2 array initialization with first 6 odd numbers",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ix)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "2D Arrays"
+      ],
+      "question_markdown": "What is the result of `x[0][1] + x[2][1]` of the above array?",
+      "solution_markdown": "`x[0][1]` is `3`, `x[2][1]` is `11`. Sum = $3 + 11 = 14$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct sum (14)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(x)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "Loops"
+      ],
+      "question_markdown": "Give the output of the following program segment and specify how many times the loop is executed.\n```java\nString s = \"JAVA\";\nfor(i=0;i<s.length();i+=2)\nSystem.out.println(s.substring(i));\n```",
+      "solution_markdown": "Loop execution trace:\n- i = 0: `s.substring(0)` prints `JAVA`\n- i = 2: `s.substring(2)` prints `VA`\nLoop executed 2 times.\nOutput:\nJAVA\nVA",
+      "marking_breakdown": [
+        {
+          "step": "Correct output (JAVA and VA)",
+          "marks": 1
+        },
+        {
+          "step": "Correct execution count (2 times)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "user-defined-methods",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Classes and Objects",
+        "Conditional Statements"
+      ],
+      "question_markdown": "Define a class named CloudStorage with the following specifications:\n\n• Member Variables:\n- `int acno` - stores the user's account number.\n- `int space` - stores the amount of storage space in GB purchased by the user.\n- `double bill` - stores the total price to be paid by the user.\n\n• Member Methods:\n- `void accept()` - prompts the user to input their account number and storage space using Scanner class methods only.\n- `void calculate()` - calculates the bill total price based on the storage space purchased using the pricing table provided:\n\n| Storage range | Price per GB (Rs) |\n|---|---|\n| First 15 GB | 15 |\n| Next 15 GB | 13 |\n| Above 30 GB | 11 |\n\n- `void display()` - displays the account number, storage space and bill to be paid.\n\nWrite a `main` method to create an object of the class and invoke the methods of the class with respect to the object.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class CloudStorage {\n    int acno;\n    int space;\n    double bill;\n\n    public void accept() {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter account number:\");\n        acno = sc.nextInt();\n        System.out.println(\"Enter storage space in GB:\");\n        space = sc.nextInt();\n    }\n\n    public void calculate() {\n        if (space <= 15) {\n            bill = space * 15;\n        } else if (space <= 30) {\n            bill = (15 * 15) + ((space - 15) * 13);\n        } else {\n            bill = (15 * 15) + (15 * 13) + ((space - 30) * 11);\n        }\n    }\n\n    public void display() {\n        System.out.println(\"Account Number: \" + acno);\n        System.out.println(\"Storage Space: \" + space + \" GB\");\n        System.out.println(\"Total Bill: Rs \" + bill);\n    }\n\n    public static void main(String[] args) {\n        CloudStorage obj = new CloudStorage();\n        obj.accept();\n        obj.calculate();\n        obj.display();\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration and member variables",
+          "marks": 2
+        },
+        {
+          "step": "accept() method using Scanner",
+          "marks": 3
+        },
+        {
+          "step": "calculate() method with correct pricing slabs",
+          "marks": 6
+        },
+        {
+          "step": "display() method",
+          "marks": 2
+        },
+        {
+          "step": "main method instantiation and method invocation",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "2D Arrays",
+        "Math Class"
+      ],
+      "question_markdown": "Define a class to accept values into a 4 x 4 integer array. Calculate and print the NORM of the array.\nNORM is the square root of sum of squares of all elements.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class ArrayNorm {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int a[][] = new int[4][4];\n        int sum = 0;\n\n        System.out.println(\"Enter elements for 4x4 array:\");\n        for (int i = 0; i < 4; i++) {\n            for (int j = 0; j < 4; j++) {\n                a[i][j] = sc.nextInt();\n                sum += (a[i][j] * a[i][j]);\n            }\n        }\n\n        double norm = Math.sqrt(sum);\n        System.out.println(\"Sum of squares of elements = \" + sum);\n        System.out.println(\"NORM = \" + norm);\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class and main method declaration / Scanner input",
+          "marks": 4
+        },
+        {
+          "step": "Nested loops for 4x4 array traversal",
+          "marks": 4
+        },
+        {
+          "step": "Accumulating sum of squares",
+          "marks": 4
+        },
+        {
+          "step": "Calculating square root and printing results",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "string-handling",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "Character Class"
+      ],
+      "question_markdown": "Define a class to accept a String and Print if it is a Super string or not. A String is Super if the number of uppercase letters are equal to the number of lower case letters.\n[Use Character & String methods only]",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class SuperString {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter a string:\");\n        String s = sc.nextLine();\n        int upper = 0, lower = 0;\n\n        for (int i = 0; i < s.length(); i++) {\n            char ch = s.charAt(i);\n            if (Character.isUpperCase(ch)) {\n                upper++;\n            } else if (Character.isLowerCase(ch)) {\n                lower++;\n            }\n        }\n\n        System.out.println(\"Number of Uppercase letters – \" + upper);\n        System.out.println(\"Number of Lowercase letters – \" + lower);\n\n        if (upper == lower) {\n            System.out.println(\"String is a Super String\");\n        } else {\n            System.out.println(\"String is not a Super String\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Input string using Scanner",
+          "marks": 3
+        },
+        {
+          "step": "Loop through string and check character casing using Character methods",
+          "marks": 6
+        },
+        {
+          "step": "Count uppercase and lowercase letters",
+          "marks": 3
+        },
+        {
+          "step": "Compare counts and print appropriate message",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Binary Search",
+        "Arrays"
+      ],
+      "question_markdown": "Define a class to initialise the following data in an array.\nSearch for a given character input by the user, using the Binary Search technique.\nPrint “Search Successful” if the character is found otherwise print “Search is not Successful”.\n‘A’, ‘H’, ‘N’, ‘P’, ‘S’, ’U’, ‘W’, ‘Y’, ‘Z’, ‘b’, ‘d’",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class BinarySearchChar {\n    public static void main(String[] args) {\n        char arr[] = {'A', 'H', 'N', 'P', 'S', 'U', 'W', 'Y', 'Z', 'b', 'd'};\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter character to search:\");\n        char key = sc.next().charAt(0);\n\n        int lb = 0, ub = arr.length - 1, mid;\n        boolean found = false;\n\n        while (lb <= ub) {\n            mid = (lb + ub) / 2;\n            if (arr[mid] == key) {\n                found = true;\n                break;\n            } else if (arr[mid] < key) {\n                lb = mid + 1;\n            } else {\n                ub = mid - 1;\n            }\n        }\n\n        if (found) {\n            System.out.println(\"Search Successful\");\n        } else {\n            System.out.println(\"Search is not Successful\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array initialization with given sorted character data",
+          "marks": 3
+        },
+        {
+          "step": "Accept search character from user",
+          "marks": 3
+        },
+        {
+          "step": "Implement Binary Search algorithm logic (lb, ub, mid calculation and comparisons)",
+          "marks": 6
+        },
+        {
+          "step": "Print correct success/failure message",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "user-defined-methods",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Method Overloading",
+        "Nested Loops"
+      ],
+      "question_markdown": "Define a class to overload the method `print()` as follows:\n- `void print ()` – To print the given format using nested loops.\n  ```\n  @#@#@\n   @#@#@\n   @#@#@\n   @#@#@\n  ```\n- `double print(double a, double b)` – To display the sum of numbers between $a$ and $b$ with difference of 0.5. \n  e.g. if $a = 1.0, b = 4.0$, output is: $1.0 + 1.5 + 2.0 + 2.5 + \\dots + 4.0$\n- `int print(char ch1, char ch2)` – compare the two characters and return the ASCII code of the largest character.",
+      "solution_markdown": "```java\npublic class OverloadPrint {\n    void print() {\n        for (int i = 1; i <= 4; i++) {\n            for (int j = 1; j <= 5; j++) {\n                if (j % 2 != 0)\n                    System.out.print(\"@\");\n                else\n                    System.out.print(\"#\");\n            }\n            System.out.println();\n        }\n    }\n\n    double print(double a, double b) {\n        double sum = 0;\n        for (double i = a; i <= b; i += 0.5) {\n            sum += i;\n            System.out.print(i);\n            if (i < b)\n                System.out.print(\" + \");\n        }\n        System.out.println();\n        return sum;\n    }\n\n    int print(char ch1, char ch2) {\n        if (ch1 > ch2)\n            return (int) ch1;\n        else\n            return (int) ch2;\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration and method overloading structure",
+          "marks": 3
+        },
+        {
+          "step": "print() method implementation for pattern using nested loops",
+          "marks": 4
+        },
+        {
+          "step": "print(double, double) implementation with 0.5 increment and summation",
+          "marks": 4
+        },
+        {
+          "step": "print(char, char) implementation returning max ASCII code",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Number Programs",
+        "Extracting Digits"
+      ],
+      "question_markdown": "Define a class to accept a number. Check if the sum of the largest digit and the smallest digit is an even number or an odd number. Print appropriate messages.\n\nSample Input: 6425 | 3748\nLargest digit: 6 | 8\nSmallest digit: 2 | 3\nSample Output: Sum is even | Sum is odd",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class DigitSumCheck {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter a number:\");\n        int n = sc.nextInt();\n        \n        int max = 0;\n        int min = 9;\n        int temp = n;\n\n        while (temp > 0) {\n            int d = temp % 10;\n            if (d > max) {\n                max = d;\n            }\n            if (d < min) {\n                min = d;\n            }\n            temp /= 10;\n        }\n\n        int sum = max + min;\n        System.out.println(\"Largest digit: \" + max);\n        System.out.println(\"Smallest digit: \" + min);\n\n        if (sum % 2 == 0) {\n            System.out.println(\"Sum is even\");\n        } else {\n            System.out.println(\"Sum is odd\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Accept number using Scanner",
+          "marks": 3
+        },
+        {
+          "step": "Extract digits correctly using a loop",
+          "marks": 4
+        },
+        {
+          "step": "Find largest and smallest digits accurately",
+          "marks": 4
+        },
+        {
+          "step": "Check sum parity and print appropriate message",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

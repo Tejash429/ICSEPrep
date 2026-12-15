@@ -1,0 +1,683 @@
+{
+  "subject_slug": "computer-applications",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "OOP Principles"
+      ],
+      "question_markdown": "Name any two basic principles of Object-oriented Programming.",
+      "solution_markdown": "Any two principles of Object-oriented Programming:\n1. Abstraction\n2. Encapsulation\n3. Inheritance\n4. Polymorphism",
+      "marking_breakdown": [
+        {
+          "step": "Naming any two principles correctly (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators"
+      ],
+      "question_markdown": "Write a difference between unary and binary operator.",
+      "solution_markdown": "A unary operator operates on a single operand (e.g., ++, --), whereas a binary operator operates on two operands (e.g., +, -, *).",
+      "marking_breakdown": [
+        {
+          "step": "Clear distinction with example",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Keywords",
+        "Methods"
+      ],
+      "question_markdown": "Name the keyword which:\n\n(i) indicates that a method has no return type.\n\n(ii) makes the variable as a class variable.",
+      "solution_markdown": "(i) `void`\n(ii) `static`",
+      "marking_breakdown": [
+        {
+          "step": "(i) void (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) static (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Data Types"
+      ],
+      "question_markdown": "Write the memory capacity (storage size) of short and float data type in bytes.",
+      "solution_markdown": "short: 2 bytes\nfloat: 4 bytes",
+      "marking_breakdown": [
+        {
+          "step": "short = 2 bytes (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "float = 4 bytes (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tokens"
+      ],
+      "question_markdown": "Identify and name the following tokens:\n\n(i) public\n\n(ii) 'a'\n\n(iii) ==\n\n(iv) { }",
+      "solution_markdown": "(i) Keyword\n(ii) Character literal / Literal\n(iii) Relational operator / Operator\n(iv) Separator / Delimiter",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correctly identified token",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Control Statements"
+      ],
+      "question_markdown": "Differentiate between if else if and switch-case statements.",
+      "solution_markdown": "An `if-else-if` ladder can evaluate relational and logical expressions and check for ranges, whereas a `switch-case` statement tests for equality against discrete constant values (byte, short, int, char, String).",
+      "marking_breakdown": [
+        {
+          "step": "Valid distinction",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Wrapper Classes",
+        "String Parsing"
+      ],
+      "question_markdown": "Give the output of the following code:\n```java\nString P = \"20\", Q =\"19\";\nint a = Integer.parseInt(P);\nint b = Integer.valueOf(Q);\nSystem.out.println(a+\"\"+b);\n```",
+      "solution_markdown": "2019",
+      "marking_breakdown": [
+        {
+          "step": "Correct output 2019",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Errors"
+      ],
+      "question_markdown": "What are the various types of errors in Java?",
+      "solution_markdown": "The three types of errors in Java are:\n1. Syntax errors\n2. Runtime errors\n3. Logical errors",
+      "marking_breakdown": [
+        {
+          "step": "Listing the three types of errors",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Character Class"
+      ],
+      "question_markdown": "State the data type and value of res after the following is executed:\n```java\nchar ch = '9';\nres = Character.isDigit(ch);\n```",
+      "solution_markdown": "Data type: boolean\nValue: true",
+      "marking_breakdown": [
+        {
+          "step": "Data type boolean (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "Value true (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Searching"
+      ],
+      "question_markdown": "What is the difference between the linear search and the binary search technique?",
+      "solution_markdown": "Linear search checks each element sequentially and can be applied to both sorted and unsorted lists. Binary search repeatedly divides the search interval in half and requires the list to be sorted.",
+      "marking_breakdown": [
+        {
+          "step": "Valid distinction based on working and prerequisite sorting",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Class",
+        "Expressions"
+      ],
+      "question_markdown": "Write a Java expression for the following:\n$|x^2 + 2xy|$",
+      "solution_markdown": "```java\nMath.abs(x * x + 2 * x * y)\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct mathematical expression using Math.abs",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Library Methods"
+      ],
+      "question_markdown": "Write the return data type of the following functions:\n\n(i) startsWith( )\n\n(ii) random( )",
+      "solution_markdown": "(i) `boolean`\n(ii) `double`",
+      "marking_breakdown": [
+        {
+          "step": "(i) boolean (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) double (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Conditional Operator"
+      ],
+      "question_markdown": "If the value of basic=1500, what will be the value of tax after the following statement is executed?\n```java\ntax = basic > 1200 ? 200 : 100;\n```",
+      "solution_markdown": "200",
+      "marking_breakdown": [
+        {
+          "step": "Correct value 200",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "Continue Statement"
+      ],
+      "question_markdown": "Give the output of following code and mention how many times the loop will execute?\n```java\nint i;\nfor(i = 5; i >= 1; i--)\n{\n    if(i % 2 == 1)\n        continue;\n    System.out.print(i + \" \");\n}\n```",
+      "solution_markdown": "Output: 4 2\nLoop executes 5 times.",
+      "marking_breakdown": [
+        {
+          "step": "Output: 4 2 (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "Execution count: 5 times (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse loop execution count with print count.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "user-defined-methods",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Methods",
+        "Call by Value vs Reference"
+      ],
+      "question_markdown": "State a difference between call by value and call by reference.",
+      "solution_markdown": "In call by value, a copy of the value of the variable is passed to the method, so changes made to the parameter do not affect the original variable. In call by reference (or object reference), the reference/address of the object is passed, so modifications to the object affect the original variable.",
+      "marking_breakdown": [
+        {
+          "step": "Valid distinction",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Class"
+      ],
+      "question_markdown": "Give the output of the following:\n```java\nMath.sqrt(Math.max(9, 16))\n```",
+      "solution_markdown": "4.0",
+      "marking_breakdown": [
+        {
+          "step": "Correct output 4.0",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods"
+      ],
+      "question_markdown": "Write the output for the following:\n```java\nString s1 = \"phoenix\";\nString s2 = \"island\";\nSystem.out.println(s1.substring(0).concat(s2.substring(2)));\nSystem.out.println(s2.toUpperCase());\n```",
+      "solution_markdown": "phoenixland\nISLAND",
+      "marking_breakdown": [
+        {
+          "step": "phoenixland (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "ISLAND (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators",
+        "Expression Evaluation"
+      ],
+      "question_markdown": "Evaluate the following expression if the value of x=2, y=3 and z=1.\n```java\nv = x + --z + y++ + y;\n```",
+      "solution_markdown": "$z = 0$, $--z = 0$, $x + 0 = 2$, $y++ = 3$ (then $y$ becomes 4), second $y$ is 4.\n$v = 2 + 0 + 3 + 4 = 9$",
+      "marking_breakdown": [
+        {
+          "step": "Correct evaluated result 9",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Carefully trace postfix vs prefix increment/decrement and the intermediate value of y.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays"
+      ],
+      "question_markdown": "String x[] = {\"Artificial intelligence\", \"IOT\", \"Machine learning\", \"Big data\"};\n\nGive the output of the following statements:\n\n(i) System.out.println(x[3]);\n\n(ii) System.out.println(x.length);",
+      "solution_markdown": "(i) Big data\n(ii) 4",
+      "marking_breakdown": [
+        {
+          "step": "(i) Big data (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) 4 (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(j)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Packages"
+      ],
+      "question_markdown": "What is meant by a package? Give an example.",
+      "solution_markdown": "A package is a container or grouping mechanism used to group related classes and interfaces together. Example: `java.util`, `java.io`.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of package (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "Valid example (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "encapsulation",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Classes and Objects",
+        "Constructors"
+      ],
+      "question_markdown": "Design a class name `ShowRoom` with the following description:\n\nInstance variables / Data members:\n- `String name` - To store the name of the customer\n- `long mobno` - To store the mobile number of the customer\n- `double cost` - To store the cost of the items purchased\n- `double dis` - To store the discount amount\n- `double amount` - To store the amount to be paid after discount\n\nMember methods:\n- `ShowRoom()` - default constructor to initialize data members\n- `void input()` - To input customer name, mobile number, cost\n- `void calculate()` - To calculate discount on the cost of purchased items, based on following criteria:\n  - Less than or equal to ₹ 10000: 5%\n  - More than ₹ 10000 and less than or equal to ₹ 20000: 10%\n  - More than ₹ 20000 and less than or equal to ₹ 35000: 15%\n  - More than ₹ 35000: 20%\n- `void display()` - To display customer name, mobile number, amount to be paid after discount.\n\nWrite a main method to create an object of the class and call the above member methods.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class ShowRoom {\n    String name;\n    long mobno;\n    double cost;\n    double dis;\n    double amount;\n\n    public ShowRoom() {\n        name = \"\";\n        mobno = 0L;\n        cost = 0.0;\n        dis = 0.0;\n        amount = 0.0;\n    }\n\n    public void input() {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter customer name:\");\n        name = sc.nextLine();\n        System.out.println(\"Enter mobile number:\");\n        mobno = sc.nextLong();\n        System.out.println(\"Enter cost:\");\n        cost = sc.nextDouble();\n    }\n\n    public void calculate() {\n        if (cost <= 10000) {\n            dis = cost * 0.05;\n        } else if (cost <= 20000) {\n            dis = cost * 0.10;\n        } else if (cost <= 35000) {\n            dis = cost * 0.15;\n        } else {\n            dis = cost * 0.20;\n        }\n        amount = cost - dis;\n    }\n\n    public void display() {\n        System.out.println(\"Customer Name: \" + name);\n        System.out.println(\"Mobile Number: \" + mobno);\n        System.out.println(\"Amount to be paid after discount: \" + amount);\n    }\n\n    public static void main(String[] args) {\n        ShowRoom obj = new ShowRoom();\n        obj.input();\n        obj.calculate();\n        obj.display();\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration & instance variables",
+          "marks": 3
+        },
+        {
+          "step": "Default constructor",
+          "marks": 2
+        },
+        {
+          "step": "input() method",
+          "marks": 3
+        },
+        {
+          "step": "calculate() method with proper conditional logic",
+          "marks": 4
+        },
+        {
+          "step": "display() & main method",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Switch Case",
+        "Loops",
+        "Patterns"
+      ],
+      "question_markdown": "Using the switch-case statement, write a menu driven program to do the following:\n\n(a) To generate and print Letters from A to Z and their Unicode\n\n(b) Display the following pattern using iteration (looping) statement:\n1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class MenuProgram {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter 1 for A-Z Unicode or 2 for Pattern:\");\n        int choice = sc.nextInt();\n        switch (choice) {\n            case 1:\n                System.out.println(\"Letters\\tUnicode\");\n                for (char ch = 'A'; ch <= 'Z'; ch++) {\n                    System.out.println(ch + \"\\t\\t\" + (int)ch);\n                }\n                break;\n            case 2:\n                for (int i = 1; i <= 5; i++) {\n                    for (int j = 1; j <= i; j++) {\n                        System.out.print(j + \" \");\n                    }\n                    System.out.println();\n                }\n                break;\n            default:\n                System.out.println(\"Invalid Choice\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Menu setup with switch-case",
+          "marks": 3
+        },
+        {
+          "step": "Logic for part (a) (Letters & Unicode)",
+          "marks": 6
+        },
+        {
+          "step": "Logic for part (b) (Pattern)",
+          "marks": 6
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Bubble Sort",
+        "Arrays"
+      ],
+      "question_markdown": "Write a program to input 15 integer elements in an array and sort them in ascending order using the bubble sort technique.",
+      "solution_markdown": "```java\\import java.util.Scanner;\n\npublic class BubbleSortExample {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int[] arr = new int[15];\n        System.out.println(\"Enter 15 integer elements:\");\n        for (int i = 0; i < 15; i++) {\n            arr[i] = sc.nextInt();\n        }\n        // Bubble Sort\n        for (int i = 0; i < arr.length - 1; i++) {\n            for (int j = 0; j < arr.length - 1 - i; j++) {\n                if (arr[j] > arr[j + 1]) {\n                    int temp = arr[j];\n                    arr[j] = arr[j + 1];\n                    arr[j + 1] = temp;\n                }\n            }\n        }\n        System.out.println(\"Sorted array in ascending order:\");\n        for (int i = 0; i < arr.length; i++) {\n            System.out.print(arr[i] + \" \");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array declaration and input (15 elements)",
+          "marks": 4
+        },
+        {
+          "step": "Bubble sort loop logic",
+          "marks": 8
+        },
+        {
+          "step": "Display sorted array",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "user-defined-methods",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Method Overloading",
+        "Series"
+      ],
+      "question_markdown": "Design a class to overload a function `series()` as follows:\n\n(a) `void series (int x, int n)` – To display the sum of the series given below:\n$x^1 + x^2 + x^3 + \\dots \text{ } x^n \text{ terms}$\n\n(b) `void series (int p)` – To display the following series:\n$0, 7, 26, 63 \\dots \text{ } p \text{ terms}$\n\n(c) `void series ()` – To display the sum of the series given below:\n$\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} \\dots \\frac{1}{10}$",
+      "solution_markdown": "```java\npublic class OverloadSeries {\n    public void series(int x, int n) {\n        double sum = 0;\n        for (int i = 1; i <= n; i++) {\n            sum = sum + Math.pow(x, i);\n        }\n        System.out.println(\"Sum of series (a): \" + sum);\n    }\n\n    public void series(int p) {\n        System.out.print(\"Series (b): \");\n        for (int i = 1; i <= p; i++) {\n            int term = (i * i * i) - 1;\n            System.out.print(term + \" \");\n        }\n        System.out.println();\n    }\n\n    public void series() {\n        double sum = 0;\n        for (int i = 2; i <= 10; i++) {\n            sum = sum + 1.0 / i;\n        }\n        System.out.println(\"Sum of series (c): \" + sum);\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class structure & method overloading setup",
+          "marks": 3
+        },
+        {
+          "step": "series(int x, int n) logic",
+          "marks": 4
+        },
+        {
+          "step": "series(int p) logic",
+          "marks": 4
+        },
+        {
+          "step": "series() logic",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "string-handling",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Handling",
+        "Sentence Parsing"
+      ],
+      "question_markdown": "Write a program to input a sentence and convert it into uppercase and count and display the total number of words starting with a letter 'A'.\n\nExample:\nSample Input: ADVANCEMENT AND APPLICATION OF INFORMATION TECHNOLOGY ARE EVER CHANGING.\nSample Output: Total number of words starting with letter 'A' = 4.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class CountWords {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter a sentence:\");\n        String s = sc.nextLine();\n        s = s.toUpperCase();\n        if (!s.endsWith(\".\")) {\n            s = s + \" \";\n        } else {\n            s = s.substring(0, s.length() - 1) + \" \";\n        }\n        int count = 0;\n        String word = \"\";\n        for (int i = 0; i < s.length(); i++) {\n            char ch = s.charAt(i);\n            if (ch == ' ') {\n                if (word.startsWith(\"A\")) {\n                    count++;\n                }\n                word = \"\";\n            } else {\n                word = word + ch;\n            }\n        }\n        System.out.println(\"Total number of words starting with letter 'A' = \" + count);\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Input sentence and convert to uppercase",
+          "marks": 3
+        },
+        {
+          "step": "Extract words correctly using iteration",
+          "marks": 7
+        },
+        {
+          "step": "Count words starting with 'A' and display",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Number Programs",
+        "Loops"
+      ],
+      "question_markdown": "A tech number has even number of digits. If the number is split in two equal halves, then the square of sum of these halves is equal to the number itself. Write a program to generate and print all four digits tech numbers.\n\nExample:\nConsider the number 3025\nSquare of sum of the halves of 3025 = $(30+25)^2 = (55)^2 = 3025 \text{ is a tech number}$.",
+      "solution_markdown": "```java\npublic class TechNumber {\n    public static void main(String[] args) {\n        System.out.println(\"Four digit tech numbers are:\");\n        for (int i = 1000; i <= 9999; i++) {\n            int fh = i / 100;\n            int sh = i % 100;\n            int sum = fh + sh;\n            if (sum * sum == i) {\n                System.out.println(i);\n            }\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Looping through 4-digit numbers (1000 to 9999)",
+          "marks": 4
+        },
+        {
+          "step": "Splitting the number into two equal halves (fh and sh)",
+          "marks": 5
+        },
+        {
+          "step": "Checking condition and printing the tech numbers",
+          "marks": 6
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

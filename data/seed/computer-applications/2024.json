@@ -1,0 +1,1427 @@
+{
+  "subject_slug": "computer-applications",
+  "year": 2024,
+  "questions": [
+    {
+      "question_number": "1 (i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Object Oriented Programming",
+        "Classes and Objects"
+      ],
+      "question_markdown": "Consider the above picture and choose the correct statement from the following:\n\n(a) Polygon is the object and the pictures are classes\n(b) Both polygon and the pictures are classes\n(c) Polygon is the class and the pictures are objects\n(d) Both polygon and the pictures are objects",
+      "solution_markdown": "Polygon represents a generalized template or class, while the specific shapes (triangle, quadrilateral/parallelogram, pentagon) represent instances or objects derived from that class.\n\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Polygon is the object and the pictures are classes",
+          "is_correct": false,
+          "explanation": "Polygon is the generic blueprint, not an instance."
+        },
+        {
+          "label": "B",
+          "option_text": "Both polygon and the pictures are classes",
+          "is_correct": false,
+          "explanation": "Pictures are specific instances."
+        },
+        {
+          "label": "C",
+          "option_text": "Polygon is the class and the pictures are objects",
+          "is_correct": true,
+          "explanation": "Correct relationship between a class (Polygon) and its instances (objects)."
+        },
+        {
+          "label": "D",
+          "option_text": "Both polygon and the pictures are objects",
+          "is_correct": false,
+          "explanation": "Polygon is a class."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Type Conversion",
+        "ASCII"
+      ],
+      "question_markdown": "int x = 98; char ch = (char)x; what is the value in ch?\n\n(a) b\n(b) A\n(c) B\n(d) 97",
+      "solution_markdown": "ASCII value 98 corresponds to the character 'b'.\n\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (a)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "b",
+          "is_correct": true,
+          "explanation": "ASCII value of 'b' is 98."
+        },
+        {
+          "label": "B",
+          "option_text": "A",
+          "is_correct": false,
+          "explanation": "ASCII of 'A' is 65."
+        },
+        {
+          "label": "C",
+          "option_text": "B",
+          "is_correct": false,
+          "explanation": "ASCII of 'B' is 66."
+        },
+        {
+          "label": "D",
+          "option_text": "97",
+          "is_correct": false,
+          "explanation": "97 is 'a'."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "indexOf"
+      ],
+      "question_markdown": "The output of the statement \"CONCENTRATION\".indexOf('T') is:\n\n(a) 9\n(b) 7\n(c) 6\n(d) (-1)",
+      "solution_markdown": "String: C O N C E N T R A T I O N\nIndices: 0 1 2 3 4 5 6 7 8 9 10 11 12\nFirst occurrence of 'T' is at index 9.\n\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (a)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "9",
+          "is_correct": true,
+          "explanation": "First 'T' is at index 9."
+        },
+        {
+          "label": "B",
+          "option_text": "7",
+          "is_correct": false,
+          "explanation": "Incorrect index."
+        },
+        {
+          "label": "C",
+          "option_text": "6",
+          "is_correct": false,
+          "explanation": "Incorrect index."
+        },
+        {
+          "label": "D",
+          "option_text": "(-1)",
+          "is_correct": false,
+          "explanation": "'T' exists in the string."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "encapsulation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Access Specifiers"
+      ],
+      "question_markdown": "The access specifier that gives least accessibility is:\n\n(a) package\n(b) public\n(c) protected\n(d) private",
+      "solution_markdown": "Private members are accessible only within the class in which they are declared, giving them the least accessibility.\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "package",
+          "is_correct": false,
+          "explanation": "Accessible within the package."
+        },
+        {
+          "label": "B",
+          "option_text": "public",
+          "is_correct": false,
+          "explanation": "Accessible everywhere."
+        },
+        {
+          "label": "C",
+          "option_text": "protected",
+          "is_correct": false,
+          "explanation": "Accessible within package and subclasses."
+        },
+        {
+          "label": "D",
+          "option_text": "private",
+          "is_correct": true,
+          "explanation": "Least accessibility (only within the same class)."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "compareTo"
+      ],
+      "question_markdown": "The output of the statement \"talent\".compareTo(\"genius\") is:\n\n(a) 11\n(b) –11\n(c) 0\n(d) 13",
+      "solution_markdown": "'t' (ASCII 116) - 'g' (ASCII 103) = 116 - 103 = 13.\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "11",
+          "is_correct": false,
+          "explanation": "Calculation error."
+        },
+        {
+          "label": "B",
+          "option_text": "–11",
+          "is_correct": false,
+          "explanation": "Sign and value error."
+        },
+        {
+          "label": "C",
+          "option_text": "0",
+          "is_correct": false,
+          "explanation": "Strings are not equal."
+        },
+        {
+          "label": "D",
+          "option_text": "13",
+          "is_correct": true,
+          "explanation": "Difference between ASCII of 't' and 'g'."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Escape Sequences"
+      ],
+      "question_markdown": "Which of the following is an escape sequence character in Java?\n\n(a) /n\n(b) \\t\n(c) /t\n(d) //n",
+      "solution_markdown": "\\t is a valid horizontal tab escape sequence.\n\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "/n",
+          "is_correct": false,
+          "explanation": "Uses forward slash."
+        },
+        {
+          "label": "B",
+          "option_text": "\\t",
+          "is_correct": true,
+          "explanation": "Valid escape sequence for tab."
+        },
+        {
+          "label": "C",
+          "option_text": "/t",
+          "is_correct": false,
+          "explanation": "Uses forward slash."
+        },
+        {
+          "label": "D",
+          "option_text": "//n",
+          "is_correct": false,
+          "explanation": "Comment syntax prefix."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Conditional Operators",
+        "Logic"
+      ],
+      "question_markdown": "if (a>b&&b>c) then largest number is:\n\n(a) b\n(b) c\n(c) a\n(d) wrong expression",
+      "solution_markdown": "If $a > b$ and $b > c$, then $a > c$ as well, making $a$ the largest number.\n\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "b",
+          "is_correct": false,
+          "explanation": "b is smaller than a."
+        },
+        {
+          "label": "B",
+          "option_text": "c",
+          "is_correct": false,
+          "explanation": "c is the smallest."
+        },
+        {
+          "label": "C",
+          "option_text": "a",
+          "is_correct": true,
+          "explanation": "a is greater than both b and c."
+        },
+        {
+          "label": "D",
+          "option_text": "wrong expression",
+          "is_correct": false,
+          "explanation": "Expression is valid."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Methods",
+        "ceil"
+      ],
+      "question_markdown": "What is the output of Math.ceil(5.4)+Math.ceil(4.5)?\n\n(a) 10.0\n(b) 11.0\n(c) 12.0\n(d) 9.0",
+      "solution_markdown": "Math.ceil(5.4) = 6.0, Math.ceil(4.5) = 5.0. Sum = 6.0 + 5.0 = 11.0.\n\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "10.0",
+          "is_correct": false,
+          "explanation": "Incorrect sum."
+        },
+        {
+          "label": "B",
+          "option_text": "11.0",
+          "is_correct": true,
+          "explanation": "6.0 + 5.0 = 11.0."
+        },
+        {
+          "label": "C",
+          "option_text": "12.0",
+          "is_correct": false,
+          "explanation": "Incorrect sum."
+        },
+        {
+          "label": "D",
+          "option_text": "9.0",
+          "is_correct": false,
+          "explanation": "Incorrect sum."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Character Methods",
+        "Wrapper Class"
+      ],
+      "question_markdown": "What is the method to check whether a character is a letter or digit?\n\n(a) isDigit(char)\n(b) isLetterOrDigit()\n(c) isLetterOrDigit(char)\n(d) isLETTERorDIGIT(char)",
+      "solution_markdown": "Character.isLetterOrDigit(char) checks if a character is a letter or a digit.\n\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "isDigit(char)",
+          "is_correct": false,
+          "explanation": "Checks only for digit."
+        },
+        {
+          "label": "B",
+          "option_text": "isLetterOrDigit()",
+          "is_correct": false,
+          "explanation": "Missing parameter."
+        },
+        {
+          "label": "C",
+          "option_text": "isLetterOrDigit(char)",
+          "is_correct": true,
+          "explanation": "Correct method signature with parameter."
+        },
+        {
+          "label": "D",
+          "option_text": "isLETTERorDIGIT(char)",
+          "is_correct": false,
+          "explanation": "Incorrect case/spelling."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Basics of Java"
+      ],
+      "question_markdown": "The extension of a Java source code file is:\n\n(a) exe\n(b) obj\n(c) jvm\n(d) java",
+      "solution_markdown": "Java source code files have the extension .java.\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "exe",
+          "is_correct": false,
+          "explanation": "Executable file extension."
+        },
+        {
+          "label": "B",
+          "option_text": "obj",
+          "is_correct": false,
+          "explanation": "Object file extension."
+        },
+        {
+          "label": "C",
+          "option_text": "jvm",
+          "is_correct": false,
+          "explanation": "Not a file extension."
+        },
+        {
+          "label": "D",
+          "option_text": "java",
+          "is_correct": true,
+          "explanation": "Source code extension."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays",
+        "Memory Allocation"
+      ],
+      "question_markdown": "The number of bytes occupied by a character array of four rows and three columns are:\n\n(a) 12\n(b) 24\n(c) 96\n(d) 48",
+      "solution_markdown": "Total elements = $4 \\times 3 = 12$. Each char takes 2 bytes. Total bytes = $12 \\times 2 = 24$.\n\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "12",
+          "is_correct": false,
+          "explanation": "Fails to multiply by 2 bytes per char."
+        },
+        {
+          "label": "B",
+          "option_text": "24",
+          "is_correct": true,
+          "explanation": "12 elements * 2 bytes = 24 bytes."
+        },
+        {
+          "label": "C",
+          "option_text": "96",
+          "is_correct": false,
+          "explanation": "Calculated assuming 8 bytes."
+        },
+        {
+          "label": "D",
+          "option_text": "48",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Switch-Case"
+      ],
+      "question_markdown": "Which of the following data type cannot be used with switch case construct?\n\n(a) int\n(b) char\n(c) String\n(d) double",
+      "solution_markdown": "double data type cannot be used with switch-case due to precision issues with floating-point numbers.\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "int",
+          "is_correct": false,
+          "explanation": "Valid for switch."
+        },
+        {
+          "label": "B",
+          "option_text": "char",
+          "is_correct": false,
+          "explanation": "Valid for switch."
+        },
+        {
+          "label": "C",
+          "option_text": "String",
+          "is_correct": false,
+          "explanation": "Valid from Java 7 onwards."
+        },
+        {
+          "label": "D",
+          "option_text": "double",
+          "is_correct": true,
+          "explanation": "Not permitted in switch."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops"
+      ],
+      "question_markdown": "Which of the following are entry controlled loops?\n1. for\n2. while\n3. do..while\n4. switch\n\n(a) only 1\n(b) 1 and 2\n(c) 1 and 3\n(d) 3 and 4",
+      "solution_markdown": "`for` and `while` are entry-controlled loops. `do..while` is exit-controlled.\n\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "only 1",
+          "is_correct": false,
+          "explanation": "while is also entry controlled."
+        },
+        {
+          "label": "B",
+          "option_text": "1 and 2",
+          "is_correct": true,
+          "explanation": "for and while test condition at entry."
+        },
+        {
+          "label": "C",
+          "option_text": "1 and 3",
+          "is_correct": false,
+          "explanation": "do..while is exit controlled."
+        },
+        {
+          "label": "D",
+          "option_text": "3 and 4",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pure and Impure Methods"
+      ],
+      "question_markdown": "Method which reverses a given number is:\n\n(a) Impure method\n(b) Pure method\n(c) Constructor\n(d) Destructor",
+      "solution_markdown": "A method that computes and returns the reverse of a number without modifying any object state is a pure method.\n\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Impure method",
+          "is_correct": false,
+          "explanation": "Does not modify state."
+        },
+        {
+          "label": "B",
+          "option_text": "Pure method",
+          "is_correct": true,
+          "explanation": "Returns a value without side effects."
+        },
+        {
+          "label": "C",
+          "option_text": "Constructor",
+          "is_correct": false,
+          "explanation": "Used for initialization."
+        },
+        {
+          "label": "D",
+          "option_text": "Destructor",
+          "is_correct": false,
+          "explanation": "Not present in Java."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "constructors",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Constructors"
+      ],
+      "question_markdown": "If the name of the class is “Yellow”, what can be the possible name for its constructors?\n\n(a) yellow\n(b) YELLOW\n(c) Yell\n(d) Yellow",
+      "solution_markdown": "A constructor must have the exact same name as the class, including case sensitivity (\"Yellow\").\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "yellow",
+          "is_correct": false,
+          "explanation": "Case mismatch."
+        },
+        {
+          "label": "B",
+          "option_text": "YELLOW",
+          "is_correct": false,
+          "explanation": "Case mismatch."
+        },
+        {
+          "label": "C",
+          "option_text": "Yell",
+          "is_correct": false,
+          "explanation": "Incorrect name."
+        },
+        {
+          "label": "D",
+          "option_text": "Yellow",
+          "is_correct": true,
+          "explanation": "Must match class name exactly."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Parameter Passing"
+      ],
+      "question_markdown": "Invoking a method by passing the objects of a class is termed as:\n\n(a) Call by reference\n(b) Call by value\n(c) Call by method\n(d) Call by constructor",
+      "solution_markdown": "Java passes object references by value, but conceptually passing objects is referred to as call by reference / reference passing.\n\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (a)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Call by reference",
+          "is_correct": true,
+          "explanation": "Passing object references."
+        },
+        {
+          "label": "B",
+          "option_text": "Call by value",
+          "is_correct": false,
+          "explanation": "Used for primitives."
+        },
+        {
+          "label": "C",
+          "option_text": "Call by method",
+          "is_correct": false,
+          "explanation": "Invalid term."
+        },
+        {
+          "label": "D",
+          "option_text": "Call by constructor",
+          "is_correct": false,
+          "explanation": "Invalid term."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xvii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Object Creation"
+      ],
+      "question_markdown": "The correct statement to create an object named mango of class fruit:\n\n(a) Fruit Mango= new fruit();\n(b) fruit mango = new fruit();\n(c) Mango fruit=new Mango();\n(d) fruit mango= new mango();",
+      "solution_markdown": "Object creation uses class name with `new` operator: `fruit mango = new fruit();` (assuming class name is `fruit`).\n\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Fruit Mango= new fruit();",
+          "is_correct": false,
+          "explanation": "Case mismatch."
+        },
+        {
+          "label": "B",
+          "option_text": "fruit mango = new fruit();",
+          "is_correct": true,
+          "explanation": "Correct syntax."
+        },
+        {
+          "label": "C",
+          "option_text": "Mango fruit=new Mango();",
+          "is_correct": false,
+          "explanation": "Reversed types."
+        },
+        {
+          "label": "D",
+          "option_text": "fruit mango= new mango();",
+          "is_correct": false,
+          "explanation": "Constructor name mismatch."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xviii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "encapsulation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Static Members"
+      ],
+      "question_markdown": "Assertion (A): Static method can access static and instance variables.\nReason (R): Static variable can be accessed only by static method.\n\n(a) Assertion and Reason both are correct.\n(b) Assertion is true and Reason is false.\n(c) Assertion is false and Reason is true.\n(d) Assertion and Reason both are false.",
+      "solution_markdown": "Static methods cannot directly access instance variables without an object reference (Assertion is false). Static variables can be accessed by both static and non-static methods (Reason is false).\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Assertion and Reason both are correct.",
+          "is_correct": false,
+          "explanation": "Both statements are false."
+        },
+        {
+          "label": "B",
+          "option_text": "Assertion is true and Reason is false.",
+          "is_correct": false,
+          "explanation": "Assertion is false."
+        },
+        {
+          "label": "C",
+          "option_text": "Assertion is false and Reason is true.",
+          "is_correct": false,
+          "explanation": "Reason is false."
+        },
+        {
+          "label": "D",
+          "option_text": "Assertion and Reason both are false.",
+          "is_correct": true,
+          "explanation": "Static methods cannot access instance variables directly, and static variables can be accessed by instance methods too."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "arrays",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays",
+        "String Length"
+      ],
+      "question_markdown": "What is the output of the Java code given below?\n```java\nString color [ ] = {\"Blue\", \"Red\", \"Violet\"};\nSystem.out.println(color[2].length());\n```\n(a) 6\n(b) 5\n(c) 3\n(d) 2",
+      "solution_markdown": "`color[2]` is \"Violet\". Its length is 6.\n\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (a)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "6",
+          "is_correct": true,
+          "explanation": "\"Violet\" has 6 characters."
+        },
+        {
+          "label": "B",
+          "option_text": "5",
+          "is_correct": false,
+          "explanation": "Incorrect length."
+        },
+        {
+          "label": "C",
+          "option_text": "3",
+          "is_correct": false,
+          "explanation": "Index 3 out of bounds."
+        },
+        {
+          "label": "D",
+          "option_text": "2",
+          "is_correct": false,
+          "explanation": "Incorrect length."
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xx)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Methods"
+      ],
+      "question_markdown": "Which of the following mathematical methods returns only an integer?\n\n(a) Math.ceil(n)\n(b) Math.sqrt(n)\n(c) Math.floor(n)\n(d) Math.round(n)",
+      "solution_markdown": "`Math.round(n)` returns `int` (if float) or `long` (if double), whereas ceil, floor, and sqrt return `double`.\n\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option: (d)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Math.ceil(n)",
+          "is_correct": false,
+          "explanation": "Returns double."
+        },
+        {
+          "label": "B",
+          "option_text": "Math.sqrt(n)",
+          "is_correct": false,
+          "explanation": "Returns double."
+        },
+        {
+          "label": "C",
+          "option_text": "Math.floor(n)",
+          "is_correct": false,
+          "explanation": "Returns double."
+        },
+        {
+          "label": "D",
+          "option_text": "Math.round(n)",
+          "is_correct": true,
+          "explanation": "Returns int/long."
+        }
+      ]
+    },
+    {
+      "question_number": "2 (i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Java Expressions",
+        "Math Functions"
+      ],
+      "question_markdown": "Write Java expression for:\n$$\\frac{|a + b|}{\\sqrt{a^2 + b^2}}$$",
+      "solution_markdown": "```java\nMath.abs(a + b) / Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2))\n```\nor\n```java\nMath.abs(a + b) / Math.sqrt(a * a + b * b)\n```",
+      "marking_breakdown": [
+        {
+          "step": "For absolute value: Math.abs(a + b)",
+          "marks": 1
+        },
+        {
+          "step": "For square root and denominator: Math.sqrt(a * a + b * b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators",
+        "Evaluation"
+      ],
+      "question_markdown": "Evaluate the expression when x is 4:\n`x += x++ * ++x % 2;`",
+      "solution_markdown": "Given $x = 4$:\n1. $x++$ evaluates to 4, then $x$ becomes 5.\n2. $++x$ increments $x$ to 6, and evaluates to 6.\n3. $4 \\times 6 = 24$.\n4. $24 \\% 2 = 0$.\n5. $x += 0 \\implies x = 6 + 0 = 6$ (Wait, final $x$ is 6 or initial $x$?). Let's trace carefully:\nInitial $x = 4$.\nExpression: $x = x + (x++ * ++x \\% 2)$\n- $x++$ uses 4, $x$ becomes 5.\n- $++x$ increments to 6, uses 6.\n- $4 \\times 6 = 24$.\n- $24 \\% 2 = 0$.\n- $x = 4 + 0 = 4$.\nResult value: 4.",
+      "marking_breakdown": [
+        {
+          "step": "Step-by-step evaluation showing correct precedence and operator working",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "Rewrite do-while to for"
+      ],
+      "question_markdown": "Rewrite the following do while program segment using for:\n```java\nx = 10; y = 20;\ndo\n{\n    x++;\n    y++;\n} while (x<=20);\nSystem.out.println(x * y );\n```",
+      "solution_markdown": "```java\nx = 10; y = 20;\nfor(; x <= 20; )\n{\n    x++;\n    y++;\n}\nSystem.out.println(x * y);\n```\nAlternatively:\n```java\nx = 10; y = 20;\nfor( ; x <= 20; x++, y++)\n{\n}\nSystem.out.println(x * y);\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct initialization and loop header using for",
+          "marks": 1
+        },
+        {
+          "step": "Correct loop body and print statement",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "Output"
+      ],
+      "question_markdown": "Give the output of the following program segment. How many times is the loop executed?\n```java\nfor(x=10; x>20; x++)\n    System.out.println(x);\nSystem.out.println(x*2);\n```",
+      "solution_markdown": "Loop execution count: 0 times (since condition `x > 20` is false initially when `x = 10`).\nOutput:\n```\n20\n```",
+      "marking_breakdown": [
+        {
+          "step": "Number of times executed: 0",
+          "marks": 1
+        },
+        {
+          "step": "Output: 20",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Wrapper Classes",
+        "Parsing"
+      ],
+      "question_markdown": "```java\nString s1 = \"45.50\"; String s2 = \"54.50\";\ndouble d1=Double.parseDouble(s1);\ndouble d2=Double.parseDouble(s2);\nint x= (int)(d1+d2);\n```\nWhat is value of x?",
+      "solution_markdown": "$d1 = 45.50$, $d2 = 54.50$.\n$d1 + d2 = 100.0$.\n$(int)(100.0) = 100$.\nValue of $x$ is 100.",
+      "marking_breakdown": [
+        {
+          "step": "Sum calculation (100.0)",
+          "marks": 1
+        },
+        {
+          "step": "Type casting to int (100)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (vi)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "2D Arrays"
+      ],
+      "question_markdown": "Consider the following two-dimensional array and answer the questions given below:\n`int x[ ][ ] = {{4,3,2}, {7,8,2}, {8, 3,10}, {1, 2, 9}};`\n\n(a) What is the order of the array?\n(b) What is the value of x[0][0]+x[2][2]?",
+      "solution_markdown": "(a) Order: 4 x 3\n(b) `x[0][0] = 4`, `x[2][2] = 10`. Sum = $4 + 10 = 14$.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Order: 4 x 3",
+          "marks": 1
+        },
+        {
+          "step": "(b) Value: 14",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (vii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Wrapper Classes",
+        "Boxing",
+        "Unboxing"
+      ],
+      "question_markdown": "Differentiate between boxing and unboxing.",
+      "solution_markdown": "**Boxing:** The automatic conversion of a primitive data type into its corresponding wrapper class object (e.g., `int` to `Integer`).\n**Unboxing:** The automatic conversion of a wrapper class object back into its corresponding primitive data type (e.g., `Integer` to `int`).",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of boxing",
+          "marks": 1
+        },
+        {
+          "step": "Correct definition of unboxing",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (viii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "Error Correction"
+      ],
+      "question_markdown": "The following code to compare two strings is compiled, the following syntax error was displayed – incompatible types – int cannot be converted to boolean.\nIdentify the statement which has the error and write the correct statement. Give the output of the program segment.\n```java\nvoid calculate()\n{\n    String a = \"KING\", b = \"KINGDOM\";\n    boolean x = a.compareTo(b);\n    System.out.println(x);\n}\n```",
+      "solution_markdown": "Error statement: `boolean x = a.compareTo(b);`\nCorrect statement: `int x = a.compareTo(b);` or `boolean x = a.equals(b);` (or using `< 0`).\nAssuming change to `int x = a.compareTo(b);`, output will be: `-3` (or negative value since 'KING' is lexicographically smaller than 'KINGDOM').",
+      "marking_breakdown": [
+        {
+          "step": "Identifying the correct statement modification",
+          "marks": 1
+        },
+        {
+          "step": "Providing the correct output",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (ix)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "constructors",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Constructors",
+        "OOP Concepts"
+      ],
+      "question_markdown": "Consider the given program and answer the questions given below:\n```java\nclass temp\n{\n    int a;\n    temp()\n    {\n        a=10;\n    }\n    temp(int z)\n    {\n        a=z;\n    }\n    void print()\n    {\n        System.out.println(a);\n    }\n    void main()\n    {\n        temp t = new temp();\n        temp x = new temp(30);\n        t.print();\n        x.print();\n    }\n}\n```\n(a) What concept of OOPs is depicted in the above program with two constructors?\n(b) What is the output of the method main()?",
+      "solution_markdown": "(a) Constructor Overloading (Polymorphism)\n(b) Output:\n```\n10\n30\n```",
+      "marking_breakdown": [
+        {
+          "step": "(a) Constructor Overloading",
+          "marks": 1
+        },
+        {
+          "step": "(b) Output: 10 and 30",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (x)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Packages",
+        "Scanner Class"
+      ],
+      "question_markdown": "(a) To which package the Character and Boolean classes belong?\n(b) Write the statement to access the Scanner class in the program.",
+      "solution_markdown": "(a) `java.lang` package\n(b) `import java.util.Scanner;`",
+      "marking_breakdown": [
+        {
+          "step": "(a) java.lang",
+          "marks": 1
+        },
+        {
+          "step": "(b) import java.util.Scanner;",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Classes and Objects",
+        "Conditional Statements",
+        "Scanner"
+      ],
+      "question_markdown": "DTDC a courier company charges for the courier based on the weight of the parcel. Define a class with the following specifications:\n\nclass name: `courier`\nMember variables:\n- `name` – name of the customer\n- `weight` – weight of the parcel in kilograms\n- `address` – address of the recipient\n- `bill` – amount to be paid\n- `type` – 'D'- domestic, 'I'- international\n\nMember methods:\n- `void accept ( )` – to accept the details using the methods of the Scanner class only.\n- `void calculate ( )` – to calculate the bill as per the following criteria:\n  - First 5 Kgs: Rs.800 per Kg\n  - Next 5 Kgs: Rs.700 per Kg\n  - Above 10 Kgs: Rs.500 per Kg\n  - An additional amount of Rs.1500 is charged if the type of the courier is I (International)\n- `void print ( )` – To print the details\n- `void main ( )` – to create an object of the class and invoke the methods",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\nclass courier {\n    String name;\n    double weight;\n    String address;\n    double bill;\n    char type;\n\n    void accept() {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter customer name:\");\n        name = sc.nextLine();\n        System.out.println(\"Enter weight in kg:\");\n        weight = sc.nextDouble();\n        sc.nextLine(); // consume newline\n        System.out.println(\"Enter address:\");\n        address = sc.nextLine();\n        System.out.println(\"Enter type ('D' for domestic, 'I' for international):\");\n        type = sc.next().charAt(0);\n    }\n\n    void calculate() {\n        if (weight <= 5) {\n            bill = weight * 800;\n        } else if (weight <= 10) {\n            bill = (5 * 800) + ((weight - 5) * 700);\n        } else {\n            bill = (5 * 800) + (5 * 700) + ((weight - 10) * 500);\n        }\n\n        if (type == 'I' || type == 'i') {\n            bill += 1500;\n        }\n    }\n\n    void print() {\n        System.out.println(\"Customer Name: \" + name);\n        System.out.println(\"Weight: \" + weight);\n        System.out.println(\"Address: \" + address);\n        System.out.println(\"Courier Type: \" + type);\n        System.out.println(\"Total Bill: Rs. \" + bill);\n    }\n\n    public static void main(String[] args) {\n        courier ob = new courier();\n        ob.accept();\n        ob.calculate();\n        ob.print();\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration and variable declaration",
+          "marks": 3
+        },
+        {
+          "step": "accept() method using Scanner",
+          "marks": 3
+        },
+        {
+          "step": "calculate() method with proper slab logic and international surcharge",
+          "marks": 5
+        },
+        {
+          "step": "print() method",
+          "marks": 2
+        },
+        {
+          "step": "main() method with object instantiation and invocation",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "user-defined-methods",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Method Overloading",
+        "Math Functions",
+        "Nested Loops",
+        "Arithmetic"
+      ],
+      "question_markdown": "Define a class to overload the method `perform` as follows:\n- `double perform (double r, double h)` to calculate and return the value of Curved surface area of cone $CSA = \\pi r l$ where $l = \\sqrt{r^2 + h^2}$\n- `void perform (int r, int c)` Use NESTED FOR LOOP to generate the following format for $r = 4, c = 5$ output:\n  1 2 3 4 5\n  1 2 3 4 5\n  1 2 3 4 5\n  1 2 3 4 5\n- `void perform (int m, int n, char ch)` to print the quotient of the division of m and n if ch is Q else print the remainder of the division of m and n if ch is R",
+      "solution_markdown": "```java\nclass OverloadPerform {\n    double perform(double r, double h) {\n        double l = Math.sqrt(r * r + h * h);\n        double csa = Math.PI * r * l;\n        return csa;\n    }\n\n    void perform(int r, int c) {\n        for (int i = 1; i <= r; i++) {\n            for (int j = 1; j <= c; j++) {\n                System.out.print(j + \" \");\n            }\n            System.out.println();\n        }\n    }\n\n    void perform(int m, int n, char ch) {\n        if (ch == 'Q' || ch == 'q') {\n            System.out.println(\"Quotient: \" + (m / n));\n        } else if (ch == 'R' || ch == 'r') {\n            System.out.println(\"Remainder: \" + (m % n));\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Method 1: formula and return calculation",
+          "marks": 5
+        },
+        {
+          "step": "Method 2: nested loop pattern printing",
+          "marks": 5
+        },
+        {
+          "step": "Method 3: condition check and division/modulo output",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Number Programs",
+        "Palindrome",
+        "Digit Extraction"
+      ],
+      "question_markdown": "Define a class to accept a number from user and check if it is an EvenPal number or not.\n(The number is said to be EvenPal number when number is palindrome number (a number is palindrome if it is equal to its reverse) and sum of its digits is an even number.)\nExample: 121 – is a palindrome number\nSum of the digits – 1+2+1 = 4 which is an even number",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\nclass EvenPal {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter a number:\");\n        int n = sc.nextInt();\n        int temp = n;\n        int rev = 0, sum = 0;\n\n        while (temp > 0) {\n            int d = temp % 10;\n            rev = rev * 10 + d;\n            sum += d;\n            temp /= 10;\n        }\n\n        if (rev == n && sum % 2 == 0) {\n            System.out.println(n + \" is an EvenPal number.\");\n        } else {\n            System.out.println(n + \" is not an EvenPal number.\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Accepting number and initialization",
+          "marks": 3
+        },
+        {
+          "step": "Reversing number logic",
+          "marks": 5
+        },
+        {
+          "step": "Digit sum calculation",
+          "marks": 4
+        },
+        {
+          "step": "Validation check and appropriate message",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "2D Arrays",
+        "Diagonal Sum"
+      ],
+      "question_markdown": "Define a class to accept values into an integer array of order 4 x 4 and check whether it is a DIAGONAL array or not. An array is DIAGONAL if the sum of the left diagonal elements equals the sum of the right diagonal elements. Print the appropriate message.\n\nExample:\n3 4 2 5\n2 5 2 3\n5 3 2 7\n1 3 7 1\nSum of the left diagonal elements = 3 + 5 + 2 + 1 = 11\nSum of the right diagonal elements = 5 + 2 + 3 + 1 = 11",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\nclass DiagonalArray {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int a[][] = new int[4][4];\n        int leftSum = 0, rightSum = 0;\n\n        System.out.println(\"Enter 16 elements for 4x4 array:\");\n        for (int i = 0; i < 4; i++) {\n            for (int j = 0; j < 4; j++) {\n                a[i][j] = sc.nextInt();\n            }\n        }\n\n        for (int i = 0; i < 4; i++) {\n            leftSum += a[i][i];\n            rightSum += a[i][4 - 1 - i];\n        }\n\n        System.out.println(\"Sum of left diagonal = \" + leftSum);\n        System.out.println(\"Sum of right diagonal = \" + rightSum);\n\n        if (leftSum == rightSum) {\n            System.out.println(\"It is a DIAGONAL array.\");\n        } else {\n            System.out.println(\"It is not a DIAGONAL array.\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array declaration and input logic",
+          "marks": 4
+        },
+        {
+          "step": "Left diagonal sum calculation",
+          "marks": 4
+        },
+        {
+          "step": "Right diagonal sum calculation",
+          "marks": 4
+        },
+        {
+          "step": "Comparison and message output",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Single Dimensional Array",
+        "Selection Sort"
+      ],
+      "question_markdown": "Define a class pin code and store the given pin codes in a single dimensional array. Sort these pin codes in ascending order using the Selection Sort technique only. Display the sorted array.\n`110061, 110001, 110029, 110023, 110055, 110006, 110019, 110033`",
+      "solution_markdown": "```java\nclass PinSort {\n    public static void main(String[] args) {\n        int pin[] = {110061, 110001, 110029, 110023, 110055, 110006, 110019, 110033};\n        int n = pin.length;\n\n        for (int i = 0; i < n - 1; i++) {\n            int minIndex = i;\n            for (int j = i + 1; j < n; j++) {\n                if (pin[j] < pin[minIndex]) {\n                    minIndex = j;\n                }\n            }\n            int temp = pin[minIndex];\n            pin[minIndex] = pin[i];\n            pin[i] = temp;\n        }\n\n        System.out.println(\"Sorted Pin Codes:\");\n        for (int i = 0; i < n; i++) {\n            System.out.println(pin[i]);\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array initialization with given pin codes",
+          "marks": 4
+        },
+        {
+          "step": "Selection sort nested loops logic",
+          "marks": 7
+        },
+        {
+          "step": "Displaying sorted array",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "string-handling",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Manipulation",
+        "Validation"
+      ],
+      "question_markdown": "Define a class to accept the gmail id and check for its validity.\nA gmail id is valid only if it has:\n- @\n- . (dot)\n- gmail\n- com\nExample: icse2024@gmail.com is a valid gmail id.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\nclass GmailValidation {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter Gmail ID:\");\n        String email = sc.next();\n\n        boolean hasAt = email.contains(\"@\");\n        boolean hasDot = email.contains(\".\");\n        boolean hasGmail = email.contains(\"gmail\");\n        boolean hasCom = email.endsWith(\"com\");\n\n        if (hasAt && hasDot && hasGmail && hasCom) {\n            System.out.println(email + \" is a valid gmail id.\");\n        } else {\n            System.out.println(email + \" is not a valid gmail id.\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Accepting string input",
+          "marks": 3
+        },
+        {
+          "step": "Checking conditions (@, ., gmail, com)",
+          "marks": 8
+        },
+        {
+          "step": "Validation output message",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

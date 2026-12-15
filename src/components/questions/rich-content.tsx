@@ -1,6 +1,7 @@
 'use client';
 
 import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import { cn } from '@/lib/utils';
@@ -63,8 +64,33 @@ function normalizeRichContent(raw: string): string {
           if (part.startsWith('$$') && part.endsWith('$$')) {
             return part;
           }
-          // Convert single newlines between non-empty lines into Markdown hard line breaks
-          return part.replace(/([^\n])\n(?=[^\n])/g, '$1  \n');
+          // Process line by line so GFM table blocks stay intact without trailing `  `
+          // and always have a blank line before/after when adjacent to prose.
+          const lines = part.split('\n');
+          const out: string[] = [];
+          const isTableLine = (line: string) => /^\s*\|.*\|\s*$/.test(line);
+
+          for (let i = 0; i < lines.length; i++) {
+            const cur = lines[i];
+            const next = lines[i + 1];
+            const curIsTable = isTableLine(cur);
+            const nextIsTable = next !== undefined && isTableLine(next);
+
+            if (cur !== '' && next !== undefined && next !== '') {
+              if (!curIsTable && nextIsTable) {
+                out.push(cur, '');
+              } else if (curIsTable && !nextIsTable) {
+                out.push(cur, '');
+              } else if (!curIsTable && !nextIsTable) {
+                out.push(`${cur}  `);
+              } else {
+                out.push(cur);
+              }
+            } else {
+              out.push(cur);
+            }
+          }
+          return out.join('\n');
         })
         .join('');
     })
@@ -82,12 +108,34 @@ export function RichContent({ content, className }: RichContentProps) {
       )}
     >
       <ReactMarkdown
-        remarkPlugins={[remarkMath]}
+        remarkPlugins={[remarkGfm, remarkMath]}
         rehypePlugins={[rehypeKatex]}
         components={{
           p: ({ children }) => <p className="leading-relaxed">{children}</p>,
           ol: ({ children }) => <ol className="list-decimal space-y-1.5 pl-5">{children}</ol>,
           ul: ({ children }) => <ul className="list-disc space-y-1.5 pl-5">{children}</ul>,
+          table: ({ children }) => (
+            <div className="my-3 w-full overflow-x-auto rounded-lg border border-border">
+              <table className="w-full border-collapse text-left text-sm">{children}</table>
+            </div>
+          ),
+          thead: ({ children }) => (
+            <thead className="bg-muted/70 text-foreground">{children}</thead>
+          ),
+          tbody: ({ children }) => (
+            <tbody className="divide-y divide-border bg-card">{children}</tbody>
+          ),
+          tr: ({ children }) => (
+            <tr className="transition-colors hover:bg-muted/30">{children}</tr>
+          ),
+          th: ({ children }) => (
+            <th className="border-b border-border px-3.5 py-2.5 font-semibold whitespace-nowrap">
+              {children}
+            </th>
+          ),
+          td: ({ children }) => (
+            <td className="px-3.5 py-2 text-foreground/90">{children}</td>
+          ),
           pre: ({ children }) => (
             <pre className="overflow-x-auto rounded-lg border border-border bg-slate-950 p-4 font-mono text-[14px] leading-relaxed text-slate-50 sm:text-[15px]">
               {children}

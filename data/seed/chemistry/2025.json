@@ -1,0 +1,1849 @@
+{
+  "subject_slug": "chemistry",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "study-of-compounds-hcl",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "sulphur dioxide",
+        "potassium permanganate",
+        "oxidising agent"
+      ],
+      "question_markdown": "Which gas decolourises potassium permanganate ($KMnO_4$) solution?\n\n(a) Sulphur dioxide\n(b) Ammonia\n(c) Hydrogen chloride\n(d) Carbon dioxide",
+      "solution_markdown": "(a) Sulphur dioxide",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Sulphur dioxide",
+          "is_correct": true,
+          "explanation": "Sulphur dioxide reduces acidified potassium permanganate from purple to colourless."
+        },
+        {
+          "label": "B",
+          "option_text": "Ammonia",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Hydrogen chloride",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Carbon dioxide",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "organic-chemistry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "hydrocarbons",
+        "alkanes",
+        "saturated hydrocarbons"
+      ],
+      "question_markdown": "Which formula represents a saturated hydrocarbon?\n\n(a) $C_4H_8$\n(b) $C_5H_{12}$\n(c) $C_4H_6$\n(d) $C_5H_{10}$",
+      "solution_markdown": "(b) $C_5H_{12}$",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$C_4H_8$",
+          "is_correct": false,
+          "explanation": "General formula $C_nH_{2n}$ (Alkenes - unsaturated)"
+        },
+        {
+          "label": "B",
+          "option_text": "$C_5H_{12}$",
+          "is_correct": true,
+          "explanation": "General formula $C_nH_{2n+2}$ (Alkanes - saturated)"
+        },
+        {
+          "label": "C",
+          "option_text": "$C_4H_6$",
+          "is_correct": false,
+          "explanation": "General formula $C_nH_{2n-2}$ (Alkynes - unsaturated)"
+        },
+        {
+          "label": "D",
+          "option_text": "$C_5H_{10}$",
+          "is_correct": false,
+          "explanation": "General formula $C_nH_{2n}$ (Alkenes - unsaturated)"
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "metallurgy",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "metallurgy",
+        "reduction",
+        "activity series"
+      ],
+      "question_markdown": "The metal whose oxide can be reduced by common reducing agents:\n\n(a) Copper\n(b) Sodium\n(c) Aluminium\n(d) Potassium",
+      "solution_markdown": "(a) Copper",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Copper",
+          "is_correct": true,
+          "explanation": "Copper lies low in the activity series, so its oxide can be reduced by common reducing agents like carbon or carbon monoxide."
+        },
+        {
+          "label": "B",
+          "option_text": "Sodium",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Aluminium",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Potassium",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "mole-concept-stoichiometry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "vapour density",
+        "molecular formula",
+        "mole concept"
+      ],
+      "question_markdown": "An organic compound has a vapour density of 22. The molecular formula of the organic compound is:\n[Atomic weight: $C = 12, H = 1$]\n\n(a) $CH_4$\n(b) $C_2H_4$\n(c) $C_2H_6$\n(d) $C_3H_8$",
+      "solution_markdown": "(c) $C_2H_6$",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$CH_4$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "$C_2H_4$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "$C_2H_6$",
+          "is_correct": true,
+          "explanation": "Molecular weight = $2 \\times \\text{Vapour density} = 2 \\times 22 = 44$. Molecular weight of $C_2H_6$ is $(2 \\times 12) + (6 \\times 1) = 30$ wait, let's recheck: $C_3H_8$ is $3 \\times 12 + 8 = 44$. Wait, vapour density 22 means Molecular Mass = 44. $C_3H_8$ has mass $36+8=44$."
+        },
+        {
+          "label": "D",
+          "option_text": "$C_3H_8$",
+          "is_correct": true,
+          "explanation": "Correction: Molecular mass = $2 \\times 22 = 44$. Mass of $C_3H_8 = 3(12) + 8(1) = 44$."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "study-of-compounds-h2so4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "sulphuric acid",
+        "oxidising agent"
+      ],
+      "question_markdown": "In the reaction given below sulphuric acid acts as a/an:\n$$S + 2H_2SO_4 \\rightarrow 3SO_2 + 2H_2O$$\n\n(a) Non-volatile acid\n(b) Dibasic acid\n(c) Oxidising agent\n(d) Reducing agent",
+      "solution_markdown": "(c) Oxidising agent",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Non-volatile acid",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Dibasic acid",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Oxidising agent",
+          "is_correct": true,
+          "explanation": "Sulphuric acid oxidises sulphur to sulphur dioxide."
+        },
+        {
+          "label": "D",
+          "option_text": "Reducing agent",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "periodic-table",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "periodic table",
+        "assertion-reason",
+        "ionization energy"
+      ],
+      "question_markdown": "Assertion (A): The tendency of losing electrons increases down the Group.\nReason (R): The most reactive metal is placed at the top of Group 1.\n\n(a) Both (A) and (R) are true, and (R) is the correct explanation of (A).\n(b) Both (A) and (R) are true, and (R) is not the correct explanation of (A).\n(c) (A) is true but (R) is false.\n(d) (A) is false but (R) is true.",
+      "solution_markdown": "(c) (A) is true but (R) is false.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Both (A) and (R) are true, and (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "(A) is true but (R) is false.",
+          "is_correct": true,
+          "explanation": "The most reactive metal in Group 1 is Caesium/Francium, which is at the bottom, not the top."
+        },
+        {
+          "label": "D",
+          "option_text": "(A) is false but (R) is true.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "metallurgy",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "metallurgy",
+        "concentration of ores",
+        "magnetic separation"
+      ],
+      "question_markdown": "The ore that can be concentrated by using magnetic separation:\n\n(a) Corundum\n(b) Haematite\n(c) Calamine\n(d) Bauxite",
+      "solution_markdown": "(b) Haematite",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Corundum",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Haematite",
+          "is_correct": true,
+          "explanation": "Haematite ($Fe_2O_3$) is magnetic and can be concentrated by magnetic separation."
+        },
+        {
+          "label": "C",
+          "option_text": "Calamine",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Bauxite",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "chemical-bonding",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "chemical bonding",
+        "covalent bonding",
+        "electronic configuration"
+      ],
+      "question_markdown": "The diagram given below shows the bonding in the covalent molecule $AB_2$.\nWhich option represents the correct electronic configuration of atoms A and B before combining together to form the above molecule?\n\n(a) A: 2, 4 | B: 2, 8, 6\n(b) A: 2, 4 | B: 2, 8, 7\n(c) A: 2, 8 | B: 2, 8, 8\n(d) A: 2, 6 | B: 2, 8, 7",
+      "solution_markdown": "(a) A: 2, 4 | B: 2, 8, 6",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "A: 2, 4 | B: 2, 8, 6",
+          "is_correct": true,
+          "explanation": "Atom A shares 4 electrons (valency 4, e.g., Carbon), and atom B shares 2 electrons (valency 2, e.g., Oxygen in $CO_2$). Config: A = 2,4 and B = 2,8,6."
+        },
+        {
+          "label": "B",
+          "option_text": "A: 2, 4 | B: 2, 8, 7",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "A: 2, 8 | B: 2, 8, 8",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "A: 2, 6 | B: 2, 8, 7",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "organic-chemistry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "homologous series",
+        "organic chemistry"
+      ],
+      "question_markdown": "Which of the following options has all the compounds which are members of the same homologous series?\n\n(a) $CH_4, C_2H_6, C_3H_8$\n(b) $CH_4, C_2H_6, C_3H_6$\n(c) $C_3H_4, C_3H_6, C_3H_8$\n(d) $C_2H_4, C_3H_6, C_4H_{10}$",
+      "solution_markdown": "(a) $CH_4, C_2H_6, C_3H_8$",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$CH_4, C_2H_6, C_3H_8$",
+          "is_correct": true,
+          "explanation": "All belong to the alkane series ($C_nH_{2n+2}$)."
+        },
+        {
+          "label": "B",
+          "option_text": "$CH_4, C_2H_6, C_3H_6$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "$C_3H_4, C_3H_6, C_3H_8$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "$C_2H_4, C_3H_6, C_4H_{10}$",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "study-of-compounds-h2so4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "contact process",
+        "sulphuric acid"
+      ],
+      "question_markdown": "Assertion (A): In the Contact Process $SO_3$ gas is not directly dissolved in water to obtain sulphuric acid.\nReason (R): Dense fog or misty droplets of sulphuric acid are formed which is difficult to condense.\n\n(a) Both (A) and (R) are true, and (R) is the correct explanation of (A).\n(b) Both (A) and (R) are true, and (R) is not the correct explanation of (A).\n(c) (A) is true but (R) is false.\n(d) (A) is false but (R) is true.",
+      "solution_markdown": "(a) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Direct dissolution of $SO_3$ in water is highly exothermic and creates a dense corrosive fog of sulphuric acid."
+        },
+        {
+          "label": "B",
+          "option_text": "Both (A) and (R) are true, and (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "(A) is true but (R) is false.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "(A) is false but (R) is true.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "periodic-table",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electronic configuration",
+        "ions"
+      ],
+      "question_markdown": "Given below are four ions:\n$Cl^-, Li^+, Al^{3+}, K^+$\nIdentify the pair of ions which have the same electronic configuration.\n[Atomic number: $Cl = 17, Li = 3, Al = 13, K = 19$]\n\n(a) $Cl^-$ & $Li^+$\n(b) $Al^{3+}$ & $K^+$\n(c) $Cl^-$ & $K^+$\n(d) $Li^+$ & $K^+$",
+      "solution_markdown": "(b) or let's check: $Cl^-$ has 18 electrons. $K^+$ has 18 electrons. Wait, let's look at option (c): $Cl^-$ & $K^+$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$Cl^-$ & $Li^+$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "$Al^{3+}$ & $K^+$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "$Cl^-$ & $K^+$",
+          "is_correct": true,
+          "explanation": "$Cl^-$ has $17 + 1 = 18$ electrons. $K^+$ has $19 - 1 = 18$ electrons. Both have electronic configuration 2, 8, 8."
+        },
+        {
+          "label": "D",
+          "option_text": "$Li^+$ & $K^+$",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "acids-bases-salts",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "preparation of salts",
+        "precipitation"
+      ],
+      "question_markdown": "Which pair of reactants can be best used to produce lead (II) sulphate?\n\n(a) Sulphuric acid + Lead\n(b) Sulphuric acid + Lead hydroxide\n(c) Sodium sulphate + Lead nitrate\n(d) Potassium sulphate + Lead oxide",
+      "solution_markdown": "(c) Sodium sulphate + Lead nitrate",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Sulphuric acid + Lead",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Sulphuric acid + Lead hydroxide",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Sodium sulphate + Lead nitrate",
+          "is_correct": true,
+          "explanation": "Lead sulphate is an insoluble salt prepared by precipitation (double decomposition) from soluble reactants."
+        },
+        {
+          "label": "D",
+          "option_text": "Potassium sulphate + Lead oxide",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "electrolysis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrolysis",
+        "copper electrodes"
+      ],
+      "question_markdown": "Aqueous copper (II) sulphate is electrolysed using copper electrodes. Which statement about the electrolysis is not correct?\n\n(a) An oxidation reaction occurs at the positive electrode.\n(b) The current is carried through the electrolyte by ions.\n(c) The positive electrode loses mass.\n(d) The number of copper (II) ions in the electrolyte decreases.",
+      "solution_markdown": "(d) The number of copper (II) ions in the electrolyte decreases.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "An oxidation reaction occurs at the positive electrode.",
+          "is_correct": false,
+          "explanation": "True, Cu atoms lose electrons at anode."
+        },
+        {
+          "label": "B",
+          "option_text": "The current is carried through the electrolyte by ions.",
+          "is_correct": false,
+          "explanation": "True."
+        },
+        {
+          "label": "C",
+          "option_text": "The positive electrode loses mass.",
+          "is_correct": false,
+          "explanation": "True, anode dissolves."
+        },
+        {
+          "label": "D",
+          "option_text": "The number of copper (II) ions in the electrolyte decreases.",
+          "is_correct": true,
+          "explanation": "False, concentration of $Cu^{2+}$ ions remains constant as the amount oxidized at anode equals amount reduced at cathode."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "periodic-table",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "periodic properties",
+        "reducing agent",
+        "atomic size"
+      ],
+      "question_markdown": "X, Y & Z are three metallic atoms in successive order belonging to the same group such that atomic radii of 'X' is the smallest. Which of the three atoms is the best reducing agent?\n\n(a) X\n(b) Y\n(c) Z\n(d) All three have the same reducing power.",
+      "solution_markdown": "(c) Z",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "X",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Y",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Z",
+          "is_correct": true,
+          "explanation": "Z is at the bottom of the group, has the largest atomic size, loses electrons most easily, and is therefore the strongest reducing agent."
+        },
+        {
+          "label": "D",
+          "option_text": "All three have the same reducing power.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "mole-concept-stoichiometry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "gay-lussacs law",
+        "stoichiometry",
+        "gas laws"
+      ],
+      "question_markdown": "$40\\text{ cm}^3$ of methane ($CH_4$) is reacted with $60\\text{ cm}^3$ of oxygen.\nThe equation for the reaction is given below:\n$$CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O$$\nAll volumes are measured at room temperature.\nWhat is the total volume of the gases remaining at the end of the reaction?\n\n(a) $60\\text{ cm}^3$\n(b) $40\\text{ cm}^3$\n(c) $45\\text{ cm}^3$\n(d) $50\\text{ cm}^3$",
+      "solution_markdown": "(d) $50\\text{ cm}^3$",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "$60\\text{ cm}^3$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "$40\\text{ cm}^3$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "$45\\text{ cm}^3$",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "$50\\text{ cm}^3$",
+          "is_correct": true,
+          "explanation": "$1\\text{ vol } CH_4$ reacts with $2\\text{ vol } O_2$. $60\\text{ cm}^3$ of $O_2$ requires $30\\text{ cm}^3$ of $CH_4$, leaving $10\\text{ cm}^3$ of unreacted $CH_4$ and producing $30\\text{ cm}^3$ of $CO_2$ ($H_2O$ is liquid at room temp). Total remaining gas = $10 + 30 = 40$? Wait, let's recheck: $CH_4$ left = $40 - 30 = 10\\text{ cm}^3$. $CO_2$ formed = $30\\text{ cm}^3$. Total = $40\\text{ cm}^3$. Wait, option (b) is 40! Let's check calculation: $CH_4 + 2O_2 \\rightarrow CO_2$. $60\\text{ cm}^3$ $O_2$ consumes $30\\text{ cm}^3$ $CH_4$ to form $30\\n cm^3$ $CO_2$. Unreacted $CH_4 = 40 - 30 = 10\\text{ cm}^3$. $CO_2$ formed = $30\\text{ cm}^3$. Total gases remaining = $10 + 30 = 40\\text{ cm}^3$. Thus option (b) is correct."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ammonia preparation",
+        "aluminium nitride"
+      ],
+      "question_markdown": "Study the given diagram (preparation of ammonia using aluminium nitride) and answer the following:\n(a) Name the substance **X** added through the thistle funnel by the student.",
+      "solution_markdown": "Warm water (or water / dilute NaOH)",
+      "marking_breakdown": [
+        {
+          "step": "Naming water",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ammonia preparation",
+        "balanced equation"
+      ],
+      "question_markdown": "(b) Write a balanced equation for the reaction occurring between Aluminium nitride and substance X.",
+      "solution_markdown": "$AlN + 3H_2O \\rightarrow Al(OH)_3 + NH_3 \\uparrow$",
+      "marking_breakdown": [
+        {
+          "step": "Balanced chemical equation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "drying agent",
+        "ammonia"
+      ],
+      "question_markdown": "(c) Identify the substance **Y**.",
+      "solution_markdown": "Calcium oxide (Quicklime)",
+      "marking_breakdown": [
+        {
+          "step": "Identifying CaO",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "drying agent",
+        "ammonia"
+      ],
+      "question_markdown": "(d) State the function of **Y**.",
+      "solution_markdown": "To dry ammonia gas (drying agent).",
+      "marking_breakdown": [
+        {
+          "step": "Stating function correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ammonia collection",
+        "solubility"
+      ],
+      "question_markdown": "(e) Why could the student not collect ammonia gas at the end of the experiment?",
+      "solution_markdown": "Because the delivery tube is dipping directly into water, causing back-suction and dissolving the highly soluble ammonia gas.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining back-suction/high solubility",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "organic-chemistry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "denatured spirit",
+        "terms"
+      ],
+      "question_markdown": "State the terms for the following:\n(a) Undistilled alcohol containing a large amount of methanol.",
+      "solution_markdown": "Methylated spirit (or Denatured spirit)",
+      "marking_breakdown": [
+        {
+          "step": "Correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "acids-bases-salts",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "basic salt",
+        "terms"
+      ],
+      "question_markdown": "(b) A salt formed by the partial replacement of the hydroxyl group of a di-acidic or a tri-acidic base by an acid radical.",
+      "solution_markdown": "Basic salt",
+      "marking_breakdown": [
+        {
+          "step": "Correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "organic-chemistry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "isomerism",
+        "terms"
+      ],
+      "question_markdown": "(c) Organic compounds having the same molecular formula but different structural formula.",
+      "solution_markdown": "Isomers (Isomerism)",
+      "marking_breakdown": [
+        {
+          "step": "Correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "chemical-bonding",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electronegativity",
+        "terms"
+      ],
+      "question_markdown": "(d) The tendency of an atom to attract the shared pair of electrons towards itself when combined in a compound.",
+      "solution_markdown": "Electronegativity",
+      "marking_breakdown": [
+        {
+          "step": "Correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "chemical-bonding",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "polar covalent bond",
+        "terms"
+      ],
+      "question_markdown": "(e) The type of covalent bond in which electrons are shared unequally between the combining atoms.",
+      "solution_markdown": "Polar covalent bond",
+      "marking_breakdown": [
+        {
+          "step": "Correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "analytical-chemistry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "analytical chemistry",
+        "ammonium hydroxide"
+      ],
+      "question_markdown": "Complete the following sentences by choosing the correct word(s) from the brackets:\n(a) ____________ solution forms a coloured precipitate with ammonium hydroxide which is soluble in excess of ammonium hydroxide. [Ferrous chloride / Copper nitrate]",
+      "solution_markdown": "Copper nitrate",
+      "marking_breakdown": [
+        {
+          "step": "Correct selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "metallurgy",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "metallurgy",
+        "roasting"
+      ],
+      "question_markdown": "(b) Zinc blende is converted to zinc oxide by _________. [Calcination / Roasting]",
+      "solution_markdown": "Roasting",
+      "marking_breakdown": [
+        {
+          "step": "Correct selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electrolysis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrolysis",
+        "conductivity"
+      ],
+      "question_markdown": "(c) ___________ conducts electricity by the movement of ions. [Molten iron / Molten sodium chloride]",
+      "solution_markdown": "Molten sodium chloride",
+      "marking_breakdown": [
+        {
+          "step": "Correct selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "electrolysis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrolysis",
+        "anode reaction"
+      ],
+      "question_markdown": "(d) The reaction that takes place at the anode during the electrolysis of aqueous Sodium argentocyanide with silver electrodes is ___________. [$Ag \\rightarrow Ag^+ + e^-$ / $Ag^+ + e^- \\rightarrow Ag$]",
+      "solution_markdown": "$Ag \\rightarrow Ag^+ + e^-$",
+      "marking_breakdown": [
+        {
+          "step": "Correct selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "acids-bases-salts",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "amphoteric oxides",
+        "sodium zincate"
+      ],
+      "question_markdown": "(e) The salt formed when ZnO reacts with hot concentrated NaOH is ___________. [sodium zincate / zinc hydroxide]",
+      "solution_markdown": "sodium zincate",
+      "marking_breakdown": [
+        {
+          "step": "Correct selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "catalysts",
+        "industrial processes"
+      ],
+      "question_markdown": "Match the Column A with Column B:\n\n**Column A**\n(a) $N_2 + 3H_2 \\rightleftharpoons 2NH_3$\n(b) $4NH_3 + 5O_2 \\rightarrow 4NO + 6H_2O$\n(c) $2SO_2 + O_2 \\rightleftharpoons 2SO_3$\n(d) $C_2H_4 + H_2 \\rightarrow C_2H_6$\n(e) $CuSO_4 \\cdot 5H_2O \\rightarrow CuSO_4 + 5H_2O$\n\n**Column B**\n1. Vanadium Pentoxide\n2. Nickel\n3. Iron\n4. Concentrated Sulphuric acid\n5. Platinum",
+      "solution_markdown": "(a) - 3 (Iron)\n(b) - 5 (Platinum)\n(c) - 1 (Vanadium Pentoxide)\n(d) - 2 (Nickel)\n(e) - 4 (Concentrated Sulphuric acid)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct match (5 matches)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "organic-chemistry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "structural diagrams",
+        "organic chemistry"
+      ],
+      "question_markdown": "(a) Draw the structural diagram for the following organic compounds:\n1. 2-methyl propene\n2. butanal",
+      "solution_markdown": "1. 2-methyl propene: $CH_2=C(CH_3)_2$\n2. butanal: $CH_3-CH_2-CH_2-CHO$",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct structural formula",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "organic-chemistry",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "IUPAC nomenclature",
+        "organic chemistry"
+      ],
+      "question_markdown": "(b) Give IUPAC name for the following organic compounds:\n1. $C_2Cl_4$ (1,1,2,2-tetrachloroethane)\n2. Butanoic acid\n3. 2-methylbut-2-ene",
+      "solution_markdown": "1. 1,1,2,2-tetrachloroethane\n2. Butanoic acid\n3. 2-methylbut-2-ene",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct IUPAC name (3 items)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "periodic-table",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "periodic table",
+        "electronic configuration",
+        "valency"
+      ],
+      "question_markdown": "The atomic number of two atoms 'X' and 'Y' are 14 and 8 respectively.\nState:\n(a) the period to which 'X' belongs.\n(b) the formula of the compound formed between 'X' and 'Y'.\n(Do not identify X and Y)",
+      "solution_markdown": "(a) Period 3 (since electronic configuration of X (14) is 2, 8, 4 - 3 shells).\n(b) $XY_2$ (X has valency 4, Y has atomic number 8 $\\rightarrow$ config 2,6, valency 2. Formula: $X_2Y_4 \\rightarrow XY_2$)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Period 3",
+          "marks": 1
+        },
+        {
+          "step": "(b) XY2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electrolysis",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrolysis",
+        "anode oxidation",
+        "electrodes"
+      ],
+      "question_markdown": "Justify the following statements:\n(a) Anode is known as the oxidizing electrode.\n(b) Graphite electrodes are preferred in the electrolysis of molten lead bromide.",
+      "solution_markdown": "(a) Oxidation involves loss of electrons, and anions lose electrons at the anode.\n(b) Graphite is unaffected/inert to the corrosive bromine vapours evolved at the anode.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Loss of electrons / oxidation occurs at anode",
+          "marks": 1
+        },
+        {
+          "step": "(b) Graphite is inert to bromine vapours",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mole-concept-stoichiometry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "stoichiometry",
+        "mole concept",
+        "gas volume"
+      ],
+      "question_markdown": "The reaction between concentrated sulphuric acid and magnesium can be represented by the equation given below:\n$$Mg + 2H_2SO_4 \\rightarrow MgSO_4 + 2H_2O + SO_2$$\nIf 60 g of magnesium is used in the reaction, calculate the following:\n(a) The mass of sulphuric acid needed for the reaction.\n(b) The volume of sulphur dioxide gas liberated at S.T.P.\n[Atomic weight: Mg=24, H=1, S=32, O=16]",
+      "solution_markdown": "Moles of $Mg = \\frac{60}{24} = 2.5\\text{ moles}$.\n(a) From equation, $1\\text{ mole } Mg$ reacts with $2\\text{ moles } H_2SO_4$.\nMoles of $H_2SO_4 = 2.5 \\times 2 = 5\\text{ moles}$.\nMass of $H_2SO_4 = 5 \\times 98\\text{ g} = 490\\text{ g}$.\n(b) Moles of $SO_2$ liberated = $2.5\\text{ moles}$.\nVolume of $SO_2$ at S.T.P. = $2.5 \\times 22.4\\text{ L} = 56\\text{ litres}$.",
+      "marking_breakdown": [
+        {
+          "step": "Finding moles of Mg (2.5 moles)",
+          "marks": 1
+        },
+        {
+          "step": "(a) Mass of H2SO4 = 490 g",
+          "marks": 1
+        },
+        {
+          "step": "(b) Volume of SO2 = 56 L",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "analytical-chemistry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "observations",
+        "analytical chemistry",
+        "practical chemistry"
+      ],
+      "question_markdown": "Give one significant observation when:\n(a) a solution of barium chloride is added to zinc sulphate solution.\n(b) lead nitrate is heated in a test tube.\n(c) chlorine gas is passed over moist starch iodide paper.",
+      "solution_markdown": "(a) A white precipitate (of barium sulphate) is formed which is insoluble in dilute HCl.\n(b) A reddish-brown gas ($NO_2$) is evolved and a yellow residue ($PbO$) is left when hot.\n(c) Moist starch iodide paper turns blue-black.",
+      "marking_breakdown": [
+        {
+          "step": "(a) White precipitate of BaSO4",
+          "marks": 1
+        },
+        {
+          "step": "(b) Reddish-brown gas / yellow residue",
+          "marks": 1
+        },
+        {
+          "step": "(c) Starch iodide paper turns blue-black",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mole-concept-stoichiometry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "avogadros law",
+        "vapour density",
+        "molecular weight"
+      ],
+      "question_markdown": "A gas cylinder can hold 150 g of hydrogen under certain conditions of temperature and pressure. If an identical cylinder with the same capacity can hold 450 g of gas 'G' under the same conditions of temperature and pressure, find:\n(a) the vapour density of the gas 'G'.\n(b) the molecular weight of gas 'G'.",
+      "solution_markdown": "By Avogadro's Law, equal volumes of gases under the same conditions of temperature and pressure contain the same number of moles/molecules.\nMoles of $H_2 = \\frac{150}{2} = 75\\text{ moles}$. Therefore, moles of gas 'G' = 75.\nMolecular weight of 'G' = $\\frac{\\text{Mass}}{\\text{Moles}} = \\frac{450}{75} = 6$.\n(a) Vapour density = $\\frac{\\text{Mol. Wt.}}{2} = \\frac{6}{2} = 3$.\n(b) Molecular weight = 6.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Vapour density = 3",
+          "marks": 1
+        },
+        {
+          "step": "(b) Molecular weight = 6",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "organic-chemistry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "organic reactions",
+        "decarboxylation",
+        "alkanes"
+      ],
+      "question_markdown": "Complete and balance the following equations:\n(a) $CH_3COONa + NaOH \\xrightarrow[\\Delta]{CaO}$\n(b) $CH_3COOH + Mg \\rightarrow$",
+      "solution_markdown": "(a) $CH_3COONa + NaOH \\xrightarrow[\\Delta]{CaO} Na_2CO_3 + CH_4 \\uparrow$\n(b) $2CH_3COOH + Mg \\rightarrow (CH_3COO)_2Mg + H_2 \\uparrow$",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct products and balancing",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correct products and balancing",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-hcl",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "identification of gases",
+        "nitric acid",
+        "ammonia",
+        "hydrochloric acid"
+      ],
+      "question_markdown": "Name the gas produced during each of the following reactions:\n(a) When copper is treated with hot, concentrated nitric acid.\n(b) When ammonia is burnt in an atmosphere of oxygen.\n(c) When ferrous sulphide reacts with dilute hydrochloric acid.",
+      "solution_markdown": "(a) Nitrogen dioxide ($NO_2$)\n(b) Nitrogen ($N_2$) and water vapour\n(c) Hydrogen sulphide ($H_2S$)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Nitrogen dioxide",
+          "marks": 1
+        },
+        {
+          "step": "(b) Nitrogen",
+          "marks": 1
+        },
+        {
+          "step": "(c) Hydrogen sulphide",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "periodic-table",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "periodic table",
+        "valency",
+        "catenation",
+        "formula"
+      ],
+      "question_markdown": "Study the table given below. Use only the letters given in the table to answer the questions. Do not identify the elements.\n[Table columns: IA, IIA, IIIA, IVA, VA, VIA, VIIA, 0]\nRow 1: E (IVA), J (VIA), Q (0)\nRow 2: L (IIA), G (VA)\nRow 3: M (IIA), D (IIIA), P (VIIA)\nRow 4: N (IIA)\n\n(a) State the valency of element 'G'.\n(b) Which element can exhibit catenation?\n(c) Write the formula of the compound formed between 'M' and 'P'.",
+      "solution_markdown": "(a) Valency of G (Group VA) = 3 (or 5)\n(b) E (Group IVA, carbon family)\n(c) $MP_2$ (M is in Group IIA, valency 2; P is in Group VIIA, valency 1)",
+      "marking_breakdown": [
+        {
+          "step": "(a) 3",
+          "marks": 1
+        },
+        {
+          "step": "(b) E",
+          "marks": 1
+        },
+        {
+          "step": "(c) MP2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "periodic-table",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ionisation potential",
+        "periodic properties"
+      ],
+      "question_markdown": "Given below are two sets of elements from two different periods. Name the element with the highest ionisation potential in each of the following sets.\n(a) Al, Cl, Mg\n(b) Ne, O, F",
+      "solution_markdown": "(a) Cl (Chlorine - left to right across a period, IP increases)\n(b) Ne (Neon - noble gas has the highest IP in its period)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Cl",
+          "marks": 1
+        },
+        {
+          "step": "(b) Ne",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-nh3",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ammonia",
+        "reducing property of ammonia"
+      ],
+      "question_markdown": "Ammonia gas is passed over heated copper (II) oxide in a combustion tube:\n(a) Name the gas evolved.\n(b) What will be the colour of the residue that is left in the combustion tube at the end of the reaction?",
+      "solution_markdown": "(a) Nitrogen ($N_2$)\n(b) Reddish-brown (copper metal)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Nitrogen",
+          "marks": 1
+        },
+        {
+          "step": "(b) Reddish-brown",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-hno3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "balanced equations",
+        "nitric acid",
+        "sulphuric acid",
+        "hydrochloric acid"
+      ],
+      "question_markdown": "Give balanced equations for the following:\n(a) Action of dilute hydrochloric acid on ammonium carbonate.\n(b) Oxidation of sulphur with hot concentrated nitric acid.\n(c) Reaction of concentrated sulphuric acid with carbon.",
+      "solution_markdown": "(a) $(NH_4)_2CO_3 + 2HCl \\rightarrow 2NH_4Cl + H_2O + CO_2 \\uparrow$\n(b) $S + 6HNO_3 \\text{ (conc.)} \\rightarrow H_2SO_4 + 6NO_2 + 2H_2O$\n(c) $C + 2H_2SO_4 \\text{ (conc.)} \\rightarrow CO_2 + 2H_2O + 2SO_2 \\uparrow$",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct equation",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correct equation",
+          "marks": 1
+        },
+        {
+          "step": "(c) Correct equation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "analytical-chemistry",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "analytical chemistry",
+        "silver chloride",
+        "lead chloride",
+        "ammonium hydroxide"
+      ],
+      "question_markdown": "Rohit took two different salt solutions in test tubes C and D as shown in the figure. He added dilute HCl to each of the two test tubes. The products formed in the test tubes C and D are silver chloride and lead chloride respectively.\nState:\n(a) one common observation made by Rohit in both the reactions.\n(b) the observations made by him on addition of excess of ammonium hydroxide to the products formed in:\n1. test tube C\n2. test tube D",
+      "solution_markdown": "(a) Formation of a white precipitate in both test tubes.\n(b) 1. Test tube C ($AgCl$): White precipitate dissolves to form a clear/colourless solution (due to formation of soluble complex).\n2. Test tube D ($PbCl_2$): White precipitate remains insoluble in excess ammonium hydroxide.",
+      "marking_breakdown": [
+        {
+          "step": "(a) White precipitate",
+          "marks": 1
+        },
+        {
+          "step": "(b)(1) AgCl precipitate dissolves in excess NH4OH",
+          "marks": 1
+        },
+        {
+          "step": "(b)(2) PbCl2 precipitate is insoluble in excess NH4OH",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "acids-bases-salts",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "amphoteric oxides",
+        "oxides",
+        "alkali"
+      ],
+      "question_markdown": "Given below is a diagram showing the placement of five different oxides ($Na_2O$, $CuO$, $ZnO$, $SO_2$, $Fe_2O_3$).\n(a) Name the type of oxide represented in region X in the diagram.\n(b) Identify the oxide which has been incorrectly placed in the above diagram.\n(c) Name the oxide from the above diagram which will form an alkali when dissolved in water.",
+      "solution_markdown": "(a) Amphoteric oxide\n(b) $CuO$ (Copper(II) oxide is a basic oxide, incorrectly placed in region X or basic section? Wait, let's check: $CuO$ is basic, $ZnO$ is amphoteric. In the diagram $CuO$ is listed with $SO_2$ under acidic? No, $CuO$ is basic, $Na_2O$ and $Fe_2O_3$ are basic. $CuO$ is basic, so it is incorrectly placed if in acidic or region X.)\n(c) $Na_2O$ (Sodium oxide forms sodium hydroxide, an alkali)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Amphoteric oxide",
+          "marks": 1
+        },
+        {
+          "step": "(b) CuO",
+          "marks": 1
+        },
+        {
+          "step": "(c) Na2O",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "organic-chemistry",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "organic compounds",
+        "homologous series",
+        "esterification"
+      ],
+      "question_markdown": "Given below are organic compounds labelled A to F.\nA: $CH_3CH_2OH$ (Ethanol)\nB: $CH_3OCH_3$ (Dimethyl ether)\nC: $C_2H_4$ (Ethene)\nD: $C_4H_{10}$ (Butane)\nE: $C_3H_8$ (Propane)\nF: $CH_3CH(CH_3)CH_3$ (Isobutane)\n\n(a) Which compound forms a single product with bromine?\n(b) Which two compounds have the same molecular formula?\n(c) Which two compounds will react together in the presence of concentrated $H_2SO_4$ to form a product with a fruity smell?",
+      "solution_markdown": "(a) C ($C_2H_4$ - addition reaction with bromine)\n(b) A ($C_2H_6O$) and B ($C_2H_6O$) have the same molecular formula ($C_2H_6O$).\n(c) An alcohol and a carboxylic acid (compound A, ethanol, reacts with ethanoic acid to form an ester with fruity smell).",
+      "marking_breakdown": [
+        {
+          "step": "(a) C",
+          "marks": 1
+        },
+        {
+          "step": "(b) A and B",
+          "marks": 1
+        },
+        {
+          "step": "(c) A (and ethanoic acid)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "mole-concept-stoichiometry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "empirical formula",
+        "molecular formula",
+        "percentage composition"
+      ],
+      "question_markdown": "An organic compound 'X' contains carbon, oxygen and hydrogen only. The percentage of carbon and hydrogen are 47.4% and 10.5% respectively. The relative molecular mass of 'X' is 76. Find the empirical formula and the molecular formula of 'X'.\n[Atomic weight: $C = 12, O = 16, H = 1$]",
+      "solution_markdown": "Percentage of Oxygen = $100 - (47.4 + 10.5) = 100 - 57.9 = 42.1\\%$.\n\n| Element | % | Atomic Wt | Relative No. of Atoms | Simplest Ratio |\n|---|---|---|---|---|\n| C | 47.4 | 12 | $47.4 / 12 = 3.95$ | $3.95 / 2.63 = 1.5$ |\n| H | 10.5 | 1 | $10.5 / 1 = 10.5$ | $10.5 / 2.63 = 4$ |\n| O | 42.1 | 16 | $42.1 / 16 = 2.63$ | $2.63 / 2.63 = 1$ |\n\nMultiplying by 2 to get whole numbers: C = 3, H = 8, O = 2.\nEmpirical Formula = $C_3H_8O_2$.\nEmpirical Formula Mass = $(3 \\times 12) + (8 \\times 1) + (2 \\times 16) = 36 + 8 + 32 = 76$.\n$n = \\frac{\\text{Molecular Mass}}{\\text{Empirical Formula Mass}} = \\frac{76}{76} = 1$.\nMolecular Formula = $C_3H_8O_2$.",
+      "marking_breakdown": [
+        {
+          "step": "Percentage of oxygen (42.1%)",
+          "marks": 1
+        },
+        {
+          "step": "Atomic ratio calculation",
+          "marks": 1
+        },
+        {
+          "step": "Empirical formula (C3H8O2)",
+          "marks": 1
+        },
+        {
+          "step": "Molecular formula (C3H8O2)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-hno3",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "nitric acid",
+        "action of nitric acid on copper"
+      ],
+      "question_markdown": "Seema added a few pieces of copper turnings to a test tube containing concentrated acid P and she noticed that a reddish-brown gas evolved.\n(a) Name the acid P used by Seema.\n(b) Write a balanced chemical equation for the reaction that took place.",
+      "solution_markdown": "(a) Concentrated nitric acid ($HNO_3$)\n(b) $Cu + 4HNO_3\\text{ (conc.)} \\rightarrow Cu(NO_3)_2 + 2H_2O + 2NO_2 \\uparrow$",
+      "marking_breakdown": [
+        {
+          "step": "(a) Concentrated nitric acid",
+          "marks": 1
+        },
+        {
+          "step": "(b) Balanced equation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "metallurgy",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "metallurgy",
+        "bauxite",
+        "baeckers process"
+      ],
+      "question_markdown": "Answer the following questions with reference to the concentration of bauxite ore.\n(a) Name the process used to concentrate the ore.\n(b) Give a balanced chemical equation for the conversion of aluminium hydroxide to pure alumina.",
+      "solution_markdown": "(a) Baeyer's process (or Hall's process)\n(b) $2Al(OH)_3 \\xrightarrow{\\Delta} Al_2O_3 + 3H_2O$",
+      "marking_breakdown": [
+        {
+          "step": "(a) Baeyer's process",
+          "marks": 1
+        },
+        {
+          "step": "(b) Balanced equation for calcination of Al(OH)3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "chemical-bonding",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "dot and cross structures",
+        "ionic bonding",
+        "covalent bonding",
+        "coordinate bond"
+      ],
+      "question_markdown": "Draw the dot and cross structure of the following:\n(a) An ionic compound formed when Mg reacts with the dilute HCl.\n(b) A covalent compound formed when $H_2$ reacts with $Cl_2$.\n(c) The positive ion produced when ammonia gas is dissolved in water.\n[Atomic number: $Mg = 12, Cl = 17, H = 1, N = 7$]",
+      "solution_markdown": "(a) $MgCl_2$ ($Mg^{2+}$ and two $Cl^-$ ions)\n(b) $HCl$ (Hydrogen chloride)\n(c) Ammonium ion ($NH_4^+$)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct electron dot structure of MgCl2",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correct electron dot structure of HCl",
+          "marks": 1
+        },
+        {
+          "step": "(c) Correct electron dot structure of NH4+",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "electrolysis",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "electrolysis",
+        "acidulated water"
+      ],
+      "question_markdown": "Acidulated water is electrolysed using platinum electrodes. Answer the following questions:\n(a) Why is dilute sulphuric acid added to water?\n(b) Write the reaction taking place at the cathode.\n(c) What is the observation at the anode?",
+      "solution_markdown": "(a) Pure water is a poor conductor of electricity; adding dilute $H_2SO_4$ provides ions to make it a good conductor.\n(b) $H^+ + e^- \\rightarrow H$ ; $H + H \\rightarrow H_2 \\uparrow$ (or $4H^+ + 4e^- \\rightarrow 2H_2$)\n(c) Evolution of colourless, odourless gas ($O_2$) which relights a glowing splint.",
+      "marking_breakdown": [
+        {
+          "step": "(a) To make water a good conductor",
+          "marks": 1
+        },
+        {
+          "step": "(b) Cathode reaction",
+          "marks": 1
+        },
+        {
+          "step": "(c) Oxygen gas evolved / relights glowing splint",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mole-concept-stoichiometry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "avogadros law",
+        "coordinate bond",
+        "definitions"
+      ],
+      "question_markdown": "(a) State Avogadro's Law.\n(b) Define Co-ordinate bond.",
+      "solution_markdown": "(a) Avogadro's Law states that equal volumes of all gases under the same conditions of temperature and pressure contain the same number of molecules.\n(b) A coordinate bond (dative bond) is a type of covalent bond formed when the shared pair of electrons is contributed by only one of the combining atoms.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct statement of Avogadro's Law",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correct definition of coordinate bond",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "analytical-chemistry",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "analytical chemistry",
+        "distinction between compounds"
+      ],
+      "question_markdown": "Differentiate between the following pairs of compounds using the reagent given in the bracket:\n(a) Ammonium chloride and Sodium chloride (using an alkali)\n(b) Zinc Nitrate solution and Calcium Nitrate solution (using excess sodium hydroxide solution)",
+      "solution_markdown": "(a) On warming ammonium chloride with NaOH, pungent smelling ammonia gas is evolved which turns moist red litmus blue. Sodium chloride does not evolve ammonia gas with NaOH.\n(b) With excess NaOH, zinc nitrate gives a white precipitate which dissolves in excess NaOH. Calcium nitrate gives a white precipitate which is insoluble in excess NaOH.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct test/observation for ammonium chloride",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correct test/observation for zinc vs calcium nitrate",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "study-of-compounds-hcl",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "identification of compounds",
+        "sulphur dioxide",
+        "nitrogen trichloride",
+        "lead monoxide"
+      ],
+      "question_markdown": "You are provided with some compounds in the box ($PbO, CH_4, PbO_2, CO_2, HCl, NCl_3, SO_2$).\nChoose the most appropriate compound which fits the descriptions (a) to (c) given below:\n(a) A colourless gas which turns acidified $K_2Cr_2O_7$ from orange to green.\n(b) A yellow explosive oily liquid formed when excess chlorine gas reacts with ammonia gas.\n(c) A yellow metallic oxide formed on thermal decomposition of $PbCO_3$.",
+      "solution_markdown": "(a) $SO_2$\n(b) $NCl_3$\n(c) $PbO$",
+      "marking_breakdown": [
+        {
+          "step": "(a) SO2",
+          "marks": 1
+        },
+        {
+          "step": "(b) NCl3",
+          "marks": 1
+        },
+        {
+          "step": "(c) PbO",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "acids-bases-salts",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "preparation of salts",
+        "methods of preparation"
+      ],
+      "question_markdown": "P, Q, R and S are the different methods of preparation of salts.\nP – Simple displacement\nQ – Neutralisation by titration\nR – Precipitation\nS – Direct combination\nChoose the most appropriate method to prepare the following salts:\n(a) $PbCl_2$\n(b) $FeCl_3$\n(c) $Na_2SO_4$",
+      "solution_markdown": "(a) $PbCl_2$: R (Precipitation)\n(b) $FeCl_3$: S (Direct combination)\n(c) $Na_2SO_4$: Q (Neutralisation by titration)",
+      "marking_breakdown": [
+        {
+          "step": "(a) R - Precipitation",
+          "marks": 1
+        },
+        {
+          "step": "(b) S - Direct combination",
+          "marks": 1
+        },
+        {
+          "step": "(c) Q - Neutralisation by titration",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

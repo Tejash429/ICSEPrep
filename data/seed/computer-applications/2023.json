@@ -1,0 +1,1459 @@
+{
+  "subject_slug": "computer-applications",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "encapsulation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "inheritance",
+        "oop concepts"
+      ],
+      "question_markdown": "A mechanism where one class acquires the properties of another class:",
+      "solution_markdown": "Inheritance is the mechanism in Java by which one class is allowed to inherit the features (fields and methods) of another class.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Polymorphism",
+          "is_correct": false,
+          "explanation": "Polymorphism allows one interface to be used for a general class of actions."
+        },
+        {
+          "label": "B",
+          "option_text": "Inheritance",
+          "is_correct": true,
+          "explanation": "Inheritance is the process of acquiring properties of a base class into a derived class."
+        },
+        {
+          "label": "C",
+          "option_text": "Encapsulation",
+          "is_correct": false,
+          "explanation": "Encapsulation is the wrapping up of data and methods into a single unit."
+        },
+        {
+          "label": "D",
+          "option_text": "Abstraction",
+          "is_correct": false,
+          "explanation": "Abstraction is the concept of hiding internal details and showing only functionality."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "operators",
+        "logical operators"
+      ],
+      "question_markdown": "Identify the type of operator `&&`:",
+      "solution_markdown": "The `&&` operator is a Logical AND operator used to combine two boolean expressions.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "ternary",
+          "is_correct": false,
+          "explanation": "The ternary operator is `?:`."
+        },
+        {
+          "label": "B",
+          "option_text": "unary",
+          "is_correct": false,
+          "explanation": "Unary operators act on a single operand (e.g., ++, --)."
+        },
+        {
+          "label": "C",
+          "option_text": "logical",
+          "is_correct": true,
+          "explanation": "`&&` is the Logical AND operator."
+        },
+        {
+          "label": "D",
+          "option_text": "relational",
+          "is_correct": false,
+          "explanation": "Relational operators compare values (e.g., <, >, ==)."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Scanner class",
+        "input"
+      ],
+      "question_markdown": "The Scanner class method used to accept words with space:",
+      "solution_markdown": "The `nextLine()` method of the Scanner class reads the input until the end of the current line, including spaces.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse `next()` (which stops at whitespace) with `nextLine()`.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "next()",
+          "is_correct": false,
+          "explanation": "Reads input only until the first whitespace."
+        },
+        {
+          "label": "B",
+          "option_text": "nextLine()",
+          "is_correct": true,
+          "explanation": "Reads the entire line including spaces."
+        },
+        {
+          "label": "C",
+          "option_text": "Next()",
+          "is_correct": false,
+          "explanation": "Java is case-sensitive; 'Next()' is not a valid method name."
+        },
+        {
+          "label": "D",
+          "option_text": "nextString()",
+          "is_correct": false,
+          "explanation": "There is no method named `nextString()` in the Scanner class."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "packages",
+        "keywords"
+      ],
+      "question_markdown": "The keyword used to call package in the program:",
+      "solution_markdown": "The `import` keyword is used to include classes from a package into the current program.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The `package` keyword is used to declare a package, while `import` is used to use classes from other packages.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "extends",
+          "is_correct": false,
+          "explanation": "Used for inheritance."
+        },
+        {
+          "label": "B",
+          "option_text": "export",
+          "is_correct": false,
+          "explanation": "Not a standard Java keyword for including packages."
+        },
+        {
+          "label": "C",
+          "option_text": "import",
+          "is_correct": true,
+          "explanation": "Used to bring external packages/classes into scope."
+        },
+        {
+          "label": "D",
+          "option_text": "package",
+          "is_correct": false,
+          "explanation": "Used to define the package the current file belongs to."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math class",
+        "mathematical functions"
+      ],
+      "question_markdown": "What value will `Math.sqrt(Math.ceil(15.3))` return?",
+      "solution_markdown": "1. `Math.ceil(15.3)` returns $16.0$.\n2. `Math.sqrt(16.0)` returns $4.0$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Math functions always return a `double` value. Selecting '4' instead of '4.0' would be incorrect.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "16.0",
+          "is_correct": false,
+          "explanation": "This is only the result of the inner ceil function."
+        },
+        {
+          "label": "B",
+          "option_text": "16",
+          "is_correct": false,
+          "explanation": "Ceil returns a double, and this is only the inner result."
+        },
+        {
+          "label": "C",
+          "option_text": "4.0",
+          "is_correct": true,
+          "explanation": "Math.sqrt(16.0) is 4.0."
+        },
+        {
+          "label": "D",
+          "option_text": "5.0",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "switch case",
+        "fall through"
+      ],
+      "question_markdown": "The absence of which statement leads to fall through situation in switch case statement?",
+      "solution_markdown": "The `break` statement is used to exit the switch block. Without it, execution continues into the next case.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "continue",
+          "is_correct": false,
+          "explanation": "Used in loops to skip the current iteration."
+        },
+        {
+          "label": "B",
+          "option_text": "break",
+          "is_correct": true,
+          "explanation": "Prevents fall-through by exiting the switch block."
+        },
+        {
+          "label": "C",
+          "option_text": "return",
+          "is_correct": false,
+          "explanation": "Exits the entire method."
+        },
+        {
+          "label": "D",
+          "option_text": "System.exit(0)",
+          "is_correct": false,
+          "explanation": "Terminates the program."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "loops",
+        "infinite loops"
+      ],
+      "question_markdown": "State the type of loop in the given program segment:\n```java\nfor (int i = 5; i != 0; i -= 2)\n    System.out.println(i);\n```",
+      "solution_markdown": "The loop starts at $i=5$. The values of $i$ will be $5, 3, 1, -1, -3, ...$. Since $i$ will never be exactly $0$, the condition $i != 0$ will always be true, resulting in an infinite loop.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students might assume the loop stops when $i$ becomes negative, but the condition is specifically `!= 0`.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "finite",
+          "is_correct": false,
+          "explanation": "The loop does not have a termination point."
+        },
+        {
+          "label": "B",
+          "option_text": "infinite",
+          "is_correct": true,
+          "explanation": "The condition i != 0 is never met as i skips 0 (5, 3, 1, -1...)."
+        },
+        {
+          "label": "C",
+          "option_text": "null",
+          "is_correct": false,
+          "explanation": "Not a standard classification for this loop behavior."
+        },
+        {
+          "label": "D",
+          "option_text": "fixed",
+          "is_correct": false,
+          "explanation": "Not a standard classification for this loop behavior."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "method prototype",
+        "methods"
+      ],
+      "question_markdown": "Write a method prototype name `check()` which takes an integer argument and returns a char:",
+      "solution_markdown": "A method prototype consists of the return type, method name, and parameter list. Here: `char check(int x)`.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "char check()",
+          "is_correct": false,
+          "explanation": "Missing the integer argument."
+        },
+        {
+          "label": "B",
+          "option_text": "void check (int x)",
+          "is_correct": false,
+          "explanation": "Return type is void, not char."
+        },
+        {
+          "label": "C",
+          "option_text": "check (int x)",
+          "is_correct": false,
+          "explanation": "Missing the return type."
+        },
+        {
+          "label": "D",
+          "option_text": "char check (int x)",
+          "is_correct": true,
+          "explanation": "Correctly specifies return type (char), name (check), and parameter (int x)."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "methods",
+        "return statement"
+      ],
+      "question_markdown": "The number of values that a method can return is:",
+      "solution_markdown": "In Java, a method can return only one value using the `return` statement.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1",
+          "is_correct": true,
+          "explanation": "A method can only return a single value."
+        },
+        {
+          "label": "B",
+          "option_text": "2",
+          "is_correct": false,
+          "explanation": "Java methods cannot return multiple values directly."
+        },
+        {
+          "label": "C",
+          "option_text": "3",
+          "is_correct": false,
+          "explanation": "Java methods cannot return multiple values directly."
+        },
+        {
+          "label": "D",
+          "option_text": "4",
+          "is_correct": false,
+          "explanation": "Java methods cannot return multiple values directly."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "wrapper classes",
+        "string concatenation"
+      ],
+      "question_markdown": "Predict the output of the following code snippet:\n```java\nString P = \"20\", Q = \"22\";\nint a = Integer.parseInt(P);\nint b = Integer.valueOf(Q);\nSystem.out.println(a + \"\" + b);\n```",
+      "solution_markdown": "1. `a` becomes the integer $20$.\n2. `b` becomes the integer $22$.\n3. `a + \"\"` converts $20$ to a String \"20\".\n4. `\"20\" + b` concatenates the String \"20\" with the integer $22$, resulting in \"2022\".",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The presence of the empty string `\"\"` forces string concatenation instead of mathematical addition.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "20",
+          "is_correct": false,
+          "explanation": "Incorrect output."
+        },
+        {
+          "label": "B",
+          "option_text": "20 22",
+          "is_correct": false,
+          "explanation": "There is no space in the concatenation."
+        },
+        {
+          "label": "C",
+          "option_text": "2022",
+          "is_correct": true,
+          "explanation": "The integers are concatenated as strings."
+        },
+        {
+          "label": "D",
+          "option_text": "22",
+          "is_correct": false,
+          "explanation": "Incorrect output."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "string methods",
+        "concatenation"
+      ],
+      "question_markdown": "The String class method to join two strings is:",
+      "solution_markdown": "The `concat()` method appends one string to the end of another.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "concat(String)",
+          "is_correct": true,
+          "explanation": "This is the standard method to join two strings."
+        },
+        {
+          "label": "B",
+          "option_text": "<string>.joint(string)",
+          "is_correct": false,
+          "explanation": "There is no `joint` method in the String class."
+        },
+        {
+          "label": "C",
+          "option_text": "concat(char)",
+          "is_correct": false,
+          "explanation": "The standard concat method takes a String argument."
+        },
+        {
+          "label": "D",
+          "option_text": "Concat()",
+          "is_correct": false,
+          "explanation": "Java is case-sensitive; 'Concat()' is incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "string-handling",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "string methods",
+        "substring"
+      ],
+      "question_markdown": "The output of the function `\"COMPOSITION\".substring(3, 6)`:",
+      "solution_markdown": "The `substring(start, end)` method extracts characters from index `start` to `end-1`.\nIndices: C(0), O(1), M(2), P(3), O(4), S(5), I(6)...\nCharacters from index 3 to 5 are 'P', 'O', 'S'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The end index in `substring(start, end)` is exclusive.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "POSI",
+          "is_correct": false,
+          "explanation": "Includes the character at index 6, which is incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "POS",
+          "is_correct": true,
+          "explanation": "Correctly extracts characters at indices 3, 4, and 5."
+        },
+        {
+          "label": "C",
+          "option_text": "MPO",
+          "is_correct": false,
+          "explanation": "Incorrect indices."
+        },
+        {
+          "label": "D",
+          "option_text": "MPOS",
+          "is_correct": false,
+          "explanation": "Incorrect indices."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "typecasting",
+        "explicit casting"
+      ],
+      "question_markdown": "`int x = (int) 32.8;` is an example of __________ typecasting.",
+      "solution_markdown": "When a programmer manually converts one data type to another using parentheses, it is called explicit typecasting.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "implicit",
+          "is_correct": false,
+          "explanation": "Implicit casting is done automatically by the compiler."
+        },
+        {
+          "label": "B",
+          "option_text": "automatic",
+          "is_correct": false,
+          "explanation": "Same as implicit."
+        },
+        {
+          "label": "C",
+          "option_text": "explicit",
+          "is_correct": true,
+          "explanation": "The use of `(int)` makes it explicit."
+        },
+        {
+          "label": "D",
+          "option_text": "coercion",
+          "is_correct": false,
+          "explanation": "Coercion usually refers to implicit conversion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "compilation",
+        "bytecode"
+      ],
+      "question_markdown": "The code obtained after compilation is known as:",
+      "solution_markdown": "Java source code is compiled into an intermediate form called bytecode (with .class extension).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "source code",
+          "is_correct": false,
+          "explanation": "This is the code written by the programmer."
+        },
+        {
+          "label": "B",
+          "option_text": "object code",
+          "is_correct": false,
+          "explanation": "General term for compiled code, but Java specifically uses bytecode."
+        },
+        {
+          "label": "C",
+          "option_text": "machine code",
+          "is_correct": false,
+          "explanation": "Code directly executable by the CPU."
+        },
+        {
+          "label": "D",
+          "option_text": "java byte code",
+          "is_correct": true,
+          "explanation": "The specific output of the Java compiler."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "errors",
+        "syntax errors"
+      ],
+      "question_markdown": "Missing a semicolon in a statement is what type of error?",
+      "solution_markdown": "Errors that violate the grammatical rules of the programming language are syntax errors.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Logical",
+          "is_correct": false,
+          "explanation": "Errors in the logic of the program."
+        },
+        {
+          "label": "B",
+          "option_text": "Syntax",
+          "is_correct": true,
+          "explanation": "Missing punctuation like semicolons are syntax errors."
+        },
+        {
+          "label": "C",
+          "option_text": "Runtime",
+          "is_correct": false,
+          "explanation": "Errors that occur during execution (e.g., division by zero)."
+        },
+        {
+          "label": "D",
+          "option_text": "No error",
+          "is_correct": false,
+          "explanation": "A missing semicolon is definitely an error."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "switch case",
+        "fall through"
+      ],
+      "question_markdown": "Consider the following program segment and select the output of the same when $n = 10$:\n```java\nswitch(n)\n{\n    case 10 : System.out.println(n*2);\n    case 4 : System.out.println(n*4); break;\n    default : System.out.println(n);\n}\n```",
+      "solution_markdown": "1. $n=10$, so it matches `case 10`.\n2. `System.out.println(10*2)` prints $20$.\n3. Since there is no `break` after `case 10`, execution falls through to `case 4`.\n4. `System.out.println(10*4)` prints $40$.\n5. The `break` statement then exits the switch.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "This is a classic fall-through trap. Students often forget that execution continues until a break is found.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "20\n40",
+          "is_correct": true,
+          "explanation": "Correct due to fall-through from case 10 to case 4."
+        },
+        {
+          "label": "B",
+          "option_text": "10\n4",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        },
+        {
+          "label": "C",
+          "option_text": "20, 40",
+          "is_correct": false,
+          "explanation": "The output is on separate lines, and the comma is not part of the output."
+        },
+        {
+          "label": "D",
+          "option_text": "10\n10",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "pure methods",
+        "methods"
+      ],
+      "question_markdown": "A method which does not modify the value of variables is termed as:",
+      "solution_markdown": "A pure method (or accessor) returns a value based on its arguments without changing the state of the object.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Impure method",
+          "is_correct": false,
+          "explanation": "Impure methods modify the state/variables."
+        },
+        {
+          "label": "B",
+          "option_text": "Pure method",
+          "is_correct": true,
+          "explanation": "Pure methods do not modify the state."
+        },
+        {
+          "label": "C",
+          "option_text": "Primitive method",
+          "is_correct": false,
+          "explanation": "Not a standard term for this behavior."
+        },
+        {
+          "label": "D",
+          "option_text": "User defined method",
+          "is_correct": false,
+          "explanation": "A general category of methods."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xviii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "library-classes",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "wrapper classes",
+        "unboxing"
+      ],
+      "question_markdown": "When an object of a Wrapper class is converted to its corresponding primitive data type, it is called as ___________.",
+      "solution_markdown": "Unboxing is the automatic or manual conversion of a wrapper class object (like Integer) to its corresponding primitive type (like int).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Boxing",
+          "is_correct": false,
+          "explanation": "Boxing is primitive to Wrapper conversion."
+        },
+        {
+          "label": "B",
+          "option_text": "Explicit type conversion",
+          "is_correct": false,
+          "explanation": "General term for manual casting."
+        },
+        {
+          "label": "C",
+          "option_text": "Unboxing",
+          "is_correct": true,
+          "explanation": "Correct term for Wrapper to primitive conversion."
+        },
+        {
+          "label": "D",
+          "option_text": "Implicit type conversion",
+          "is_correct": false,
+          "explanation": "General term for automatic casting."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "revision-class-ix",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "data types",
+        "char"
+      ],
+      "question_markdown": "The number of bits occupied by the value ‘a’ are:",
+      "solution_markdown": "In Java, the `char` data type uses the Unicode system and occupies 16 bits (2 bytes).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students might confuse Java's 16-bit char (Unicode) with C/C++'s 8-bit char (ASCII).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1 bit",
+          "is_correct": false,
+          "explanation": "Size of a boolean (conceptually)."
+        },
+        {
+          "label": "B",
+          "option_text": "2 bits",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "4 bits",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "16 bits",
+          "is_correct": true,
+          "explanation": "Java chars are 16-bit Unicode characters."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xx)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "user-defined-methods",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "static methods",
+        "class methods"
+      ],
+      "question_markdown": "Method which is a part of a class rather than an instance of the class is termed as:",
+      "solution_markdown": "Static methods (also called class methods) belong to the class itself rather than any specific object instance.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Static method",
+          "is_correct": true,
+          "explanation": "Static methods are class-level methods."
+        },
+        {
+          "label": "B",
+          "option_text": "Non static method",
+          "is_correct": false,
+          "explanation": "These are instance methods."
+        },
+        {
+          "label": "C",
+          "option_text": "Wrapper class",
+          "is_correct": false,
+          "explanation": "This is a type of class, not a method."
+        },
+        {
+          "label": "D",
+          "option_text": "String method",
+          "is_correct": false,
+          "explanation": "Methods belonging to the String class."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math class",
+        "expressions"
+      ],
+      "question_markdown": "Write the Java expression for $(a + b)^x$.",
+      "solution_markdown": "```java\nMath.pow((a + b), x)\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct use of Math.pow",
+          "marks": 1
+        },
+        {
+          "step": "Correct arguments (a+b) and x",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "operators",
+        "increment decrement"
+      ],
+      "question_markdown": "Evaluate the expression when the value of $x = 4$:\n$$x *= --x + x++ + x$$",
+      "solution_markdown": "Initial $x = 4$\nExpression: $x = x * (--x + x++ + x)$\n1. `--x`: $x$ becomes $3$, returns $3$.\n2. `x++`: returns $3$, $x$ then becomes $4$.\n3. `x`: returns $4$.\nSum inside brackets: $3 + 3 + 4 = 10$\nFinal calculation: $x = 4 * 10 = 40$\n\nResult: **40**",
+      "marking_breakdown": [
+        {
+          "step": "Correct evaluation of prefix/postfix terms",
+          "marks": 1
+        },
+        {
+          "step": "Final correct result",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The value of $x$ used for the multiplication at the start is the *original* value (4) before the right-hand side is evaluated."
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "loops",
+        "loop conversion"
+      ],
+      "question_markdown": "Convert the following `do...while` loop to `for` loop:\n```java\nint x=10;\ndo\n{x– –;\nSystem.out.print(x);\n}while (x>=1);\n```",
+      "solution_markdown": "```java\nfor (int x = 9; x >= 0; x--)\n{\n    System.out.print(x);\n}\n```\n*Explanation: In the original loop, x starts at 10, is immediately decremented to 9, and printed. The loop continues as long as the decremented x is >= 1. The last value printed is 0 (when x was 1, it decrements to 0, prints 0, then 0 >= 1 is false).* \n\nAlternative (closer to logic):\n```java\nfor (int x = 10; x >= 1; )\n{\n    x--;\n    System.out.print(x);\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct loop initialization and condition",
+          "marks": 1
+        },
+        {
+          "step": "Correct loop body and decrement",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The decrement happens *before* the print in the original loop, so the first value printed is 9, not 10."
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Character class",
+        "wrapper classes"
+      ],
+      "question_markdown": "Give the output of the following Character class methods:\n(a) `Character.toUpperCase ('a')`\n(b) `Character.isLetterOrDigit('#')` ",
+      "solution_markdown": "(a) **'A'**\n(b) **false**",
+      "marking_breakdown": [
+        {
+          "step": "Correct output for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Correct output for (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ternary operator",
+        "if-else"
+      ],
+      "question_markdown": "Rewrite the following code using the `if-else` statement:\n```java\nint m= 400;\ndouble ch = (m>300) ? (m / 10.0) * 2: (m / 20.0) - 2;\n```",
+      "solution_markdown": "```java\nint m = 400;\ndouble ch;\nif (m > 300)\n    ch = (m / 10.0) * 2;\nelse\n    ch = (m / 20.0) - 2;\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct if condition",
+          "marks": 1
+        },
+        {
+          "step": "Correct assignment in both branches",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(vi)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "while loop",
+        "dry run"
+      ],
+      "question_markdown": "Give the output of the following program segment:\n```java\nint n = 4279; int d;\nwhile(n>0)\n{\nd=n%10;\nSystem.out.println(d);\nn=n/100;\n}\n```",
+      "solution_markdown": "1. **Iteration 1**: $n = 4279$. $d = 4279 \\% 10 = 9$. Prints **9**. $n = 4279 / 100 = 42$.\n2. **Iteration 2**: $n = 42$. $d = 42 \\% 10 = 2$. Prints **2**. $n = 42 / 100 = 0$.\n3. Loop terminates as $n$ is not $> 0$.\n\nOutput:\n**9**\n**2**",
+      "marking_breakdown": [
+        {
+          "step": "First output value (9)",
+          "marks": 1
+        },
+        {
+          "step": "Second output value (2)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Note that $n$ is divided by 100, not 10, which skips digits."
+    },
+    {
+      "question_number": "2(vii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "string methods"
+      ],
+      "question_markdown": "Give the output of the following String class methods:\n(a) `\"COMMENCEMENT\" . lastIndexOf('M')` \n(b) `\"devote\" . compareTo(\"DEVOTE\")` ",
+      "solution_markdown": "(a) **8** (Indices: C-0, O-1, M-2, M-3, E-4, N-5, C-6, E-7, M-8...)\n(b) **32** (ASCII of 'd' is 100, 'D' is 68. $100 - 68 = 32$)",
+      "marking_breakdown": [
+        {
+          "step": "Correct index for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Correct difference for (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "In `compareTo`, the difference is calculated as `str1.charAt(i) - str2.charAt(i)`."
+    },
+    {
+      "question_number": "2(viii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "array basics",
+        "indexing"
+      ],
+      "question_markdown": "Consider the given array and answer the questions given below:\n`int x[ ]={4,7,9,66,72,0,16};` \n(a) What is the length of the array?\n(b) What is the value in `x[4]`?",
+      "solution_markdown": "(a) **7**\n(b) **72** (Indices: 0:4, 1:7, 2:9, 3:66, 4:72)",
+      "marking_breakdown": [
+        {
+          "step": "Correct length",
+          "marks": 1
+        },
+        {
+          "step": "Correct element at index 4",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Remember that array indexing starts at 0."
+    },
+    {
+      "question_number": "2(ix)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "constructors",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "objects",
+        "constructors"
+      ],
+      "question_markdown": "Name the following:\n(a) What is an instance of the class called?\n(b) The method which has same name as that of the class name.",
+      "solution_markdown": "(a) **Object**\n(b) **Constructor**",
+      "marking_breakdown": [
+        {
+          "step": "Correct term for (a)",
+          "marks": 1
+        },
+        {
+          "step": "Correct term for (b)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(x)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "char to int",
+        "ascii"
+      ],
+      "question_markdown": "Write the value of $n$ after execution:\n```java\nchar ch ='d';\nint n = ch + 5;\n```",
+      "solution_markdown": "1. The ASCII value of 'd' is $100$.\n2. $n = 100 + 5 = 105$.\n\nResult: **105**",
+      "marking_breakdown": [
+        {
+          "step": "Identification of ASCII value of 'd'",
+          "marks": 1
+        },
+        {
+          "step": "Final addition result",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "When a char is added to an int, the char is implicitly promoted to its ASCII/Unicode integer value."
+    },
+    {
+      "question_number": "3",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "class design",
+        "if-else ladder",
+        "Scanner class"
+      ],
+      "question_markdown": "Design a class with the following specifications: \n**Class name**: `Student` \n**Member variables**: \n- `name` – name of student \n- `age` – age of student \n- `mks` – marks obtained \n- `stream` – stream allocated \n(Declare the variables using appropriate data types) \n\n**Member methods**: \n- `void accept()` – Accept name, age and marks using methods of Scanner class. \n- `void allocation()` – Allocate the stream as per following criteria: \n\n| mks | stream |\n|---|---|\n| >= 300 | Science and Computer |\n| >= 200 and < 300 | Commerce and Computer |\n| >= 75 and 200 | Arts and Animation |\n| < 75 | Try Again |\n\n- `void print()` – Display student name, age, mks and stream allocated. \n\nCall all the above methods in main method using an object.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class Student {\n    String name;\n    int age;\n    double mks;\n    String stream;\n\n    void accept() {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter Name: \");\n        name = sc.nextLine();\n        System.out.print(\"Enter Age: \");\n        age = sc.nextInt();\n        System.out.print(\"Enter Marks: \");\n        mks = sc.nextDouble();\n    }\n\n    void allocation() {\n        if (mks >= 300)\n            stream = \"Science and Computer\";\n        else if (mks >= 200)\n            stream = \"Commerce and Computer\";\n        else if (mks >= 75)\n            stream = \"Arts and Animation\";\n        else\n            stream = \"Try Again\";\n    }\n\n    void print() {\n        System.out.println(\"Student Name: \" + name);\n        System.out.println(\"Age: \" + age);\n        System.out.println(\"Marks: \" + mks);\n        System.out.println(\"Stream Allocated: \" + stream);\n    }\n\n    public static void main(String[] args) {\n        Student obj = new Student();\n        obj.accept();\n        obj.allocation();\n        obj.print();\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration and member variables",
+          "marks": 3
+        },
+        {
+          "step": "accept() method with Scanner",
+          "marks": 3
+        },
+        {
+          "step": "allocation() method with correct if-else logic",
+          "marks": 5
+        },
+        {
+          "step": "print() method",
+          "marks": 2
+        },
+        {
+          "step": "main() method with object creation and calls",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Ensure the `stream` variable is updated inside the `allocation()` method and not just printed there."
+    },
+    {
+      "question_number": "4",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "bubble sort",
+        "character array"
+      ],
+      "question_markdown": "Define a class to accept 10 characters from a user. Using **bubble sort** technique arrange them in ascending order. Display the sorted array and original array.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class CharSort {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        char[] arr = new char[10];\n        char[] original = new char[10];\n\n        System.out.println(\"Enter 10 characters:\");\n        for (int i = 0; i < 10; i++) {\n            arr[i] = sc.next().charAt(0);\n            original[i] = arr[i];\n        }\n\n        // Bubble Sort\n        for (int i = 0; i < 9; i++) {\n            for (int j = 0; j < 9 - i; j++) {\n                if (arr[j] > arr[j + 1]) {\n                    char temp = arr[j];\n                    arr[j] = arr[j + 1];\n                    arr[j + 1] = temp;\n                }\n            }\n        }\n\n        System.out.print(\"Original Array: \");\n        for (char c : original) System.out.print(c + \" \");\n        \n        System.out.print(\"\\nSorted Array: \");\n        for (char c : arr) System.out.print(c + \" \");\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array declaration and input",
+          "marks": 3
+        },
+        {
+          "step": "Bubble sort nested loops",
+          "marks": 4
+        },
+        {
+          "step": "Swap logic inside sort",
+          "marks": 3
+        },
+        {
+          "step": "Displaying original array",
+          "marks": 2
+        },
+        {
+          "step": "Displaying sorted array",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "To display the original array, you must either print it before sorting or store a copy in a separate array."
+    },
+    {
+      "question_number": "5",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "user-defined-methods",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "method overloading",
+        "patterns",
+        "number logic"
+      ],
+      "question_markdown": "Define a class to overload the function `print` as follows: \n- `void print()` to print the following format: \n```\n1 1 1 1 \n2 2 2 2\n3 3 3 3\n4 4 4 4\n5 5 5 5\n```\n- `void print(int n)` To check whether the number is a lead number. A lead number is the one whose sum of even digits are equal to sum of odd digits. \ne.g. 3669 \nodd digits sum = 3 + 9 = 12 \neven digits sum = 6 + 6 = 12 \n3669 is a lead number.",
+      "solution_markdown": "```java\npublic class OverloadPrint {\n    void print() {\n        for (int i = 1; i <= 5; i++) {\n            for (int j = 1; j <= 4; j++) {\n                System.out.print(i + \" \");\n            }\n            System.out.println();\n        }\n    }\n\n    void print(int n) {\n        int sumE = 0, sumO = 0;\n        int temp = n;\n        while (temp > 0) {\n            int d = temp % 10;\n            if (d % 2 == 0)\n                sumE += d;\n            else\n                sumO += d;\n            temp /= 10;\n        }\n        if (sumE == sumO)\n            System.out.println(n + \" is a lead number.\");\n        else\n            System.out.println(n + \" is not a lead number.\");\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct method overloading structure",
+          "marks": 2
+        },
+        {
+          "step": "Pattern logic (nested loops)",
+          "marks": 5
+        },
+        {
+          "step": "Digit extraction logic for lead number",
+          "marks": 3
+        },
+        {
+          "step": "Even/Odd sum logic",
+          "marks": 3
+        },
+        {
+          "step": "Final comparison and output",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "In the pattern, the outer loop controls the number being printed, and the inner loop controls the count of numbers per line."
+    },
+    {
+      "question_number": "6",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "string-handling",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "string manipulation",
+        "character analysis"
+      ],
+      "question_markdown": "Define a class to accept a String and print the number of digits, alphabets and special characters in the string. \nExample: S = “KAPILDEV@83” \nOutput: \nNumber of digits – 2 \nNumber of Alphabets – 8 \nNumber of Special characters – 1",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class StringAnalysis {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter String: \");\n        String s = sc.nextLine();\n        \n        int digits = 0, alphabets = 0, special = 0;\n        \n        for (int i = 0; i < s.length(); i++) {\n            char ch = s.charAt(i);\n            if (Character.isDigit(ch))\n                digits++;\n            else if (Character.isLetter(ch))\n                alphabets++;\n            else\n                special++;\n        }\n        \n        System.out.println(\"Number of digits – \" + digits);\n        System.out.println(\"Number of Alphabets – \" + alphabets);\n        System.out.println(\"Number of Special characters – \" + special);\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Input string",
+          "marks": 2
+        },
+        {
+          "step": "Loop through string length",
+          "marks": 3
+        },
+        {
+          "step": "Character.isDigit() or equivalent logic",
+          "marks": 3
+        },
+        {
+          "step": "Character.isLetter() or equivalent logic",
+          "marks": 3
+        },
+        {
+          "step": "Special character logic (else)",
+          "marks": 2
+        },
+        {
+          "step": "Final output",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Special characters are anything that is neither a letter nor a digit. Ensure spaces are also counted as special characters unless specified otherwise."
+    },
+    {
+      "question_number": "7",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "linear search",
+        "double array"
+      ],
+      "question_markdown": "Define a class to accept values into an array of double data type of size 20. Accept a double value from user and search in the array using **linear search** method. If value is found display message “Found” with its position where it is present in the array. Otherwise display message “not found”.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class LinearSearch {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        double[] arr = new double[20];\n        \n        System.out.println(\"Enter 20 double values:\");\n        for (int i = 0; i < 20; i++) {\n            arr[i] = sc.nextDouble();\n        }\n        \n        System.out.print(\"Enter value to search: \");\n        double searchVal = sc.nextDouble();\n        \n        int pos = -1;\n        for (int i = 0; i < 20; i++) {\n            if (arr[i] == searchVal) {\n                pos = i;\n                break;\n            }\n        }\n        \n        if (pos != -1)\n            System.out.println(\"Found at position: \" + pos);\n        else\n            System.out.println(\"not found\");\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array declaration and input",
+          "marks": 3
+        },
+        {
+          "step": "Input search value",
+          "marks": 2
+        },
+        {
+          "step": "Linear search loop",
+          "marks": 5
+        },
+        {
+          "step": "Found/Not found condition logic",
+          "marks": 3
+        },
+        {
+          "step": "Output with position",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Position can be the index (0 to 19) or the human-readable position (1 to 20). Usually, index is accepted unless specified."
+    },
+    {
+      "question_number": "8",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "array traversal",
+        "conditional logic"
+      ],
+      "question_markdown": "Define a class to accept values in integer array of size 10. Find sum of *one digit* number and sum of *two digit* numbers entered. Display them separately. \nExample: Input: `a[ ] = {2, 12, 4, 9, 18, 25, 3, 32, 20, 1}` \nOutput: \nSum of one digit numbers : 2 + 4 + 9 + 3 + 1 = 19 \nSum of two digit numbers : 12 + 18 + 25 + 32 + 20 = 107",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class ArraySum {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int[] a = new int[10];\n        int sum1 = 0, sum2 = 0;\n        \n        System.out.println(\"Enter 10 integers:\");\n        for (int i = 0; i < 10; i++) {\n            a[i] = sc.nextInt();\n            if (a[i] >= 0 && a[i] <= 9)\n                sum1 += a[i];\n            else if (a[i] >= 10 && a[i] <= 99)\n                sum2 += a[i];\n        }\n        \n        System.out.println(\"Sum of one digit numbers : \" + sum1);\n        System.out.println(\"Sum of two digit numbers : \" + sum2);\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array declaration and input",
+          "marks": 3
+        },
+        {
+          "step": "Loop for traversal",
+          "marks": 3
+        },
+        {
+          "step": "Condition for one-digit numbers",
+          "marks": 3
+        },
+        {
+          "step": "Condition for two-digit numbers",
+          "marks": 3
+        },
+        {
+          "step": "Final output",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "A one-digit number is between 0-9 (or -9 to 9), and a two-digit number is between 10-99 (or -99 to -10). Usually, positive integers are assumed in such problems."
+    }
+  ]
+}

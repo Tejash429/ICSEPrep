@@ -1,0 +1,721 @@
+{
+  "subject_slug": "computer-applications",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Object Oriented Programming",
+        "Abstraction"
+      ],
+      "question_markdown": "Define abstraction.",
+      "solution_markdown": "Abstraction is the act of representing essential features without including background details or explanations. It refers to hiding internal implementation details and showing only the necessary features to the user.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of abstraction",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Searching",
+        "Sorting"
+      ],
+      "question_markdown": "Differentiate between searching and sorting.",
+      "solution_markdown": "Searching is the process of finding the location of a specific element within a list or array. Sorting is the process of arranging the elements of a list or array in a specific order (ascending or descending).",
+      "marking_breakdown": [
+        {
+          "step": "Searching definition/difference",
+          "marks": 1
+        },
+        {
+          "step": "Sorting definition/difference",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "Character Methods"
+      ],
+      "question_markdown": "Write a difference between the functions isUpperCase() and toUpperCase().",
+      "solution_markdown": "`Character.isUpperCase(char c)` is a boolean method that checks whether a given character is in uppercase or not, returning `true` or `false`. `String.toUpperCase()` (or `Character.toUpperCase()`) is a conversion method that converts a given string or character into its uppercase equivalent.",
+      "marking_breakdown": [
+        {
+          "step": "Correct distinction explaining boolean check vs conversion",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "encapsulation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Access Specifiers",
+        "private",
+        "public"
+      ],
+      "question_markdown": "How are private members of a class different from public members?",
+      "solution_markdown": "Private members (`private`) can only be accessed within the class in which they are declared and are not accessible from outside the class. Public members (`public`) can be accessed from anywhere within the program, both inside and outside the class.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of private members accessibility",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of public members accessibility",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "revision-class-ix",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Datatypes",
+        "Primitive",
+        "Non-Primitive"
+      ],
+      "question_markdown": "Classify the following as primitive or non-primitive datatypes:\n(i) char\n(ii) arrays\n(iii) int\n(iv) classes",
+      "solution_markdown": "(i) char - Primitive\n(ii) arrays - Non-primitive\n(iii) int - Primitive\n(iv) classes - Non-primitive",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct classification",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Wrapper Classes",
+        "Type Conversion"
+      ],
+      "question_markdown": "(i) `int res = 'A';` What is the value of `res`?\n(ii) Name the package that contains wrapper classes.",
+      "solution_markdown": "(i) 65 (ASCII value of 'A')\n(ii) `java.lang`",
+      "marking_breakdown": [
+        {
+          "step": "(i) 65",
+          "marks": 1
+        },
+        {
+          "step": "(ii) java.lang",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "while",
+        "do-while"
+      ],
+      "question_markdown": "State the difference between while and do while loop.",
+      "solution_markdown": "`while` is an entry-controlled loop where the condition is checked before executing the loop body. `do-while` is an exit-controlled loop where the loop body is executed at least once before the condition is checked at the end.",
+      "marking_breakdown": [
+        {
+          "step": "Correct distinction regarding condition checking (entry vs exit controlled)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Output Questions",
+        "print",
+        "println"
+      ],
+      "question_markdown": "```java\nSystem.out.print(\"BEST \");\nSystem.out.println(\"OF LUCK\");\n```\nChoose the correct option for the output of the above statements\n(i) BEST OF LUCK\n(ii) BEST\nOF LUCK",
+      "solution_markdown": "Option (i) BEST OF LUCK",
+      "marking_breakdown": [
+        {
+          "step": "Selecting option (i)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "BEST OF LUCK",
+          "is_correct": true,
+          "explanation": "print outputs without newline, keeping cursor on the same line, so println appends 'OF LUCK' right after 'BEST '."
+        },
+        {
+          "label": "B",
+          "option_text": "BEST\nOF LUCK",
+          "is_correct": false,
+          "explanation": "Incorrect because the first statement uses print, not println."
+        }
+      ]
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "user-defined-methods",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Method Prototype",
+        "Functions"
+      ],
+      "question_markdown": "Write the prototype of a function `check` which takes an integer as an argument and returns a character.",
+      "solution_markdown": "```java\nchar check(int n)\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct return type, name, and parameter type",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "Math Methods",
+        "Return Types"
+      ],
+      "question_markdown": "Write the return data type of the following function.\n(i) endsWith()\n(ii) log()",
+      "solution_markdown": "(i) `boolean`\n(ii) `double`",
+      "marking_breakdown": [
+        {
+          "step": "(i) boolean",
+          "marks": 1
+        },
+        {
+          "step": "(ii) double",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Expressions",
+        "Math class"
+      ],
+      "question_markdown": "Write a Java expression for the following:\n$$\\frac{\\sqrt{3x + x^2}}{a + b}$",
+      "solution_markdown": "```java\nMath.sqrt(3 * x + Math.pow(x, 2)) / (a + b)\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct mathematical expression translation to Java",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators",
+        "Increment/Decrement",
+        "Precedence"
+      ],
+      "question_markdown": "What is the value of y after evaluating the expression given below?\n`y+= ++y + y-- + --y;` when `int y=8`",
+      "solution_markdown": "Initial: `y = 8`\nExpression: `y = y + (++y + y-- + --y)`\n- `++y`: `y` becomes 9, returns 9\n- `y--`: returns 9, `y` becomes 8\n- `--y`: `y` becomes 7, returns 7\nSum inside = `9 + 9 + 7 = 25`\n`y = 7 + 25 = 32` (Note: `y` was updated to 7 during `--y`, so left-hand side `y` is 7).\nFinal value of `y` = 32.",
+      "marking_breakdown": [
+        {
+          "step": "Step-by-step evaluation leading to 32",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "library-classes",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Math Functions",
+        "floor",
+        "ceil",
+        "pow"
+      ],
+      "question_markdown": "Give the output of the following:\n(i) `Math.floor (-4.7)`\n(ii) `Math.ceil(3.4) + Math.pow(2, 3)`",
+      "solution_markdown": "(i) `-5.0`\n(ii) `12.0` (`4.0 + 8.0`)",
+      "marking_breakdown": [
+        {
+          "step": "(i) -5.0",
+          "marks": 1
+        },
+        {
+          "step": "(ii) 12.0",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "constructors",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Constructors"
+      ],
+      "question_markdown": "Write two characteristics of a constructor.",
+      "solution_markdown": "1. Name of the constructor must be the same as the class name.\n2. A constructor does not have any return type, not even void.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid characteristic",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Escape Sequences",
+        "Strings"
+      ],
+      "question_markdown": "Write the output for the following:\n```java\nSystem.out.println(\"Incredible\"+\"\\n\"+\"world\");\n```",
+      "solution_markdown": "```text\nIncredible\nworld\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct output across two lines",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Control Statements",
+        "switch-case",
+        "if-else"
+      ],
+      "question_markdown": "Convert the following if else if construct into switch case\n```java\nif( var==1)\n System.out.println(\"good\");\nelse if(var==2)\n System.out.println(\"better\");\nelse if(var==3)\n System.out.println(\"best\");\nelse\n System.out.println(\"invalid\");\n```",
+      "solution_markdown": "```java\nswitch(var) {\n    case 1:\n        System.out.println(\"good\");\n        break;\n    case 2:\n        System.out.println(\"better\");\n        break;\n    case 3:\n        System.out.println(\"best\");\n        break;\n    default:\n        System.out.println(\"invalid\");\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct switch syntax with cases and break statements",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "string-handling",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "String Methods",
+        "replace",
+        "compareTo"
+      ],
+      "question_markdown": "Give the output of the following string functions:\n(i) `\"ACHIEVEMENT\".replace('E', 'A')`\n(ii) `\"DEDICATE\".compareTo(\"DEVOTE\")`",
+      "solution_markdown": "(i) `ACHIAVAMENT`\n(ii) Negative integer (specifically `-18` or `D` vs `V` ASCII difference: 'E'-'V' = 69 - 86 = -17 or similar, just negative number/exact diff)",
+      "marking_breakdown": [
+        {
+          "step": "(i) ACHIAVAMENT",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Negative value (or -17 / -18)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "arrays",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Arrays",
+        "String Array",
+        "substring",
+        "length"
+      ],
+      "question_markdown": "Consider the following String array and give the output\n```java\nString arr[]= {\"DELHI\", \"CHENNAI\", \"MUMBAI\", \"LUCKNOW\", \"JAIPUR\"};\nSystem.out.println(arr[0].length()> arr[3].length());\nSystem.out.print(arr[4].substring(0,3));\n```",
+      "solution_markdown": "```text\nfalse\nJAI\n```",
+      "marking_breakdown": [
+        {
+          "step": "(i) false (5 > 7 is false)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) JAI",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "class-as-basis-of-computation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Operators",
+        "Ternary Operator"
+      ],
+      "question_markdown": "Rewrite the following using ternary operator:\n```java\nif (bill >10000 )\n    discount = bill * 10.0/100;\nelse\n    discount = bill * 5.0/100;\n```",
+      "solution_markdown": "```java\ndiscount = (bill > 10000) ? (bill * 10.0 / 100) : (bill * 5.0 / 100);\n```",
+      "marking_breakdown": [
+        {
+          "step": "Correct use of ternary operator assignment",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(j)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loops",
+        "for loop",
+        "Output"
+      ],
+      "question_markdown": "Give the output of the following program segment and also mention how many times the loop is executed:\n```java\nint i;\nfor ( i = 5 ; i > 10; i ++ )\n    System.out.println( i );\nSystem.out.println( i * 4 );\n```",
+      "solution_markdown": "Loop execution count: `0` times.\nOutput:\n```text\n20\n```",
+      "marking_breakdown": [
+        {
+          "step": "0 times execution",
+          "marks": 1
+        },
+        {
+          "step": "Output 20",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "encapsulation",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Classes and Objects",
+        "Encapsulation"
+      ],
+      "question_markdown": "Design a class `RailwayTicket` with following description:\n\nInstance variables/data members :\n- `String name`: To store the name of the customer\n- `String coach`: To store the type of coach customer wants to travel\n- `long mobno`: To store customer's mobile number\n- `int amt`: To store basic amount of ticket\n- `int totalamt`: To store the amount to be paid after updating the original amount\n\nMember methods:\n- `void accept()`: To take input for name, coach, mobile number and amount.\n- `void update()`: To update the amount as per the coach selected (extra amount to be added in the amount as follows)\n  - First_AC: 700\n  - Second_AC: 500\n  - Third_AC: 250\n  - sleeper: None\n- `void display()`: To display all details of a customer such as name, coach, total amount and mobile number.\n\nWrite a main method to create an object of the class and call the above member methods.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class RailwayTicket {\n    String name;\n    String coach;\n    long mobno;\n    int amt;\n    int totalamt;\n\n    void accept() {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter name:\");\n        name = sc.nextLine();\n        System.out.println(\"Enter coach type:\");\n        coach = sc.next();\n        System.out.println(\"Enter mobile number:\");\n        mobno = sc.nextLong();\n        System.out.println(\"Enter basic amount:\");\n        amt = sc.nextInt();\n    }\n\n    void update() {\n        switch (coach) {\n            case \"First_AC\":\n                totalamt = amt + 700;\n                break;\n            case \"Second_AC\":\n                totalamt = amt + 500;\n                break;\n            case \"Third_AC\":\n                totalamt = amt + 250;\n                break;\n            case \"sleeper\":\n                totalamt = amt;\n                break;\n            default:\n                totalamt = amt;\n        }\n    }\n\n    void display() {\n        System.out.println(\"Name: \" + name);\n        System.out.println(\"Coach: \" + coach);\n        System.out.println(\"Mobile Number: \" + mobno);\n        System.out.println(\"Total Amount: \" + totalamt);\n    }\n\n    public static void main(String args[]) {\n        RailwayTicket ob = new RailwayTicket();\n        ob.accept();\n        ob.update();\n        ob.display();\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration and variables",
+          "marks": 3
+        },
+        {
+          "step": "accept() method",
+          "marks": 3
+        },
+        {
+          "step": "update() method",
+          "marks": 4
+        },
+        {
+          "step": "display() method",
+          "marks": 3
+        },
+        {
+          "step": "main method",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Number Programs",
+        "Pronic Number",
+        "Loops"
+      ],
+      "question_markdown": "Write a program to input a number and check and print whether it is a Pronic number or not. (Pronic number is the number which is the product of two consecutive integers)\n\nExamples:\n$12 = 3 \\times 4$\n$20 = 4 \\times 5$\n$42 = 6 \\times 7$",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class PronicNumber {\n    public static void main(String args[]) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter a number:\");\n        int n = sc.nextInt();\n        boolean isPronic = false;\n\n        for (int i = 0; i <= n; i++) {\n            if (i * (i + 1) == n) {\n                isPronic = true;\n                break;\n            }\n        }\n\n        if (isPronic) {\n            System.out.println(n + \" is a Pronic number.\");\n        } else {\n            System.out.println(n + \" is not a Pronic number.\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Variable declaration and input",
+          "marks": 3
+        },
+        {
+          "step": "Logic for checking pronic number using loop",
+          "marks": 8
+        },
+        {
+          "step": "Conditional print and main structure",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "string-handling",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Strings",
+        "String Manipulation",
+        "Sentence Case"
+      ],
+      "question_markdown": "Write a program in Java to accept a string in lower case and change the first letter of every word to upper case. Display the new string.\n\nSample input: `we are in cyber world`\nSample output: `We Are In Cyber World`",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class CapitalizeWords {\n    public static void main(String args[]) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter a string in lower case:\");\n        String str = sc.nextLine();\n        \n        str = \" \" + str;\n        String newStr = \"\";\n        \n        for (int i = 0; i < str.length(); i++) {\n            char ch = str.charAt(i);\n            if (ch == ' ' && i + 1 < str.length()) {\n                newStr = newStr + ch;\n                char nextChar = Character.toUpperCase(str.charAt(i + 1));\n                newStr = newStr + nextChar;\n                i++;\n            } else {\n                newStr = newStr + ch;\n            }\n        }\n        \n        System.out.println(\"Sample output: \" + newStr.trim());\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Input and variable initialization",
+          "marks": 3
+        },
+        {
+          "step": "Loop and space identification logic",
+          "marks": 8
+        },
+        {
+          "step": "Character conversion and output display",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "user-defined-methods",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Method Overloading",
+        "Mathematical Formulas"
+      ],
+      "question_markdown": "Design a class to overload a function `volume()` as follows:\n\n(i) `double volume (double R)` – with radius (R) as an argument, returns the volume of sphere using the formula:\n$$V = \\frac{4}{3} \\times \\frac{22}{7} \\times R^3$$\n\n(ii) `double volume (double H, double R)` – with height(H) and radius(R) as the arguments, returns the volume of a cylinder using the formula:\n$$V = \\frac{22}{7} \\times R^2 \\times H$$\n\n(iii) `double volume (double L, double B, double H)` – with length(L), breadth(B) and Height(H) as the arguments, returns the volume of a cuboid using the formula:\n$$V = L \\times B \\times H$$",
+      "solution_markdown": "```java\npublic class OverloadVolume {\n    double volume(double R) {\n        double v = (4.0 / 3.0) * (22.0 / 7.0) * Math.pow(R, 3);\n        return v;\n    }\n\n    double volume(double H, double R) {\n        double v = (22.0 / 7.0) * Math.pow(R, 2) * H;\n        return v;\n    }\n\n    double volume(double L, double B, double H) {\n        double v = L * B * H;\n        return v;\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Class declaration and first overloaded method (Sphere)",
+          "marks": 5
+        },
+        {
+          "step": "Second overloaded method (Cylinder)",
+          "marks": 5
+        },
+        {
+          "step": "Third overloaded method (Cuboid)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "iterative-nested-loops",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Menu Driven Programs",
+        "Nested Loops",
+        "Pattern Printing"
+      ],
+      "question_markdown": "Write a menu driven program to display the pattern as per user's choice.\n\nPattern 1:\n```text\nABCDE\nABCD\nABC\nAB\nA\n```\n\nPattern 2:\n```text\nB\nLL\nUUU\nEEEE\n```\n\nFor an incorrect option, an appropriate error message should be displayed.",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class PatternMenu {\n    public static void main(String args[]) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter 1 for Pattern 1 or 2 for Pattern 2:\");\n        int choice = sc.nextInt();\n\n        switch (choice) {\n            case 1:\n                for (int i = 5; i >= 1; i--) {\n                    for (int j = 1; j <= i; j++) {\n                        System.out.print((char) (64 + j));\n                    }\n                    System.out.println();\n                }\n                break;\n            case 2:\n                String s = \"BLUE\";\n                for (int i = 0; i < s.length(); i++) {\n                    for (int j = 0; j <= i; j++) {\n                        System.out.print(s.charAt(i));\n                    }\n                    System.out.println();\n                }\n                break;\n            default:\n                System.out.println(\"Invalid choice!\");\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Menu setup with switch case and error message",
+          "marks": 4
+        },
+        {
+          "step": "Pattern 1 logic",
+          "marks": 5
+        },
+        {
+          "step": "Pattern 2 logic",
+          "marks": 6
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9",
+      "section": "B",
+      "question_type": "program",
+      "unit_slug": "arrays",
+      "marks": 15,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Single Dimension Arrays",
+        "Calculations",
+        "Deviation"
+      ],
+      "question_markdown": "Write a program to accept name and total marks of N number of students in two single subscript array `name[ ]` and `totalmarks[ ]`.\n\nCalculate and print:\n(i) The average of the total marks obtained by N number of students.\n   [average = (sum of total marks of all the students)/N]\n(ii) Deviation of each student's total marks with the average.\n   [deviation = total marks of a student – average]",
+      "solution_markdown": "```java\nimport java.util.Scanner;\n\npublic class StudentDeviation {\n    public static void main(String args[]) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(\"Enter the number of students:\");\n        int n = sc.nextInt();\n\n        String name[] = new String[n];\n        double totalmarks[] = new double[n];\n        double sum = 0;\n\n        for (int i = 0; i < n; i++) {\n            System.out.println(\"Enter name of student \" + (i + 1) + \":\");\n            name[i] = sc.next();\n            System.out.println(\"Enter total marks:\");\n            totalmarks[i] = sc.nextDouble();\n            sum += totalmarks[i];\n        }\n\n        double average = sum / n;\n        System.out.println(\"Average marks: \" + average);\n\n        System.out.println(\"Name\\tTotal Marks\\tDeviation\");\n        for (int i = 0; i < n; i++) {\n            double deviation = totalmarks[i] - average;\n            System.out.println(name[i] + \"\\t\" + totalmarks[i] + \"\\t\\t\" + deviation);\n        }\n    }\n}\n```",
+      "marking_breakdown": [
+        {
+          "step": "Array declaration and input for N students",
+          "marks": 4
+        },
+        {
+          "step": "Calculation of sum and average",
+          "marks": 4
+        },
+        {
+          "step": "Calculation and display of deviation for each student",
+          "marks": 7
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}
