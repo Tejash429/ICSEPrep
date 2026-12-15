@@ -1,0 +1,1550 @@
+{
+  "subject_slug": "english-literature",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1 (i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "(i) What was the blue bead?",
+      "solution_markdown": "(b) A round blue pebble",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "A piece of perforated glass",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "A round blue pebble",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "A blue marble",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "A blue river rock",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Little Match Girl"
+      ],
+      "question_markdown": "(ii) In H.C. Anderson’s story, what forces the Little Match Girl to go about selling matches on the street?",
+      "solution_markdown": "(a) Poverty",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Poverty",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Greed",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "The weather",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Desire for wealth",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "(iii) When Luz Long said, ‘something must be eating you’ he meant that Jesse Owens must be __________.",
+      "solution_markdown": "(b) troubled by something",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "hungry for something",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "troubled by something",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "amused by something",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "ashamed of something",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "An Angel in Disguise"
+      ],
+      "question_markdown": "(iv) “We’ll keep her a day or two longer; she is so weak and helpless.”\nWho said these words? To whom?",
+      "solution_markdown": "(a) Joe Thompson to his wife",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Joe Thompson to his wife",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Jane Thompson to her husband",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "William to his fellow ‘rocket-children’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "The people who saw the Little Match Girl sheltering from the cold.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "(v) What was the very first thing that the children noticed when it stopped raining on Venus in Ray Bradbury’s story, ‘All Summer in a Day’?",
+      "solution_markdown": "(c) The silence",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The blazing blue sky",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "The smell of the vegetation",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "The silence",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "The brilliant sunshine",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Daffodils"
+      ],
+      "question_markdown": "(vi) Which of the following lines tells us that the poet Wordsworth carried a mental picture of the daffodils?",
+      "solution_markdown": "(b) ‘They flash upon that inward eye’",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "‘Ten thousand saw I at a glance’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "‘They flash upon that inward eye’",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "‘I gazed - and gazed - but little thought’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "‘Fluttering and dancing in the breeze’",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "(vii) Why, according to Maya Angelou, does the caged bird sing?",
+      "solution_markdown": "(c) To voice his protest",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "To pass the time",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Because he is hungry for ‘fat worms’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "To voice his protest",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "To communicate with the free bird",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "(viii) The line ‘The house-roofs seemed to heave and sway,’ in Browning’s poem ‘The Patriot’ means __________.",
+      "solution_markdown": "(b) ‘The roofs were so crowded with people that they appeared to be heaving and swaying.’",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "‘The roofs of the houses were swaying in the wind.’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "‘The roofs were so crowded with people that they appeared to be heaving and swaying.’",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "‘The house-roofs were lifted off due to an earthquake.’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "‘The roofs of houses were blown away in the heavy rain and strong wind.’",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "(ix) Identify the list in which Abou Ben Adhem’s name appeared right at the top.",
+      "solution_markdown": "(b) Those who love their fellow human beings.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Those who love God.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Those who love their fellow human beings.",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Those who were blessed by the love of God.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Those who were considered saints on earth.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nine Gold Medals"
+      ],
+      "question_markdown": "(x) What special human quality does the poem ‘Nine Gold Medals’ celebrate?",
+      "solution_markdown": "(a) empathy",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "empathy",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "jealousy",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "rivalry",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "selfishness",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(xi) To whom does Portia compare Bassanio as he steps forward to take the casket test?",
+      "solution_markdown": "(d) Hercules",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Midas",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Mercury",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Hesione",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Hercules",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(xii) __________ was Portia’s faithful servant.",
+      "solution_markdown": "(b) Balthazar",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Bellario",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Balthazar",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Launcelot",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Stephano",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(xiii) Why does Portia ask Shylock if he had arranged for a surgeon to be present at Antonio’s trial?",
+      "solution_markdown": "(a) She wanted to make sure that Antonio would not bleed to death.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "She wanted to make sure that Antonio would not bleed to death.",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "It was mentioned in the bond.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "She wanted to stop Bassanio from harming Shylock.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "She was afraid she would faint at the sight of blood.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(xiv) According to Lorenzo, a man who is unmoved by music is __________.",
+      "solution_markdown": "(d) not fit to live.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "tone-deaf.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "not to be trusted.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "self-absorbed.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "not fit to live.",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(xv) “A Daniel come to judgement! Yea a Daniel”\nWho is being described in these words? By whom?",
+      "solution_markdown": "(a) Shylock, by Portia",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Shylock, by Portia",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Bassanio, by Gratiano",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Antonio, by Portia",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Portia, by Shylock",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1 (xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(xvi) What reason does Portia give for refusing the Duke’s invitation to dinner?",
+      "solution_markdown": "(d) She had to return to Padua that night.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "She had to hurry back to Belmont before Bassanio’s return.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "She already felt rewarded and satisfied at having saved Antonio.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "She was afraid of being found out.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "She had to return to Padua that night.",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "2 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "Read the extract given below and answer the questions that follow:\n\nPORTIA: ... Lorenzo, I commit into your hands\nThe husbandry and manage of my house\nUntil my lord's return: for mine own part,\nI have toward heaven breathed a secret vow\nTo live in prayer and contemplation,\nOnly attended by Nerissa here,\nUntil her husband and my lord's return:\n\n(i) Who does Portia refer to as ‘my lord’? Where is her lord? Why had he left in such haste?",
+      "solution_markdown": "Portia refers to Bassanio as 'my lord'. Her lord is in Venice to help his friend Antonio. He had left in such haste after receiving a letter informing him about Antonio's bond being forfeited and his impending death.",
+      "marking_breakdown": [
+        {
+          "step": "Identify 'my lord'",
+          "marks": 1
+        },
+        {
+          "step": "State where her lord is",
+          "marks": 1
+        },
+        {
+          "step": "Give the reason for his haste",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(ii) What does Portia ask Lorenzo to do? Why does she make this request?",
+      "solution_markdown": "Portia asks Lorenzo to take charge of the husbandry and management of her house until her lord's return. She makes this request so that she and Nerissa can retreat to a monastery for prayer and contemplation while their husbands are away.",
+      "marking_breakdown": [
+        {
+          "step": "What she asks Lorenzo to do",
+          "marks": 1
+        },
+        {
+          "step": "Reason for the request",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(iii) Explain in your own words, the ‘secret vow’ that Portia speaks of.",
+      "solution_markdown": "The 'secret vow' is Portia's promise to live a life of prayer, meditation, and contemplation in a monastery, attended only by Nerissa, until Bassanio returns.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of the secret vow",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(iv) What instructions does Portia give to her servant, a little later in the scene?",
+      "solution_markdown": "Portia instructs her servant Balthazar to take a letter with all possible speed to Padua, to her cousin Dr. Bellario, and to bring the garments and papers given by Bellario to the common ferry at the Traiter's bend.",
+      "marking_breakdown": [
+        {
+          "step": "Instructions to Balthazar",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (v)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(v) What do we learn of Portia’s real intention from her conversation with Nerissa? Which Portia do you prefer - the modest Portia of the Casket scene or the businesslike Portia we meet in this scene? Give one reason for your response.",
+      "solution_markdown": "From her conversation with Nerissa, we learn that Portia's real intention is to disguise herself and Nerissa as young men (lawyers/clerks) and travel to Venice to save Antonio. (Students can express a preference for either the modest or businesslike Portia with a valid justification).",
+      "marking_breakdown": [
+        {
+          "step": "Real intention of Portia",
+          "marks": 2
+        },
+        {
+          "step": "Preference and valid reason",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "Read the extract given below and answer the questions that follow:\n\nSHYLOCK: Shall I not have barely my principal?\nPORTIA: Thou shalt have nothing but the forfeiture,\nTo be so taken at thy peril, Jew.\n\n(i) What is the ‘principal’ that Shylock asks for? Why does Portia refuse to give it to him?",
+      "solution_markdown": "The 'principal' is the original sum of three thousand ducats that Bassanio borrowed from Shylock on Antonio's behalf. Portia refuses to give it to him because Shylock had repeatedly refused the money in open court and insisted strictly on the execution of the bond/forfeiture.",
+      "marking_breakdown": [
+        {
+          "step": "Identify the principal amount",
+          "marks": 1
+        },
+        {
+          "step": "Reason for Portia's refusal",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(ii) What is the ‘forfeiture’ they are referring to? What danger (‘peril’) would Shylock be in if he took the forfeiture?",
+      "solution_markdown": "The forfeiture refers to a pound of Antonio's flesh to be cut off nearest his heart. The peril Shylock faces is that according to the Venetian law (the law of aliens), if a foreign citizen attempts to take the life of a citizen of Venice directly or indirectly, half of his property goes to the state and the other half to the injured party, and his life rests at the mercy of the Duke.",
+      "marking_breakdown": [
+        {
+          "step": "Define the forfeiture",
+          "marks": 1
+        },
+        {
+          "step": "Explain the peril/danger",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(iii) What further hold does the law of Venice have on Shylock?",
+      "solution_markdown": "Further, the law dictates that his life is at the Duke's mercy before any plea or pardon can be granted. Also, his wealth can be divided between the state and Antonio.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of further legal hold",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(iv) What concession does Antonio offer to Shylock? On what condition does he make this offer?",
+      "solution_markdown": "Antonio offers to forgo the state's half of Shylock's wealth, allowing Shylock to keep it. He makes this offer on the conditions that Shylock becomes a Christian, and that he wills all his property upon his death to Lorenzo and Jessica.",
+      "marking_breakdown": [
+        {
+          "step": "Antonio's concession",
+          "marks": 1
+        },
+        {
+          "step": "Conditions attached",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (v)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice"
+      ],
+      "question_markdown": "(v) Why is Shylock in a hurry to leave the courtroom after the trial? How far can Shylock be blamed for the outcome of the trial? Give one reason for your response.",
+      "solution_markdown": "Shylock is in a hurry to leave because he is physically unwell, feeling faint, and has lost everything. (Students can evaluate Shylock's blame based on his vengeful nature and refusal of mercy, or society's prejudice against him).",
+      "marking_breakdown": [
+        {
+          "step": "Reason for Shylock's hurry",
+          "marks": 1
+        },
+        {
+          "step": "Evaluation of blame and reason",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "An Angel in Disguise"
+      ],
+      "question_markdown": "Read the following extract from T.S. Arthur’s short story, ‘An Angel in Disguise’ and answer the questions that follow:\n\n“What is to be done with the children?” That was the chief question now. The dead mother would go underground, and be forever beyond all care or concern of the villagers. But the children must not be left to starve.\n\n(i) Describe the way in which the children’s mother died. What are the factors that led to her death?",
+      "solution_markdown": "The mother (Mrs. Jones) died a sudden death from intoxication and exhaustion, falling down dead in her own doorway in the presence of her children. Factors leading to her death included her chronic alcoholism, harsh life, and physical abuse or neglect.",
+      "marking_breakdown": [
+        {
+          "step": "Description of her death",
+          "marks": 1.5
+        },
+        {
+          "step": "Factors leading to her death",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "An Angel in Disguise"
+      ],
+      "question_markdown": "(ii) How do the people of the village treat the woman before her death? How does their manner change after she dies? What does their behaviour tell us about human nature?",
+      "solution_markdown": "Before her death, the villagers avoided or despised the woman because of her bad temper and drunkenness. After her death, their attitude changed to sympathy and pity for her helpless children. This shows that human nature contains both judgment and inherent compassion in times of crisis.",
+      "marking_breakdown": [
+        {
+          "step": "Treatment before death",
+          "marks": 1
+        },
+        {
+          "step": "Change after death",
+          "marks": 1
+        },
+        {
+          "step": "Insight into human nature",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "An Angel in Disguise"
+      ],
+      "question_markdown": "(iii) Name the woman’s three children. State one fact about each of them that the author mentions at the very beginning of the story.",
+      "solution_markdown": "The children are John, Kate, and Maggie. John was the oldest, stubborn and hardened by neglect; Kate was the middle child, quick-witted and sharp; Maggie was the youngest, sickly, helpless, and confined to her bed due to a spinal injury.",
+      "marking_breakdown": [
+        {
+          "step": "Names of the three children",
+          "marks": 1.5
+        },
+        {
+          "step": "One fact about each child",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "An Angel in Disguise"
+      ],
+      "question_markdown": "(iv) What happens to each of the children after the mother’s funeral?",
+      "solution_markdown": "John was taken by Farmer Jones; Kate was taken by a kind family (Mrs. Ellis); and Maggie, being bedridden and considered a burden, was temporarily left behind until Joe Thompson's wife reluctantly took her in.",
+      "marking_breakdown": [
+        {
+          "step": "Placement of John",
+          "marks": 1
+        },
+        {
+          "step": "Placement of Kate",
+          "marks": 1
+        },
+        {
+          "step": "Placement of Maggie",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (v)",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "An Angel in Disguise"
+      ],
+      "question_markdown": "(v) Which of the three children can be considered the ‘Angel in Disguise’? What does the term ‘disguise’ refer to in the context of this story? How does the child’s arrival transform the home she enters?",
+      "solution_markdown": "Maggie is the 'Angel in Disguise'. The term 'disguise' refers to her helpless, bedridden, and seemingly burdensome form that masks her true blessing. Her arrival transforms the cold, childless, and bitter home of Joe and Jane Thompson into a warm, loving, and united family.",
+      "marking_breakdown": [
+        {
+          "step": "Identify the child as Maggie",
+          "marks": 1
+        },
+        {
+          "step": "Explain 'disguise'",
+          "marks": 1
+        },
+        {
+          "step": "Transformation of the home",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "Read the following extract from Ray Bradbury’s short story, ‘All Summer in a Day’ and answer the questions that follow:\n\n“Margot”\nThey stood as if someone had driven them like so many stakes into the floor. They looked at each other and then looked away. They glanced out at the world that was raining now and raining and raining steadily. They could not meet each other’s glances. Their faces were solemn and pale. They looked at their hands and feet, their faces down.\n\n(i) Who is Margot? How does the author describe her?",
+      "solution_markdown": "Margot is a nine-year-old girl who recently moved from Earth to Venus. She is described as a very frail, pale girl who looked like an old photograph washed out by white paint, speaking in a faint voice and remembering the sun vividly.",
+      "marking_breakdown": [
+        {
+          "step": "Who is Margot",
+          "marks": 1
+        },
+        {
+          "step": "Description of Margot",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "(ii) Who are ‘They’? Where do they live? Mention any one reality of the planet on which they live.",
+      "solution_markdown": "'They' are the school children on Venus. They live on the planet Venus, where it rains continuously for seven years, with the sun appearing for only one hour once every seven years.",
+      "marking_breakdown": [
+        {
+          "step": "Identify 'They'",
+          "marks": 1
+        },
+        {
+          "step": "Where they live",
+          "marks": 1
+        },
+        {
+          "step": "One reality of Venus",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "(iii) What two words would you use to describe what the children were experiencing in the above extract? Why does the mention of Margot’s name affect them in this way?",
+      "solution_markdown": "Guilt and remorse. The mention of Margot affects them because they suddenly realize the cruelty of what they have done by locking her in a closet, missing the one hour of sunshine they had all eagerly awaited.",
+      "marking_breakdown": [
+        {
+          "step": "Two words describing the experience",
+          "marks": 1.5
+        },
+        {
+          "step": "Reason for the reaction",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "(iv) What event had the children awaited eagerly that day? What made this event special? Why did this event mean so much to Margot in particular?",
+      "solution_markdown": "The children awaited the appearance of the sun after seven years of continuous rain. It was special because it lasted for only one hour. It meant the most to Margot because she remembered the warmth and brightness of the sun from her life on Earth before moving to Venus.",
+      "marking_breakdown": [
+        {
+          "step": "The event awaited",
+          "marks": 1
+        },
+        {
+          "step": "What made it special",
+          "marks": 1
+        },
+        {
+          "step": "Why it mattered to Margot",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (v)",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "(v) What is the central theme of Bradbury’s story, ‘All Summer in a Day’? What important lesson have the children learnt from this experience? Why do you suppose the story is said to end on a note of hope?",
+      "solution_markdown": "The central theme is cruelty, bullying, and the harshness of human nature born of jealousy and isolation. The children learn empathy and the heavy cost of cruelty. The story ends on a note of hope because they open the door to release Margot, symbolizing redemption, regret, and the possibility of healing.",
+      "marking_breakdown": [
+        {
+          "step": "Central theme",
+          "marks": 1.5
+        },
+        {
+          "step": "Lesson learnt",
+          "marks": 1
+        },
+        {
+          "step": "Note of hope",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (i)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Daffodils"
+      ],
+      "question_markdown": "Read the following extract from William Wordsworth’s poem, ‘Daffodils’ and answer the questions that follow:\n\nWhen all at once I saw a crowd,\nA host, of golden daffodils;\nBeside the lake, beneath the trees,\nFluttering and dancing in the breeze.\n\n(i) Wordsworth uses the words, ‘wandered’ and ‘lonely’ to describe himself in the opening lines of the poem. What mood do these words convey? What led to a change in his mood?",
+      "solution_markdown": "The words convey a mood of isolation, sadness, and aimlessness. His mood changed completely when he suddenly caught sight of the large host of golden daffodils dancing by the lake.",
+      "marking_breakdown": [
+        {
+          "step": "Mood conveyed by the words",
+          "marks": 1.5
+        },
+        {
+          "step": "What led to the change",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Daffodils"
+      ],
+      "question_markdown": "(ii) How does Wordsworth describe the sight that met his eyes? Give a brief description of what the poet saw.",
+      "solution_markdown": "Wordsworth saw a vast crowd or host of golden daffodils growing beside the lake and beneath the trees, fluttering and dancing in the gentle breeze.",
+      "marking_breakdown": [
+        {
+          "step": "Description of the sight",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (iii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Daffodils"
+      ],
+      "question_markdown": "(iii) To what does the poet compare this sight? How is this comparison appropriate?",
+      "solution_markdown": "The poet compares the daffodils to the stars that shine and twinkle on the milky way. The comparison is appropriate because the countless flowers stretched continuously like stars in the galaxy, shining bright and countless.",
+      "marking_breakdown": [
+        {
+          "step": "Comparison made",
+          "marks": 1
+        },
+        {
+          "step": "Appropriateness of the comparison",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (iv)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Daffodils"
+      ],
+      "question_markdown": "(iv) What does the poet mean when he says, ‘Ten thousand saw I at a glance’? Find two other words in the given extract that create the impression of large numbers.",
+      "solution_markdown": "The poet means that he saw an innumerably large number of daffodils all at once. Two other words from the extract are ‘crowd’ and ‘host’.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of the line",
+          "marks": 1
+        },
+        {
+          "step": "Two words indicating large numbers",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6 (v)",
+      "section": "D",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Daffodils"
+      ],
+      "question_markdown": "(v) What immediate effect did this sight have on Wordsworth? How did it affect him in the long-term? What does this poem tell us about Wordsworth’s attitude to Nature?",
+      "solution_markdown": "Immediately, it filled his heart with immense joy, pleasure, and wealth of spirit. In the long term, whenever he lay on his couch in vacant or pensive mood, the memory flashed upon his inward eye, bringing solace and joy. The poem shows Wordsworth's deep reverence, love, and spiritual connection with Nature.",
+      "marking_breakdown": [
+        {
+          "step": "Immediate effect",
+          "marks": 1
+        },
+        {
+          "step": "Long-term effect",
+          "marks": 1.5
+        },
+        {
+          "step": "Attitude towards Nature",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (i)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "Read the following extract from Maya Angelou’s poem, ‘I Know Why the Caged Bird Sings’ and answer the questions that follow:\n\nBut a caged bird stands on the grave of dreams\nhis shadow shouts on a nightmare scream\nhis wings are clipped and his feet are tied\nso he opens his throat to sing.\n\n(i) How does Angelou describe the state of the free bird in the opening lines of the poem?",
+      "solution_markdown": "In the earlier stanza (contextual to the poem), the free bird leaps on the back of the wind, floats downstream, dips his wing in orange sun rays, and claims the sky as his own, representing absolute freedom.",
+      "marking_breakdown": [
+        {
+          "step": "Description of the free bird",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "(ii) Give a brief description of the caged bird’s physical and mental condition.",
+      "solution_markdown": "Physically, the caged bird's wings are clipped and its feet are tied. Mentally, it is trapped, suffers from nightmares, experiences despair (‘grave of dreams’), yet remains defiant and hopeful.",
+      "marking_breakdown": [
+        {
+          "step": "Physical condition",
+          "marks": 1.5
+        },
+        {
+          "step": "Mental condition",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (iii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "(iii) Explain the phrase, ‘grave of dreams’ in your own words. What does the caged bird sing about?",
+      "solution_markdown": "The phrase ‘grave of dreams’ signifies the death of all hopes, aspirations, and freedom. The caged bird sings of freedom, unknown things, and things longed for still.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of 'grave of dreams'",
+          "marks": 1.5
+        },
+        {
+          "step": "What the caged bird sings about",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (iv)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "(iv) The ‘free bird’ and the ‘caged bird’ in the poem represent different groups of people. Name them. Name any one group of people that you would call ‘caged birds’ in today’s world.",
+      "solution_markdown": "The 'free bird' represents the privileged, dominant class (or white people), while the 'caged bird' represents the oppressed, marginalized, or discriminated against (such as African Americans). In today's world, refugees or victims of discrimination can be called 'caged birds'.",
+      "marking_breakdown": [
+        {
+          "step": "Representation of free and caged birds",
+          "marks": 2
+        },
+        {
+          "step": "Valid example of caged birds today",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7 (v)",
+      "section": "D",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "(v) What does the title of poem, ‘I Know Why the Caged Bird Sings’, tell us about Maya Angelou’s life? Mention two ways in which the world of the caged bird differs from that of the free bird.",
+      "solution_markdown": "The title reflects Maya Angelou's own life experiences of racial discrimination, marginalization, and adversity, and how she found her voice through expression. The free bird experiences open skies, boundless freedom, and ease, whereas the caged bird is confined, restricted by clipped wings and tied feet, and sings out of sorrow and longing.",
+      "marking_breakdown": [
+        {
+          "step": "Connection to Angelou's life",
+          "marks": 1.5
+        },
+        {
+          "step": "Two differences between their worlds",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

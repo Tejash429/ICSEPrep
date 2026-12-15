@@ -1,0 +1,33 @@
+{
+  "subject_slug": "english-literature",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Antonio's Sadness"
+      ],
+      "question_markdown": "Describe Antonio’s mood at the beginning of this scene. State any two reasons that Antonio’s friends, who were present, gave to explain his mood.",
+      "solution_markdown": "Antonio is sad, melancholy, and depressed at the beginning of the scene. His friends Salerio and Solanio suggest that his mind is tossed on the ocean, worried about his merchant ventures (argosies with portly sail), or that he is in love.",
+      "marking_breakdown": [
+        {
+          "step": "Description of Antonio's mood",
+          "marks": 1
+        },
+        {
+          "step": "Two reasons given by friends",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Students often confuse Salerio and Solanio's guesses with Antonio's own confession of his sadness.",
+      "mcq_options": []
+    }
+  ]
+}

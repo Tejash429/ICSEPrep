@@ -1,0 +1,605 @@
+{
+  "subject_slug": "biology",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Absorption by roots",
+        "Excretory system",
+        "Nervous system",
+        "Endocrine system",
+        "Population Pollution Evolution"
+      ],
+      "question_markdown": "(a) Name the following: [5]\n(i) The process by which root hairs absorb water from the soil.\n(ii) The organ which produces urea.\n(iii) The kind of lens required to correct Myopia.\n(iv) The pituitary hormone which stimulates contraction of uterus during child birth.\n(v) The international health organisation which educates people in accident prevention.",
+      "solution_markdown": "(i) Osmosis (specifically endosmosis)\n(ii) Liver\n(iii) Concave lens\n(iv) Oxytocin\n(v) Red Cross (or WHO)",
+      "marking_breakdown": [
+        {
+          "step": "Each correct answer",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Health organizations",
+        "Absorption by roots",
+        "Reproductive system",
+        "Cell cycle division"
+      ],
+      "question_markdown": "(b) Choose the correct answer from each of the four options given below: [5]\n(i) The prime source of chlorofluorocarbons is:\nA. Vehicular emissions\nB. Industrial effluents\nC. Domestic sewage\nD. Refrigeration equipments\n(ii) Penicillin obtained from a fungus is:\nA. Antibiotic\nB. Antiseptic\nC. Antibody\nD. Antiserum\n(iii) Marine fish when placed in tap water bursts because of:\nA. Endosmosis\nB. Exosmosis\nC. Diffusion\nD. Plasmolysis\n(iv) Surgical method of sterilization in a woman involves cutting and tying of:\nA. Ureter\nB. Uterus\nC. Urethra\nD. Oviduct\n(v) Synthesis phase in the cell cycle is called so, because of the synthesis of more:\nA. RNA\nB. RNA and proteins\nC. DNA\nD. Glucose",
+      "solution_markdown": "(i) D. Refrigeration equipments\n(ii) A. Antibiotic\n(iii) A. Endosmosis\n(iv) D. Oviduct\n(v) C. DNA",
+      "marking_breakdown": [
+        {
+          "step": "Each correct MCQ option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Vehicular emissions",
+          "is_correct": false,
+          "explanation": "Vehicular emissions release carbon monoxide, NOx, etc."
+        },
+        {
+          "label": "B",
+          "option_text": "Industrial effluents",
+          "is_correct": false,
+          "explanation": "Industrial effluents cause water pollution."
+        },
+        {
+          "label": "C",
+          "option_text": "Domestic sewage",
+          "is_correct": false,
+          "explanation": "Domestic sewage causes organic water pollution."
+        },
+        {
+          "label": "D",
+          "option_text": "Refrigeration equipments",
+          "is_correct": true,
+          "explanation": "CFCs are primarily used as refrigerants and propellants."
+        },
+        {
+          "label": "A",
+          "option_text": "Antibiotic",
+          "is_correct": true,
+          "explanation": "Penicillin is an antibiotic derived from Penicillium fungus."
+        },
+        {
+          "label": "B",
+          "option_text": "Antiseptic",
+          "is_correct": false,
+          "explanation": "Antiseptics are applied on living tissues."
+        },
+        {
+          "label": "C",
+          "option_text": "Antibody",
+          "is_correct": false,
+          "explanation": "Antibodies are proteins produced by B-lymphocytes."
+        },
+        {
+          "label": "D",
+          "option_text": "Antiserum",
+          "is_correct": false,
+          "explanation": "Antiserum contains antibodies."
+        },
+        {
+          "label": "A",
+          "option_text": "Endosmosis",
+          "is_correct": true,
+          "explanation": "Tap water is hypotonic compared to marine fish body fluids, leading to rapid endosmosis and bursting."
+        },
+        {
+          "label": "B",
+          "option_text": "Exosmosis",
+          "is_correct": false,
+          "explanation": "Exosmosis would cause cell shrinkage."
+        },
+        {
+          "label": "C",
+          "option_text": "Diffusion",
+          "is_correct": false,
+          "explanation": "Movement of water is specifically osmosis."
+        },
+        {
+          "label": "D",
+          "option_text": "Plasmolysis",
+          "is_correct": false,
+          "explanation": "Plasmolysis occurs in plant cells."
+        },
+        {
+          "label": "A",
+          "option_text": "Ureter",
+          "is_correct": false,
+          "explanation": "Ureter connects kidney to urinary bladder."
+        },
+        {
+          "label": "B",
+          "option_text": "Uterus",
+          "is_correct": false,
+          "explanation": "Uterus is the site of gestation."
+        },
+        {
+          "label": "C",
+          "option_text": "Urethra",
+          "is_correct": false,
+          "explanation": "Urethra is the urinary passage."
+        },
+        {
+          "label": "D",
+          "option_text": "Oviduct",
+          "is_correct": true,
+          "explanation": "Tubectomy involves cutting and tying the oviducts (fallopian tubes)."
+        },
+        {
+          "label": "A",
+          "option_text": "RNA",
+          "is_correct": false,
+          "explanation": "RNA is synthesized throughout interphase."
+        },
+        {
+          "label": "B",
+          "option_text": "RNA and proteins",
+          "is_correct": false,
+          "explanation": "Proteins are largely synthesized in G1 and G2."
+        },
+        {
+          "label": "C",
+          "option_text": "DNA",
+          "is_correct": true,
+          "explanation": "Synthesis phase (S-phase) is characterized by DNA replication."
+        },
+        {
+          "label": "D",
+          "option_text": "Glucose",
+          "is_correct": false,
+          "explanation": "Glucose is not synthesized in the cell cycle."
+        }
+      ]
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive system",
+        "Nervous system",
+        "Cell cycle division",
+        "Photosynthesis"
+      ],
+      "question_markdown": "(c) The statements given below are incorrect. Rewrite the correct statement by changing the underlined words of the statements. [5]\n(i) The Graafian follicle, after ovulation turns into a hormone producing tissue called $\\underline{\\text{Corpus callosum}}$.\n(ii) Deafness is caused due to the rupturing of the $\\underline{\\text{Pinna}}$.\n(iii) Gyri and Sulci are the folds of $\\underline{\\text{Cerebellum}}$.\n(iv) Free movement of solutes in and out of the cell takes place across the $\\underline{\\text{cell membrane}}$.\n(v) The solvent used to dissolve the chlorophyll pigments while testing a leaf for starch is $\\underline{\\text{Soda lime}}$.",
+      "solution_markdown": "(i) Corpus luteum\n(ii) Tympanum (Eardrum)\n(iii) Cerebrum\n(iv) Diffusion (or Cell wall for free movement of solutes without selection)\n(v) Methylated spirit / Alcohol",
+      "marking_breakdown": [
+        {
+          "step": "Each correct statement rewrite",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory system",
+        "Nervous system",
+        "Reproductive system",
+        "Population Pollution Evolution"
+      ],
+      "question_markdown": "(d) Given below are sets of five terms each. Rewrite the terms in correct order in a logical sequence. [5]\n(i) Fibrin, Platelets, Thromboplastin, Fibrinogen, Thrombin.\n(ii) Cochlea, Malleus, Pinna, Stapes, Incus.\n(iii) Receptor, Spinal cord, Effector, Motor neuron, Sensory neuron.\n(iv) Uterus, Parturition, Fertilisation, Gestation, Implantation.\n(v) Caterpillar, Snake, Owl, Frog, Green leaves.",
+      "solution_markdown": "(i) Platelets $\\rightarrow$ Thromboplastin $\\rightarrow$ Thrombin $\\rightarrow$ Fibrinogen $\\rightarrow$ Fibrin\n(ii) Pinna $\\rightarrow$ Malleus $\\rightarrow$ Incus $\\rightarrow$ Stapes $\\rightarrow$ Cochlea\n(iii) Receptor $\\rightarrow$ Sensory neuron $\\rightarrow$ Spinal cord $\\rightarrow$ Motor neuron $\\rightarrow$ Effector\n(iv) Fertilisation $\\rightarrow$ Implantation $\\rightarrow$ Gestation $\\rightarrow$ Uterus (Wait: Fertilisation $\\rightarrow$ Implantation $\\rightarrow$ Gestation $\\rightarrow$ Parturition)\n(v) Green leaves $\\rightarrow$ Caterpillar $\\rightarrow$ Frog $\\rightarrow$ Snake $\\rightarrow$ Owl",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous system",
+        "Population Pollution Evolution",
+        "Endocrine system",
+        "Genetics",
+        "Excretory system"
+      ],
+      "question_markdown": "(e) Choose the ODD one out of the following terms given and name the CATEGORY to which the others belong: [5]\n(i) Aqueous humour, Vitreous humour, Iris, Central canal\n(ii) Formalin, Iodine, DDT, Lime\n(iii) ACTH, TSH, ADH, FSH\n(iv) Phosphate, RNA, Sugar, Nitrogenous base\n(v) Bile, Urea, Uric acid, Ammonia",
+      "solution_markdown": "(i) Odd: Central canal. Category: Parts of the eye.\n(ii) Odd: Iodine. Category: Disinfectants / Germicides.\n(iii) Odd: ADH. Category: Anterior pituitary hormones (Tropic hormones).\n(iv) Odd: RNA. Category: Components of a nucleotide.\n(v) Odd: Bile. Category: Nitrogenous excretory wastes.",
+      "marking_breakdown": [
+        {
+          "step": "Correct odd one and category for each",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Nervous system",
+        "Cell cycle division",
+        "Reproductive system"
+      ],
+      "question_markdown": "(f) Given below are groups of terms. In each group the first pair indicates the relationship between the two terms. Rewrite and complete the second pair on a similar basis. [5]\n(i) Eye : Optic nerve : : Ear : ____________\n(ii) Cytoplasm : Cytokinesis : : Nucleus : ____________\n(iii) TT : Homozygous : : Tt : ____________\n(iv) Foetus : Amnion : : Heart : ____________\n(v) Adenine : Thymine : : Cytosine : ____________",
+      "solution_markdown": "(i) Auditory nerve\n(ii) Karyokinesis\n(iii) Heterozygous\n(iv) Pericardium\n(v) Guanine",
+      "marking_breakdown": [
+        {
+          "step": "Each correct completed pair",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Endocrine system",
+        "Circulatory system",
+        "Population Pollution Evolution"
+      ],
+      "question_markdown": "(g) Match the items given in Column A with the most appropriate ones in Column B and rewrite the correct matching pairs. [5]\nColumn A:\n1. Sacculus\n2. Birth rate\n3. DNA and histones\n4. Euro norms\n5. Diabetes mellitus\nColumn B:\n— dynamic body balance\n— Hyperglycemia\n— Hypoglycemia\n— Natality\n— static body balance\n— vehicular standards\n— nucleosome",
+      "solution_markdown": "1. Sacculus — static body balance\n2. Birth rate — Natality\n3. DNA and histones — nucleosome\n4. Euro norms — vehicular standards\n5. Diabetes mellitus — Hyperglycemia",
+      "marking_breakdown": [
+        {
+          "step": "Each correct pair",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(h)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "endocrinesystem",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine system"
+      ],
+      "question_markdown": "(h) The diagram given below represents the location and structure of an endocrine gland. Study the same and answer the questions that follow: [5]\n(i) Name the endocrine gland shown in the diagram.\n(ii) Name the secretion of the gland which regulates basal metabolism.\n(iii) Name the mineral element required for the synthesis of the above mentioned hormone.\n(iv) Name the disease caused due to undersecretion of the above mentioned hormone in children.\n(v) Name the disease caused due to hypersecretion of the above mentioned hormone.",
+      "solution_markdown": "(i) Thyroid gland\n(ii) Thyroxine\n(iii) Iodine\n(iv) Cretinism\n(v) Exophthalmic goitre",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "cell-cycle-division",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell cycle division"
+      ],
+      "question_markdown": "Question 2\n(a) Study the diagram given below which represents a stage during the mitotic cell division and answer the questions that follow: [5]\n(i) Identify the stage giving suitable reasons.\n(ii) Name the parts numbered 1 and 2.\n(iii) What is the technical term for the division of nucleus?\n(iv) Mention the stage that comes before the stage shown in the diagram. Draw a neat labelled diagram of the stage mentioned.\n(v) Which is the cell division that results in half the number of chromosomes in daughter cells?",
+      "solution_markdown": "(i) Telophase: Two daughter nuclei are formed, chromosomes uncoil, nuclear membrane reappears.\n(ii) 1: Daughter chromosome / Chromatid, 2: Nuclear membrane / Nucleolus.\n(iii) Karyokinesis.\n(iv) Anaphase. (Diagram of anaphase showing chromatids moving to opposite poles to be drawn).\n(v) Meiosis.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Absorption by roots",
+        "Population Pollution Evolution",
+        "Circulatory system",
+        "Excretory system",
+        "Photosynthesis"
+      ],
+      "question_markdown": "(b) Differentiate between the following pairs on the basis of what is mentioned in brackets: [5]\n(i) Active Transport and Diffusion [significance in plants]\n(ii) Demography and Population density [Definition]\n(iii) Antibiotic and Antibody [Source]\n(iv) Renal cortex and Renal medulla [Parts of the nephrons present]\n(v) NADP and ATP [Expand the abbreviation]",
+      "solution_markdown": "(i) Active Transport: Absorbs minerals against concentration gradient. Diffusion: Passive movement of ions along concentration gradient.\n(ii) Demography: Statistical study of human population. Population density: Number of individuals living per square kilometer at a given time.\n(iii) Antibiotic: Obtained from microorganisms (fungi/bacteria). Antibody: Produced by white blood cells (lymphocytes) in the body.\n(iv) Renal cortex: Contains Malpighian corpuscles (Bowman's capsule and glomerulus) and proximal/distal convoluted tubules. Renal medulla: Contains loops of Henle and collecting ducts.\n(v) NADP: Nicotinamide Adenine Dinucleotide Phosphate. ATP: Adenosine Triphosphate.",
+      "marking_breakdown": [
+        {
+          "step": "Each distinction correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "absorption-by-roots",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Absorption by roots"
+      ],
+      "question_markdown": "Question 3\n(a) The diagram given below represents a plant cell after being placed in a strong sugar solution. Study the diagram and answer the questions that follow: [5]\n(i) What is the state of the cell shown in the diagram?\n(ii) Name the structure that acts as a selectively permeable membrane.\n(iii) Label the parts numbered 1 to 4 in the diagram.\n(iv) How can the above cell be brought back to its original condition? Mention the scientific term for the recovery of the cell.\n(v) State any two features of the above plant cell which is not present in animal cells.",
+      "solution_markdown": "(i) Plasmolysed state.\n(ii) Plasma membrane / Cell membrane (along with cytoplasm/tonoplast).\n(iii) 1: Cell wall, 2: Vacuole, 3: Nucleus, 4: Cytoplasm.\n(iv) By placing it in pure water / hypotonic solution. Term: Deplasmolysis.\n(v) Presence of cell wall and large central vacuole (plastids also acceptable).",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population Pollution Evolution"
+      ],
+      "question_markdown": "(b) Given below is a representation of a kind of pollution. Study the same and answer the questions that follow: [5]\n(i) Name the kind of pollution.\n(ii) List any three common sources of this pollution.\n(iii) Mention three harmful effects of this pollution on human health.\n(iv) Explain the term ‘Pollutant’.\n(v) Name two soil pollutants.",
+      "solution_markdown": "(i) Noise pollution.\n(ii) Loudspeakers, factory machinery, aircraft/jets, bursting crackers.\n(iii) Loss of hearing, high blood pressure, nervousness/irritation, headache.\n(iv) Pollutant: Any substance added to the environment that causes undesirable changes/harm.\n(v) Plastics, chemical fertilizers, pesticides (DDT), industrial waste.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis"
+      ],
+      "question_markdown": "Question 4\n(a) The diagrams given below represent the relationship between a mouse and a physiological process that occurs in green plants. Study the diagrams and answer the questions that follow: [5]\n(i) Name the physiological process occurring in the green plant that has kept the mouse alive.\n(ii) Explain the physiological process mentioned above.\n(iii) Why did the mouse die in bell jar B?\n(iv) What is the significance of the process as stated in (i) for life on earth.\n(v) Represent the above mentioned physiological process in the form of a chemical equation.",
+      "solution_markdown": "(i) Photosynthesis.\n(ii) Process by which green plants manufacture glucose from carbon dioxide and water in the presence of sunlight and chlorophyll, releasing oxygen.\n(iii) The mouse died due to lack of oxygen and excess carbon dioxide produced by the burning candle and respiration of the mouse.\n(iv) It provides oxygen for respiration of all living organisms and food/organic matter for life on earth.\n(v) $6CO_2 + 12H_2O \\xrightarrow[Chlorophyll]{Sunlight} C_6H_{12}O_6 + 6H_2O + 6O_2$",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous system",
+        "Endocrine system",
+        "Reproductive system"
+      ],
+      "question_markdown": "(b) Mention the exact location of the following: [5]\n(i) Prostate gland\n(ii) Myelin sheath\n(iii) Islets of Langerhans\n(iv) Semi-circular canals\n(v) Eustachian tube",
+      "solution_markdown": "(i) Prostate gland: Surrounds the urethra near the base of the urinary bladder in human males.\n(ii) Myelin sheath: Around the axon of a nerve fibre.\n(iii) Islets of Langerhans: Embedded in the pancreas.\n(iv) Semi-circular canals: Inner ear.\n(v) Eustachian tube: Connects the middle ear to the pharynx.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive system"
+      ],
+      "question_markdown": "Question 5\n(a) The diagram shown below is the longitudinal section of a testis of man. Study it carefully and answer the questions that follow: [5]\n(i) Label the parts numbered 1 to 3 in the diagram.\n(ii) In which part of the testis are the sperms produced?\n(iii) State the functions of the parts labelled 1 and 3 in the diagram.\n(iv) Name the cells that secrete Testosterone.\n(v) Draw a neat, labelled diagram of a sperm.",
+      "solution_markdown": "(i) 1: Sperm duct (Vas deferens), 2: Epididymis, 3: Testis / Seminiferous tubules.\n(ii) Seminiferous tubules.\n(iii) 1: Carries sperms from epididymis to urethra. 3: Produces sperms and testosterone.\n(iv) Leydig cells (Interstitial cells).\n(v) (Diagram of human sperm showing head, middle piece, tail, acrosome, nucleus).",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population Pollution Evolution",
+        "Endocrine system",
+        "Transpiration",
+        "Excretory system",
+        "Circulatory system"
+      ],
+      "question_markdown": "(b) Give biological reasons for the following statements: [5]\n(i) Some women have facial hair like beard and moustache.\n(ii) Cutting of trees should be discouraged.\n(iii) In some xerophytes leaves are modified into spines.\n(iv) There is frequent urination in winter than in summer.\n(v) The left ventricle of the heart has a thicker wall than the right ventricle.",
+      "solution_markdown": "(i) Due to hypersecretion of adrenal cortex (adrenal virilism / abnormal testosterone secretion in females).\n(ii) Trees help in maintaining oxygen-carbon dioxide balance, preventing soil erosion, and promoting rainfall.\n(iii) To reduce transpiration (water loss).\n(iv) In winter, sweating is absent/minimal, so excess water is eliminated through urine.\n(v) Left ventricle has to pump blood to all parts of the body (systemic circulation), requiring higher pressure and greater muscular force than the right ventricle which pumps blood only to the lungs.",
+      "marking_breakdown": [
+        {
+          "step": "Each scientific reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory system"
+      ],
+      "question_markdown": "Question 6\n(a) The diagram given below represents a section of the human heart. Answer the questions that follow: [5]\n(i) Which parts of heart are in the diastolic phase? Give a reason to support your answer.\n(ii) Label the parts numbered 1 and 2 in the diagram. What type of blood flows through them?\n(iii) What causes the heart sounds ‘LUBB’ and ‘DUP’?\n(iv) Name the blood vessels that supply oxygenated blood to the heart muscles.\n(v) Draw neat labelled diagrams of a cross section of an artery and a vein.",
+      "solution_markdown": "(i) Auricles (or ventricles depending on phase shown, usually atria are in diastole when filling/ventricles contract; looking at arrows pointing into ventricles or general cardiac cycle: during joint diastole all chambers are relaxed). Let's accept: Atria/Ventricles as per standard textbook key.\n(ii) 1: Superior vena cava / Aorta (Deoxygenated / Oxygenated blood respectively based on exact pointer), 2: Bicuspid/Mitral valve or Tricuspid valve.\n(iii) LUBB: Closing of atrioventricular (AV) valves. DUP: Closing of semilunar valves.\n(iv) Coronary arteries.\n(v) (Drawings of cross-section of artery with thick muscular wall and narrow lumen, and vein with thin wall and wider lumen).",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Reproductive system",
+        "Transpiration",
+        "Circulatory system",
+        "Population Pollution Evolution"
+      ],
+      "question_markdown": "(b) Give appropriate biological / technical terms for the following: [5]\n(i) The type of immunity that exists in our body due to our genetic makeup.\n(ii) The suppressed allele of a gene.\n(iii) The accessory gland in human males whose secretion activates the sperms.\n(iv) An apparatus that measures the rate of water uptake in a cut shoot due to transpiration.\n(v) The kind of twins formed from two fertilised eggs.\n(vi) A pair of corresponding chromosomes of the same size and shape, one from each parent.\n(vii) The mild chemical substance which when applied on the body kills germs.\n(viii) The type of waste generated in hospitals and pathological laboratories.\n(ix) The antiseptic substance in tears.\n(x) Cellular components of blood containing haemoglobin.",
+      "solution_markdown": "(i) Innate immunity (natural immunity)\n(ii) Recessive allele\n(iii) Prostate gland / Seminal vesicle / Cowper's gland (Prostate or Seminal vesicle)\n(iv) Ganong's potometer\n(v) Fraternal twins (Dizygotic twins)\n(vi) Homologous chromosomes\n(vii) Antiseptic\n(viii) Biomedical waste (Hazardous hospital waste)\n(ix) Lysozyme\n(x) Red blood cells (Erythrocytes)",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct term (total 10 items = 5 marks)",
+          "marks": 0.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics"
+      ],
+      "question_markdown": "Question 7\n(a) In a homozygous pea plant, axial flowers (A) are dominant over terminal flowers (a). [5]\n(i) What is the phenotype and genotype of the F1 generation if a plant bearing pure axial flowers is crossed with a plant bearing pure terminal flowers?\n(ii) Draw a Punnett square board to show the gametes and offsprings when both the parent plants are heterozygous for axial flowers.\n(iii) What is the phenotypic ratio and genotypic ratio of the above cross shown in (ii).\n(iv) State Mendel’s Law of Dominance.\n(v) Name two genetic disorders commonly seen in human males.",
+      "solution_markdown": "(i) Phenotype: Axial flowers, Genotype: Aa (Heterozygous axial).\n(ii) Punnett square for $Aa \\times Aa$:\n- Gametes: A, a and A, a\n- Offsprings: AA, Aa, Aa, aa.\n(iii) Phenotypic ratio: 3:1 (Axial : Terminal), Genotypic ratio: 1:2:1 ($AA : Aa : aa$).\n(iv) Law of Dominance: Out of a pair of contrasting alleles, only one is able to express itself (dominant) while the other remains suppressed (recessive) in an heterozygous individual.\n(v) Haemophilia and Colour blindness.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous system"
+      ],
+      "question_markdown": "(b) The diagram given below is an external view of the human brain. Study the same and answer the questions that follow: [5]\n(i) Name the parts labelled A, B and C in the diagram.\n(ii) State the main functions of the parts labelled A and B.\n(iii) What are the structural and functional units of the brain? How are the parts of these units arranged in A and C?\n(iv) Mention the collective term for the membranes covering the brain.\n(v) What is the function of Cerebrospinal fluid?",
+      "solution_markdown": "(i) A: Cerebrum, B: Cerebellum, C: Medulla oblongata.\n(ii) A (Cerebrum): Controls voluntary actions, memory, intelligence, reasoning, and sensory perceptions. B (Cerebellum): Maintains balance and posture, and coordinates muscular activity.\n(iii) Units: Neurons. Arrangement in A (Cerebrum): Cytons (grey matter) are on the outside (cortex) and axons (white matter) are on the inside. Arrangement in C (Medulla): Grey matter is inside and white matter is outside.\n(iv) Meninges.\n(v) Acts as a shock absorber and protects the brain from mechanical injury; provides nutrients and oxygen.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

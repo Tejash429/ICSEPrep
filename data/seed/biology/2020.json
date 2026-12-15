@@ -1,0 +1,508 @@
+{
+  "subject_slug": "biology",
+  "year": 2020,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Cell Cycle and Cell Division",
+        "Circulatory System",
+        "Excretory System",
+        "Nervous System"
+      ],
+      "question_markdown": "Name the following:\n(i) The process of transformation of several glucose molecules into one molecule of starch.\n(ii) The point of attachment of two chromatids.\n(iii) The iron containing pigment in erythrocytes.\n(iv) The duct which transports urine from the kidney to the urinary bladder.\n(v) The part of the brain which is concerned with memory.",
+      "solution_markdown": "(i) Polymerisation\n(ii) Centromere\n(iii) Haemoglobin\n(iv) Ureter\n(v) Cerebrum",
+      "marking_breakdown": [
+        {
+          "step": "Each correct answer",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Absorption by Roots",
+        "Photosynthesis",
+        "Population Pollution Evolution"
+      ],
+      "question_markdown": "Explain the following terms:\n(i) Allele\n(ii) Diffusion\n(iii) Photolysis\n(iv) Phenotype\n(v) Population density",
+      "solution_markdown": "(i) **Allele**: Alternative forms of a gene occupying the same locus on homologous chromosomes.\n(ii) **Diffusion**: The free movement of molecules of a substance (solid, liquid or gas) from a region of higher concentration to a region of lower concentration when they are in direct contact.\n(iii) **Photolysis**: The splitting of water molecules into hydrogen ions and oxygen in the presence of light and chlorophyll during the light-dependent phase of photosynthesis.\n(iv) **Phenotype**: The observable physical or biochemical characteristics of an organism, determined by its genotype and environment.\n(v) **Population density**: The number of individuals of a population per unit area at a given time.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct definition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Nervous System",
+        "Circulatory System",
+        "Excretory System",
+        "Reproductive System"
+      ],
+      "question_markdown": "Given below are certain groups of terms. In each group the first pair indicates a relationship between the two terms. Rewrite and complete the second pair on a similar basis.\nExample: Cytoplasm : Cytokinesis :: Nucleus : Karyokinesis.\n(i) Widening of hips: Oestrogen :: Deepening of voice in males : __________.\n(ii) Brain : Meninges :: Heart : __________.\n(iii) Insulin : Beta-cells :: Glucagon : _____________.\n(iv) Kidney: Renal artery :: Liver : _____________.\n(v) Uterus : Implantation :: Fallopian tube : __________.",
+      "solution_markdown": "(i) Testosterone\n(ii) Pericardium\n(iii) Alpha-cells\n(iv) Hepatic artery\n(v) Fertilization",
+      "marking_breakdown": [
+        {
+          "step": "Each correct pair completion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Absorption by Roots",
+        "Nervous System",
+        "Population Pollution Evolution",
+        "Circulatory System"
+      ],
+      "question_markdown": "Given below are sets of five terms each. Rewrite the terms in correct order in a logical sequence beginning with the first word that is underlined:\n(i) Stimulus, Response, Receptor, Effector, Spinal cord.\n(ii) Root hair, Endodermis, Epidermis, Xylem, Cortex.\n(iii) Conjunctiva, Yellow spot, Pupil, Vitreous Humour, Aqueous Humour.\n(iv) Australopithecus, Cro-Magnon Man, Homo erectus, Neanderthal Man, Homo sapiens.\n(v) Artery, Capillaries, Venule, Vein, Arteriole.",
+      "solution_markdown": "(i) Stimulus $\\rightarrow$ Receptor $\\rightarrow$ Spinal cord $\\rightarrow$ Effector $\\rightarrow$ Response\n(ii) Root hair $\\rightarrow$ Epidermis $\\rightarrow$ Cortex $\\rightarrow$ Endodermis $\\rightarrow$ Xylem\n(iii) Conjunctiva $\\rightarrow$ Aqueous Humour $\\rightarrow$ Pupil $\\rightarrow$ Vitreous Humour $\\rightarrow$ Yellow spot\n(iv) Australopithecus $\\rightarrow$ Homo erectus $\\rightarrow$ Neanderthal Man $\\rightarrow$ Cro-Magnon Man $\\rightarrow$ Homo sapiens\n(v) Artery $\\rightarrow$ Arteriole $\\rightarrow$ Capillaries $\\rightarrow$ Venule $\\rightarrow$ Vein",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Circulatory System",
+        "Nervous System",
+        "Excretory System"
+      ],
+      "question_markdown": "Choose the correct answer from the four options given below:\n(i) The fusion of the sperm and ovum is termed as:\n(ii) Agranulocytes are:\n(iii) Which of the following is not a natural reflex action?\n(iv) The structural and functional units of excretion in the human kidney is the:\n(v) In a human female, ovum consists of:",
+      "solution_markdown": "(i) C. Fertilization\n(ii) A. Lymphocytes, Monocytes\n(iii) C. Salivation at the sight of food\n(iv) D. Nephron\n(v) D. 22 autosomes and 1 X-chromosome",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Reproduction",
+          "is_correct": false,
+          "explanation": "Reproduction is a broad term; fusion specifically is fertilization."
+        },
+        {
+          "label": "B",
+          "option_text": "Development",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "Fertilization",
+          "is_correct": true,
+          "explanation": "Fusion of male and female gametes is fertilization."
+        },
+        {
+          "label": "D",
+          "option_text": "Embryo",
+          "is_correct": false,
+          "explanation": "Embryo is a product of fertilization."
+        }
+      ]
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Chemical Coordination Plants",
+        "Nervous System",
+        "Population Pollution Evolution",
+        "Endocrine System",
+        "Genetics"
+      ],
+      "question_markdown": "Identify the ODD term in each set and name the CATEGORY to which the remaining three belong:\n(i) Auxin, Ethylene, Adrenaline, Cytokinin\n(ii) Tympanum, Ear ossicles, Auditory canal, Pinna\n(iii) Syringes, Soiled dressings, Discarded needles, Household detergents\n(iv) Exophthalmic Goiter, Simple Goitre, Cretinism, Myxoedema\n(v) Adenine, Guanine, Creatinine, Cytosine",
+      "solution_markdown": "(i) Odd term: Adrenaline; Category: Plant hormones.\n(ii) Odd term: Tympanum; Category: Parts of the external ear.\n(iii) Odd term: Household detergents; Category: Biomedical waste.\n(iv) Odd term: Exophthalmic Goiter; Category: Hyposecretion of thyroid hormone.\n(v) Odd term: Creatinine; Category: Nitrogenous bases of DNA/RNA.",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for odd term and 0.5 mark for category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Endocrine System",
+        "Circulatory System",
+        "Photosynthesis",
+        "Transpiration"
+      ],
+      "question_markdown": "Match the items given in column A with the most appropriate ones in Column B and REWRITE the correct matching pairs:\n\n**Column A**\n(i) Biston betularia\n(ii) Testes\n(iii) Clotting of blood\n(iv) Stroma\n(v) Stomata\n\n**Column B**\n- Calcium\n- balance of the body\n- Light independent reaction\n- diffusion of gases\n- gonad\n- Peppered moth\n- Light dependent reaction\n- Chlorophyll",
+      "solution_markdown": "(i) Biston betularia - Peppered moth\n(ii) Testes - gonad\n(iii) Clotting of blood - Calcium\n(iv) Stroma - Light independent reaction\n(v) Stomata - diffusion of gases",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correctly matched pair",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(h)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Chemical Coordination Plants"
+      ],
+      "question_markdown": "The diagram given below represents a plant movement. Answer the following questions:\n(i) Name the tropic movement shown in the diagram.\n(ii) Explain the tropic movement mentioned in (i).\n(iii) Label the part marked 'A'.\n(iv) What is part A attracted to?\n(v) Give an example of a plant which shows Thigmotropism.",
+      "solution_markdown": "(i) Chemotropism (specifically pollen tube growth towards ovule).\n(ii) Chemotropism is the directional growth movement of plant organs in response to a chemical stimulus.\n(iii) A - Pollen tube.\n(iv) Chemical substances secreted by the stigma/style/ovary (or sugars/calcium ions).\n(v) Pea plant / Passion flower / Morning glory (tendrils).",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis"
+      ],
+      "question_markdown": "The diagram given below represents an experiment to prove the importance of a factor in photosynthesis. Answer the questions that follow:\n(i) Which factor is being studied here?\n(ii) What is the purpose of keeping KOH in the flask?\n(iii) Explain the term Photosynthesis.\n(iv) What will you observe when the leaf A is tested for starch?\n(v) Write a well balanced chemical equation for the process of photosynthesis.",
+      "solution_markdown": "(i) Carbon dioxide ($CO_2$) is necessary for photosynthesis.\n(ii) KOH absorbs carbon dioxide from the air inside the flask.\n(iii) Photosynthesis is the process by which green plants manufacture organic food (glucose) from carbon dioxide and water in the presence of sunlight and chlorophyll, releasing oxygen as a byproduct.\n(iv) Leaf A turns brown/yellow (does not turn blue-black), indicating absence of starch as photosynthesis did not occur due to lack of $CO_2$.\n(v) $$6CO_2 + 12H_2O \\xrightarrow[{\\text{Chlorophyll}}]{\\text{Sunlight}} C_6H_{12}O_6 + 6H_2O + 6O_2$$",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System"
+      ],
+      "question_markdown": "The diagram given below represents the simplified pathway of the circulation of blood. Answer the questions that follow:\n(i) Name the blood vessels labelled 1 to 4.\n(ii) Which blood vessel supplies oxygenated blood to the muscles of the heart?\n(iii) What is the importance of blood vessel labelled 5?\n(iv) What is the type of blood circulation that takes place between the heart and the lungs?\n(v) Draw a diagram of the different blood cells as seen in a smear of human blood.",
+      "solution_markdown": "(i) 1: Vena cava / Superior vena cava; 2: Aorta; 3: Pulmonary vein; 4: Pulmonary artery.\n(ii) Coronary artery.\n(iii) Hepatic portal vein: transports nutrient-rich blood from the small intestine to the liver for processing and storage.\n(iv) Pulmonary circulation.\n(v) [Diagram showing Red Blood Cells (biconcave discs), White Blood Cells (neutrophils, lymphocytes, etc. with nuclei), and Platelets].",
+      "marking_breakdown": [
+        {
+          "step": "(i) 1 mark, (ii) 1 mark, (iii) 1 mark, (iv) 1 mark, (v) 1 mark for neat labelled diagram"
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System"
+      ],
+      "question_markdown": "The diagram given below depicts a defect of the human eye which has been corrected by using a suitable lens. Answer the following questions:\n(i) Name the defect that has been corrected. Which type of lens has been used for the correction?\n(ii) Mention one cause for the above defect.\n(iii) Where would the image have formed if the above lens was not used for correction?\n(iv) Name the three concentric layers of the eyeball.\n(v) Draw a neat, labelled diagram of a neuron.",
+      "solution_markdown": "(i) Myopia (Short-sightedness); Concave lens.\n(ii) Elongation of the eyeball from front to back OR excessive curvature of the eye lens.\n(iii) In front of the retina.\n(iv) Sclera, Choroid, Retina.\n(v) [Neat labelled diagram showing dendrons, axon, cell body/cyton, myelin sheath, Schwann cell, nodes of Ranvier, axon terminals].",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population Pollution Evolution",
+        "Photosynthesis",
+        "Nervous System"
+      ],
+      "question_markdown": "Give the biological reasons for the following statements:\n(i) It is advisable to keep green plants in an aquarium.\n(ii) Water pollution is a major cause of concern in our country.\n(iii) We cannot distinguish colours in dim light.\n(iv) Medical discoveries such as antibiotics and vaccinations have indirectly contributed to the sharp rise in human population.\n(v) Homo sapiens sapiens is the most highly evolved form of man.",
+      "solution_markdown": "(i) Green plants release oxygen during photosynthesis which is utilized by aquatic animals for respiration, and they absorb carbon dioxide released by animals.\n(ii) It causes water-borne diseases, renders water unfit for consumption, and destroys aquatic life.\n(iii) Cone cells, which are responsible for color vision, require bright light to function and are insensitive to dim light (unlike rod cells).\n(iv) They have successfully lowered the mortality rate, increased life expectancy, and controlled deadly epidemic diseases.\n(v) They possess a highly developed, large cranial capacity, high intelligence, erect posture, and advanced speech and reasoning capabilities.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System"
+      ],
+      "question_markdown": "The figure given below shows a part of a nephron. Answer the questions that follow:\n(i) In which region of the kidney is the above structure present?\n(ii) Label the parts numbered 1 to 4.\n(iii) What is the technical term for the process that occurs in part 3?\n(iv) Why is fluid X not called urine? Justify your answer.\n(v) Draw a neat, labelled diagram of the urinary system of man.",
+      "solution_markdown": "(i) Cortex\n(ii) 1: Afferent arteriole; 2: Efferent arteriole; 3: Glomerulus; 4: Bowman's capsule.\n(iii) Ultrafiltration.\n(iv) Fluid X (glomerular filtrate) contains useful substances like glucose, amino acids, and water which are yet to be reabsorbed in the renal tubule, whereas true urine is formed after tubular reabsorption and secretion.\n(v) [Neat diagram showing kidneys, ureters, urinary bladder, urethra, renal artery, renal vein].",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Population Pollution Evolution",
+        "Absorption by Roots",
+        "Cell Cycle and Cell Division"
+      ],
+      "question_markdown": "Differentiate between the following pairs on the basis of what is mentioned in the brackets:\n(i) Transpiration and Guttation (place of occurrence)\n(ii) Biodegradable waste and Non-biodegradable waste (One example)\n(iii) Population control and Swachh Bharat Abhiyan (One objective)\n(iv) Osmosis and Active Transport (Substances undergoing movement)\n(v) Metaphase and Anaphase (Position of chromosomes)",
+      "solution_markdown": "(i) **Transpiration**: Occurs through stomata, lenticels, and cuticle. **Guttation**: Occurs through hydathodes (pores at leaf margins).\n(ii) **Biodegradable waste**: Vegetable peels / paper. **Non-biodegradable waste**: Plastics / glass.\n(iii) **Population control**: To limit population growth rate / birth control. **Swachh Bharat Abhiyan**: To ensure cleanliness, sanitation, and elimination of open defecation.\n(iv) **Osmosis**: Only water molecules move. **Substances in Active Transport**: Mineral ions / solutes (against concentration gradient).\n(v) **Metaphase**: Chromosomes arrange themselves at the equatorial plate. **Anaphase**: Sister chromatids move towards opposite poles.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct differentiation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "transpiration",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration"
+      ],
+      "question_markdown": "The diagram below represents an experiment to demonstrate a certain phenomenon in a green plant:\n(i) Will the level of mercury in the glass tubing rise or fall? Which conducting tissue of the plant does the glass-tubing represent?\n(ii) Define Transpiration.\n(iii) How will the rate of the above process differ if the environment of the plant has: 1. Less humidity, 2. High temperature?\n(iv) State any two advantages of transpiration to the plant.\n(v) Draw a neat labelled diagram of a Plasmolysed cell.",
+      "solution_markdown": "(i) The level of mercury will rise. Xylem.\n(ii) Transpiration is the loss of water in the form of water vapour from the aerial parts of a plant.\n(iii) 1. Rate increases (due to increased diffusion gradient). 2. Rate increases (due to faster evaporation).\n(iv) Cooling effect on the plant, creation of suction force (transpiration pull) for ascent of sap, distribution of water and minerals.\n(v) [Neat diagram showing cell wall, contracted cytoplasm/protoplast, cell membrane, nucleus, vacuole, and hypertonic solution gap].",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Population Pollution Evolution",
+        "Endocrine System",
+        "Reproductive System",
+        "Cell Cycle and Cell Division"
+      ],
+      "question_markdown": "Give appropriate biological/ technical terms for the following:\n(i) The sensory organ in Cochlea.\n(ii) Number of live births per 1000 people per year.\n(iii) The point of contact between two neurons.\n(iv) The accessory gland in human males whose secretion neutralises the acid in the vagina.\n(v) Condition when blood sugar level is lowered in the blood.\n(vi) Structure which helps in the adjustment of the size of the pupil.\n(vii) A surgical method of fertility control in human males.\n(viii) Process by which leucocytes migrate through the walls of capillaries.\n(ix) A sudden inheritable change in one or more genes.\n(x) A non-dividing phase of the cell cycle where more DNA is synthesised.",
+      "solution_markdown": "(i) Organ of Corti\n(ii) Birth rate / Natality\n(iii) Synapse\n(iv) Cowper's gland (Bulbourethral gland) / Prostate gland\n(v) Hypoglycemia\n(vi) Iris\n(vii) Vasectomy\n(viii) Diapedesis\n(ix) Mutation\n(x) Interphase (specifically S-phase)",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for each correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Chemical Coordination Plants",
+        "Reproductive System",
+        "Endocrine System"
+      ],
+      "question_markdown": "State two functions of:\n(i) Ear\n(ii) Ethylene\n(iii) Tears\n(iv) Testis\n(v) Cerebellum",
+      "solution_markdown": "(i) **Ear**: Hearing and maintenance of body balance (equilibrium).\n(ii) **Ethylene**: Promotes fruit ripening and promotes senescence/abscission of leaves and flowers.\n(iii) **Tears**: Lubricates the cornea and washes away dust particles/foreign objects; contains lysozyme to kill bacteria.\n(iv) **Testis**: Produces sperm (male gametes) and secretes testosterone (male hormone).\n(v) **Cerebellum**: Maintains posture and balance of the body; coordinates voluntary muscular activity.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each sub-question (0.5 mark per function)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System"
+      ],
+      "question_markdown": "Complete the table:\n\n| Name of the Hormone | Endocrine Gland | Function |\n| :--- | :--- | :--- |\n| (i) | (ii) | Deposits extra glucose of blood as glycogen |\n| Growth Hormone | (iii) | (iv) |\n| (v) | Thyroid | (vi) |\n| (vii) | (viii) | Prepare body for any emergency |\n| Oxytocin | (ix) | (x) |",
+      "solution_markdown": "(i) Insulin\n(ii) Pancreas (Islets of Langerhans / Beta-cells)\n(iii) Pituitary gland (Adenohypophysis / Anterior pituitary)\n(iv) Stimulates body growth and elongation of bones\n(v) Thyroxine\n(vi) Regulates basal metabolic rate (BMR) / physical and mental development\n(vii) Adrenaline\n(viii) Adrenal medulla\n(ix) Posterior pituitary (Hypothalamus)\n(x) Stimulates uterine contractions during child birth and milk ejection",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for each blank/correct entry",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics"
+      ],
+      "question_markdown": "A homozygous dominant tall pea plant bearing red flowers (TTRR) is crossed with a homozygous recessive dwarf pea plant bearing white flowers (ttrr).\n(i) What is the phenotype and genotype of $F_1$ individuals?\n(ii) Write the possible combination of gametes that are obtained when two $F_1$ hybrid plants are crossed.\n(iii) Mention the phenotypic ratio of the $F_2$ generation.\n(iv) State Mendel’s Law of Independent Assortment.\n(v) Name two X-linked disorders found in humans.",
+      "solution_markdown": "(i) Phenotype: Tall with red flowers; Genotype: TtRr.\n(ii) TR, Tr, tR, tr.\n(iii) 9:3:3:1 (Tall red : Tall white : Dwarf red : Dwarf white).\n(iv) **Mendel's Law of Independent Assortment**: When two pairs of traits are combined in a hybrid, segregation of one pair of characters is independent of the other pair of characters.\n(v) Haemophilia and Colour blindness (or muscular dystrophy).",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System"
+      ],
+      "question_markdown": "The diagram given below is that of a developing human foetus. Answer the questions that follow:\n(i) Label the parts numbered 1 to 3 in the diagram.\n(ii) Mention any two functions of the part labelled 2 in the diagram.\n(iii) Explain the significance of the part numbered 3 in the diagram.\n(iv) Define the term ‘Gestation’. What is the normal gestational period of the developing embryo?\n(v) Mention the sex chromosomes in a male and female embryo.",
+      "solution_markdown": "(i) 1: Amniotic cavity / Amniotic fluid; 2: Placenta; 3: Umbilical cord.\n(ii) Placenta functions: Nutrition, respiration, excretion of foetal wastes, and secretion of hormones (progesterone/hCG).\n(iii) Umbilical cord connects the foetus to the placenta, facilitating transport of nutrients and gases between mother and foetus.\n(iv) **Gestation**: The period of complete intrauterine development of the embryo from fertilization to birth. Period: ~280 days (9 months / 40 weeks).\n(v) Male: XY; Female: XX.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-question",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

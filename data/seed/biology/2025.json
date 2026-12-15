@@ -1,0 +1,1700 @@
+{
+  "subject_slug": "biology",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Natality"
+      ],
+      "question_markdown": "The number of live births per thousand people per year is called:",
+      "solution_markdown": "Natality",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Mortality",
+          "is_correct": false,
+          "explanation": "Mortality is the death rate."
+        },
+        {
+          "label": "B",
+          "option_text": "Population density",
+          "is_correct": false,
+          "explanation": "Population density is the number of individuals per unit area."
+        },
+        {
+          "label": "C",
+          "option_text": "Population growth rate",
+          "is_correct": false,
+          "explanation": "Growth rate includes both birth and death rates."
+        },
+        {
+          "label": "D",
+          "option_text": "Natality",
+          "is_correct": true,
+          "explanation": "Natality is the birth rate, i.e., number of live births per thousand people per year."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Eye"
+      ],
+      "question_markdown": "The structure that lies at the junction of the choroid and the iris and is itself a part of the choroid is called:",
+      "solution_markdown": "Ciliary body",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Ciliary body",
+          "is_correct": true,
+          "explanation": "The ciliary body is a thickened part of the choroid layer that connects the choroid with the iris."
+        },
+        {
+          "label": "B",
+          "option_text": "Suspensory ligament",
+          "is_correct": false,
+          "explanation": "Suspensory ligaments attach the lens to the ciliary body."
+        },
+        {
+          "label": "C",
+          "option_text": "Pupil",
+          "is_correct": false,
+          "explanation": "The pupil is the aperture in the iris."
+        },
+        {
+          "label": "D",
+          "option_text": "Lens",
+          "is_correct": false,
+          "explanation": "The lens focuses light onto the retina."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "reproductive-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Male Reproductive System"
+      ],
+      "question_markdown": "Assertion (A): Seminal vesicles pour an alkaline secretion into the semen as it passes through the ureter.\n\nReason (R): The female vagina is acidic and needs to be neutralized for sperm survival.",
+      "solution_markdown": "Both (A) and (R) are false.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Seminal vesicles pour their secretion into the vas deferens/ejaculatory duct, not the ureter.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are false.",
+          "is_correct": true,
+          "explanation": "Seminal vesicles pour their secretions into the ejaculatory duct/urethra (not ureter which is part of the urinary system). Thus Assertion is false. Although vagina is acidic, the statement in (A) contains a factual error regarding the location."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "endocrine-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Hormones",
+        "Pituitary Gland"
+      ],
+      "question_markdown": "The hormone that induces vigorous contractions of the uterus in a pregnant mother is:",
+      "solution_markdown": "Oxytocin",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Oestrogen",
+          "is_correct": false,
+          "explanation": "Oestrogen is responsible for secondary sexual characters and thickening of the uterine endometrium."
+        },
+        {
+          "label": "B",
+          "option_text": "Prolactin",
+          "is_correct": false,
+          "explanation": "Prolactin stimulates milk production."
+        },
+        {
+          "label": "C",
+          "option_text": "Oxytocin",
+          "is_correct": true,
+          "explanation": "Oxytocin stimulates vigorous contraction of uterine muscles during child birth."
+        },
+        {
+          "label": "D",
+          "option_text": "Progesterone",
+          "is_correct": false,
+          "explanation": "Progesterone maintains pregnancy."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Acquired Characters",
+        "Lamarckism"
+      ],
+      "question_markdown": "A scientist wanted to conduct a genetic experiment on mice. He cut the tails of all the mice and made them reproduce. What will be the phenotype of the offsprings?",
+      "solution_markdown": "All the offsprings will have tails.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "All the offsprings will be tailless.",
+          "is_correct": false,
+          "explanation": "Acquired characters are not inherited."
+        },
+        {
+          "label": "B",
+          "option_text": "There will be a mix of tailed and tailless offsprings.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "All the offsprings will have tails.",
+          "is_correct": true,
+          "explanation": "Cutting the tail is an acquired trait (somatoplasm change) and is not transmitted to the progeny."
+        },
+        {
+          "label": "D",
+          "option_text": "Tail of the offsprings cannot be predicted.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Turgidity",
+        "Wall Pressure",
+        "Turgor Pressure"
+      ],
+      "question_markdown": "Assertion (A): A turgid plant cell is in a balanced state.\n\nReason (R): In a turgid cell, turgor pressure and wall pressure are equal and in the same direction.",
+      "solution_markdown": "(A) is true and (R) is false.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Turgor pressure and wall pressure are equal in magnitude but opposite in direction.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": true,
+          "explanation": "Turgor pressure acts outwards while wall pressure acts inwards (opposite directions). Thus Reason is false."
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are false.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors affecting Photosynthesis"
+      ],
+      "question_markdown": "The optimum temperature for photosynthesis is:",
+      "solution_markdown": "$25 - 35^{\\circ}\\text{C}$",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "10 – 15°C",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "60 – 65°C",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "40 – 45°C",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "25 – 35°C",
+          "is_correct": true,
+          "explanation": "Optimum temperature for photosynthesis generally ranges between 20°C to 35°C."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mendelian Genetics",
+        "Monohybrid Cross"
+      ],
+      "question_markdown": "Ajay and Vijay are siblings. Ajay can roll his tongue while Vijay cannot. What is the genotype of their parents?",
+      "solution_markdown": "Both the parents are heterozygous dominant.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both the parents are homozygous dominant.",
+          "is_correct": false,
+          "explanation": "All children would be rollers."
+        },
+        {
+          "label": "B",
+          "option_text": "Both the parents are homozygous recessive.",
+          "is_correct": false,
+          "explanation": "All children would be non-rollers."
+        },
+        {
+          "label": "C",
+          "option_text": "One parent is homozygous dominant, and the other is homozygous recessive.",
+          "is_correct": false,
+          "explanation": "All children would be rollers."
+        },
+        {
+          "label": "D",
+          "option_text": "Both the parents are heterozygous dominant.",
+          "is_correct": true,
+          "explanation": "Heterozygous parents ($Tt \\times Tt$) produce offspring with a 3:1 phenotypic ratio (rollers to non-rollers), allowing both traits to appear among siblings."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "ADH",
+        "Osmoregulation"
+      ],
+      "question_markdown": "Assertion (A): Deficiency of Antidiuretic hormone causes an increase in urination.\n\nReason (R): Antidiuretic hormone acts on the kidney to reabsorb water from the kidney tubules.",
+      "solution_markdown": "Both (A) and (R) are true.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true.",
+          "is_correct": true,
+          "explanation": "ADH promotes water reabsorption in renal tubules. Its deficiency leads to diabetes insipidus, causing excessive dilute urine production (polyuria)."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are false.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mitosis",
+        "Telophase"
+      ],
+      "question_markdown": "A phase of cell division where the spindle fibres disappear is:",
+      "solution_markdown": "Telophase",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Telophase",
+          "is_correct": true,
+          "explanation": "During telophase, spindle fibres disappear and nuclear membrane reforms."
+        },
+        {
+          "label": "B",
+          "option_text": "Prophase",
+          "is_correct": false,
+          "explanation": "Spindle fibres start appearing in prophase/metaphase."
+        },
+        {
+          "label": "C",
+          "option_text": "Metaphase",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Anaphase",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Neurons",
+        "Synapse",
+        "Myelin Sheath"
+      ],
+      "question_markdown": "Assertion(A): Arachnoid layer helps in speeding up the transmission of nerve impulses along the axons.\n\nReason(R): Axon endings at the synapse secrete acetylene.",
+      "solution_markdown": "Both (A) and (R) are false.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Myelin sheath (Schwann cells) speeds up nerve impulses (saltatory conduction), not the arachnoid layer (which is a meninge of the brain). Also, axon endings secrete acetylcholine, not acetylene.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are false.",
+          "is_correct": true,
+          "explanation": "Arachnoid layer is a cranial meninge (protective layer), not responsible for axonal transmission speed (which is done by myelin sheath). Furthermore, axon endings secrete acetylcholine (neurotransmitter), not acetylene."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Thermal Pollution"
+      ],
+      "question_markdown": "Many nuclear power plants are constructed near water sources. They use water for cooling their machinery and release it back into the water stream. Identify the kind of pollution caused.",
+      "solution_markdown": "Thermal pollution",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Radiation pollution",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Water pollution",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Industrial pollution",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Thermal pollution",
+          "is_correct": true,
+          "explanation": "Releasing hot water from cooling systems into natural water bodies raises the temperature, causing thermal pollution."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Eye",
+        "Rods and Cones",
+        "Visual Purple"
+      ],
+      "question_markdown": "Owls are nocturnal animals. They are active at night and hunt small animals for food. Owls have large eyes and can see well at night. This is due to:",
+      "solution_markdown": "Rods and Rhodopsin",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Cones and Rhodopsin",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Rods and Iodopsin",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Rods and Rhodopsin",
+          "is_correct": true,
+          "explanation": "Rods are sensitive to dim light and contain visual purple (rhodopsin)."
+        },
+        {
+          "label": "D",
+          "option_text": "Cones and Iodopsin",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tropism"
+      ],
+      "question_markdown": "Sunil tried to match the tropic movements in plants with the stimulus they respond to. The tabulation is given below:\n\n| Tropism | Stimulus |\n|---|---|\n| P - Thigmotropism | Touch |\n| Q - Geotropism | Water |\n| R - Chemotropism | Chemicals |\n| S - Phototropism | Gravity |\n\nIdentify the correct pair:",
+      "solution_markdown": "P and R",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "P and R",
+          "is_correct": true,
+          "explanation": "Thigmotropism responds to touch (P) and Chemotropism responds to chemicals (R). Geotropism responds to gravity and Phototropism responds to light."
+        },
+        {
+          "label": "B",
+          "option_text": "Q and S",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "R and S",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "P and S",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "endocrine-system",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Thyroid Gland",
+        "Goitre"
+      ],
+      "question_markdown": "Observe the following picture, identify the defect and the cause of the defect.",
+      "solution_markdown": "Simple goitre, under secretion of thyroxine.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Simple goitre, under secretion of thyroxine.",
+          "is_correct": true,
+          "explanation": "Enlargement of the thyroid gland in the neck region represents simple goitre due to under-secretion of thyroxine (iodine deficiency)."
+        },
+        {
+          "label": "B",
+          "option_text": "Ex-ophthalmic goitre, over secretion of thyroxine.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Simple goitre, over secretion of thyroxine.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Ex-ophthalmic goitre, under secretion of thyroxine.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Name the following"
+      ],
+      "question_markdown": "Name the following:\n(a) The fully developed part of the ovary containing a mature ovum.\n(b) A waxy layer on the upper epidermis of leaves meant to reduce Transpiration.\n(c) The ear ossicle which opens into the oval window of Cochlea.\n(d) The physiological process which is the starting point of all food chains.\n(e) An insect which is a classic example of natural selection due to industrial melanism.",
+      "solution_markdown": "(a) Graafian follicle\n(b) Cuticle\n(c) Stapes\n(d) Photosynthesis\n(e) Peppered moth (*Biston betularia*)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Graafian follicle",
+          "marks": 1
+        },
+        {
+          "step": "(b) Cuticle",
+          "marks": 1
+        },
+        {
+          "step": "(c) Stapes",
+          "marks": 1
+        },
+        {
+          "step": "(d) Photosynthesis",
+          "marks": 1
+        },
+        {
+          "step": "(e) Peppered moth / Biston betularia",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heart Anatomy",
+        "Fill in the blanks"
+      ],
+      "question_markdown": "Given below is the diagram of a human heart. Read the information below the diagram and fill in the blanks:\n\n*The human heart pumps blood throughout the body. It is the size of a large fist. The heart is located between the lungs in the thoracic cavity. It has four chambers. The heart functions all through the lifespan of a person and is responsible for the survival of the person.*\n\nThe heart is enclosed by a membrane called (a) ____________. The ventricles give rise to two large blood vessels called (b) ____________ and (c) ____________. The flaps of the cuspid valves are kept in position by (d) ____________. (e) ____________ arteries supply oxygenated blood to the walls of the heart.",
+      "solution_markdown": "(a) Pericardium\n(b) Pulmonary artery\n(c) Aorta\n(d) Chordae tendineae\n(e) Coronary",
+      "marking_breakdown": [
+        {
+          "step": "(a) Pericardium",
+          "marks": 1
+        },
+        {
+          "step": "(b) Pulmonary artery",
+          "marks": 1
+        },
+        {
+          "step": "(c) Aorta",
+          "marks": 1
+        },
+        {
+          "step": "(d) Chordae tendineae",
+          "marks": 1
+        },
+        {
+          "step": "(e) Coronary",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Logical Sequence"
+      ],
+      "question_markdown": "Arrange the terms in each group in the correct order. Write them in a logical sequence beginning with the term that is underlined.\n\n(a) Palisade cells, **<u>Cuticle</u>**, Upper epidermis, Spongy cells.\n(b) Hepatic portal vein, **<u>Stomach</u>**, Hepatic vein, Liver.\n(c) **<u>Cyton</u>**, Dendrites, Synaptic cleft, Axon endings.\n(d) **<u>Insulin release</u>**, High blood sugar, Lowers blood sugar, Stimulates glucose uptake from blood.\n(e) Sperm duct, **<u>Seminiferous tubule</u>**, Epididymis, Efferent ducts.",
+      "solution_markdown": "(a) Cuticle $\\rightarrow$ Upper epidermis $\\rightarrow$ Palisade cells $\\rightarrow$ Spongy cells\n(b) Stomach $\\rightarrow$ Hepatic portal vein $\\rightarrow$ Liver $\\rightarrow$ Hepatic vein\n(c) Cyton $\\rightarrow$ Dendrites (or Axon endings/Synaptic cleft depending on pathway order; standard pathway: Dendrites $\\rightarrow$ Cyton $\\rightarrow$ Axon endings $\\rightarrow$ Synaptic cleft. Starting with Cyton: Cyton $\\rightarrow$ Axon endings $\\rightarrow$ Synaptic cleft (with dendrites preceding cyton, if starting with underlined cyton: Cyton $\\rightarrow$ Axon endings $\\rightarrow$ Synaptic cleft). Wait, let's check standard sequence: Dendrites $\\rightarrow$ Cyton $\\rightarrow$ Axon endings $\\rightarrow$ Synaptic cleft. If underlined is Cyton: Cyton $\\rightarrow$ Axon endings $\\rightarrow$ Synaptic cleft.\n(d) High blood sugar $\\rightarrow$ Insulin release $\\rightarrow$ Stimulates glucose uptake from blood $\\rightarrow$ Lowers blood sugar (Wait, the underlined term is Insulin release! Let's check starting with Insulin release: Insulin release $\\rightarrow$ Stimulates glucose uptake from blood $\\rightarrow$ Lowers blood sugar $\\rightarrow$ High blood sugar? No, High blood sugar causes insulin release. If underlined is 'Insulin release', sequence is Insulin release $\\rightarrow$ Stimulates glucose uptake from blood $\\rightarrow$ Lowers blood sugar).\n(e) Seminiferous tubule $\\rightarrow$ Efferent ducts $\\rightarrow$ Epididymis $\\rightarrow$ Sperm duct.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Cuticle -> Upper epidermis -> Palisade cells -> Spongy cells",
+          "marks": 1
+        },
+        {
+          "step": "(b) Stomach -> Hepatic portal vein -> Liver -> Hepatic vein",
+          "marks": 1
+        },
+        {
+          "step": "(c) Cyton -> Axon endings -> Synaptic cleft",
+          "marks": 1
+        },
+        {
+          "step": "(d) Insulin release -> Stimulates glucose uptake from blood -> Lowers blood sugar",
+          "marks": 1
+        },
+        {
+          "step": "(e) Seminiferous tubule -> Efferent ducts -> Epididymis -> Sperm duct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Anatomy Definitions"
+      ],
+      "question_markdown": "Read the explanations given below and name the structures:\n*Example: The tubules which produce sperms. Answer: Seminiferous tubules*\n\n(a) The canal through which the testes descend down into the scrotum just before the birth of a male baby.\n(b) The part of the brain that regulates the peristaltic movement of the alimentary canal.\n(c) A structure that collects the soundwaves and conducts them through the external auditory canal.\n(d) The point of attachment of two chromatids of a chromosome.\n(e) Regulation of the opening and closing of stomata.",
+      "solution_markdown": "(a) Inguinal canal\n(b) Medulla oblongata\n(c) Pinna (Auricle)\n(d) Centromere\n(e) Potassium ion concentration / Osmosis / Transpiration (or guard cell turgor pressure)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Inguinal canal",
+          "marks": 1
+        },
+        {
+          "step": "(b) Medulla oblongata",
+          "marks": 1
+        },
+        {
+          "step": "(c) Pinna / Auricle",
+          "marks": 1
+        },
+        {
+          "step": "(d) Centromere",
+          "marks": 1
+        },
+        {
+          "step": "(e) Potassium ion concentration / Guard cell turgor pressure",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine Glands",
+        "Matching"
+      ],
+      "question_markdown": "Given below is an outline of the human body showing the important endocrine glands. Match the glands marked (a) to (e) with their correct functions:\n*Example: (f) – 6. Secretes Testosterone.*\n\nGlands:\n(a) Pineal / Hypothalamus / Pituitary (head)\n(b) Thyroid\n(c) Adrenal\n(d) Pancreas\n(e) Ovary\n(f) Testis\n\nFunctions:\n1. Prepares the body to face stress.\n2. Secretes tropic hormones\n3. Secretes Oestrogens\n4. Maintains blood sugar level\n5. Regulates basal metabolism\n6. Secretes Testosterone.",
+      "solution_markdown": "(a) - 2 (Pituitary: Secretes tropic hormones)\n(b) - 5 (Thyroid: Regulates basal metabolism)\n(c) - 1 (Adrenal: Prepares the body to face stress)\n(d) - 4 (Pancreas: Maintains blood sugar level)\n(e) - 3 (Ovary: Secretes Oestrogens)",
+      "marking_breakdown": [
+        {
+          "step": "(a) - 2",
+          "marks": 1
+        },
+        {
+          "step": "(b) - 5",
+          "marks": 1
+        },
+        {
+          "step": "(c) - 1",
+          "marks": 1
+        },
+        {
+          "step": "(d) - 4",
+          "marks": 1
+        },
+        {
+          "step": "(e) - 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis Equation"
+      ],
+      "question_markdown": "Write the overall chemical equation for photosynthesis.",
+      "solution_markdown": "$$6\\text{CO}_2 + 12\\text{H}_2\\text{O} \\xrightarrow[\\text{Chlorophyll}]{\\text{Light}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{H}_2\\text{O} + 6\\text{O}_2$$",
+      "marking_breakdown": [
+        {
+          "step": "Correct balanced chemical equation with conditions",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Phytohormones",
+        "Gibberellins",
+        "Parthenocarpy"
+      ],
+      "question_markdown": "Ramesh is a farmer who has a vineyard and cultivates grapes. To improve the shape of the grapes and make them elongated he sprays a particular phytohormone at the time of fruiting.\n\n(a) Name the phytohormone that Ramesh sprays on the plant at the time of fruiting.\n(b) These grapes are said to be seedless. What is the technical term for the formation of such fruits?",
+      "solution_markdown": "(a) Gibberellins\n(b) Parthenocarpy",
+      "marking_breakdown": [
+        {
+          "step": "(a) Gibberellins",
+          "marks": 1
+        },
+        {
+          "step": "(b) Parthenocarpy",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "DNA",
+        "Nitrogenous Bases"
+      ],
+      "question_markdown": "Mention the two pairs of nitrogenous bases that are present in a DNA strand and pair with each other by hydrogen bonds.",
+      "solution_markdown": "1. Adenine (A) pairs with Thymine (T)\n2. Cytosine (C) pairs with Guanine (G)",
+      "marking_breakdown": [
+        {
+          "step": "Adenine and Thymine",
+          "marks": 1
+        },
+        {
+          "step": "Cytosine and Guanine",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Noise Pollution"
+      ],
+      "question_markdown": "State any two disadvantages of living close to an airport.",
+      "solution_markdown": "1. Noise pollution causing hearing impairment, stress, or nervous disorders.\n2. Air pollution from aviation fuel exhaust causing respiratory problems.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid disadvantages (e.g., noise pollution leading to stress/hearing loss, air pollution)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "cell-cycle-division",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mitosis",
+        "Metaphase",
+        "Animal Cell"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of an animal cell showing Metaphase with four chromosomes.",
+      "solution_markdown": "A well-labelled diagram showing an animal cell with a cell membrane (no cell wall), centrioles at opposite poles, asters, spindle fibers, and four chromosomes aligned at the equatorial plate.",
+      "marking_breakdown": [
+        {
+          "step": "Correct outline of animal cell with spindle fibers and centrioles",
+          "marks": 1
+        },
+        {
+          "step": "Four chromosomes aligned at the equator",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling (Chromosomes, Spindle fibers, Centriole/Aster)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "DNA",
+        "Watson and Crick model"
+      ],
+      "question_markdown": "What is the structure of DNA as proposed by Watson and Crick?",
+      "solution_markdown": "Double helix structure consisting of two polynucleotide chains wound around each other in a double helix, with a sugar-phosphate backbone on the outside and paired nitrogenous bases inside.",
+      "marking_breakdown": [
+        {
+          "step": "Mention of double helix structure",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood",
+        "WBCs"
+      ],
+      "question_markdown": "Name the white blood cells that:\n(a) show phagocytosis\n(b) produce antibodies",
+      "solution_markdown": "(a) Monocytes and Neutrophils\n(b) Lymphocytes",
+      "marking_breakdown": [
+        {
+          "step": "(a) Monocytes / Neutrophils",
+          "marks": 1
+        },
+        {
+          "step": "(b) Lymphocytes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Food Chain"
+      ],
+      "question_markdown": "Complete the food chain by mentioning the names of the organisms in (c) and (d):\n*(Corn -> Mouse -> c and d)*",
+      "solution_markdown": "(c) Snake\n(d) Hawk (or Owl)",
+      "marking_breakdown": [
+        {
+          "step": "(c) Snake",
+          "marks": 1
+        },
+        {
+          "step": "(d) Hawk / Owl",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Acid Rain"
+      ],
+      "question_markdown": "State any two harmful effects of acid rain.",
+      "solution_markdown": "1. Corrodes buildings, monuments (like Taj Mahal), and metal structures.\n2. Increases the acidity of soil and water bodies, killing aquatic life and damaging forests.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid harmful effects (damage to buildings/aquatic life/soil)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Absorption",
+        "Ascent of Sap",
+        "Transpiration"
+      ],
+      "question_markdown": "Given below is a picture of a tree. Mention the scientific phenomena occurring in the parts labelled (a), (b) and (c).\n*(a) Roots\n(b) Stem\n(c) Leaves/Crown*",
+      "solution_markdown": "(a) Absorption (or Osmosis)\n(b) Ascent of sap (or Conduction of water)\n(c) Transpiration (or Photosynthesis)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Absorption / Osmosis",
+          "marks": 1
+        },
+        {
+          "step": "(b) Ascent of sap",
+          "marks": 1
+        },
+        {
+          "step": "(c) Transpiration / Photosynthesis",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Micturition"
+      ],
+      "question_markdown": "What is Micturition? Explain.",
+      "solution_markdown": "Micturition is the process of expulsion of urine from the urinary bladder, caused by the contraction of the muscular bladder wall and relaxation of sphincters when the bladder is filled.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of micturition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Biomedical Waste"
+      ],
+      "question_markdown": "What are biomedical wastes? Give an example.",
+      "solution_markdown": "Biomedical wastes are any wastes generated during diagnosis, treatment, immunisation, or research of humans and animals. Example: Used syringes, surgical cotton, expired medicines, discarded gloves.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of biomedical waste",
+          "marks": 1
+        },
+        {
+          "step": "Valid example",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Urethra",
+        "Uterus"
+      ],
+      "question_markdown": "Differentiate between the functions of Urethra and Uterus.",
+      "solution_markdown": "Urethra: Conducts urine from the urinary bladder to the exterior (and semen in males).\nUterus: Receives the fertilized ovum, nourishes the developing embryo, and harbours the fetus during pregnancy.",
+      "marking_breakdown": [
+        {
+          "step": "Function of Urethra",
+          "marks": 1
+        },
+        {
+          "step": "Function of Uterus",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ear",
+        "Balance",
+        "Semicircular canals"
+      ],
+      "question_markdown": "Rachna is an expert gymnast on the balance beam. She has been vigorously practising for the Olympic Games. Lately, she has been experiencing dizziness and losing her balance during the practise sessions.\n\n(a) Which part of the membranous labyrinth is responsible for maintaining the body balance on the beam?\n(b) Which type of balance is maintained by the structure mentioned in (a)?",
+      "solution_markdown": "(a) Semicircular canals (and/or vestibule / cristae / maculae)\n(b) Dynamic balance (or rotational / kinetic balance)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Semicircular canals / Vestibule",
+          "marks": 1
+        },
+        {
+          "step": "(b) Dynamic balance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "photosynthesis",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis Experiments",
+        "Oxygen Evolution"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram to show that oxygen is released during photosynthesis.",
+      "solution_markdown": "Diagram of Hydrilla experiment in a beaker with a funnel, inverted test tube over the stem of the funnel, and water showing gas bubbles accumulating at the top of the test tube.",
+      "marking_breakdown": [
+        {
+          "step": "Correct experimental setup (beaker, funnel, test tube, Hydrilla)",
+          "marks": 1
+        },
+        {
+          "step": "Collection of gas bubbles in the test tube",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling (Hydrilla, Oxygen bubbles, Test tube, Funnel)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Guttation",
+        "Hydathodes"
+      ],
+      "question_markdown": "Where are Hydathodes located?",
+      "solution_markdown": "At the margins/tips of leaves.",
+      "marking_breakdown": [
+        {
+          "step": "Correct location (margins/tips of leaves)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vestigial Organs"
+      ],
+      "question_markdown": "What are Vestigial organs? Give one example of a vestigial structure in the human mouth.",
+      "solution_markdown": "Vestigial organs are non-functional, reduced structures that were fully developed and functional in ancestral forms.\nExample: Wisdom teeth (third molars) or canine teeth / vermiform appendix (though appendix is not in the mouth).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of vestigial organs",
+          "marks": 1
+        },
+        {
+          "step": "Example in human mouth (Wisdom teeth)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ear",
+        "Eustachian Tube"
+      ],
+      "question_markdown": "Ahmed had a severe throat infection. After a few days he developed an earache too. What could be the reason for the pain in his ears? Explain.",
+      "solution_markdown": "Infection from the throat can travel via the Eustachian tube into the middle ear, causing inflammation and pressure, leading to an earache.",
+      "marking_breakdown": [
+        {
+          "step": "Mention of Eustachian tube",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of infection spread to middle ear",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Eye",
+        "Cataract"
+      ],
+      "question_markdown": "Mr. Sharma is a 76 year old man. His vision was gradually becoming blurred. He consulted an eye doctor and it was diagnosed as cataract.\n\n(a) Which part of the eye does cataract affect?\n(b) Why does the vision become blurred?",
+      "solution_markdown": "(a) Eye lens\n(b) The lens becomes opaque/cloudy, preventing light rays from passing through clearly to the retina.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Eye lens",
+          "marks": 1
+        },
+        {
+          "step": "(b) Lens becomes cloudy/opaque",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "absorption-by-roots",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plasmolysis",
+        "Cortical Cell"
+      ],
+      "question_markdown": "Given below is the diagram of a plasmolysed cortical cell of a root. Copy the diagram and label the following parts in the diagram:\n\n(a) Cytoplasm\n(b) Hypertonic solution\n(c) Plasma membrane",
+      "solution_markdown": "Accurately labelled diagram of a plasmolysed plant cell indicating cytoplasm, hypertonic solution surrounding the cell, and the pulled-in plasma membrane.",
+      "marking_breakdown": [
+        {
+          "step": "Correct labeling of Cytoplasm",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling of Hypertonic solution",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling of Plasma membrane",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Allele"
+      ],
+      "question_markdown": "Define the term Allele.",
+      "solution_markdown": "Alleles are alternative forms of a gene occupying the same locus on homologous chromosomes and controlling the same inherited character.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of allele",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Overpopulation"
+      ],
+      "question_markdown": "In the last century, the human population has increased tremendously. Death rate has reduced and life expectancy has increased. This rapid growth has placed significant pressure on resources. Global cooperation is needed for environmental preservation.\n\n(a) Mention any one reason for reduction in the death rate.\n(b) Name any one resource that is under pressure due to population explosion.",
+      "solution_markdown": "(a) Better healthcare, eradication of diseases, improved sanitation, or availability of antibiotics/vaccines.\n(b) Water, food, land, or fossil fuels/minerals.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Reason for reduction in death rate (healthcare/sanitation/medicine)",
+          "marks": 1
+        },
+        {
+          "step": "(b) Resource under pressure (water/land/food)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Amniotic Fluid"
+      ],
+      "question_markdown": "Mention any two functions of amniotic fluid.",
+      "solution_markdown": "1. Acts as a shock absorber to protect the embryo/fetus from mechanical injury.\n2. Prevents desiccation (drying up) of the embryo and maintains a constant temperature.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid functions (shock absorber, temperature maintenance, preventing desiccation)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abbreviations"
+      ],
+      "question_markdown": "Expand the following abbreviations:\n(a) CFC\n(b) CNG",
+      "solution_markdown": "(a) Chlorofluorocarbon\n(b) Compressed Natural Gas",
+      "marking_breakdown": [
+        {
+          "step": "(a) Chlorofluorocarbon",
+          "marks": 1
+        },
+        {
+          "step": "(b) Compressed Natural Gas",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Brain",
+        "Meninges",
+        "Autonomic Nervous System"
+      ],
+      "question_markdown": "Vineet’s day begins with a cup of piping hot coffee. Caffeine is a stimulant present in coffee which increases the circulation of Adrenaline in the body. Vineet feels refreshed, alert and focussed.\n\n(a) Name the organ that is stimulated by caffeine which makes Vineet alert and focussed.\n(b) Give the collective term for the protective membranes of the organ mentioned in (a).\n(c) Which part of the autonomic nervous system increases the secretion of Adrenaline?",
+      "solution_markdown": "(a) Brain (or Spinal cord / Central Nervous System)\n(b) Meninges (Dura mater, Arachnoid, Pia mater)\n(c) Sympathetic nervous system",
+      "marking_breakdown": [
+        {
+          "step": "(a) Brain",
+          "marks": 1
+        },
+        {
+          "step": "(b) Meninges",
+          "marks": 1
+        },
+        {
+          "step": "(c) Sympathetic nervous system",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretion"
+      ],
+      "question_markdown": "Explain the term Excretion.",
+      "solution_markdown": "Excretion is the biological process of removal of harmful metabolic nitrogenous wastes from the body of an organism.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of excretion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nephron",
+        "Neuron"
+      ],
+      "question_markdown": "State the difference between Nephron and Neuron.",
+      "solution_markdown": "Nephron: The structural and functional unit of the kidney, responsible for filtering blood and forming urine.\nNeuron: The structural and functional unit of the nervous system, responsible for transmitting nerve impulses.",
+      "marking_breakdown": [
+        {
+          "step": "Definition/function of Nephron",
+          "marks": 1
+        },
+        {
+          "step": "Definition/function of Neuron",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Swachh Bharat Abhiyan"
+      ],
+      "question_markdown": "Mention any two objectives of Swachh Bharat Abhiyan.",
+      "solution_markdown": "1. Elimination of open defecation by constructing household and community toilets.\n2. Improvement in solid and liquid waste management and promoting cleanliness and hygiene across the country.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid objectives (elimination of open defecation, waste management, cleanliness)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Human Evolution",
+        "Cro-Magnon man"
+      ],
+      "question_markdown": "Give any two characteristic features of a Cro-Magnon man.",
+      "solution_markdown": "1. Large cranial capacity (about 1600 cc).\n2. Well-developed chin, straight face (orthognathous), and cave-dwelling/art-making abilities.",
+      "marking_breakdown": [
+        {
+          "step": "Any two characteristic features (cranial capacity, chin, erect posture)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Dihybrid Cross",
+        "Mendel's Laws"
+      ],
+      "question_markdown": "A farmer cultivates a unique species of tomato plants. The two traits selected for breeding were: Colour of the fruits and height of the plants. The farmer initially crosses a homozygous tall plant bearing red fruits (TTRR) with a dwarf plant bearing yellow fruits (ttrr) and the genotype of all the offsprings of the $F_1$ generation was TtRr. Next, he crosses two $F_1$ generation plants (TtRr).\n\n(a) Explain the phenotype of the offsprings of the $F_1$ generation obtained from the initial cross.\n(b) Mention the phenotypic ratio of the $F_2$ generation offsprings.\n(c) State Mendel’s Law of Independent Assortment.",
+      "solution_markdown": "(a) All $F_1$ offsprings are tall plants bearing red fruits (due to dominance of tallness and red fruit traits).\n(b) 9:3:3:1 (Tall red : Tall yellow : Dwarf red : Dwarf yellow)\n(c) Law of Independent Assortment: When two pairs of traits are combined in a hybrid, segregation of one pair of characters is independent of the other pair of characters.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Tall plants bearing red fruits",
+          "marks": 1
+        },
+        {
+          "step": "(b) 9:3:3:1 ratio",
+          "marks": 1
+        },
+        {
+          "step": "(c) Statement of Mendel's Law of Independent Assortment",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

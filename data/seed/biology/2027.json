@@ -1,0 +1,1665 @@
+{
+  "subject_slug": "biology",
+  "year": 2027,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Diffusion",
+        "Absorption"
+      ],
+      "question_markdown": "Komal, a biology student of class X observed that the smell of freshly cut grass in her garden spread rapidly in the air around it. This phenomenon is an example of:",
+      "solution_markdown": "(a) diffusion",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "diffusion",
+          "is_correct": true,
+          "explanation": "Movement of molecules from a region of higher concentration to lower concentration."
+        },
+        {
+          "label": "B",
+          "option_text": "osmosis",
+          "is_correct": false,
+          "explanation": "Involves movement across a semi-permeable membrane."
+        },
+        {
+          "label": "C",
+          "option_text": "imbibition",
+          "is_correct": false,
+          "explanation": "Absorption of water by hydrophilic colloids."
+        },
+        {
+          "label": "D",
+          "option_text": "capillarity",
+          "is_correct": false,
+          "explanation": "Rise of water in narrow tubes."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Perspiration",
+        "Water loss"
+      ],
+      "question_markdown": "While playing cricket on a hot, summer afternoon, Rohan felt a little dizzy though he had a balanced meal. The doctor advised him to take an oral rehydration solution. What was most likely the reason for Rohan’s condition?",
+      "solution_markdown": "(d) Excessive perspiration",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Excessive urination",
+          "is_correct": false,
+          "explanation": "Not primary cause in heat."
+        },
+        {
+          "label": "B",
+          "option_text": "Asphyxiation",
+          "is_correct": false,
+          "explanation": "Lack of oxygen is incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "Low blood glucose level",
+          "is_correct": false,
+          "explanation": "He had a balanced meal."
+        },
+        {
+          "label": "D",
+          "option_text": "Excessive perspiration",
+          "is_correct": true,
+          "explanation": "Causes dehydration leading to dizziness, requiring ORS."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plant Hormones",
+        "Stimulus"
+      ],
+      "question_markdown": "Assertion (A): Plants do not have sense organs but still respond to different stimuli.\nReason (R): Plants have a well-developed hormonal system to respond to sunlight, gravity, water, etc.",
+      "solution_markdown": "(c) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Reason is also true."
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Assertion is true."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Hormones mediate plant responses to stimuli."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Reason directly explains Assertion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Renal Artery",
+        "Renal Vein",
+        "Urea"
+      ],
+      "question_markdown": "Which of the following correctly describes the level of urea in the two blood vessels after a meal containing protein?",
+      "solution_markdown": "(b) Renal Artery - High; Renal Vein - Low",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Renal Artery - High; Renal Vein - High",
+          "is_correct": false,
+          "explanation": "Kidneys filter out urea."
+        },
+        {
+          "label": "B",
+          "option_text": "Renal Artery - High; Renal Vein - Low",
+          "is_correct": true,
+          "explanation": "Renal artery brings urea from protein breakdown; renal vein carries filtered blood."
+        },
+        {
+          "label": "C",
+          "option_text": "Renal Artery - Low; Renal Vein - Low",
+          "is_correct": false,
+          "explanation": "Artery has high urea after protein meal."
+        },
+        {
+          "label": "D",
+          "option_text": "Renal Artery - Low; Renal Vein - High",
+          "is_correct": false,
+          "explanation": "Incorrect direction of filtration."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cholera",
+        "Dehydration"
+      ],
+      "question_markdown": "A patient suffering with severe cholera:",
+      "solution_markdown": "(a) passes very little urine due to severe dehydration.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "passes very little urine due to severe dehydration.",
+          "is_correct": true,
+          "explanation": "Fluid loss via diarrhea causes severe dehydration and reduced urine output."
+        },
+        {
+          "label": "B",
+          "option_text": "passes excessive urine due to kidney overactivity.",
+          "is_correct": false,
+          "explanation": "Kidneys conserve water."
+        },
+        {
+          "label": "C",
+          "option_text": "has blood in the urine as the first symptom.",
+          "is_correct": false,
+          "explanation": "Not a symptom of cholera."
+        },
+        {
+          "label": "D",
+          "option_text": "produces normal amounts of urine despite severe fluid loss.",
+          "is_correct": false,
+          "explanation": "Urine output drops."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Stomata",
+        "Cell Division",
+        "Photosynthesis"
+      ],
+      "question_markdown": "Which of the following statements are correct?\n\nP – Cobalt ions help in the opening of stomata.\nQ – Strawberry leaves show guttation.\nR – Duplicated chromosomes are joined at centrosome.\nS – Conversion of ADP to ATP occurs in the light dependent phase.",
+      "solution_markdown": "(d) Q and S",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "P and R",
+          "is_correct": false,
+          "explanation": "Potassium ions help stomata, not cobalt."
+        },
+        {
+          "label": "B",
+          "option_text": "Q and R",
+          "is_correct": false,
+          "explanation": "Chromosomes are joined at centromere, not centrosome."
+        },
+        {
+          "label": "C",
+          "option_text": "P and S",
+          "is_correct": false,
+          "explanation": "P is incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Q and S",
+          "is_correct": true,
+          "explanation": "Strawberry shows guttation (Q) and photophosphorylation occurs in light phase (S)."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Osmosis",
+        "Exosmosis"
+      ],
+      "question_markdown": "Meena’s mother prepared a cucumber salad and garnished it with salt and pepper. After some time, she noticed that a lot of water had accumulated in the salad bowl. The cucumber slices underwent:",
+      "solution_markdown": "(c) exosmosis",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "active transport",
+          "is_correct": false,
+          "explanation": "Passive process driven by concentration gradient."
+        },
+        {
+          "label": "B",
+          "option_text": "transpiration",
+          "is_correct": false,
+          "explanation": "Occurs via leaves."
+        },
+        {
+          "label": "C",
+          "option_text": "exosmosis",
+          "is_correct": true,
+          "explanation": "Water moves out due to hypertonic salt solution."
+        },
+        {
+          "label": "D",
+          "option_text": "endosmosis",
+          "is_correct": false,
+          "explanation": "Water would move in."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nephron",
+        "Kidney Structure"
+      ],
+      "question_markdown": "Which parts of the nephrons are present in the renal cortex and renal medulla?",
+      "solution_markdown": "(b) Renal Cortex – 1, 2, 3, 4, 5; Renal Medulla – 6, 7",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Renal Cortex – 1, 2, 3; Renal Medulla – 4, 5, 6, 7",
+          "is_correct": false,
+          "explanation": "Incorrect anatomical regions."
+        },
+        {
+          "label": "B",
+          "option_text": "Renal Cortex – 1, 2, 3, 4, 5; Renal Medulla – 6, 7",
+          "is_correct": true,
+          "explanation": "Bowman's capsule, PCT, DCT are in cortex; loop of Henle and collecting duct parts are in medulla."
+        },
+        {
+          "label": "C",
+          "option_text": "Renal Cortex – 4, 5, 6, 7; Renal Medulla – 1, 2, 3",
+          "is_correct": false,
+          "explanation": "Reversed regions."
+        },
+        {
+          "label": "D",
+          "option_text": "Renal Cortex – 1, 2, 3, 4; Renal Medulla – 5, 6, 7",
+          "is_correct": false,
+          "explanation": "Incomplete distribution."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reflex Action",
+        "Conditioned Reflex"
+      ],
+      "question_markdown": "As the school bell rang for the lunch break, Tina’s mouth started watering thinking of her favourite food in the lunch box. This is a/an:",
+      "solution_markdown": "(c) acquired reflex",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "voluntary action",
+          "is_correct": false,
+          "explanation": "Salivation is involuntary."
+        },
+        {
+          "label": "B",
+          "option_text": "somatic reflex",
+          "is_correct": false,
+          "explanation": "Involves autonomic responses."
+        },
+        {
+          "label": "C",
+          "option_text": "acquired reflex",
+          "is_correct": true,
+          "explanation": "Conditioned/acquired through experience and memory."
+        },
+        {
+          "label": "D",
+          "option_text": "natural reflex",
+          "is_correct": false,
+          "explanation": "Unconditioned reflex is innate."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood Circulation",
+        "Pulmonary Circulation"
+      ],
+      "question_markdown": "The path of blood flow during pulmonary circulation is:",
+      "solution_markdown": "(a) Right auricle, Right ventricle, Pulmonary artery, Lungs, Pulmonary veins, Left auricle.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Right auricle, Right ventricle, Pulmonary artery, Lungs, Pulmonary veins, Left auricle.",
+          "is_correct": true,
+          "explanation": "Correct path of deoxygenated blood to lungs and back as oxygenated blood."
+        },
+        {
+          "label": "B",
+          "option_text": "Left auricle, Left ventricle, Pulmonary veins, Lungs, Pulmonary artery, Right auricle.",
+          "is_correct": false,
+          "explanation": "Reversed flow."
+        },
+        {
+          "label": "C",
+          "option_text": "Left auricle, Left ventricle, Aorta, Tissues, Vena cava, Right auricle.",
+          "is_correct": false,
+          "explanation": "This is systemic circulation."
+        },
+        {
+          "label": "D",
+          "option_text": "Right auricle, Right ventricle, Pulmonary veins, Lungs, Pulmonary artery, Left auricle.",
+          "is_correct": false,
+          "explanation": "Incorrect vessel mapping."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Food Chain",
+        "Trophic Levels"
+      ],
+      "question_markdown": "A rabbit in a food chain occupies the position of:",
+      "solution_markdown": "(b) primary consumer",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "producer",
+          "is_correct": false,
+          "explanation": "Producers are plants."
+        },
+        {
+          "label": "B",
+          "option_text": "primary consumer",
+          "is_correct": true,
+          "explanation": "Herbivores feeding on plants."
+        },
+        {
+          "label": "C",
+          "option_text": "secondary consumer",
+          "is_correct": false,
+          "explanation": "Carnivores feeding on herbivores."
+        },
+        {
+          "label": "D",
+          "option_text": "tertiary consumer",
+          "is_correct": false,
+          "explanation": "Top carnivores."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heart",
+        "Pericardium"
+      ],
+      "question_markdown": "Assertion (A): Pericardial fluid is present between the heart and pericardium.\nReason (R): The human heart has four chambers.",
+      "solution_markdown": "(d) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Heart does have four chambers."
+        },
+        {
+          "label": "B",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Assertion is true."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Chambers do not explain pericardial fluid."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Both statements are biologically correct facts, but R does not explain A."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Monohybrid Cross",
+        "Dominant Trait",
+        "Tongue Rolling"
+      ],
+      "question_markdown": "Tongue rolling is a dominant trait. Arun who cannot roll his tongue, marries a woman who is a carrier of the trait. What percentage of their children can roll their tongue?",
+      "solution_markdown": "(b) 50%",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "25%",
+          "is_correct": false,
+          "explanation": "Incorrect ratio."
+        },
+        {
+          "label": "B",
+          "option_text": "50%",
+          "is_correct": true,
+          "explanation": "Arun is homozygous recessive (tt), woman is heterozygous (Tt). Cross yields 50% Tt (rollers) and 50% tt (non-rollers)."
+        },
+        {
+          "label": "C",
+          "option_text": "75%",
+          "is_correct": false,
+          "explanation": "Incorrect ratio."
+        },
+        {
+          "label": "D",
+          "option_text": "100 %",
+          "is_correct": false,
+          "explanation": "Incorrect ratio."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate Change",
+        "Environment"
+      ],
+      "question_markdown": "For the past few years there has been irregular rainfall, leading to crop failures and water shortages. This is a result of:",
+      "solution_markdown": "(a) climate change",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "climate change",
+          "is_correct": true,
+          "explanation": "Global climate change alters rainfall patterns causing droughts and erratic weather."
+        },
+        {
+          "label": "B",
+          "option_text": "soil erosion",
+          "is_correct": false,
+          "explanation": "Effect rather than primary cause of rainfall disruption."
+        },
+        {
+          "label": "C",
+          "option_text": "earth rotation",
+          "is_correct": false,
+          "explanation": "Constant factor."
+        },
+        {
+          "label": "D",
+          "option_text": "acid rain",
+          "is_correct": false,
+          "explanation": "Affects aquatic and plant life directly."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Root Hairs",
+        "Absorption"
+      ],
+      "question_markdown": "Root hairs are epidermal outgrowths of the outermost layer of roots. They are well suited for absorption of water from the soil due to:\n\nP – Large surface area\nQ – Lower concentration of cell sap\nR – Higher concentration of cell sap\nS – Freely permeable cell membrane",
+      "solution_markdown": "(c) P and R",
+      "marking_breakdown": [
+        {
+          "step": "Correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "P and S",
+          "is_correct": false,
+          "explanation": "Cell membrane is semi-permeable, not freely permeable."
+        },
+        {
+          "label": "B",
+          "option_text": "Q and S",
+          "is_correct": false,
+          "explanation": "Cell sap concentration must be higher than soil water."
+        },
+        {
+          "label": "C",
+          "option_text": "P and R",
+          "is_correct": true,
+          "explanation": "Large surface area (P) and higher concentration of cell sap relative to soil water (R) facilitate water absorption."
+        },
+        {
+          "label": "D",
+          "option_text": "R and S",
+          "is_correct": false,
+          "explanation": "Membrane is selectively permeable."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Technical Terms",
+        "Plant Anatomy",
+        "Eye",
+        "Reproduction",
+        "Nervous System"
+      ],
+      "question_markdown": "Give the biological / technical terms for the following:\n(a) Respiratory openings present on the stems of woody plants.\n(b) The fluid present between the cornea and lens of the eye.\n(c) The canal through which the testes descend into scrotum just before the birth of a male baby.\n(d) The type of cell division for the formation of gametes in humans.\n(e) The neurotransmitter stored in the axon endings of neurons.",
+      "solution_markdown": "(a) Lenticels\n(b) Aqueous humour\n(c) Inguinal canal\n(d) Meiosis\n(e) Acetylcholine",
+      "marking_breakdown": [
+        {
+          "step": "(a) Lenticels",
+          "marks": 1
+        },
+        {
+          "step": "(b) Aqueous humour",
+          "marks": 1
+        },
+        {
+          "step": "(c) Inguinal canal",
+          "marks": 1
+        },
+        {
+          "step": "(d) Meiosis",
+          "marks": 1
+        },
+        {
+          "step": "(e) Acetylcholine",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Female Reproductive System",
+        "Fill in the blanks"
+      ],
+      "question_markdown": "The ovaries are a pair of small oval-shaped reproductive organs situated in the pelvic cavity of a female. They perform two main functions – production of female gametes and secretion of hormones. These hormones regulate the menstrual cycle and bring about the development of secondary sexual characteristics in females.\n\nSelect the correct terms to fill in the blanks:\n*[fertilisation, 280, uterus, oviduct, ova, 40, ovulation, ovules, parturition]*\n\n(a) The gametes produced by ovaries are called __________.\n(b) The release of a mature ovum from graafian follicle is known as __________.\n(c) Menstrual flow occurs when __________ of the female gamete fails to occur.\n(d) Implantation of the embryo is in the __________.\n(e) The gestation period lasts for __________ weeks.",
+      "solution_markdown": "(a) ova\n(b) ovulation\n(c) fertilisation\n(d) uterus\n(e) 40",
+      "marking_breakdown": [
+        {
+          "step": "(a) ova",
+          "marks": 1
+        },
+        {
+          "step": "(b) ovulation",
+          "marks": 1
+        },
+        {
+          "step": "(c) fertilisation",
+          "marks": 1
+        },
+        {
+          "step": "(d) uterus",
+          "marks": 1
+        },
+        {
+          "step": "(e) 40",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Odd One Out",
+        "Blood",
+        "Hormones",
+        "Evolution",
+        "Reproduction"
+      ],
+      "question_markdown": "Choose the ODD term out from each of the following set of terms. Mention the category to which the remaining three belong:\n(a) Neutrophil, Monocyte, Eosinophil, Basophil\n(b) TSH, ADH, ACTH, FSH\n(c) Wisdom tooth, Pinna, Tongue, Vermiform appendix\n(d) Haemoglobin, Fibrin, Prothrombin, Fibrinogen\n(e) Vas deferens, Endometrium, Seminiferous tubule, Vas efferens",
+      "solution_markdown": "(a) O – Monocyte, C – Granulocytes\n(b) O – ADH, C – Secreted by anterior lobe of pituitary gland\n(c) O – Tongue, C – Vestigial organs\n(d) O – Haemoglobin, C – Components of blood clotting\n(e) O – Endometrium, C – Parts of male reproductive system",
+      "marking_breakdown": [
+        {
+          "step": "(a) Odd term and category",
+          "marks": 1
+        },
+        {
+          "step": "(b) Odd term and category",
+          "marks": 1
+        },
+        {
+          "step": "(c) Odd term and category",
+          "marks": 1
+        },
+        {
+          "step": "(d) Odd term and category",
+          "marks": 1
+        },
+        {
+          "step": "(e) Odd term and category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ear",
+        "Sense Organs"
+      ],
+      "question_markdown": "Tanya, a ten-year-old girl had a severe earache. Her mother took her to an E.N.T. doctor for a checkup. The doctor noticed that she had a throat infection which had spread to her ear. Answer the following questions:\n(a) Name the structure that connects the throat and ear.\n(b) What is the collective term for the three cartilaginous structures present in the middle ear?\n(c) Which is the sensory organ located in cochlea?\n(d) What is the significance of the tiny hair present in the auditory canal?\n(e) What is the function of auditory nerve?",
+      "solution_markdown": "(a) Eustachian tube\n(b) Ossicles\n(c) Organ of corti / Spiral organ\n(d) Prevent dust and other small foreign objects from reaching the ear drum.\n(e) Transports nerve impulses from the inner ear to the brain for hearing and body balance.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Eustachian tube",
+          "marks": 1
+        },
+        {
+          "step": "(b) Ossicles",
+          "marks": 1
+        },
+        {
+          "step": "(c) Organ of corti",
+          "marks": 1
+        },
+        {
+          "step": "(d) Prevention of dust",
+          "marks": 1
+        },
+        {
+          "step": "(e) Impulse transmission",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Embryo",
+        "Placenta",
+        "Matching"
+      ],
+      "question_markdown": "Study the diagram given below and match the structure with its function:\nExample: Fallopian tube – (f)\n\n*Structure:* Placenta, Umbilical cord, Amnion, Amniotic fluid, Cervix\n*Functions:* \n(a) Allows diffusion of glucose from maternal blood into foetal blood\n(b) A tube-like structure that transports substances to and from the foetus\n(c) Protective membrane surrounding the foetus\n(d) Cushions the foetus and absorbs mechanical shocks\n(e) Dilates to enable the birth of baby\n(f) Site of fertilisation",
+      "solution_markdown": "(a) - Placenta\n(b) - Umbilical cord\n(c) - Amnion\n(d) - Amniotic fluid\n(e) - Cervix",
+      "marking_breakdown": [
+        {
+          "step": "Correct matching of all 5 parts",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Wilting"
+      ],
+      "question_markdown": "Avinash placed a potted plant on a windowsill on a hot summer morning. By afternoon, the leaves had wilted though the soil was well watered. He moved the plant indoors and the leaves regained their turgidity.\n\nName the process responsible for the wilting of leaves.",
+      "solution_markdown": "Transpiration",
+      "marking_breakdown": [
+        {
+          "step": "Naming the process",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Definition"
+      ],
+      "question_markdown": "Define the above process.",
+      "solution_markdown": "It is the loss of water as water vapour from the aerial parts of the plant.",
+      "marking_breakdown": [
+        {
+          "step": "Accurate definition",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Environmental Factors"
+      ],
+      "question_markdown": "Explain how the process will differ on a rainy day.",
+      "solution_markdown": "Rate of transpiration will be less as the atmosphere will have more humidity. Diffusion of water vapour from the plant to outside will be slow.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation regarding humidity and diffusion rate",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Stomata",
+        "Location"
+      ],
+      "question_markdown": "Which are the primary pores through which the above process takes place? Where are they located?",
+      "solution_markdown": "Stomata. Located in leaves and young green stems.",
+      "marking_breakdown": [
+        {
+          "step": "Stomata",
+          "marks": 1
+        },
+        {
+          "step": "Leaves and young green stems",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plant Adaptations",
+        "Transpiration"
+      ],
+      "question_markdown": "List three adaptations in plants to reduce this process.",
+      "solution_markdown": "Narrow leaves, thick cuticle, fewer stomata",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid adaptations",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Adrenal Virilism",
+        "Disorders"
+      ],
+      "question_markdown": "Pallavi, a 30-year-old woman showed certain male characteristics such as growth of moustache, beard and hair on her chest. The endocrinologist diagnosed it as a hormonal disorder.\n\nMention the biological term for the disorder.",
+      "solution_markdown": "Adrenal virilism",
+      "marking_breakdown": [
+        {
+          "step": "Correct term",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Hormones",
+        "Adrenal Gland"
+      ],
+      "question_markdown": "Which hormone is responsible for this disorder? Name the gland which secretes this hormone.",
+      "solution_markdown": "Cortical hormones / Androgens. Adrenal gland.",
+      "marking_breakdown": [
+        {
+          "step": "Cortical hormones / Androgens",
+          "marks": 1
+        },
+        {
+          "step": "Adrenal gland",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Hormone Definition"
+      ],
+      "question_markdown": "Explain the term hormone.",
+      "solution_markdown": "Secretions of Endocrine glands which are directly released into the blood and act on target organs or tissues to regulate physiological processes.",
+      "marking_breakdown": [
+        {
+          "step": "Complete and accurate definition",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abbreviations",
+        "Hormones"
+      ],
+      "question_markdown": "Expand the following abbreviations:\n1. TSH\n2. ACTH",
+      "solution_markdown": "1. TSH - Thyroid Stimulating Hormone\n2. ACTH - Adreno Cortico Tropic Hormone",
+      "marking_breakdown": [
+        {
+          "step": "TSH expansion",
+          "marks": 1
+        },
+        {
+          "step": "ACTH expansion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "absorption-by-roots",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Root Hair Cell",
+        "Diagram"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of a turgid root hair cell.",
+      "solution_markdown": "Diagram showing Epidermal cell, Cell wall, Cell membrane, Cytoplasm, Vacuole, Nucleus, and Root hair.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram outline",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling (at least 4 labels)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Environment"
+      ],
+      "question_markdown": "What message does the picture convey to you?",
+      "solution_markdown": "To protect our environment, factories should not be constructed near residential areas.",
+      "marking_breakdown": [
+        {
+          "step": "Correct message interpretation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Types of Pollution"
+      ],
+      "question_markdown": "Name any two types of pollution caused by the factories.",
+      "solution_markdown": "Air, water",
+      "marking_breakdown": [
+        {
+          "step": "Two types of pollution",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population Explosion"
+      ],
+      "question_markdown": "Mention two reasons for population explosion in India.",
+      "solution_markdown": "High birth rate, lack of awareness of family planning methods",
+      "marking_breakdown": [
+        {
+          "step": "Two valid reasons",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Health Problems",
+        "Pollution"
+      ],
+      "question_markdown": "State any two health problems that the residents may face in this case.",
+      "solution_markdown": "Respiratory diseases, allergies, skin infections (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Two valid health issues",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Resources",
+        "Overpopulation"
+      ],
+      "question_markdown": "List any three resources that come under pressure due to rising population.",
+      "solution_markdown": "Food, fossil fuels, minerals",
+      "marking_breakdown": [
+        {
+          "step": "Three resources listed",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mitosis",
+        "Cell Division"
+      ],
+      "question_markdown": "Rahul fell down while riding a bicycle and injured his knee. The injury healed within a few days due to a kind of cell division.\n\nName the type of cell division responsible for the healing of wound.",
+      "solution_markdown": "Mitosis",
+      "marking_breakdown": [
+        {
+          "step": "Correct cell division type",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Chromosomes",
+        "Mitosis"
+      ],
+      "question_markdown": "How many chromosomes are present in each cell of the human body? What will be number of chromosomes in the daughter cells during the healing process?",
+      "solution_markdown": "46 or 23 pairs in each human body cell.\nDaughter cells- 46 or 23 pairs",
+      "marking_breakdown": [
+        {
+          "step": "Chromosome count in human body cell",
+          "marks": 1
+        },
+        {
+          "step": "Chromosome count in daughter cells",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mendel's Law",
+        "Segregation"
+      ],
+      "question_markdown": "State Mendel’s Law of Segregation of gametes.",
+      "solution_markdown": "Pairs of alleles separate during gamete formation.",
+      "marking_breakdown": [
+        {
+          "step": "Accurate statement of law",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Haemophilia",
+        "Sex-linked inheritance"
+      ],
+      "question_markdown": "Why is haemophilia uncommon in human females?",
+      "solution_markdown": "Females have 2 X chromosomes. If one carries the recessive gene, the dominant gene supresses the disease. Whereas males have only one X chromosome and if it has the recessive gene, they show the disease.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation regarding X chromosomes and recessive allele",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "cell-cycle-division",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Metaphase",
+        "Mitosis",
+        "Animal Cell"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of an animal cell having 4 chromosomes in the metaphase stage.",
+      "solution_markdown": "Diagram showing metaphase stage with 4 chromosomes aligned at the equator, spindle fibers, aster, and chromatids.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram structure",
+          "marks": 1
+        },
+        {
+          "step": "4 chromosomes in metaphase plate",
+          "marks": 1
+        },
+        {
+          "step": "Correct labels",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis Experiment",
+        "Carbon Dioxide"
+      ],
+      "question_markdown": "A potted plant under a bell jar with a watch glass containing potassium hydroxide is placed under sunlight for three hours. After exposure to sunlight none of the leaves of the plant “X” turned blue black when tested with iodine, while the leaves of the control plant “Y” did.\n\nWhat is the aim of the experiment?",
+      "solution_markdown": "To prove that $\\text{CO}_2$ is necessary for photosynthesis.",
+      "marking_breakdown": [
+        {
+          "step": "Correct statement of aim",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis Equation",
+        "Minerals"
+      ],
+      "question_markdown": "Write the balanced equation for photosynthesis. Name the mineral element essential for the formation of chlorophyll.",
+      "solution_markdown": "$$6\\text{CO}_2 + 12\\text{H}_2\\text{O} \\xrightarrow[\\text{Chlorophyll}]{\\text{Sunlight}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{H}_2\\text{O} + 6\\text{O}_2$$\nMagnesium",
+      "marking_breakdown": [
+        {
+          "step": "Balanced chemical equation",
+          "marks": 1
+        },
+        {
+          "step": "Magnesium",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Iodine Test",
+        "Conclusion"
+      ],
+      "question_markdown": "Explain the conclusion drawn from this experiment after the iodine test.",
+      "solution_markdown": "Plant X – $\\text{CO}_2$ was absorbed by KOH. Photosynthesis did not take place. Starch was absent.\nPlant Y- $\\text{CO}_2$ was available for photosynthesis. Starch was prepared. So the leaves turn blue black during iodine test.",
+      "marking_breakdown": [
+        {
+          "step": "Plant X explanation",
+          "marks": 1
+        },
+        {
+          "step": "Plant Y explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Phototropism",
+        "Auxins"
+      ],
+      "question_markdown": "Which hormone promotes the growth of plants towards sunlight? What is this tropic movement called?",
+      "solution_markdown": "Auxins. Phototropism",
+      "marking_breakdown": [
+        {
+          "step": "Auxins",
+          "marks": 1
+        },
+        {
+          "step": "Phototropism",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "transpiration",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Stomatal Apparatus",
+        "Diagram"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of a *stomatal apparatus* surrounded by epidermal cells.",
+      "solution_markdown": "Diagram showing guard cells, stomatal pore, chloroplasts, nucleus, inner thick wall, outer thin wall, epidermal cells, and vacuole.",
+      "marking_breakdown": [
+        {
+          "step": "Diagram outline",
+          "marks": 1
+        },
+        {
+          "step": "Guard cells and pore clearly shown",
+          "marks": 1
+        },
+        {
+          "step": "Correct labeling",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Selection",
+        "Evolution"
+      ],
+      "question_markdown": "Who proposed the theory of ‘Natural Selection’?",
+      "solution_markdown": "Charles Darwin",
+      "marking_breakdown": [
+        {
+          "step": "Charles Darwin",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Human Evolution",
+        "Australopithecus"
+      ],
+      "question_markdown": "Mention two characteristic features of Australopithecus.",
+      "solution_markdown": "Lack of chin, body covered by hair.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct features",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Hyperopia",
+        "Eye Defects"
+      ],
+      "question_markdown": "What is the reason for Hyperopia? How can it be corrected?",
+      "solution_markdown": "Shortening of eyeball from front to back or the lens is too flat. Convex lens.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for hyperopia",
+          "marks": 1
+        },
+        {
+          "step": "Correction method",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Twins",
+        "Genetics"
+      ],
+      "question_markdown": "State one difference between *identical twins* and *fraternal twins*.",
+      "solution_markdown": "Identical twins- a single fertilised egg divides into two, to form two separate individuals of the same gender, i.e. either 2 boys or 2 girls.\nFraternal twins- two fertilised eggs form two individuals. They may either be 2 boys or 2 girls or 1 boy and 1 girl.",
+      "marking_breakdown": [
+        {
+          "step": "Clear distinction between identical and fraternal twins",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circulatory-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood Smear",
+        "RBC",
+        "WBC",
+        "Platelets"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of a human blood smear.",
+      "solution_markdown": "Diagram showing Red Blood Corpuscles (RBC), White Blood Corpuscles (WBC), Platelets, and Plasma.",
+      "marking_breakdown": [
+        {
+          "step": "Diagram structure",
+          "marks": 1
+        },
+        {
+          "step": "Drawing cellular components",
+          "marks": 1
+        },
+        {
+          "step": "Labels",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

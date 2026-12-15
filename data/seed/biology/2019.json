@@ -1,0 +1,600 @@
+{
+  "subject_slug": "biology",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Genetics",
+        "Circulatory System",
+        "Reproductive System",
+        "Excretory System"
+      ],
+      "question_markdown": "Name the following:\n(i) The layer of the eyeball that provides nourishment to the eye.\n(ii) One gaseous compound which depletes the ozone layer.\n(iii) The structure which connects the placenta and the foetus.\n(iv) A pair of corresponding chromosomes of the same shape and size and derived one from each parent.\n(v) The compound formed when haemoglobin combines with carbon dioxide in blood.",
+      "solution_markdown": "(i) Choroid\n(ii) Chlorofluorocarbon (CFC) / Freon\n(iii) Umbilical cord\n(iv) Homologous chromosomes\n(v) Carbaminohaemoglobin",
+      "marking_breakdown": [
+        {
+          "step": "Each correct answer",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Reproductive System",
+        "Nervous System",
+        "Excretory System",
+        "Sense Organs"
+      ],
+      "question_markdown": "Correct and *rewrite* the statements by changing the biological term that is underlined for each statement:\n(i) The theory of Inheritance of Acquired Characters was proposed by <u>Watson and Crick</u>.\n(ii) The protective sac which develops around the developing embryo is called the <u>Pericardium</u>.\n(iii) Maintaining balance of the body and coordinating muscular activities is carried out by the <u>cerebrum</u>.\n(iv) The kidney is composed of number of <u>neurons</u>.\n(v) The part of the eye which can be donated from a clinically dead person is the <u>Retina</u>.",
+      "solution_markdown": "(i) Lamarck (Jean-Baptiste Lamarck)\n(ii) Amnion\n(iii) Cerebellum\n(iv) Nephrons (or uriniferous tubules)\n(v) Cornea",
+      "marking_breakdown": [
+        {
+          "step": "Each correct correction and rewrite",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Pollution",
+        "Circulatory System",
+        "Absorption by roots",
+        "Photosynthesis"
+      ],
+      "question_markdown": "Give suitable biological reasons for the following statements:\n(i) The birth rate in India is very high.\n(ii) Carbon monoxide is dangerous when inhaled.\n(iii) Root hairs become flaccid and droop when excess fertilizers are added to the moist soil around them.\n(iv) Acid rain is harmful to the environment.\n(v) All life on Earth is supported by Photosynthesis.",
+      "solution_markdown": "(i) Due to lack of education, poverty, religious beliefs, traditional preference for male child, and poor family planning.\n(ii) It has a very high affinity for haemoglobin and forms a stable compound (carboxyhaemoglobin), reducing the oxygen-carrying capacity of blood, leading to suffocation.\n(iii) It creates a hypertonic condition in the soil outside the roots, causing exosmosis.\n(iv) It lowers the pH of soil and water bodies (making them acidic), damaging plants, aquatic life, and corroding buildings/monuments.\n(v) It produces food (glucose) and releases oxygen, which is essential for the respiration of all living organisms.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Endocrine System"
+      ],
+      "question_markdown": "Match the items given in Column A with the most appropriate ones in Column B and REWRITE the correct matching pairs:\n\nColumn A | Column B\n--- | ---\n(i) Cranial nerves | Testosterone\n(ii) Leydig cells | Natural reflex\n(iii) Acetylcholine | 12 pairs\n(iv) Spinal nerves | Prolactin\n(v) Sneezing | Neurotransmitter\n\n*(Extra options provided in paper: 18 pairs, 31 pairs, Conditioned reflex)*",
+      "solution_markdown": "(i) Cranial nerves – 12 pairs\n(ii) Leydig cells – Testosterone\n(iii) Acetylcholine – Neurotransmitter\n(iv) Spinal nerves – 31 pairs\n(v) Sneezing – Natural reflex",
+      "marking_breakdown": [
+        {
+          "step": "Each correct matched pair rewritten",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System",
+        "Reproductive System",
+        "Transpiration"
+      ],
+      "question_markdown": "Choose the correct answer from the four options given below:\n\n(i) While recording the pulse rate, where exactly does a doctor press on our wrist?\nA. Nerve\nB. Vein\nC. Artery\nD. Capillary\n\n(ii) In a human male, a sperm will contain:\nA. Both X and Y chromosomes\nB. Only Y chromosome\nC. Only X chromosome\nD. Either X or Y chromosome\n\n(iii) A muscular wall is absent in:\nA. Capillary\nB. Venule\nC. Arteriole\nD. Vein\n\n(iv) On which day of the menstrual cycle does ovulation take place?\nA. $5^{\\text{th}}$ day\nB. $28^{\\text{th}}$ day\nC. $14^{\\text{th}}$ day\nD. $1^{\\text{st}}$ day\n\n(v) Which one of the following does not affect the rate of transpiration?\nA. Light\nB. Humidity\nC. Wind\nD. Age of the plant",
+      "solution_markdown": "(i) C. Artery\n(ii) D. Either X or Y chromosome\n(iii) A. Capillary\n(iv) C. $14^{\\text{th}}$ day\n(v) D. Age of the plant",
+      "marking_breakdown": [
+        {
+          "step": "Each correct option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Nerve",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Vein",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Artery",
+          "is_correct": true,
+          "explanation": "Pulse is felt in superficial arteries where they cross a bone."
+        },
+        {
+          "label": "D",
+          "option_text": "Capillary",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "A",
+          "option_text": "Both X and Y chromosomes",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Only Y chromosome",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Only X chromosome",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Either X or Y chromosome",
+          "is_correct": true,
+          "explanation": "Human males produce two types of sperms: androsperms (Y) and gynosperms (X)."
+        },
+        {
+          "label": "A",
+          "option_text": "Capillary",
+          "is_correct": true,
+          "explanation": "Capillaries are made of a single layer of endothelial cells without a muscular wall."
+        },
+        {
+          "label": "B",
+          "option_text": "Venule",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Arteriole",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Vein",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "A",
+          "option_text": "5th day",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "28th day",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "14th day",
+          "is_correct": true,
+          "explanation": "Ovulation typically occurs on the 14th day of a 28-day cycle."
+        },
+        {
+          "label": "D",
+          "option_text": "1st day",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "A",
+          "option_text": "Light",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Humidity",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Wind",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Age of the plant",
+          "is_correct": true,
+          "explanation": "Age does not directly act as an environmental factor affecting rate of transpiration compared to light, humidity, and wind."
+        }
+      ]
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Nervous System",
+        "Genetics",
+        "Population"
+      ],
+      "question_markdown": "Identify the ODD term in each set and name the CATEGORY to which the remaining three belong:\n(i) Addison’s disease, Cushing’s Syndrome, Acromegaly, Leukemia.\n(ii) Insulin, Adrenaline, Pepsin, Thyroxine.\n(iii) Axon, Dendron, Photon, Cyton.\n(iv) Chicken pox, Colour blindness, Haemophilia, Albinism.\n(v) Polythene bag, Crop residue, Animal waste, Decaying vegetable.",
+      "solution_markdown": "(i) Odd term: Leukemia. Category: Others are hormonal disorders / endocrine disorders.\n(ii) Odd term: Pepsin. Category: Others are hormones.\n(iii) Odd term: Photon. Category: Others are parts of a nerve cell / neuron.\n(iv) Odd term: Chicken pox. Category: Others are genetic disorders / hereditary diseases.\n(v) Odd term: Polythene bag. Category: Others are biodegradable wastes / organic wastes.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying odd term and correct category for each",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Chemical Coordination in Plants",
+        "Cell Cycle and Division",
+        "Genetics"
+      ],
+      "question_markdown": "Expand the following biological abbreviations:\n(i) ABA\n(ii) IAA\n(iii) ATP\n(iv) DNA\n(v) TSH",
+      "solution_markdown": "(i) Abscisic acid\n(ii) Indole-3-acetic acid\n(iii) Adenosine triphosphate\n(iv) Deoxyribonucleic acid\n(v) Thyroid Stimulating Hormone",
+      "marking_breakdown": [
+        {
+          "step": "Each correct expansion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution"
+      ],
+      "question_markdown": "Study the picture given below and answer the following questions:\n*(Shows industrial waste/sewage being dumped into a water body from a pipe)*\n(i) Identify the type of pollution.\n(ii) Name one pollutant that causes the above pollution.\n(iii) Mention the impact of this pollution on human health.\n(iv) State one measure to control this pollution.\n(v) What is a 'Pollutant'? Explain the term.",
+      "solution_markdown": "(i) Water pollution.\n(ii) Heavy metals / oil spills / sewage / industrial effluents / plastics (any one).\n(iii) Causes water-borne diseases like cholera, typhoid, dysentery, or poisoning due to toxic heavy metals (e.g., Minamata disease).\n(iv) Treatment of sewage and industrial effluents before discharging into water bodies.\n(v) A pollutant is any substance (solid, liquid, or gas) or form of energy present in the environment in quantities that are harmful to living organisms or natural ecosystems.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Chemical Coordination in Plants"
+      ],
+      "question_markdown": "Given below is an experimental setup to demonstrate a particular tropic movement in germinating seeds. Study the diagram and answer the questions that follow:\n*(Shows a klinostat/perforated trough setup showing geotropism)*\n(i) Label the parts 1 and 2.\n(ii) Name the tropic movement shown by part 1.\n(iii) Part 1 is affected by two stimuli. Name them. Which one of the two is stronger?\n(iv) What is Thigmotropism? Give one example.\n(v) What is meant by 'Positive' and 'Negative' tropic movements in plants?",
+      "solution_markdown": "(i) 1: Radicle / Root; 2: Plumule / Shoot\n(ii) Geotropism (Hydrotropism / Gravitropism)\n(iii) Gravity and Water. Water is stronger (hydrotropic response overrides geotropism).\n(iv) Thigmotropism is directional growth movement in response to contact with a solid object (e.g., tendrils of pea plants coiling around a support).\n(v) Positive tropic movement is movement towards the stimulus, while negative tropic movement is movement away from the stimulus.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct sub-part",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Sense Organs",
+        "Photosynthesis",
+        "Nervous System"
+      ],
+      "question_markdown": "Mention the exact location of the following:\n(i) Testis\n(ii) Incus\n(iii) Thylakoids\n(iv) Amniotic fluid\n(v) Corpus callosum",
+      "solution_markdown": "(i) Located in the scrotal sac outside the abdominal cavity in human males.\n(ii) Located in the middle ear cavity between the malleus and the stapes.\n(iii) Located inside the stroma of chloroplasts.\n(iv) Filled in the amniotic cavity surrounding the developing embryo inside the uterus.\n(v) Located in the brain, connecting the two cerebral hemispheres.",
+      "marking_breakdown": [
+        {
+          "step": "Each exact location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis"
+      ],
+      "question_markdown": "The diagram given below represents an experiment to prove the importance of a factor in photosynthesis. Answer the questions that follow:\n*(Shows a potted plant with a leaf partially covered with black paper using clips)*\n(i) Name the factor studied in this experiment.\n(ii) What will you observe in the experimental leaf after the starch test?\n(iii) Explain the process of Photosynthesis.\n(iv) Give a balanced chemical equation to represent the process of photosynthesis.\n(v) Draw a neat, labelled diagram of an experimental setup to show that oxygen is released during photosynthesis.",
+      "solution_markdown": "(i) Sunlight / Light.\n(ii) The uncovered part of the leaf turns blue-black (positive for starch), while the covered part remains brown/yellow (no starch).\n(iii) Photosynthesis is the process by which green plants manufacture organic food (glucose) from carbon dioxide and water in the presence of sunlight and chlorophyll, releasing oxygen as a byproduct.\n(iv) $$6CO_2 + 12H_2O \\xrightarrow[chlorophyll]{sunlight} C_6H_{12}O_6 + 6H_2O + 6O_2$$\n(v) *(Diagram of inverted funnel over hydrilla plant in a beaker filled with water, with a test tube collecting gas bubbles on top).* Labels: Beaker, Water, Hydrilla, Funnel, Test tube, Oxygen gas.",
+      "marking_breakdown": [
+        {
+          "step": "(i) 1 mark, (ii) 1 mark, (iii) 1 mark, (iv) 1 mark, (v) 1 mark for diagram and labeling",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Chemical Coordination in Plants",
+        "Sense Organs",
+        "Circulatory System",
+        "Reproductive System"
+      ],
+      "question_markdown": "State the main functions of the following:\n(i) Medulla Oblongata\n(ii) Cytokinins\n(iii) Tears\n(iv) Coronary Artery\n(v) Seminal Vesicles",
+      "solution_markdown": "(i) Controls involuntary activities of the internal organs such as breathing, heart rate, and peristalsis.\n(ii) Promote cell division, delay leaf senescence, and break seed dormancy.\n(iii) Lubricate the front surface of the eye, wash away dust particles, and contain lysozyme to kill bacteria.\n(iv) Supplies oxygenated blood to the heart muscle (myocardium).\n(v) Secretes an alkaline fluid containing fructose and prostaglandins that form a major part of semen and nourish/activate sperms.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct function",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System"
+      ],
+      "question_markdown": "The diagram given below represents an organ system in the human body. Study the same and answer the questions that follow:\n*(Shows human urinary system: 1. Kidney, 2. Ureter, 3. Urinary bladder, 4. Urethra, 5. Urinary opening)*\n(i) Identify the system.\n(ii) Label the parts marked 2 and 4. Mention the function of part 5.\n(iii) Name the structural and functional units of the part marked 1.\n(iv) What is the fluid that accumulates in part 3? Which is the main nitrogenous waste present in it?\n(v) Draw a neat, labelled diagram showing the longitudinal section of part 1.",
+      "solution_markdown": "(i) Excretory system (Urinary system).\n(ii) 2: Ureter, 4: Urethra. Function of part 5 (Urinary opening/urethral meatus): Expels urine out of the body.\n(iii) Nephrons (Uriniferous tubules).\n(iv) Urine. Main nitrogenous waste: Urea.\n(v) *(Diagram of LS of kidney showing cortex, medulla, renal pelvis, renal artery, renal vein, ureter, renal pyramid, calyx).* Labels required.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct (diagram 1 mark)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System"
+      ],
+      "question_markdown": "The diagram given below represents an endocrine gland in the human body. Study the diagram and answer the following questions:\n*(Shows pituitary gland with infundibulum, anterior lobe, posterior lobe)*\n(i) Identify the endocrine gland. Where is it located?\n(ii) Why is the above gland referred to as the 'Master gland'?\n(iii) Name the hormone which in deficiency causes Diabetes Insipidus. How does this disorder differ from Diabetes Mellitus?\n(iv) Explain the term 'Hormone'. What is the role of Tropic hormones in the human body?\n(v) Which lobe of the above gland secretes:\n1. Oxytocin\n2. ACTH\n3. Growth hormone",
+      "solution_markdown": "(i) Pituitary gland. Located at the base of the brain (below the hypothalamus).\n(ii) Because it secretes hormones that control the activities of other endocrine glands.\n(iii) Antidiuretic Hormone (ADH) / Vasopressin. Diabetes Insipidus involves excessive dilute urine production due to lack of ADH, whereas Diabetes Mellitus involves high blood sugar and glucose in urine due to insulin deficiency/resistance.\n(iv) Hormone: A non-nutrient chemical messenger secreted in trace amounts by endocrine glands and transported by blood to target organs. Tropic hormones: Hormones that stimulate other endocrine glands to secrete their hormones.\n(v) 1. Oxytocin: Posterior lobe\n2. ACTH: Anterior lobe\n3. Growth hormone: Anterior lobe",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "transpiration",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration"
+      ],
+      "question_markdown": "Given below is an apparatus which was setup to investigate a physiological process in plants. The setup was placed in bright sunlight. Answer the questions that follow:\n*(Shows potted plant enclosed in a bell jar with rubber sheet tied around pot base, water droplets on inner walls of bell jar)*\n(i) Name the process being studied. Define the process.\n(ii) Why was the pot enclosed in a rubber sheet?\n(iii) Mention two external factors which can accelerate the above process.\n(iv) List two adaptations in plants to reduce the above process.\n(v) Draw a neat, labelled diagram of a stomatal apparatus.",
+      "solution_markdown": "(i) Transpiration. Definition: The loss of water in the form of water vapour from the aerial parts of a plant.\n(ii) To prevent evaporation of water directly from the soil surface.\n(iii) High temperature, high wind speed, low humidity, bright sunlight (any two).\n(iv) Thick cuticle, sunken stomata, narrow/reduced leaves (spines), or shedding of leaves (any two).\n(v) *(Diagram of stomatal apparatus showing guard cells, chloroplasts, nucleus, stoma/stomatal pore, epidermal cells).* Labels required.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct (diagram 1 mark)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Pollution",
+        "Evolution"
+      ],
+      "question_markdown": "Given below are two stages in the evolution of man. Study them and answer the questions that follow:\n*(Shows A: Neanderthal man and B: Australopithecus)*\n(i) Identify Australopithecus and Neanderthal man from the above pictures.\n(ii) Mention two characteristic features each for the two stages.\n(iii) Who proposed the theory of 'Natural Selection'?\n(iv) Name the organism used as an example to explain 'Industrial Melanism'.\n(v) Give two examples of Vestigial organs in humans.",
+      "solution_markdown": "(i) A: Neanderthal man, B: Australopithecus.\n(ii) Australopithecus: Ape-like face, prominent brow ridges, brain capacity ~450-600 cc, bipedal locomotion. Neanderthal man: Brain capacity ~1300-1600 cc, strong built, used stone tools, buried their dead.\n(iii) Charles Darwin (and Alfred Russel Wallace).\n(iv) Peppered moth (*Biston betularia*).\n(v) Vermiform appendix, nictitating membrane, wisdom teeth, ear muscles (any two).",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics"
+      ],
+      "question_markdown": "In Mendel’s experiments, tall pea plants (T) are dominant over dwarf pea plants (t).\n(i) What is the phenotype and genotype of the $F_1$ generation if a homozygous tall plant is crossed with a homozygous dwarf plant?\n(ii) Draw a Punnett square board to show the gametes and offspring when both the parents are heterozygous for tallness.\n(iii) What is the phenotypic ratio and genotypic ratio of the above cross in (ii)?\n(iv) State Mendel’s Law of Dominance.\n(v) What is a Dihybrid Cross?",
+      "solution_markdown": "(i) Phenotype: All tall; Genotype: Tt (heterozygous tall).\n(ii) Punnett square for $Tt \\times Tt$:\n- Gametes: T, t and T, t\n- Offspring: TT, Tt, Tt, tt\n(iii) Phenotypic ratio: 3:1 (Tall:Dwarf); Genotypic ratio: 1:2:1 (TT:Tt:tt).\n(iv) Law of Dominance: Out of a pair of contrasting alleles coexisting together, only one is able to express itself while the other is masked; the one that expresses is the dominant allele and the one that is masked is the recessive allele.\n(v) Dihybrid Cross: A genetic cross between two parents that differ in two pairs of contrasting characters.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "cell-cycle-division",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Cycle and Division",
+        "Genetics"
+      ],
+      "question_markdown": "Given below is a diagram representing a stage during the mitotic cell division. Study the diagram and answer the following questions:\n*(Shows anaphase stage of mitosis with chromosomes moving to opposite poles)*\n(i) Identify the stage by giving a suitable reason.\n(ii) Is it a plant or an animal cell? Give a reason to support your answer.\n(iii) Draw a neat, labelled diagram of the stage which follows the one shown in the diagram.\n(iv) How many chromosomes will each daughter cell have after the completion of the above division?\n(v) Name the four nitrogenous bases.",
+      "solution_markdown": "(i) Anaphase. Reason: Sister chromatids (daughter chromosomes) are pulled apart towards opposite poles.\n(ii) Animal cell. Reason: Presence of centrioles/asters at poles and absence of a cell wall.\n(iii) Telophase diagram showing nuclear membrane reforming around two groups of chromosomes and cleavage furrow forming. Labels required.\n(iv) Same number as the parent cell (diploid number, e.g., 46 in humans).\n(v) Adenine, Thymine, Cytosine, Guanine.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct (diagram 1 mark)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Sense Organs",
+        "Chemical Coordination in Plants",
+        "Population"
+      ],
+      "question_markdown": "Answer the following questions briefly:\n(i) How are the cytons and axons placed in the brain and the spinal cord?\n(ii) Which part of the human ear gives 'Dynamic balance' and 'Static balance' to the body?\n(iii) Explain how the human eye adapts itself to bright light and dim light.\n(iv) What is Parthenocarpy? Give one example.\n(v) Mention any two objectives of 'Swachh Bharat Abhiyan'.",
+      "solution_markdown": "(i) In the brain, cytons (grey matter) are on the outside and axons (white matter) are on the inside. In the spinal cord, it is reversed: grey matter is on the inside and white matter is on the outside.\n(ii) Semicircular canals give dynamic balance, while utriculus and sacculus (otolith organs) give static balance.\n(iii) In bright light, circular muscles of the iris contract, making the pupil smaller (light adaptation). In dim light, radial muscles of the iris contract, making the pupil larger (dark adaptation).\n(iv) Parthenocarpy is the development of fruit without fertilization (resulting in seedless fruits). Example: Banana / seedless grapes.\n(v) To eliminate open defecation, achieve 100% scientific management of municipal solid waste, and create awareness regarding hygiene and sanitation.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System"
+      ],
+      "question_markdown": "The diagram given below represents a system in the human body. Study the diagram and answer the following questions:\n*(Shows female reproductive system: 1. Ovary, 2. Fallopian tube/oviduct, 3. Uterus, 4. Vagina, 5. Fimbriae, 6. Cervix)*\n(i) Identify the system.\n(ii) Label the parts marked 5 and 6.\n(iii) Name the two hormones secreted by 1.\n(iv) Mention the number and the name of the part involved in fertilization and implantation from the above diagram.\n(v) Mention the surgical methods of contraception in:\n1. Human males.\n2. Human females.",
+      "solution_markdown": "(i) Female reproductive system.\n(ii) 5: Fimbriae, 6: Cervix.\n(iii) Oestrogen and Progesterone.\n(iv) Fertilization takes place in part 2 (Fallopian tube / oviduct); Implantation takes place in part 3 (Uterus).\n(v) 1. Human males: Vasectomy\n2. Human females: Tubectomy",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-part correct",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

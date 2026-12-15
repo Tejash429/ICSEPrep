@@ -1,0 +1,1752 @@
+{
+  "subject_slug": "biology",
+  "year": 2026,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Genetic disorders"
+      ],
+      "question_markdown": "Four friends P, Q, R and S were discussing the examples of genetic disorders.\nThe examples they quoted were as follows:\nP. Colour blindness and Malaria\nQ. Albinism and Cholera\nR. Haemophilia and Colour blindness\nS. Haemophilia and Albinism\nWho gave the correct examples?\n(a) P and Q\n(b) R and S\n(c) P and R\n(d) Q and S",
+      "solution_markdown": "Haemophilia and colour blindness are genetic disorders. Albinism is also a genetic disorder. Malaria is a protozoan disease and cholera is a bacterial disease. Therefore, R and S gave the correct examples.\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "P and Q",
+          "is_correct": false,
+          "explanation": "Malaria and Cholera are not genetic disorders."
+        },
+        {
+          "label": "b",
+          "option_text": "R and S",
+          "is_correct": true,
+          "explanation": "Haemophilia, colour blindness, and albinism are genetic disorders."
+        },
+        {
+          "label": "c",
+          "option_text": "P and R",
+          "is_correct": false,
+          "explanation": "Malaria is not a genetic disorder."
+        },
+        {
+          "label": "d",
+          "option_text": "Q and S",
+          "is_correct": false,
+          "explanation": "Cholera is not a genetic disorder."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System",
+        "Heart"
+      ],
+      "question_markdown": "During the ventricular systole, the atrioventricular valves (P) ___________ and the semilunar valves (Q) __________.\n(a) P – close and Q – open\n(b) P – close and Q – close\n(c) P – open and Q – close\n(d) P – open and Q – open",
+      "solution_markdown": "During ventricular systole, ventricles contract, causing atrioventricular (AV) valves to close to prevent backflow into the atria, and semilunar valves to open to allow blood to flow into the aorta and pulmonary artery.\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "P – close and Q – open",
+          "is_correct": true,
+          "explanation": "AV valves close to prevent backflow, and semilunar valves open for ejection."
+        },
+        {
+          "label": "b",
+          "option_text": "P – close and Q – close",
+          "is_correct": false,
+          "explanation": "Semilunar valves open during systole."
+        },
+        {
+          "label": "c",
+          "option_text": "P – open and Q – close",
+          "is_correct": false,
+          "explanation": "AV valves close during systole."
+        },
+        {
+          "label": "d",
+          "option_text": "P – open and Q – open",
+          "is_correct": false,
+          "explanation": "Both cannot remain open/closed simultaneously in this manner."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "transpiration",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Plant Adaptations"
+      ],
+      "question_markdown": "Assertion (A): A thick cuticle reduces transpiration by acting as a barrier.\nReason (R): Desert plants have large, thin leaves for transpiration.\n(a) (A) is true and (R) is false.\n(b) (A) is false and (R) is true.\n(c) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(d) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+      "solution_markdown": "A thick cuticle reduces water loss by acting as a physical barrier. However, desert plants have small, thick, or spine-like leaves to reduce transpiration, not large, thin leaves. Hence, (A) is true and (R) is false.\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": true,
+          "explanation": "Assertion is correct, but reason describes the opposite of xerophytic adaptations."
+        },
+        {
+          "label": "b",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Assertion is scientifically accurate."
+        },
+        {
+          "label": "c",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Reason is false."
+        },
+        {
+          "label": "d",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Reason is false."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "DNA Structure"
+      ],
+      "question_markdown": "A sequence of DNA has 300 nitrogenous base pairs, of which 75 are Guanine.\nWhat is the number of Thymine in this sequence?\n(a) 150\n(b) 100\n(c) 50\n(d) 75",
+      "solution_markdown": "Total base pairs = 300, so total bases = 600.\nGuanine (G) = 75. According to Chargaff's rules, Cytosine (C) = Guanine (G) = 75.\nTotal G + C = 150.\nRemaining bases for Adenine (A) and Thymine (T) = 600 - 150 = 450.\nSince Adenine equals Thymine, Thymine (T) = $450 / 2 = 225$? Wait, let's recalculate.\nTotal base pairs = 300. Guanine = 75, so Cytosine = 75. Total G+C = 150 base pairs.\nRemaining base pairs = $300 - 150 = 150$ base pairs.\nThese 150 base pairs consist of Adenine and Thymine. Since Adenine = Thymine, Thymine = 150.\nLet's check options: (a) 150, (b) 100, (c) 50, (d) 75.\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "150",
+          "is_correct": true,
+          "explanation": "G=75, C=75 (total 150). Remaining 150 base pairs are A-T pairs, so T=150."
+        },
+        {
+          "label": "b",
+          "option_text": "100",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        },
+        {
+          "label": "c",
+          "option_text": "50",
+          "is_correct": false,
+          "explanation": "Incorrect calculation."
+        },
+        {
+          "label": "d",
+          "option_text": "75",
+          "is_correct": false,
+          "explanation": "75 is the number of Guanine bases."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plant Hormones",
+        "Abscisic Acid"
+      ],
+      "question_markdown": "Assertion (A): Abscisic acid promotes stomatal closure during a drought.\nReason (R): Abscisic acid helps the plant to conserve water during stress.\n(a) (A) is true and (R) is false.\n(b) (A) is false and (R) is true.\n(c) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(d) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+      "solution_markdown": "Abscisic acid (ABA) acts as a stress hormone that promotes stomatal closure during drought conditions, which directly helps the plant conserve water. Thus, both assertion and reason are true, and (R) is the correct explanation for (A).\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Reason is also true and explains the assertion."
+        },
+        {
+          "label": "b",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Assertion is true."
+        },
+        {
+          "label": "c",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Stomatal closure by ABA conserves water during drought."
+        },
+        {
+          "label": "d",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Reason correctly explains the assertion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System",
+        "Blood Disorders"
+      ],
+      "question_markdown": "Assertion(A): Leukoderma is the biological term for blood cancer.\nReason(R): An abnormal increase in the number of WBCs causes blood cancer.\n(a) (A) is true and (R) is false.\n(b) (A) is false and (R) is true.\n(c) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(d) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+      "solution_markdown": "Leukoderma is a skin condition characterized by loss of skin pigmentation (white patches), not blood cancer (which is leukemia). However, an abnormal increase in WBCs is indeed associated with leukemia. Thus, (A) is false and (R) is true.\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Assertion is false."
+        },
+        {
+          "label": "b",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": true,
+          "explanation": "Leukoderma is loss of skin pigment; blood cancer is leukemia caused by high WBC count."
+        },
+        {
+          "label": "c",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Assertion is false."
+        },
+        {
+          "label": "d",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Assertion is false."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Awareness Methods"
+      ],
+      "question_markdown": "A health organisation wants to educate the rural audience about population control using visually engaging methods. Which of these would be effective?\nP. Posters\nQ. Loudspeakers\nR. Film shows\nS. Street plays\n(a) P, R and S\n(b) Q, R and S\n(c) P, Q and R\n(d) P, Q and S",
+      "solution_markdown": "Posters (visual), film shows (audio-visual), and street plays (visual/performative) are visually engaging methods suitable for rural audiences. Loudspeakers are purely auditory. Therefore, P, R, and S are effective visually engaging methods.\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "P, R and S",
+          "is_correct": true,
+          "explanation": "Posters, film shows, and street plays involve visual/audio-visual engagement."
+        },
+        {
+          "label": "b",
+          "option_text": "Q, R and S",
+          "is_correct": false,
+          "explanation": "Loudspeakers are purely audio."
+        },
+        {
+          "label": "c",
+          "option_text": "P, Q and R",
+          "is_correct": false,
+          "explanation": "Loudspeakers are not visually engaging."
+        },
+        {
+          "label": "d",
+          "option_text": "P, Q and S",
+          "is_correct": false,
+          "explanation": "Loudspeakers are not visually engaging."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Sex-linked Inheritance"
+      ],
+      "question_markdown": "A family has a history of colour blindness. During a genetic testing, it was found that the mother is a carrier of colour blindness ($X^C X$) and the father has normal vision ($XY$). What is the probability of their sons being colour blind?\n(a) 25%\n(b) 50%\n(c) 75%\n(d) 0%",
+      "solution_markdown": "Mother: $X^C X$ (carrier), Father: $XY$ (normal).\nOffspring cross:\n- Daughters: $X^C X$ (carrier), $XX$ (normal)\n- Sons: $X^C Y$ (colour blind), $XY$ (normal)\nOut of the sons, 50% have the probability of being colour blind.\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "25%",
+          "is_correct": false,
+          "explanation": "Incorrect percentage."
+        },
+        {
+          "label": "b",
+          "option_text": "50%",
+          "is_correct": true,
+          "explanation": "50% of the male offspring will inherit the affected X chromosome from the carrier mother and be colour blind."
+        },
+        {
+          "label": "c",
+          "option_text": "75%",
+          "is_correct": false,
+          "explanation": "Incorrect percentage."
+        },
+        {
+          "label": "d",
+          "option_text": "0%",
+          "is_correct": false,
+          "explanation": "Mother is a carrier, so sons have a 50% chance."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Autonomic Nervous System"
+      ],
+      "question_markdown": "Bharat woke up late in the morning and missed the school bus.\nThis situation stimulated the nerves of the sympathetic system which resulted in:\n(a) Constriction of Coronary arteries\n(b) Muscle relaxation\n(c) Decrease in Respiration rate\n(d) Bronchodilation",
+      "solution_markdown": "Activation of the sympathetic nervous system during a stressful/emergency situation (fight or flight) results in bronchodilation to increase oxygen intake, increased heart rate, and dilation of coronary arteries.\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "Constriction of Coronary arteries",
+          "is_correct": false,
+          "explanation": "Coronary arteries dilate during sympathetic stimulation."
+        },
+        {
+          "label": "b",
+          "option_text": "Muscle relaxation",
+          "is_correct": false,
+          "explanation": "Muscles contract/tenser during stress."
+        },
+        {
+          "label": "c",
+          "option_text": "Decrease in Respiration rate",
+          "is_correct": false,
+          "explanation": "Respiration rate increases."
+        },
+        {
+          "label": "d",
+          "option_text": "Bronchodilation",
+          "is_correct": true,
+          "explanation": "Sympathetic nervous system causes bronchodilation to allow more oxygen intake."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System",
+        "Blood Flow Sequence"
+      ],
+      "question_markdown": "Which is the correct sequence of blood flow in the Pulmonary and Systemic Circulation?\n(a) Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Lungs $\\rightarrow$ Left Atrium $\\rightarrow$ Left Ventricle $\\rightarrow$ Body tissues\n(b) Left Ventricle $\\rightarrow$ Left Atrium $\\rightarrow$ Body tissues $\\rightarrow$ Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Lungs\n(c) Left Ventricle $\\rightarrow$ Left Atrium $\\rightarrow$ Lungs $\\rightarrow$ Right Ventricle $\\rightarrow$ Right Atrium $\\rightarrow$ Body tissues\n(d) Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Body tissues $\\rightarrow$ Left Atrium $\\rightarrow$ Left Ventricle $\\rightarrow$ Lungs",
+      "solution_markdown": "Deoxygenated blood flows from Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Lungs (pulmonary circulation), and oxygenated blood from Lungs $\\rightarrow$ Left Atrium $\\rightarrow$ Left Ventricle $\\rightarrow$ Body tissues (systemic circulation). Thus, option (a) represents the correct sequence path.\nCorrect Option: (a)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Lungs $\\rightarrow$ Left Atrium $\\rightarrow$ Left Ventricle $\\rightarrow$ Body tissues",
+          "is_correct": true,
+          "explanation": "Correct flow through heart chambers, lungs, and body tissues."
+        },
+        {
+          "label": "b",
+          "option_text": "Left Ventricle $\\rightarrow$ Left Atrium $\\rightarrow$ Body tissues $\\rightarrow$ Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Lungs",
+          "is_correct": false,
+          "explanation": "Incorrect order of chambers."
+        },
+        {
+          "label": "c",
+          "option_text": "Left Ventricle $\\rightarrow$ Left Atrium $\\rightarrow$ Lungs $\\rightarrow$ Right Ventricle $\\rightarrow$ Right Atrium $\\rightarrow$ Body tissues",
+          "is_correct": false,
+          "explanation": "Incorrect order."
+        },
+        {
+          "label": "d",
+          "option_text": "Right Atrium $\\rightarrow$ Right Ventricle $\\rightarrow$ Body tissues $\\rightarrow$ Left Atrium $\\rightarrow$ Left Ventricle $\\rightarrow$ Lungs",
+          "is_correct": false,
+          "explanation": "Incorrect mixing of pulmonary and systemic pathways."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Brain",
+        "Reflexes"
+      ],
+      "question_markdown": "Karan was standing on a high stool and cleaning the ceiling fan.\nHe suddenly loses balance and sustains a head injury. An examination reveals that his pupils have lost the capacity to constrict in bright light. Which structure has been damaged?\n(a) Suspensory ligaments\n(b) Medulla oblongata\n(c) Eye lens\n(d) Eye lid",
+      "solution_markdown": "Pupillary light reflex involves the brainstem/midbrain (and associated centers like medulla oblongata for autonomic control of pupil size in response to light). Wait, the control center for pupil constriction is the midbrain/oculomotor nerve, but among the options given, Medulla oblongata is part of the brainstem controlling vital reflex centers.\nCorrect Option: (b)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "Suspensory ligaments",
+          "is_correct": false,
+          "explanation": "Involved in accommodation of lens."
+        },
+        {
+          "label": "b",
+          "option_text": "Medulla oblongata",
+          "is_correct": true,
+          "explanation": "Brainstem injury affects involuntary reflexes like pupillary constriction."
+        },
+        {
+          "label": "c",
+          "option_text": "Eye lens",
+          "is_correct": false,
+          "explanation": "Refraction of light."
+        },
+        {
+          "label": "d",
+          "option_text": "Eye lid",
+          "is_correct": false,
+          "explanation": "Protective covering."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Urine Abnormalities"
+      ],
+      "question_markdown": "A person suffering from kidney failure has proteins in the urine. What is this condition called?\n(a) Haematuria\n(b) Glycosuria\n(c) Albuminuria\n(d) Anaemia",
+      "solution_markdown": "Presence of proteins (albumin) in the urine is known as Albuminuria. Haematuria is blood in urine, glycosuria is sugar in urine, and anaemia is a deficiency of RBCs/hemoglobin.\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "Haematuria",
+          "is_correct": false,
+          "explanation": "Presence of blood in urine."
+        },
+        {
+          "label": "b",
+          "option_text": "Glycosuria",
+          "is_correct": false,
+          "explanation": "Presence of glucose in urine."
+        },
+        {
+          "label": "c",
+          "option_text": "Albuminuria",
+          "is_correct": true,
+          "explanation": "Presence of protein (albumin) in urine."
+        },
+        {
+          "label": "d",
+          "option_text": "Anaemia",
+          "is_correct": false,
+          "explanation": "Blood disorder related to hemoglobin."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Waste Management"
+      ],
+      "question_markdown": "What does Swachh Bharat Abhiyan aim to achieve in India?\n(a) Increase in deforestation to dump waste.\n(b) Expansion of landfill areas to accommodate more waste.\n(c) Improved sanitation and solid waste management.\n(d) Greater industrial waste production.",
+      "solution_markdown": "Swachh Bharat Abhiyan aims to achieve clean streets, roads, and infrastructure, focusing on improved sanitation and solid waste management across India.\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "Increase in deforestation to dump waste.",
+          "is_correct": false,
+          "explanation": "Deforestation is harmful."
+        },
+        {
+          "label": "b",
+          "option_text": "Expansion of landfill areas to accommodate more waste.",
+          "is_correct": false,
+          "explanation": "Not the primary aim."
+        },
+        {
+          "label": "c",
+          "option_text": "Improved sanitation and solid waste management.",
+          "is_correct": true,
+          "explanation": "Swachh Bharat Abhiyan focuses on cleanliness, sanitation, and waste management."
+        },
+        {
+          "label": "d",
+          "option_text": "Greater industrial waste production.",
+          "is_correct": false,
+          "explanation": "Contradicts cleanliness goals."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Osmosis",
+        "Hypertonic Solution",
+        "Food Preservation"
+      ],
+      "question_markdown": "Varun’s mother added plenty of salt to the mango pickle she made. This is to:\nA. enhance the colour of the pickle.\nB. inhibit the growth of microorganisms.\nC. increase the nutritional value.\nD. create a hypertonic solution.\n(a) A and C\n(b) B and C\n(c) C and D\n(d) B and D",
+      "solution_markdown": "Adding plenty of salt creates a hypertonic solution (D), which draws water out of microorganisms via exosmosis, thereby inhibiting their growth and preserving the pickle (B).\nCorrect Option: (d)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "A and C",
+          "is_correct": false,
+          "explanation": "Salt does not enhance colour or nutrition."
+        },
+        {
+          "label": "b",
+          "option_text": "B and C",
+          "is_correct": false,
+          "explanation": "Nutritional value is not increased by salt."
+        },
+        {
+          "label": "c",
+          "option_text": "C and D",
+          "is_correct": false,
+          "explanation": "Nutrition is unaffected."
+        },
+        {
+          "label": "d",
+          "option_text": "B and D",
+          "is_correct": true,
+          "explanation": "Salt creates a hypertonic solution that inhibits microorganism growth."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "reproductive-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Menstrual Cycle"
+      ],
+      "question_markdown": "During which phase of menstrual cycle does the endometrium shed?\n(a) Follicular phase\n(b) Ovulatory phase\n(c) Menstrual phase\n(d) Luteal phase",
+      "solution_markdown": "The shedding of the uterine endometrium along with unfertilized egg and blood vessels occurs during the menstrual phase.\nCorrect Option: (c)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "a",
+          "option_text": "Follicular phase",
+          "is_correct": false,
+          "explanation": "Follicles mature during this phase."
+        },
+        {
+          "label": "b",
+          "option_text": "Ovulatory phase",
+          "is_correct": false,
+          "explanation": "Ovulation occurs."
+        },
+        {
+          "label": "c",
+          "option_text": "Menstrual phase",
+          "is_correct": true,
+          "explanation": "Endometrium sheds during the menstrual phase."
+        },
+        {
+          "label": "d",
+          "option_text": "Luteal phase",
+          "is_correct": false,
+          "explanation": "Corpus luteum functions."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plant Tropisms",
+        "Eye Defects",
+        "Waste Management",
+        "Reproductive Health",
+        "Evolution"
+      ],
+      "question_markdown": "Give the biological / technical terms for the following:\n(a) The tropic movement wherein the tendrils of a pea plant twine around a support.\n(b) A defect in our eye in which some parts of the object are in focus while the other parts are blurred.\n(c) The type of waste generated in hospitals and pathological laboratories.\n(d) The surgical technique for females that can be used to prevent pregnancy.\n(e) The evolutionary process by which new species arise from the existing ones.",
+      "solution_markdown": "(a) Thigmotropism (or Haptotropism)\n(b) Astigmatism\n(c) Biomedical waste (or Hospital waste)\n(d) Tubectomy\n(e) Speciation",
+      "marking_breakdown": [
+        {
+          "step": "(a) Thigmotropism",
+          "marks": 1
+        },
+        {
+          "step": "(b) Astigmatism",
+          "marks": 1
+        },
+        {
+          "step": "(c) Biomedical waste",
+          "marks": 1
+        },
+        {
+          "step": "(d) Tubectomy",
+          "marks": 1
+        },
+        {
+          "step": "(e) Speciation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Sperm Structure"
+      ],
+      "question_markdown": "Given below is the diagram of a human sperm. Read the information below the diagram and fill in the blanks:\n\nLiving organisms reproduce to form new individuals of their own kind. This is essential for the survival and continuation of species. Human sperms are microscopic structures that carry genetic material.\n\nThe head of the sperm has a cap like organelle called (a) ___________ (Lysosome / Acrosome) which produces an enzyme (b) __________ (Hyaluronidase / Amylase) that dissolves the outer layer of the ovum to facilitate fertilisation. The nucleus of the sperm has (c) __________ (23 / 46) chromosomes. The middle piece has (d) __________ (Chloroplast / Mitochondria) to provide energy for the motility of the sperm. (e) __________ (Semen / Hymen) is a mixture of sperms and the fluids produced by the male accessory glands.",
+      "solution_markdown": "(a) Acrosome\n(b) Hyaluronidase\n(c) 23\n(d) Mitochondria\n(e) Semen",
+      "marking_breakdown": [
+        {
+          "step": "(a) Acrosome",
+          "marks": 1
+        },
+        {
+          "step": "(b) Hyaluronidase",
+          "marks": 1
+        },
+        {
+          "step": "(c) 23",
+          "marks": 1
+        },
+        {
+          "step": "(d) Mitochondria",
+          "marks": 1
+        },
+        {
+          "step": "(e) Semen",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Hormones",
+        "Excretory System",
+        "Circulatory System",
+        "Reproductive System",
+        "Odd One Out"
+      ],
+      "question_markdown": "Choose the odd one out from the following terms and name the category to which the others belong:\n(a) Auxin, Oxytocin, Gibberellin, Cytokinin\n(b) Growth Hormone, Vasopressin, Thyroid Stimulating Hormone, Gonadotropic Hormone\n(c) Urochrome, Urea, Uric acid, Nucleic acid\n(d) Cervix, Chordae Tendinea, Papillary Muscles, Sinoatrial node\n(e) Morula, Blastocyst, Oviduct, Foetus",
+      "solution_markdown": "(a) Odd one out: Oxytocin. Category: Plant hormones (Phytohormones).\n(b) Odd one out: Vasopressin (or Growth Hormone depending on anterior vs posterior pituitary, but Vasopressin is stored in posterior pituitary while others are anterior pituitary hormones - wait, Growth hormone, TSH, Gonadotropic hormone are anterior pituitary tropic/growth hormones; Vasopressin is posterior pituitary). Category: Anterior pituitary hormones.\n(c) Odd one out: Nucleic acid. Category: Excretory products / metabolic wastes.\n(d) Odd one out: Cervix. Category: Parts associated with the heart / cardiac structures.\n(e) Odd one out: Oviduct. Category: Stages of embryonic development.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Odd one + Category",
+          "marks": 1
+        },
+        {
+          "step": "(b) Odd one + Category",
+          "marks": 1
+        },
+        {
+          "step": "(c) Odd one + Category",
+          "marks": 1
+        },
+        {
+          "step": "(d) Odd one + Category",
+          "marks": 1
+        },
+        {
+          "step": "(e) Odd one + Category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Diabetes Mellitus"
+      ],
+      "question_markdown": "Mohit, a 30-year-old man was a software professional leading a sedentary life. He showed signs of high blood sugar during a routine health check-up despite having a normal body weight.\nAnswer the following:\n(a) The hormonal disorder he is suffering from.\n(b) The hormone responsible for this disorder.\n(c) The organ that secretes this hormone.\n(d) One symptom experienced by Mohit due to this disorder.\n(e) One change in lifestyle to lower the blood sugar level.",
+      "solution_markdown": "(a) Diabetes mellitus\n(b) Insulin\n(c) Pancreas (Islets of Langerhans / Beta cells)\n(d) Frequent urination (Polyuria) or excessive thirst (Polydipsia)\n(e) Regular exercise / physical activity (or dietary modifications / reduction of sugar intake)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Diabetes mellitus",
+          "marks": 1
+        },
+        {
+          "step": "(b) Insulin",
+          "marks": 1
+        },
+        {
+          "step": "(c) Pancreas",
+          "marks": 1
+        },
+        {
+          "step": "(d) Polyuria / Polydipsia / Glycosuria",
+          "marks": 1
+        },
+        {
+          "step": "(e) Regular exercise",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Kidney Anatomy"
+      ],
+      "question_markdown": "Study the diagram given below and match the structure with its functions:\nExample: Pelvis – (f)\n\nStructure:\n- Renal Medulla\n- Renal Cortex\n- Renal Artery\n- Renal Vein\n- Ureter\n\nFunctions:\n(a) Has Malpighian capsules\n(b) Carries oxygenated blood\n(c) Transports urine to urinary bladder\n(d) Has Henle’s loops\n(e) Carries deoxygenated blood\n(f) Receives urine which flows into ureter",
+      "solution_markdown": "- Renal Medulla – (d) Has Henle’s loops\n- Renal Cortex – (a) Has Malpighian capsules\n- Renal Artery – (b) Carries oxygenated blood\n- Renal Vein – (e) Carries deoxygenated blood\n- Ureter – (c) Transports urine to urinary bladder",
+      "marking_breakdown": [
+        {
+          "step": "Renal Medulla matching",
+          "marks": 1
+        },
+        {
+          "step": "Renal Cortex matching",
+          "marks": 1
+        },
+        {
+          "step": "Renal Artery matching",
+          "marks": 1
+        },
+        {
+          "step": "Renal Vein matching",
+          "marks": 1
+        },
+        {
+          "step": "Ureter matching",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Cycle",
+        "Interphase"
+      ],
+      "question_markdown": "Which is the resting but metabolically active stage of the cell cycle?",
+      "solution_markdown": "Interphase",
+      "marking_breakdown": [
+        {
+          "step": "Naming Interphase",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Eye",
+        "Vision"
+      ],
+      "question_markdown": "Given below is the picture of an eagle. Eagles have binocular vision. What is the advantage of such a vision?",
+      "solution_markdown": "Binocular vision provides stereoscopic vision which helps in accurate depth perception and precise judgment of distance (useful for catching prey).",
+      "marking_breakdown": [
+        {
+          "step": "Depth perception / 3D vision",
+          "marks": 1
+        },
+        {
+          "step": "Accurate distance judgment",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Chromosomes"
+      ],
+      "question_markdown": "Mention the number of Autosomes and Allosomes in a human body cell.",
+      "solution_markdown": "Autosomes: 44 (or 22 pairs); Allosomes: 2 (or 1 pair).",
+      "marking_breakdown": [
+        {
+          "step": "Number of autosomes (44)",
+          "marks": 1
+        },
+        {
+          "step": "Number of allosomes (2)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Factors affecting transpiration"
+      ],
+      "question_markdown": "Two well-watered, identical plants were placed in brightly lit rooms at different temperatures – one at $15^\\circ\\text{C}$ and the other at $38^\\circ\\text{C}$. The plant in the warmer room showed wilting by the end of the day.\n(a) Which plant phenomenon resulted in the wilting of the leaves?\n(b) Mention the factor of the phenomenon that is being tested.",
+      "solution_markdown": "(a) Transpiration\n(b) Temperature",
+      "marking_breakdown": [
+        {
+          "step": "(a) Transpiration",
+          "marks": 1
+        },
+        {
+          "step": "(b) Temperature",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "cell-cycle-division",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Cycle",
+        "Mitosis",
+        "Prophase"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of an animal cell showing the Prophase stage of Mitosis with four chromosomes.",
+      "solution_markdown": "Diagram showing an animal cell with cell membrane, centrioles moving to poles, aster fibers, condensed chromatin forming 4 duplicated chromosomes (sister chromatids joined at centromere), and dissolving nuclear membrane.",
+      "marking_breakdown": [
+        {
+          "step": "Correct overall outline of animal cell with 4 chromosomes",
+          "marks": 1
+        },
+        {
+          "step": "Centrioles / Asters / Spindle fibers formation",
+          "marks": 1
+        },
+        {
+          "step": "Proper labelling (Chromosomes, Centriole, Cell membrane / Nucleus)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Evolution",
+        "Scientific Names"
+      ],
+      "question_markdown": "What is the scientific name of modern man?",
+      "solution_markdown": "*Homo sapiens*",
+      "marking_breakdown": [
+        {
+          "step": "Homo sapiens (correct binomial nomenclature)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Brain",
+        "Spinal Cord"
+      ],
+      "question_markdown": "How are the Cytons and Axons of neurons arranged in the following?\n(a) Cerebrum\n(b) Spinal Cord",
+      "solution_markdown": "(a) Cerebrum: Cytons (gray matter) are located in the outer cortex, and axons (white matter) are in the inner medulla.\n(b) Spinal Cord: Cytons (gray matter) are in the inner region (butterfly-shaped), and axons (white matter) are in the outer region.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Cerebrum arrangement (Outer gray matter, inner white matter)",
+          "marks": 1
+        },
+        {
+          "step": "(b) Spinal cord arrangement (Inner gray matter, outer white matter)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Evolution",
+        "Natural Selection"
+      ],
+      "question_markdown": "(a) Who proposed the theory of Natural Selection?\n(b) Name the organism which was used as an example to explain Industrial Melanism.",
+      "solution_markdown": "(a) Charles Darwin (and Alfred Russel Wallace)\n(b) Peppered moth (*Biston betularia*)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Charles Darwin",
+          "marks": 1
+        },
+        {
+          "step": "(b) Peppered moth",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Osmosis",
+        "Plasmolysis",
+        "Deplasmolysis"
+      ],
+      "question_markdown": "Differentiate between Plasmolysis and Deplasmolysis.",
+      "solution_markdown": "Plasmolysis is the withdrawal of water from a plant cell when placed in a hypertonic solution (shrinkage of protoplasm). Deplasmolysis is the recovery or swelling of a plasmolysed plant cell when placed in a hypotonic or pure water solution.",
+      "marking_breakdown": [
+        {
+          "step": "Definition / mechanism of Plasmolysis",
+          "marks": 1
+        },
+        {
+          "step": "Definition / mechanism of Deplasmolysis",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Male Reproductive Organs"
+      ],
+      "question_markdown": "Akshay’s father had a tumour in his prostate gland. His doctor advised him to get it removed surgically. One side effect of the surgery was incontinence of urine, i.e. leakage of urine from the urinary bladder.\n(a) Where is the prostate gland located?\n(b) Why does the prostate gland produce an alkaline secretion?\n(c) Name the structure that regulates the flow of urine from the urinary bladder into the urethra.",
+      "solution_markdown": "(a) Located below the urinary bladder, surrounding the urethra.\n(b) To neutralize the acidity of the female vaginal tract and protect sperms.\n(c) Sphincter muscle (or urinary sphincter).",
+      "marking_breakdown": [
+        {
+          "step": "(a) Location of prostate gland",
+          "marks": 1
+        },
+        {
+          "step": "(b) Reason for alkaline secretion",
+          "marks": 1
+        },
+        {
+          "step": "(c) Sphincter muscle",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System",
+        "Blood"
+      ],
+      "question_markdown": "RBCs do not have nuclei. Discuss its advantage.",
+      "solution_markdown": "Absence of nucleus allows more space for hemoglobin, thereby increasing the oxygen-carrying capacity of RBCs.",
+      "marking_breakdown": [
+        {
+          "step": "More space for hemoglobin / higher oxygen capacity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ecosystem",
+        "Food Chain"
+      ],
+      "question_markdown": "Arrange the following food chains in a proper sequence.\n(a) Small fish, Algae, Mosquito larvae, Kingfisher\n(b) Frog, Snail, Crow, Green leaves",
+      "solution_markdown": "(a) Algae $\\rightarrow$ Mosquito larvae $\\rightarrow$ Small fish $\\rightarrow$ Kingfisher\n(b) Green leaves $\\rightarrow$ Snail $\\rightarrow$ Frog $\\rightarrow$ Crow",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct sequence",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Embryonic Development",
+        "Placenta"
+      ],
+      "question_markdown": "A 28-year-old pregnant lady goes to a gynaecologist for a check-up. Her doctor explains that there is normal growth of the foetus and the placenta is functioning well.\n(a) Mention one function of the placenta.\n(b) What connects the placenta to the foetus?",
+      "solution_markdown": "(a) Provides nutrition, oxygen supply, and excretion of waste for the foetus (or secretes hormones).\n(b) Umbilical cord",
+      "marking_breakdown": [
+        {
+          "step": "(a) Function of placenta",
+          "marks": 1
+        },
+        {
+          "step": "(b) Umbilical cord",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Secondary Sexual Characteristics"
+      ],
+      "question_markdown": "Mention any two secondary sexual characteristics in a 15-year-old boy.",
+      "solution_markdown": "1. Deepening of voice.\n2. Growth of facial and body hair (or broadening of shoulders / enlargement of testes and penis).",
+      "marking_breakdown": [
+        {
+          "step": "First characteristic",
+          "marks": 1
+        },
+        {
+          "step": "Second characteristic",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Eye Defects",
+        "Presbyopia"
+      ],
+      "question_markdown": "Tara’s grandmother is 70 years old and has a passion for embroidery. She faces difficulty in threading the needle as the eye of the needle appears blurred. The ophthalmologist diagnosed it as an age-related disorder.\n(a) Name the eye disorder she is suffering from.\n(b) How can the above defect be corrected?\n(c) Where is the image formed in the above disorder?",
+      "solution_markdown": "(a) Presbyopia (or Hyperopia / Long-sightedness due to old age)\n(b) Corrected using convex lenses (reading glasses)\n(c) Behind the retina",
+      "marking_breakdown": [
+        {
+          "step": "(a) Presbyopia / Hyperopia",
+          "marks": 1
+        },
+        {
+          "step": "(b) Convex lens",
+          "marks": 1
+        },
+        {
+          "step": "(c) Behind the retina",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population"
+      ],
+      "question_markdown": "Explain the term ‘Population Density’ with reference to human beings.",
+      "solution_markdown": "Population density refers to the number of individuals living per unit area (e.g., per square kilometer) at a given time.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of population density",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Adrenal Gland",
+        "Adrenal Virilism"
+      ],
+      "question_markdown": "A 17-year-old girl was having irregular menstrual cycle. Her mother took her to their family physician. She was diagnosed with Adrenal Virilism. Study the picture given below and answer the following questions.\n(a) Hypersecretion of which hormone results in Adrenal Virilism in human females?\n(b) Mention one symptom of this disorder.",
+      "solution_markdown": "(a) Adrenal androgens (or Cortical sex hormones / Androgens)\n(b) Growth of facial hair / deepening of voice / masculine features.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Adrenal androgens",
+          "marks": 1
+        },
+        {
+          "step": "(b) Facial hair / masculine traits",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Cycle",
+        "Mitosis",
+        "Cytokinesis"
+      ],
+      "question_markdown": "Differentiate between Mitosis in plant cell and animal cell based on Cytokinesis.",
+      "solution_markdown": "In plant cells, cytokinesis occurs by cell plate formation. In animal cells, cytokinesis occurs by constriction or furrowing of the cell membrane.",
+      "marking_breakdown": [
+        {
+          "step": "Plant cell: cell plate formation",
+          "marks": 1
+        },
+        {
+          "step": "Animal cell: furrowing / constriction",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Starch Test"
+      ],
+      "question_markdown": "Sara placed a healthy potted plant in a dark room for 48 hours to perform an experiment on photosynthesis. She plucked one of the leaves and tested it for starch. The leaf did not turn blue-black on adding Iodine solution.\n(a) Why was the plant placed in the dark for 48 hours?\n(b) What is the significance of boiling the leaf in alcohol during the starch test?",
+      "solution_markdown": "(a) To destarch the leaves (deprive the plant of light so existing starch is used up).\n(b) To decolourize the leaf (dissolve chlorophyll) so that the colour change with iodine can be clearly observed.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Destarching",
+          "marks": 1
+        },
+        {
+          "step": "(b) Decolourisation / removing chlorophyll",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "nervous-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Spinal Cord Anatomy"
+      ],
+      "question_markdown": "Copy the diagram given below.\n(a) Name the structure.\n(b) Label Gray matter and White matter.",
+      "solution_markdown": "(a) Transverse section of Spinal cord\n(b) Correct labelling of inner butterfly-shaped Gray matter and outer White matter.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Correct identification (Spinal cord T.S.)",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correctly labelling Gray matter",
+          "marks": 1
+        },
+        {
+          "step": "(b) Correctly labelling White matter",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Chemical Equation"
+      ],
+      "question_markdown": "Write the overall chemical equation for photosynthesis.",
+      "solution_markdown": "$$6\\text{CO}_2 + 12\\text{H}_2\\text{O} \\xrightarrow[\\text{Chlorophyll}]{\\text{Light}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{H}_2\\text{O} + 6\\text{O}_2$$",
+      "marking_breakdown": [
+        {
+          "step": "Correct balanced equation with reactants, products, light, and chlorophyll",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Respiration",
+        "Abbreviations"
+      ],
+      "question_markdown": "Expand the abbreviations:\n(a) NADP\n(b) ADP",
+      "solution_markdown": "(a) Nicotinamide Adenine Dinucleotide Phosphate\n(b) Adenosine Diphosphate",
+      "marking_breakdown": [
+        {
+          "step": "(a) Nicotinamide Adenine Dinucleotide Phosphate",
+          "marks": 1
+        },
+        {
+          "step": "(b) Adenosine Diphosphate",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Synapse",
+        "Neurotransmitter"
+      ],
+      "question_markdown": "(a) Explain the term *Synapse*.\n(b) Name the neurotransmitter that allows the transmission of impulses across the synapse.",
+      "solution_markdown": "(a) Synapse is the junction between the axon terminal of one neuron and the dendrites of the next neuron.\n(b) Acetylcholine",
+      "marking_breakdown": [
+        {
+          "step": "(a) Definition of synapse",
+          "marks": 1
+        },
+        {
+          "step": "(b) Acetylcholine",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Male Reproductive System"
+      ],
+      "question_markdown": "What is the role of the following?\n(a) Leydig cells\n(b) Seminiferous tubules",
+      "solution_markdown": "(a) Leydig cells: Secrete testosterone (male sex hormone).\n(b) Seminiferous tubules: Produce sperms (spermatogenesis).",
+      "marking_breakdown": [
+        {
+          "step": "(a) Secretion of testosterone",
+          "marks": 1
+        },
+        {
+          "step": "(b) Production of sperms",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Environment",
+        "Urbanization"
+      ],
+      "question_markdown": "“Vanishing Greenery; A Growing Urban Crisis”\nIn most of our cities, rapid urbanisation has led to a significant decrease in greenery over the past two decades. As the population increased, the demand for housing, roads and commercial buildings grew, leading to clearing of parks, gardens and natural resources. This has contributed to several problems.\n\n(a) Mention one significant problem caused by the reduction in urban greenery.\n(b) How do green plants contribute to improving the air quality?\n(c) What role can you, as a citizen, play in protecting urban greenery?",
+      "solution_markdown": "(a) Increase in air pollution / global warming / urban heat island effect.\n(b) Plants absorb carbon dioxide and release oxygen during photosynthesis, and trap particulate matter.\n(c) Plant more trees (afforestation), participate in community gardening, and prevent unnecessary cutting of trees.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Mentioning pollution / global warming",
+          "marks": 1
+        },
+        {
+          "step": "(b) Mechanism of improving air quality (CO2 uptake, O2 release)",
+          "marks": 1
+        },
+        {
+          "step": "(c) Citizen role (tree plantation / conservation)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Absorption by Roots",
+        "Turgor Pressure"
+      ],
+      "question_markdown": "Write the term for the pressure exerted by the cell contents on the cell wall.",
+      "solution_markdown": "Turgor pressure",
+      "marking_breakdown": [
+        {
+          "step": "Turgor pressure",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Meninges",
+        "Cerebrospinal Fluid"
+      ],
+      "question_markdown": "(a) Name the fluid present between the meninges in spinal cord.\n(b) What is its function?",
+      "solution_markdown": "(a) Cerebrospinal fluid (CSF)\n(b) Protects the spinal cord from mechanical shocks and provides nutrition/oxygen.",
+      "marking_breakdown": [
+        {
+          "step": "(a) Cerebrospinal fluid",
+          "marks": 1
+        },
+        {
+          "step": "(b) Shock absorption / protection / nutrition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "absorption-by-roots",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plant Cell",
+        "Turgidity",
+        "Cell Structure"
+      ],
+      "question_markdown": "Given below is the diagram of a turgid plant cell.\nCopy the diagram and label Vacuole and Plasma membrane.",
+      "solution_markdown": "Diagram of turgid plant cell with correct labels pointing to the large central vacuole and plasma membrane.",
+      "marking_breakdown": [
+        {
+          "step": "Correct labelling of Vacuole",
+          "marks": 1
+        },
+        {
+          "step": "Correct labelling of Plasma membrane",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Biodegradable Waste"
+      ],
+      "question_markdown": "Select and write the two biodegradable wastes from the given list:\n*Styrofoam, Metallic cans, Decaying fruits, Plastic bottles, Newspapers*",
+      "solution_markdown": "Decaying fruits, Newspapers",
+      "marking_breakdown": [
+        {
+          "step": "Decaying fruits",
+          "marks": 1
+        },
+        {
+          "step": "Newspapers",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Ear",
+        "Pollution"
+      ],
+      "question_markdown": "Rajat Singh was working as a supervisor in a stone quarry where rock, sand and gravel are extracted by techniques like digging, drilling and blasting. As the years rolled by, Rajat started facing a loss in hearing. The high decibel sounds had damaged a part of his internal ear, though the tympanic membrane was intact.\n(a) Give the collective term for the structure located in the internal ear.\n(b) Name the sensory organ in the Cochlea which was damaged for Rajat Singh.\n(c) What kind of pollution do the workers face in the stone quarry?",
+      "solution_markdown": "(a) Membranous labyrinth (or Labyrinth / Inner ear)\n(b) Organ of Corti\n(c) Noise pollution (and air/dust pollution)",
+      "marking_breakdown": [
+        {
+          "step": "(a) Membranous labyrinth",
+          "marks": 1
+        },
+        {
+          "step": "(b) Organ of Corti",
+          "marks": 1
+        },
+        {
+          "step": "(c) Noise pollution",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

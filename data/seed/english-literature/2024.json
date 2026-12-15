@@ -1,0 +1,1541 @@
+{
+  "subject_slug": "english-literature",
+  "year": 2024,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Where does Portia say that she and Nerissa will stay until their husbands’ return?",
+      "solution_markdown": "In a monastery",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "In Venice",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "At Belmont",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "At Padua",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "In a monastery",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "What aspect of Shylock’s nature is revealed in his words, “To bait fish withal: if it will feed nothing else, it will feed any revenge.”?",
+      "solution_markdown": "Vengefulness",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Pride",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Envy",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Vengefulness",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Greed",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Gratiano exclaims, “We are the Jasons, we have won the fleece.” In this context, the word ‘fleece’ refers to ____________.",
+      "solution_markdown": "Wool of the golden ram",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Portia and Nerissa",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Wool of the golden ram",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "A warm, woollen blanket",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Bassanio and Gratiano",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "“The quality of mercy is not strained.” Who says this to whom?",
+      "solution_markdown": "Portia to Shylock",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Duke to Shylock",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Gratiano to Shylock",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Portia to Shylock",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Bassanio to Shylock",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "What does Portia ask of Antonio as a remembrance before she leaves the courtroom?",
+      "solution_markdown": "his gloves",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "his ring",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "the knife",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "the scroll",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "his gloves",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "When Lorenzo says, ‘Fair ladies, you drop manna in the way / Of starved people.’ he means that Portia and Nerissa have ____________.",
+      "solution_markdown": "brought good news for Lorenzo and Antonio",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "prepared a banquet for their husbands",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "brought good news for Lorenzo and Antonio",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "brought divine food from the monastery",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "returned the rings to Bassanio and Gratiano",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Chief Seattle"
+      ],
+      "question_markdown": "Which of the following statements is NOT true of Maggie?",
+      "solution_markdown": "She was sent to the poorhouse",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "She was sent to the poorhouse",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "She was bedridden",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "She had an injured spine",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "She had suffered a fall",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Little Match Girl"
+      ],
+      "question_markdown": "The short story ‘The Little Match Girl’ can be called a fairy tale because _________.",
+      "solution_markdown": "it has elements of magic and fantasy",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "it is set in fairy land",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "it has elements of magic and fantasy",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "the little girl meets her fairy godmother",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "the little girl marries a prince",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "Why did the Gujar woman strike the big brass gurrahs with a stick?",
+      "solution_markdown": "to see which ones were empty",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "to produce a musical effect",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "to quieten the buffaloes",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "to see which ones were empty",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "to frighten the crocodiles",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "All Summer in a Day"
+      ],
+      "question_markdown": "Choose the option that lists the sequence of events in the correct order.\n1. When the rain stopped, they rushed outdoors, forgetting all about Margot in their eagerness to experience the warmth of the sun.\n2. The children carried the pleading and protesting Margot to the closet and locked her in.\n3. It was then that they realised with shame that Margot was still locked in the closet; they had deprived her of what she longed for the most – the sun.\n4. All too soon, the brief summer ended, and the children hurried indoors to escape the heavy rains.",
+      "solution_markdown": "2, 1, 4, 3",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "4, 3, 2, 1",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "3, 1, 2, 4",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "1, 3, 4, 2",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "2, 1, 4, 3",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "In My Greatest Olympic Prize, ‘Der Fuhrer’ refers to _________.",
+      "solution_markdown": "Hitler",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Hitler",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "A Negro",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Nazi youth",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "A sophomore",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Poetic Devices"
+      ],
+      "question_markdown": "Which of the following lines contains the same literary device as the one in ‘I wandered lonely as a cloud,’ from Wordsworth’s poem, ‘Daffodils’?",
+      "solution_markdown": "‘Fresh as a rose in June’",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "‘And miles to go before I sleep / And miles to go before I sleep’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "‘Fresh as a rose in June’",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "‘Thus Nature spoke – The work was done’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "‘You’re one month on in the middle of May’",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "I Know Why the Caged Bird Sings"
+      ],
+      "question_markdown": "Which of the following statements is used by Angelou to describe the caged bird?",
+      "solution_markdown": "He opens his throat to sing",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He opens his throat to sing",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "He dares to claim the sky",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "He leaps on the back of the wind",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "He thinks of another breeze",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "When did the angel appear to Abou Ben Adhem?",
+      "solution_markdown": "Two nights in succession",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "On a moonless night",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Three nights in a row",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Two nights in succession",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Twice the same night",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "Select the option that shows the correct relationship between Statements (1) and (2) from Browning’s poem, ‘The Patriot’.\nStatement 1. The old walls rocked with the crowd and cries.\nStatement 2. There’s nobody on the house-tops now.",
+      "solution_markdown": "(1) is a contrast of (2)",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(1) means the same as (2)",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "(1) is a contrast of (2)",
+          "is_correct": true,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "(1) is true and (2) is false",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "(1) is false and (2) is true",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nine Gold Medals"
+      ],
+      "question_markdown": "‘The eight other athletes stopped in their tracks’ means that they ___________.",
+      "solution_markdown": "halted quite suddenly",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "stood poised to run",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "turned slowly around",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "slowed down gradually",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "halted quite suddenly",
+          "is_correct": true,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Where does the scene take place?\nWhat does Portia mean when she says, ‘If you do love me, you will find me out.’?",
+      "solution_markdown": "The scene takes place in a room in Portia's house at Belmont. Portia means that if Bassanio truly loves her, his heart and intuition will guide him to choose the correct (lead) casket.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning the location (Belmont)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining the quote about true love and choosing correctly",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "What TWO words would you use to describe Portia’s feelings at this point?\nGive a reason for your answer.",
+      "solution_markdown": "Anxious and hopeful. She loves Bassanio and is nervous that he might make the wrong choice and lose her forever.",
+      "marking_breakdown": [
+        {
+          "step": "Naming two appropriate feelings",
+          "marks": 1
+        },
+        {
+          "step": "Providing valid reasons for the feelings",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Explain Portia’s reference to ‘swan-like end’.",
+      "solution_markdown": "According to ancient myth, a swan is mute during its lifetime but sings a sweet song just before it dies. Portia means that if Bassanio fails in his choice, his death (metaphorical, or the end of his hopes) will be accompanied by music.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the myth of the swan singing before death",
+          "marks": 2
+        },
+        {
+          "step": "Relating it to Bassanio's potential failure",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Later in the scene, Portia gives Bassanio a gift.\nWhat does she give him?\nWhat does this gift symbolise?",
+      "solution_markdown": "Portia gives Bassanio a ring. It symbolises their love, commitment, and fidelity, and Bassanio promises never to part with it.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying the gift as a ring",
+          "marks": 1
+        },
+        {
+          "step": "Explaining its symbolism of love and fidelity",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "What is the theme of the song sung in the background when Bassanio makes his choice?\nHow is the theme reflected in the choice he makes?\nWhat does Bassanio find in the casket that he chooses?",
+      "solution_markdown": "The song's theme highlights how fancy or superficial attraction originates in the heart or eyes and dies quickly. Bassanio reflects this by rejecting outward appearances (gold and silver) and looking past them. Inside the lead casket, he finds a portrait of Portia.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the theme of the song (outer beauty vs inner reality)",
+          "marks": 1
+        },
+        {
+          "step": "Connecting the theme to Bassanio's rejection of gold and silver",
+          "marks": 1
+        },
+        {
+          "step": "Stating what Bassanio finds (Portia's portrait)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Who is on trial?\nWhy is this person on trial?",
+      "solution_markdown": "Antonio is on trial because he defaulted on the bond he signed with Shylock, allowing Shylock to claim a pound of his flesh.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Antonio as the person on trial",
+          "marks": 1
+        },
+        {
+          "step": "Explaining the defaulted bond and Shylock's claim",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Explain in your own words Bassanio’s request to Portia in the given extract.\nWhat reason does he give for his request?",
+      "solution_markdown": "Bassanio begs Portia (disguised as Balthazar) to bend or break the law just this once to do a great good (save Antonio's life) and defeat Shylock's cruel intentions.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining Bassanio's plea to bend the law",
+          "marks": 2
+        },
+        {
+          "step": "Stating the reason (to save Antonio / stop Shylock)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "How does Portia respond to Bassanio’s request?\nWhat TWO reasons does she give for her response?",
+      "solution_markdown": "Portia refuses the request. She states that no power in Venice can alter an established law, and doing so would create a harmful legal precedent for future cases.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Portia's refusal",
+          "marks": 1
+        },
+        {
+          "step": "Giving two valid reasons (cannot alter laws / would set a dangerous precedent)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "Who does Bassanio refer to as ‘this cruel devil’?\nWhat is this person’s response to Portia’s words in the given extract?",
+      "solution_markdown": "Bassanio refers to Shylock. Shylock is overjoyed and praises Portia, calling her a second Daniel come to judgment.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Shylock",
+          "marks": 1
+        },
+        {
+          "step": "Explaining Shylock's enthusiastic praise of Portia ('A Daniel come to judgment')",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Merchant of Venice"
+      ],
+      "question_markdown": "How is the ‘cruel devil’ punished at the end of the trial?\nHow fair, in your opinion, is this punishment?\nJustify your response.",
+      "solution_markdown": "Shylock's property is divided between the state and Antonio, and he is forced to convert to Christianity and leave his wealth to Lorenzo and Jessica. (Student opinions on fairness may vary with proper justification).",
+      "marking_breakdown": [
+        {
+          "step": "Stating the details of Shylock's punishment",
+          "marks": 2
+        },
+        {
+          "step": "Expressing an opinion on fairness with appropriate justification",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "What are the tasks that Sibia was required to perform from a very young age?",
+      "solution_markdown": "Sibia had to do all household chores, look after her younger siblings, gather grass and sticks, grind corn, and cook.",
+      "marking_breakdown": [
+        {
+          "step": "Listing appropriate household and caregiving tasks",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "What had delayed Sibia and separated her from the other village women on her way home that day?\nWhat was Sibia doing when she heard the Gujar woman’s cry for help?",
+      "solution_markdown": "Sibia was delayed because she stopped by the river to look for a blue bead to make a necklace. When she heard the cry, she was jumping from rock to rock across the stream.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the reason for delay (searching for the blue bead)",
+          "marks": 1
+        },
+        {
+          "step": "Describing Sibia's action when she heard the cry (crossing the river/stepping across rocks)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "What were the dangers that the crocodile had to overcome before it could grow into the ferocious creature that Sibia encountered?",
+      "solution_markdown": "The crocodile had survived being eaten by big fish or bigger crocodiles when it was small, dodging otters, avoiding being trapped by fishermen, and escaping floods or droughts.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning various survival challenges from its youth",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "How does Sibia’s knowledge of the ways of the jungle help her fight the crocodile?",
+      "solution_markdown": "Sibia knew that a crocodile's most vulnerable spot is its eye. Using her hayfork with precision, she thrust it directly into the crocodile's eye, forcing it to release the Gujar woman.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying the vulnerable spot (the eye)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining how she used her hayfork effectively",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(v)",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Blue Bead"
+      ],
+      "question_markdown": "Compare and contrast the mother’s mood with Sibia’s in the given extract.\nGive one reason to explain why each one of them was feeling this way.",
+      "solution_markdown": "The mother is anxious, worried, and scolding because she noticed Sibia was missing and feared something terrible had happened. Sibia, on the other hand, is excited, thrilled, and eager because she has just had an extraordinary adventure and saved a life.",
+      "marking_breakdown": [
+        {
+          "step": "Comparing/contrasting the mother's worry vs Sibia's excitement",
+          "marks": 2
+        },
+        {
+          "step": "Providing reasons for each one's mood",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "What does Owens mean by ‘all this’?\nWhat ‘Games’ does he refer to?",
+      "solution_markdown": "‘All this’ refers to the Nazi propaganda and Hitler’s Aryan supremacy theory. The ‘Games’ refer to the 1936 Summer Olympics held in Berlin.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining 'all this' (Hitler's Aryan superiority/propaganda)",
+          "marks": 2
+        },
+        {
+          "step": "Identifying the 1936 Berlin Olympics",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "What made Owens confident of winning a gold medal or two?",
+      "solution_markdown": "Owens was confident because he had trained, sweated, and disciplined himself rigorously for six years with the Games in mind, and he had even set a world record earlier.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Owens' rigorous training and preparation over six years",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "What was the ‘surprise’ that Hitler had kept hidden from the world?\nHow did Owens feel when he came face to face with the ‘surprise’?",
+      "solution_markdown": "The 'surprise' was Luz Long, a tall athlete whom Hitler kept hidden, presumably hoping he would easily win the broad jump to prove Aryan supremacy. Owens felt angry and determined to prove him wrong.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Luz Long and Hitler's intention",
+          "marks": 2
+        },
+        {
+          "step": "Describing Owens' emotional reaction",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "Describe Owens’ performance in the broad jump trials.\nWhat doubts filled his mind at this time?",
+      "solution_markdown": "Owens performed poorly in the trials, fouling on his first two attempts due to anxiety and anger. Doubts filled his mind that he might completely fail to qualify for the finals.",
+      "marking_breakdown": [
+        {
+          "step": "Describing his fouls and poor performance",
+          "marks": 2
+        },
+        {
+          "step": "Stating his fear of not qualifying",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "My Greatest Olympic Prize"
+      ],
+      "question_markdown": "What makes Luz Long’s behaviour at the ‘Games’ truly remarkable in the context of the times?\nIdentify a theme that is common to the short story ‘My Greatest Olympic Prize’ and the poem ‘Nine Gold Medals’.",
+      "solution_markdown": "Luz Long's behavior is remarkable because despite intense Nazi propaganda promoting Aryan supremacy, he befriended and helped his competitor Jesse Owens. A common theme is sportsmanship, camaraderie, or empathy/humanity over competition.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining Luz Long's sportsmanship despite Nazi pressure",
+          "marks": 2
+        },
+        {
+          "step": "Identifying the common theme (sportsmanship/camaraderie/humanity)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "The poem begins with a blessing. What is this blessing?\nExplain its significance.",
+      "solution_markdown": "The blessing is \"May his tribe increase!\". Its significance is that it praises Abou Ben Adhem for his love for humanity, wishing that more unselfish, loving souls like him should multiply on earth.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the blessing ('May his tribe increase')",
+          "marks": 1
+        },
+        {
+          "step": "Explaining its significance (appreciation for love of humanity/desire for more such people)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "Explain in your own words the following lines and phrases from the poem:\n(a) ‘Making it rich and like a lily in bloom,’\n(b) A look made of all sweet accord\n(c) A great wakening light",
+      "solution_markdown": "(a) The angel's book made the room look beautiful and bright, resembling a blossoming white lily.\n(b) A peaceful, harmonious, and gentle expression on the angel's face.\n(c) A brilliant, divine light that awoke Abou from his sleep.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining phrase (a)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining phrase (b)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining phrase (c)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "What was the angel doing in Abou Ben Adhem’s room?\nWhat did Abou ask the angel?",
+      "solution_markdown": "The angel was writing the names of those who loved God in a book of gold. Abou asked the angel what he was writing.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the angel was writing names of God-lovers in a golden book",
+          "marks": 2
+        },
+        {
+          "step": "Stating Abou's question to the angel",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "Why did Abou say to the angel, “Write me as one that loves his fellow men”?\n(Give the context)",
+      "solution_markdown": "Context: When Abou learned that his name was not on the list of those who loved God, he was not disheartened. Instead, showing deep humility and love for mankind, he requested the angel to write his name as someone who loved his fellow human beings.",
+      "marking_breakdown": [
+        {
+          "step": "Providing the context (his name not being in the first list)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining his humility and belief that loving humanity is true service to God",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "D",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Abou Ben Adhem"
+      ],
+      "question_markdown": "Explain the last line of the poem: ‘And lo! Ben Adhem’s name led all the rest.’\nIf you had to give the poem a different title, what would you call it?\nGive a reason for your answer.",
+      "solution_markdown": "The last line means that Abou Ben Adhem's name appeared at the very top of the list, implying that those who love their fellow human beings are most beloved by God. (Students' alternative titles and justifications will vary).",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the meaning of the last line (divine favor for loving humanity)",
+          "marks": 2
+        },
+        {
+          "step": "Proposing an alternative title with a valid reason",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "What can you conclude of the Patriot’s mood from the given lines?\nQuote the line from the given extract which tells us that the Patriot did his utmost to satisfy his people?",
+      "solution_markdown": "The Patriot is disillusioned, sorrowful, and bitter. The quoted line is: \"Nought man could do, have I left undone:\".",
+      "marking_breakdown": [
+        {
+          "step": "Describing the Patriot's mood (disillusioned/bitter/sorrowful)",
+          "marks": 2
+        },
+        {
+          "step": "Quoting the correct line",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "The last line of the extract suggests that a year has gone by.\nHow had the speaker been treated a year ago?",
+      "solution_markdown": "A year ago, the speaker was treated like a hero. People showered him with affection, threw flowers, paved his path with roses, and welcomed him with ringing bells and cheering crowds.",
+      "marking_breakdown": [
+        {
+          "step": "Describing the hero's welcome and adulation he received a year ago",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "How did the situation change a year later? Give details of his present state.",
+      "solution_markdown": "A year later, the speaker has fallen from grace and is condemned as a criminal. His present state involves being bound, having a bleeding forehead from being stoned by the crowd, and facing execution.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the drastic shift from hero to condemned criminal",
+          "marks": 1
+        },
+        {
+          "step": "Providing details of his present state (bound hands, bleeding head, heading to scaffold)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "Why were only a ‘palsied few’ onlookers seated at the windows?\nWhere had the other townspeople gone?\nWhy had they gone there?",
+      "solution_markdown": "Only old, paralyzed ('palsied') people were at the windows because they could not move. The other townspeople had gone to the Shambles' Gate to watch his execution.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining why only the palsied few were at the windows",
+          "marks": 1
+        },
+        {
+          "step": "Stating where the other townspeople went (Shambles' Gate)",
+          "marks": 1
+        },
+        {
+          "step": "Stating why they went (to witness his execution)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "D",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Patriot"
+      ],
+      "question_markdown": "How is the speaker’s faith in God revealed at the end of the poem?\nDo you think the poem ends on a note of hope or despair? Justify your answer.",
+      "solution_markdown": "The speaker's faith is shown when he expresses trust that God will reward him in heaven since men have let him down. (Student justifications for hope or despair will vary).",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the speaker's trust in God's judgment over earthly justice",
+          "marks": 2
+        },
+        {
+          "step": "Stating an opinion on hope/despair with valid justification",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

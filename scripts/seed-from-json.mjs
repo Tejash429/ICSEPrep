@@ -38,7 +38,21 @@ const UNIT_SLUG_ALIASES = {
   'arithmetic-progression': 'ap-gp',
   'geometric-progression': 'ap-gp',
   'arithmetic-and-geometric-progressions': 'ap-gp',
+  endocrinesystem: 'endocrine-system',
 };
+
+const VALID_TYPES = new Set(['mcq', 'short', 'numerical', 'program', 'diagram', 'essay']);
+
+function normalizeSection(rawSection) {
+  const s = String(rawSection ?? 'A').trim().toUpperCase();
+  if (s === 'A' || s === 'I' || s === 'PART I' || s === '1') return 'A';
+  return 'B';
+}
+
+function normalizeQuestionType(rawType) {
+  const t = String(rawType ?? 'short').trim().toLowerCase();
+  return VALID_TYPES.has(t) ? t : 'short';
+}
 
 const supabase = createClient(supabaseUrl, serviceRoleKey, {
   auth: { persistSession: false },
@@ -117,9 +131,9 @@ async function main() {
         paper_id: paper.id,
         unit_id: unitId,
         question_number: q.question_number,
-        section: q.section,
-        question_type: q.question_type,
-        marks: q.marks,
+        section: normalizeSection(q.section),
+        question_type: normalizeQuestionType(q.question_type),
+        marks: Math.max(1, Math.round(Number(q.marks) || 1)),
         question_markdown: q.question_markdown,
         solution_markdown: q.solution_markdown ?? null,
         marking_breakdown: q.marking_breakdown ?? [],

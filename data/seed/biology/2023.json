@@ -1,0 +1,1958 @@
+{
+  "subject_slug": "biology",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "reproductive-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Human Reproduction",
+        "Chromosomes"
+      ],
+      "question_markdown": "The sex chromosome in a human ovum is:",
+      "solution_markdown": "Correct Answer: (a) X chromosome",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "X chromosome",
+          "is_correct": true,
+          "explanation": "Human ova carry only X chromosomes (22 + X)."
+        },
+        {
+          "label": "B",
+          "option_text": "Y chromosome",
+          "is_correct": false,
+          "explanation": "Y chromosomes are carried by sperms, not ova."
+        },
+        {
+          "label": "C",
+          "option_text": "Both X and Y chromosomes",
+          "is_correct": false,
+          "explanation": "An ovum contains only one sex chromosome, which is always X."
+        },
+        {
+          "label": "D",
+          "option_text": "Either X or Y chromosome",
+          "is_correct": false,
+          "explanation": "Human females are homogametic (XX), so all ova contain an X chromosome."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Biodegradable Waste"
+      ],
+      "question_markdown": "Which one of the following is a biodegradable waste?",
+      "solution_markdown": "Correct Answer: (d) Flowers",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Metal cans",
+          "is_correct": false,
+          "explanation": "Metal cans are non-biodegradable."
+        },
+        {
+          "label": "B",
+          "option_text": "E-waste",
+          "is_correct": false,
+          "explanation": "Electronic waste is non-biodegradable."
+        },
+        {
+          "label": "C",
+          "option_text": "Plastic",
+          "is_correct": false,
+          "explanation": "Plastic is non-biodegradable."
+        },
+        {
+          "label": "D",
+          "option_text": "Flowers",
+          "is_correct": true,
+          "explanation": "Flowers are organic matter and can be decomposed by microorganisms."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heart Sounds",
+        "Circulatory System"
+      ],
+      "question_markdown": "The heart sound ‘Dup’ is produced when:",
+      "solution_markdown": "Correct Answer: (c) Semilunar valves close",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Semilunar valves open",
+          "is_correct": false,
+          "explanation": "Opening of valves does not produce distinct heart sounds."
+        },
+        {
+          "label": "B",
+          "option_text": "Atrio ventricular valves close",
+          "is_correct": false,
+          "explanation": "Closing of AV valves produces the first sound ('Lubb')."
+        },
+        {
+          "label": "C",
+          "option_text": "Semilunar valves close",
+          "is_correct": true,
+          "explanation": "The second heart sound 'Dup' is produced by the closure of semilunar valves at the start of ventricular diastole."
+        },
+        {
+          "label": "D",
+          "option_text": "Atrio ventricular valves open",
+          "is_correct": false,
+          "explanation": "Opening of AV valves does not produce sound."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Osmosis",
+        "Plasmolysis",
+        "Deplasmolysis"
+      ],
+      "question_markdown": "Deplasmolysis occurs when a plasmolysed cell is placed in:",
+      "solution_markdown": "Correct Answer: (b) Tap water",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Concentrated salt solution",
+          "is_correct": false,
+          "explanation": "This will cause further plasmolysis."
+        },
+        {
+          "label": "B",
+          "option_text": "Tap water",
+          "is_correct": true,
+          "explanation": "Plasmolysed cells placed in hypotonic solution (like water) undergo deplasmolysis."
+        },
+        {
+          "label": "C",
+          "option_text": "Concentrated sugar solution",
+          "is_correct": false,
+          "explanation": "This is a hypertonic solution causing plasmolysis."
+        },
+        {
+          "label": "D",
+          "option_text": "Hypertonic salt solution",
+          "is_correct": false,
+          "explanation": "Hypertonic solutions cause water to move out."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "endocrine-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pancreas",
+        "Hormones"
+      ],
+      "question_markdown": "Alpha cells of Pancreas secrete:",
+      "solution_markdown": "Correct Answer: (c) Glucagon",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Glycogen",
+          "is_correct": false,
+          "explanation": "Glycogen is a stored carbohydrate in liver and muscles, not a hormone."
+        },
+        {
+          "label": "B",
+          "option_text": "Glucose",
+          "is_correct": false,
+          "explanation": "Glucose is a sugar."
+        },
+        {
+          "label": "C",
+          "option_text": "Glucagon",
+          "is_correct": true,
+          "explanation": "Alpha cells of Islets of Langerhans secrete glucagon."
+        },
+        {
+          "label": "D",
+          "option_text": "Insulin",
+          "is_correct": false,
+          "explanation": "Insulin is secreted by Beta cells."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Division",
+        "Haploid Cells",
+        "Gametes"
+      ],
+      "question_markdown": "Haploid number of chromosomes are found in:",
+      "solution_markdown": "Correct Answer: (d) Sperms",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Nephrons",
+          "is_correct": false,
+          "explanation": "Nephrons are somatic cells containing diploid (2n) number of chromosomes."
+        },
+        {
+          "label": "B",
+          "option_text": "Neurons",
+          "is_correct": false,
+          "explanation": "Neurons are somatic cells (2n)."
+        },
+        {
+          "label": "C",
+          "option_text": "Skin cells",
+          "is_correct": false,
+          "explanation": "Skin cells are somatic cells (2n)."
+        },
+        {
+          "label": "D",
+          "option_text": "Sperms",
+          "is_correct": true,
+          "explanation": "Sperms are gametes containing haploid (n) number of chromosomes."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood",
+        "RBC"
+      ],
+      "question_markdown": "The life span of an RBC is:",
+      "solution_markdown": "Correct Answer: (a) 120 days",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "120 days",
+          "is_correct": true,
+          "explanation": "Average lifespan of a mature human red blood cell is approximately 120 days."
+        },
+        {
+          "label": "B",
+          "option_text": "220 days",
+          "is_correct": false,
+          "explanation": "Incorrect value."
+        },
+        {
+          "label": "C",
+          "option_text": "20 days",
+          "is_correct": false,
+          "explanation": "Incorrect value."
+        },
+        {
+          "label": "D",
+          "option_text": "2 weeks",
+          "is_correct": false,
+          "explanation": "Incorrect value."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Demography"
+      ],
+      "question_markdown": "The statistical study of human population is called:",
+      "solution_markdown": "Correct Answer: (b) Demography",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Mortality",
+          "is_correct": false,
+          "explanation": "Mortality refers to death rate."
+        },
+        {
+          "label": "B",
+          "option_text": "Demography",
+          "is_correct": true,
+          "explanation": "Demography is the statistical study of human populations."
+        },
+        {
+          "label": "C",
+          "option_text": "Natality",
+          "is_correct": false,
+          "explanation": "Natality refers to birth rate."
+        },
+        {
+          "label": "D",
+          "option_text": "Equality",
+          "is_correct": false,
+          "explanation": "Equality is a social term."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Urine"
+      ],
+      "question_markdown": "The pale yellow colour of normal human urine is due to the pigment:",
+      "solution_markdown": "Correct Answer: (c) Urochrome",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Melanin",
+          "is_correct": false,
+          "explanation": "Melanin is skin pigment."
+        },
+        {
+          "label": "B",
+          "option_text": "Anthocyanin",
+          "is_correct": false,
+          "explanation": "Anthocyanin is a plant pigment."
+        },
+        {
+          "label": "C",
+          "option_text": "Urochrome",
+          "is_correct": true,
+          "explanation": "Urochrome (urobilin) imparts pale yellow color to urine."
+        },
+        {
+          "label": "D",
+          "option_text": "Haemoglobin",
+          "is_correct": false,
+          "explanation": "Haemoglobin is the respiratory pigment in blood."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Autonomic Nervous System",
+        "Sympathetic System"
+      ],
+      "question_markdown": "Stimulation of the nerves of the sympathetic nervous system:",
+      "solution_markdown": "Correct Answer: (a) Accelerates heartbeat",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Accelerates heartbeat",
+          "is_correct": true,
+          "explanation": "Sympathetic nervous system prepares the body for fight or flight, accelerating heartbeat."
+        },
+        {
+          "label": "B",
+          "option_text": "Constricts pupil of eyes",
+          "is_correct": false,
+          "explanation": "Sympathetic system dilates pupils."
+        },
+        {
+          "label": "C",
+          "option_text": "Increases peristalsis",
+          "is_correct": false,
+          "explanation": "Sympathetic system inhibits peristalsis."
+        },
+        {
+          "label": "D",
+          "option_text": "Retards heartbeat",
+          "is_correct": false,
+          "explanation": "Parasympathetic retards heartbeat."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Light Reaction"
+      ],
+      "question_markdown": "The site of light reaction in the cells of a green leaf is:",
+      "solution_markdown": "Correct Answer: (b) Grana of chloroplast",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Nucleus",
+          "is_correct": false,
+          "explanation": "Nucleus contains genetic material."
+        },
+        {
+          "label": "B",
+          "option_text": "Grana of chloroplast",
+          "is_correct": true,
+          "explanation": "Light reaction takes place in the grana (thylakoids) of chloroplasts."
+        },
+        {
+          "label": "C",
+          "option_text": "Cytoplasm",
+          "is_correct": false,
+          "explanation": "Cytoplasm is the site of glycolysis."
+        },
+        {
+          "label": "D",
+          "option_text": "Stroma of chloroplast",
+          "is_correct": false,
+          "explanation": "Stroma is the site of dark reaction."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "transpiration",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Cobalt Chloride Paper"
+      ],
+      "question_markdown": "The paper used to demonstrate unequal transpiration in a dicot leaf is:",
+      "solution_markdown": "Correct Answer: (d) Cobalt chloride paper",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Filter paper",
+          "is_correct": false,
+          "explanation": "Filter paper is not moisture-sensitive in a color-changing way."
+        },
+        {
+          "label": "B",
+          "option_text": "Litmus paper",
+          "is_correct": false,
+          "explanation": "Litmus paper tests acidity/alkalinity."
+        },
+        {
+          "label": "C",
+          "option_text": "Starch paper",
+          "is_correct": false,
+          "explanation": "Starch paper tests for starch/iodine reaction."
+        },
+        {
+          "label": "D",
+          "option_text": "Cobalt chloride paper",
+          "is_correct": true,
+          "explanation": "Dry cobalt chloride paper turns from blue to pink in the presence of water vapor."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Eye"
+      ],
+      "question_markdown": "Vitreous humour is present between:",
+      "solution_markdown": "Correct Answer: (b) Lens and Retina",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Cornea and Iris",
+          "is_correct": false,
+          "explanation": "Aqueous humour is present here."
+        },
+        {
+          "label": "B",
+          "option_text": "Lens and Retina",
+          "is_correct": true,
+          "explanation": "Vitreous chamber between lens and retina is filled with vitreous humour."
+        },
+        {
+          "label": "C",
+          "option_text": "Iris and Lens",
+          "is_correct": false,
+          "explanation": "Part of anterior/posterior chamber."
+        },
+        {
+          "label": "D",
+          "option_text": "Cornea and Lens",
+          "is_correct": false,
+          "explanation": "Aqueous humour is present between cornea and lens."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood Vessels",
+        "Liver Blood Supply"
+      ],
+      "question_markdown": "Oxygenated blood to liver is supplied by:",
+      "solution_markdown": "Correct Answer: (a) Hepatic artery",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Hepatic artery",
+          "is_correct": true,
+          "explanation": "Hepatic artery supplies oxygenated blood to the liver."
+        },
+        {
+          "label": "B",
+          "option_text": "Hepatic vein",
+          "is_correct": false,
+          "explanation": "Hepatic vein drains deoxygenated blood from the liver."
+        },
+        {
+          "label": "C",
+          "option_text": "Inferior venacava",
+          "is_correct": false,
+          "explanation": "Inferior vena cava carries blood back to the heart."
+        },
+        {
+          "label": "D",
+          "option_text": "Hepatic portal vein",
+          "is_correct": false,
+          "explanation": "Hepatic portal vein carries nutrient-rich deoxygenated blood from the intestine to the liver."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Cycle",
+        "Synthesis Phase"
+      ],
+      "question_markdown": "During the synthesis phase of the cell cycle, more of:",
+      "solution_markdown": "Correct Answer: (c) DNA is synthesised",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "RNA is synthesised",
+          "is_correct": false,
+          "explanation": "RNA synthesis mainly occurs in G1 and G2 phases."
+        },
+        {
+          "label": "B",
+          "option_text": "RNA and proteins are synthesised",
+          "is_correct": false,
+          "explanation": "Proteins are synthesized throughout interphase, especially G2."
+        },
+        {
+          "label": "C",
+          "option_text": "DNA is synthesised",
+          "is_correct": true,
+          "explanation": "S-phase (Synthesis phase) is primarily characterized by DNA replication."
+        },
+        {
+          "label": "D",
+          "option_text": "Glucose is synthesized",
+          "is_correct": false,
+          "explanation": "Glucose synthesis is related to photosynthesis."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Division",
+        "Centrosome"
+      ],
+      "question_markdown": "Name the following:\n\n(a) The organelle that forms the aster during cell division.",
+      "solution_markdown": "Centrosome (or Centriole)",
+      "marking_breakdown": [
+        {
+          "step": "Correct naming",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Genetic Disorders"
+      ],
+      "question_markdown": "Name the following:\n\n(b) A genetic disorder in which the blood does not clot.",
+      "solution_markdown": "Haemophilia",
+      "marking_breakdown": [
+        {
+          "step": "Correct naming",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Menopause"
+      ],
+      "question_markdown": "Name the following:\n\n(c) The permanent stoppage of menstruation in human females around the age of 45 years.",
+      "solution_markdown": "Menopause",
+      "marking_breakdown": [
+        {
+          "step": "Correct naming",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Lenticels"
+      ],
+      "question_markdown": "Name the following:\n\n(d) The openings on the barks of trees through which transpiration occurs.",
+      "solution_markdown": "Lenticels",
+      "marking_breakdown": [
+        {
+          "step": "Correct naming",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Plant Hormones",
+        "Ethylene"
+      ],
+      "question_markdown": "Name the following:\n\n(e) A gaseous plant hormone which promotes ripening of fruits.",
+      "solution_markdown": "Ethylene (or Ethene)",
+      "marking_breakdown": [
+        {
+          "step": "Correct naming",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Food Chain",
+        "Logical Sequence"
+      ],
+      "question_markdown": "Arrange and rewrite the terms in each group in correct order to be in a logical sequence beginning with the term that is underlined:\n\n(a) Snake, Rabbit, <u>Cabbage</u>, Hawk.",
+      "solution_markdown": "Cabbage $\\rightarrow$ Rabbit $\\rightarrow$ Snake $\\rightarrow$ Hawk",
+      "marking_breakdown": [
+        {
+          "step": "Correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Absorption",
+        "Logical Sequence"
+      ],
+      "question_markdown": "Arrange and rewrite the terms in each group in correct order to be in a logical sequence beginning with the term that is underlined:\n\n(b) Xylem, <u>Soil water</u>, Cortical cells, Root hair.",
+      "solution_markdown": "Soil water $\\rightarrow$ Root hair $\\rightarrow$ Cortical cells $\\rightarrow$ Xylem",
+      "marking_breakdown": [
+        {
+          "step": "Correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reflex Arc",
+        "Logical Sequence"
+      ],
+      "question_markdown": "Arrange and rewrite the terms in each group in correct order to be in a logical sequence beginning with the term that is underlined:\n\n(c) <u>Receptor</u>, Response, Effector, Spinal Cord",
+      "solution_markdown": "Receptor $\\rightarrow$ Spinal Cord $\\rightarrow$ Effector $\\rightarrow$ Response",
+      "marking_breakdown": [
+        {
+          "step": "Correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Eye",
+        "Logical Sequence"
+      ],
+      "question_markdown": "Arrange and rewrite the terms in each group in correct order to be in a logical sequence beginning with the term that is underlined:\n\n(d) Fovea, Lens, Cornea, <u>Conjunctiva</u>.",
+      "solution_markdown": "Conjunctiva $\\rightarrow$ Cornea $\\rightarrow$ Lens $\\rightarrow$ Fovea",
+      "marking_breakdown": [
+        {
+          "step": "Correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Male Reproductive System",
+        "Logical Sequence"
+      ],
+      "question_markdown": "Arrange and rewrite the terms in each group in correct order to be in a logical sequence beginning with the term that is underlined:\n\n(e) <u>Testis</u>, Urethra, Sperm duct, Epididymis.",
+      "solution_markdown": "Testis $\\rightarrow$ Epididymis $\\rightarrow$ Sperm duct $\\rightarrow$ Urethra",
+      "marking_breakdown": [
+        {
+          "step": "Correct sequence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Hormones"
+      ],
+      "question_markdown": "Match the items given in **Column I** with most appropriate ones in **Column II** and rewrite the correct matching pairs:\n\n| Column I | Column II |\n|---|---|\n| (a) Hyposecretion of Thyroxine in adults | 1. Diabetes insipidus |\n| (b) Hyposecretion of Insulin | 2. Myxedema |\n| (c) Hypersecretion of Growth hormone in childhood | 3. Dwarfism |\n| (d) Hyposecretion of ADH | 4. Gigantism |\n| (e) Hypersecretion of Thyroxine | 5. Diabetes mellitus |\n| | 6. Exophthalmic goitre |\n| | 7. Cretinism |",
+      "solution_markdown": "(a) Hyposecretion of Thyroxine in adults - 2. Myxedema\n(b) Hyposecretion of Insulin - 5. Diabetes mellitus\n(c) Hypersecretion of Growth hormone in childhood - 4. Gigantism\n(d) Hyposecretion of ADH - 1. Diabetes insipidus\n(e) Hypersecretion of Thyroxine - 6. Exophthalmic goitre",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct pair",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Biomedical Waste"
+      ],
+      "question_markdown": "Choose the odd one out from the following terms and name the category to which the others belong:\n\n(a) Used bandages, Pesticides, Face masks, Syringes.",
+      "solution_markdown": "Odd one: Pesticides\nCategory: Biomedical / Hospital waste",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for odd one, 0.5 mark for category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Air Pollutants"
+      ],
+      "question_markdown": "Choose the odd one out from the following terms and name the category to which the others belong:\n\n(b) Dust, Smoke, Carbon monoxide, Effluents",
+      "solution_markdown": "Odd one: Effluents\nCategory: Air pollutants",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for odd one, 0.5 mark for category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Reproductive System"
+      ],
+      "question_markdown": "Choose the odd one out from the following terms and name the category to which the others belong:\n\n(c) Uterus, Urethra, Urinary bladder, Ureter",
+      "solution_markdown": "Odd one: Uterus\nCategory: Parts of the excretory system / urinary system",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for odd one, 0.5 mark for category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Division",
+        "Menstrual Cycle"
+      ],
+      "question_markdown": "Choose the odd one out from the following terms and name the category to which the others belong:\n\n(d) Menstrual phase, Telophase, Follicular phase, Luteal phase",
+      "solution_markdown": "Odd one: Telophase\nCategory: Phases of the menstrual cycle",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for odd one, 0.5 mark for category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sense Organs",
+        "Ear"
+      ],
+      "question_markdown": "Choose the odd one out from the following terms and name the category to which the others belong:\n\n(e) Malleus, Incus, Cochlea, Stapes",
+      "solution_markdown": "Odd one: Cochlea\nCategory: Ear ossicles (or bones of the middle ear)",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for odd one, 0.5 mark for category",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine Glands",
+        "Thyroid"
+      ],
+      "question_markdown": "State the exact location of the following structures:\n\n(a) Thyroid gland",
+      "solution_markdown": "Located in the neck region, ventral to the larynx (or trachea).",
+      "marking_breakdown": [
+        {
+          "step": "Correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Meninges"
+      ],
+      "question_markdown": "State the exact location of the following structures:\n\n(b) Dura mater",
+      "solution_markdown": "Outermost protective membrane covering the brain and spinal cord.",
+      "marking_breakdown": [
+        {
+          "step": "Correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Embryo Protection"
+      ],
+      "question_markdown": "State the exact location of the following structures:\n\n(c) Amniotic fluid",
+      "solution_markdown": "Contained in the amniotic cavity surrounding the developing embryo inside the uterus.",
+      "marking_breakdown": [
+        {
+          "step": "Correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heart",
+        "Valves"
+      ],
+      "question_markdown": "State the exact location of the following structures:\n\n(d) Papillary muscles",
+      "solution_markdown": "Attached to the walls of the ventricles of the heart (connected to cuspid valves via chordae tendineae).",
+      "marking_breakdown": [
+        {
+          "step": "Correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Pancreas"
+      ],
+      "question_markdown": "State the exact location of the following structures:\n\n(e) Islets of Langerhans",
+      "solution_markdown": "Scattered in the pancreas (predominantly in the tail region of the pancreas).",
+      "marking_breakdown": [
+        {
+          "step": "Correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Chemical Equation"
+      ],
+      "question_markdown": "Write the overall chemical equation for photosynthesis.",
+      "solution_markdown": "$$6CO_2 + 12H_2O \\xrightarrow[Chlorophyll]{Light} C_6H_{12}O_6 + 6H_2O + 6O_2$$",
+      "marking_breakdown": [
+        {
+          "step": "Balanced chemical equation with conditions",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood",
+        "Functions"
+      ],
+      "question_markdown": "Mention any two functions of blood.",
+      "solution_markdown": "1. Transport of respiratory gases ($O_2$ and $CO_2$).\n2. Transport of digested food/nutrients to body cells.\n3. Defense against disease-causing germs (white blood cells).\n(Any two)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid function (Total 2 marks)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "cell-cycle-division",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Division",
+        "Karyokinesis",
+        "Cytokinesis"
+      ],
+      "question_markdown": "Differentiate between Karyokinesis and Cytokinesis.",
+      "solution_markdown": "- **Karyokinesis:** It is the division of the nucleus.\n- **Cytokinesis:** It is the division of the cytoplasm.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark each for correct definitions or distinctions",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Fertilizers",
+        "Osmosis"
+      ],
+      "question_markdown": "Excessive use of fertilizers in agricultural fields reduces the yield of crops.\nJustify the statement.",
+      "solution_markdown": "Excessive fertilizers increase the solute concentration in the soil water, making the soil solution hypertonic compared to the root cell sap. This causes exosmosis of water from the root cells, leading to wilting and death of plants (plasmolysis), thereby reducing crop yield.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of hypertonic condition / exosmosis",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "chemical-coordination-plants",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tropism",
+        "Phototropism",
+        "Plant Hormones"
+      ],
+      "question_markdown": "Study the diagram given below and answer the questions that follow:\n\n(a) Name the phenomenon depicted by the shoot in the above diagram.\n(b) Which plant hormone plays an important role in the above movement?\n(c) Complete and rewrite the given statement by filling in the correct terms:\nShoots show positive _________ whereas, roots show positive __________.",
+      "solution_markdown": "(a) Phototropism\n(b) Auxin\n(c) Shoots show positive **phototropism** whereas, roots show positive **geotropism** (or hydrotropism).",
+      "marking_breakdown": [
+        {
+          "step": "(a) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(b) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(c) 1 mark",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "DNA"
+      ],
+      "question_markdown": "Expand the abbreviation – DNA.",
+      "solution_markdown": "Deoxyribonucleic Acid",
+      "marking_breakdown": [
+        {
+          "step": "Correct full form",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Active Transport"
+      ],
+      "question_markdown": "What is Active transport?",
+      "solution_markdown": "Active transport is the movement of ions or molecules across a cell membrane from a region of lower concentration to a region of higher concentration, against the concentration gradient, using energy (ATP).",
+      "marking_breakdown": [
+        {
+          "step": "Movement against concentration gradient / use of energy (ATP)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "DNA Structure"
+      ],
+      "question_markdown": "Mention the two pairs of nitrogenous bases which pair with each other with hydrogen bonds.",
+      "solution_markdown": "1. Adenine (A) pairs with Thymine (T)\n2. Cytosine (C) pairs with Guanine (G)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct pair",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Mendel's Laws"
+      ],
+      "question_markdown": "State Mendel’s ‘Law of Segregation’.",
+      "solution_markdown": "Mendel's Law of Segregation states that the two alleles of a gene pair separate (segregate) from each other during gamete formation, so that each gamete receives only one allele from each pair.",
+      "marking_breakdown": [
+        {
+          "step": "Correct statement of segregation of alleles during gamete formation",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reproductive-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Sperm Diagram"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of a human sperm.",
+      "solution_markdown": "Diagram showing a human sperm with correct labels: Head, Acrosome, Nucleus, Middle piece, Mitochondria, Tail.",
+      "marking_breakdown": [
+        {
+          "step": "Neat outline diagram - 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "Any 4 correct labels - 2 marks (0.5 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Population Density"
+      ],
+      "question_markdown": "Explain the term ‘Population density’.",
+      "solution_markdown": "Population density is the number of individuals of a species living per unit area at a given time.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population Control",
+        "Surgical Methods"
+      ],
+      "question_markdown": "Name the two surgical methods of population control.",
+      "solution_markdown": "1. Vasectomy (in males)\n2. Tubectomy (in females)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid surgical method",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population Explosion",
+        "Factors"
+      ],
+      "question_markdown": "Mention two factors responsible for population explosion in India.",
+      "solution_markdown": "1. Illiteracy / Lack of education.\n2. Decline in death rate / Better medical facilities.\n3. Child marriage / Desire for a male child. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid factor",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Natural Resources"
+      ],
+      "question_markdown": "Name any two resources which come under pressure due to rising population.",
+      "solution_markdown": "1. Water\n2. Food\n3. Land / Forests (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each resource",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Global Warming",
+        "Climate Change"
+      ],
+      "question_markdown": "The diagram given below depicts the climate change on planet Earth. Answer the following questions:\n\n(a) Name the climatic phenomenon for the increase in Earth’s temperature.\n(b) Mention one reason for this warming.\n(c) What measure can be taken to prevent this climate change?",
+      "solution_markdown": "(a) Global Warming (or Greenhouse effect)\n(b) Increase in concentration of greenhouse gases like $CO_2$ due to burning of fossil fuels/deforestation.\n(c) Reforestation / Reducing use of fossil fuels / Using renewable energy sources.",
+      "marking_breakdown": [
+        {
+          "step": "(a) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(b) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(c) 1 mark",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Definition"
+      ],
+      "question_markdown": "Define the term Transpiration.",
+      "solution_markdown": "Transpiration is the loss of water in the form of water vapour from the aerial parts of a plant.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Adaptations"
+      ],
+      "question_markdown": "State any two adaptations in plants to reduce transpiration.",
+      "solution_markdown": "1. Presence of thick cuticle on leaves.\n2. Reduction of leaves into spines.\n3. Sunken stomata. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid adaptation",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Placenta",
+        "Functions"
+      ],
+      "question_markdown": "Mention any two functions of the human foetal placenta.",
+      "solution_markdown": "1. Supplies oxygen and nutrients from mother's blood to the foetus.\n2. Removes carbon dioxide and nitrogenous wastes from the foetus.\n3. Acts as an endocrine gland producing hormones.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid function",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Male Reproductive System",
+        "Testes"
+      ],
+      "question_markdown": "What is the significance of the human testes being located in scrotal sacs outside the abdomen?",
+      "solution_markdown": "The temperature inside the scrotum is about $2^\\circ\\text{C}$ to $2.5^\\circ\\text{C}$ lower than the body temperature, which is necessary for the formation and development of sperms (spermatogenesis).",
+      "marking_breakdown": [
+        {
+          "step": "Lower temperature requirement for spermatogenesis",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "excretory-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Malpighian Capsule"
+      ],
+      "question_markdown": "Draw a neat, labelled diagram of a Malpighian Capsule.",
+      "solution_markdown": "Diagram showing Bowman's capsule, glomerulus, afferent arteriole, efferent arteriole, and proximal convoluted tubule with labels.",
+      "marking_breakdown": [
+        {
+          "step": "Neat outline diagram - 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "Any 4 correct labels - 2 marks (0.5 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Reflex Action"
+      ],
+      "question_markdown": "What is a Reflex action?",
+      "solution_markdown": "Reflex action is an automatic, rapid, involuntary response to a stimulus controlled by the spinal cord.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition mentioning automatic/involuntary response",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Kidney Structure"
+      ],
+      "question_markdown": "Renal cortex has a dotted appearance and Renal medulla has a striped appearance. Explain.",
+      "solution_markdown": "Renal cortex has a dotted appearance due to the presence of Malpighian capsules and convoluted tubules. Renal medulla has a striped appearance due to the presence of straight collecting ducts and loops of Henle.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for explanation of cortex (dotted due to Malpighian capsules/convoluted tubules)",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for explanation of medulla (striped due to loops of Henle/collecting ducts)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Brain",
+        "Cerebellum"
+      ],
+      "question_markdown": "What are the two functions of cerebellum.",
+      "solution_markdown": "1. Maintains body balance and posture.\n2. Coordinates voluntary muscular activity.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid function",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "nervous-system",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ear",
+        "Equilibrium"
+      ],
+      "question_markdown": "Distinguish between Semicircular canals and Utriculus based on their function.",
+      "solution_markdown": "- **Semicircular canals:** Concerned with dynamic balance (balance during rotational/movement changes).\n- **Utriculus:** Concerned with static balance (balance with respect to gravity/head position).",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each structure's specific balance function",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "photosynthesis",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Starch Test",
+        "Variegated Leaf"
+      ],
+      "question_markdown": "A potted plant with variegated leaves was kept in dark for 24 hours and then placed in bright sunlight. Answer the following questions:\n\n(a) Which aspect of photosynthesis is being tested in the above diagram?\n(b) Why was the plant kept in dark for 24 hours?\n(c) After the starch test what will be the colour of the yellow and green parts of the leaf? Give reasons to support your answer.",
+      "solution_markdown": "(a) Necessity of chlorophyll for photosynthesis.\n(b) To destarch the leaves.\n(c) **Green part:** Turns blue-black (starch is present as photosynthesis occurred). **Yellow part:** Turns brown/colorless with iodine (no starch formed as there is no chlorophyll).",
+      "marking_breakdown": [
+        {
+          "step": "(a) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(b) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(c) 1 mark",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Mutation"
+      ],
+      "question_markdown": "Define the term Mutation.",
+      "solution_markdown": "Mutation is a sudden, inheritable change in the genetic material (DNA) of an organism.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition mentioning sudden heritable change in DNA/genes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "genetics",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Monohybrid Cross",
+        "Punnett Square"
+      ],
+      "question_markdown": "A pure breeding red flower variety of pea plant (RR) is crossed with a pure breeding white flower variety of pea plant (rr).\n\nDraw a Punnett square to find out the Phenotypic and Genotypic ratios of the progeny belonging to the F2 generation.",
+      "solution_markdown": "Parents: RR $\\times$ rr\n$F_1$ generation: Rr (all red)\n$F_2$ Punnett square:\n\n| | R | r |\n|---|---|---|\n| **R** | RR | Rr |\n| **r** | Rr | rr |\n\n- **Phenotypic ratio:** 3 Red : 1 White\n- **Genotypic ratio:** 1 (RR) : 2 (Rr) : 1 (rr)",
+      "marking_breakdown": [
+        {
+          "step": "Punnett square - 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "Phenotypic and Genotypic ratios - 1 mark",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transpiration",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Adaptation"
+      ],
+      "question_markdown": "Leaves of certain plants roll up on a hot sunny day.\nExplain by giving suitable reasons.",
+      "solution_markdown": "Rolling of leaves reduces the exposed surface area and protects stomata from direct sunlight and wind, thereby reducing the rate of excessive transpiration.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning reduction of surface area / protection of stomata to reduce transpiration",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "absorption-by-roots",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Membrane",
+        "Osmosis"
+      ],
+      "question_markdown": "What is a semi permeable membrane?\nName the semi permeable membrane present in a plant cell.",
+      "solution_markdown": "- **Semipermeable membrane:** A membrane that allows solvent molecules (water) to pass through freely while preventing the passage of dissolved solute molecules.\n- **Plant membrane:** Cell membrane (or Plasmalemma / Tonoplast).",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for definition",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for naming cell membrane / plasmalemma / tonoplast",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(v)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circulatory-system",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Heart",
+        "Cardiac Cycle",
+        "Systole and Diastole"
+      ],
+      "question_markdown": "The diagram below depicts the human heart in one of its phases. Answer the questions that follow:\n\n(a) Which part of the heart is in the contraction phase?\n(b) Give a suitable reason to justify your answer in (a).\n(c) Distinguish between Systole and Diastole.",
+      "solution_markdown": "(a) Ventricles are in the contraction phase (Ventricular systole).\n(b) Semilunar valves are open / Atrioventricular (AV) valves are closed (as shown by arrows/valves in the diagram).\n(c) **Systole:** Contraction phase of the heart chambers (atria or ventricles).\n**Diastole:** Relaxation phase of the heart chambers.",
+      "marking_breakdown": [
+        {
+          "step": "(a) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(b) 1 mark",
+          "marks": 1
+        },
+        {
+          "step": "(c) 1 mark",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

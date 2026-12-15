@@ -1,0 +1,1022 @@
+{
+  "subject_slug": "english-literature",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3 Scene 1",
+        "Antony's Soliloquy"
+      ],
+      "question_markdown": "What does Antony describe as, ‘thou bleeding piece of earth,’?",
+      "solution_markdown": "Antony addresses Caesar's corpse as a 'bleeding piece of earth' during his soliloquy after the conspirators leave the assassination scene.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of the referent",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse the 'bleeding piece of earth' with the ground or the pedestal; it specifically refers to Caesar's body.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Caesar’s robe that was stained with his blood",
+          "is_correct": false,
+          "explanation": "The robe is mentioned later in the funeral speech, not in this specific quote."
+        },
+        {
+          "label": "B",
+          "option_text": "The blood-soaked spot on which Caesar lies",
+          "is_correct": false,
+          "explanation": "While the spot is bloody, the address is to the personified remains."
+        },
+        {
+          "label": "C",
+          "option_text": "The bloodied pedestal on which Caesar fell",
+          "is_correct": false,
+          "explanation": "The pedestal of Pompey's statue is where he fell, but not what he is addressing."
+        },
+        {
+          "label": "D",
+          "option_text": "Caesar’s lifeless body covered in blood",
+          "is_correct": true,
+          "explanation": "Antony is speaking directly to Caesar's corpse."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3 Scene 1",
+        "Brutus"
+      ],
+      "question_markdown": "When Brutus says, ‘ambition’s debt is paid’, he means that ___________.",
+      "solution_markdown": "Brutus justifies the assassination by stating that Caesar's death was the necessary price for his over-ambition.",
+      "marking_breakdown": [
+        {
+          "step": "Interpretation of the metaphor",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure the distinction between financial debt (drachmas) and the metaphorical debt of ambition.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Caesar’s greed for power and possession had resulted in his death",
+          "is_correct": true,
+          "explanation": "Brutus views the killing as a just consequence of Caesar's ambition."
+        },
+        {
+          "label": "B",
+          "option_text": "Caesar had left seventy-five drachmas for every citizen of Rome",
+          "is_correct": false,
+          "explanation": "This refers to Caesar's will, not Brutus's justification."
+        },
+        {
+          "label": "C",
+          "option_text": "Mark Antony would be permitted to speak at Caesar’s funeral",
+          "is_correct": false,
+          "explanation": "This is a later decision and not related to the 'debt' quote."
+        },
+        {
+          "label": "D",
+          "option_text": "The conspirators would be punished for assassinating Caesar",
+          "is_correct": false,
+          "explanation": "Brutus believes they have done a service to Rome, not a crime deserving punishment."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3 Scene 3",
+        "Cinna the Poet"
+      ],
+      "question_markdown": "After Antony’s speech following Caesar's assassination, the angry mob kills ____________.",
+      "solution_markdown": "The mob, fueled by blind rage, kills Cinna the poet simply because he shares a name with Cinna the conspirator.",
+      "marking_breakdown": [
+        {
+          "step": "Recall of plot event",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The trap is the name 'Cinna'. Students must distinguish between the poet and the conspirator.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Cinna the conspirator",
+          "is_correct": false,
+          "explanation": "The conspirators fled the city; the mob killed the innocent poet."
+        },
+        {
+          "label": "B",
+          "option_text": "Cinna the poet",
+          "is_correct": true,
+          "explanation": "He was killed for his 'bad verses' and his name."
+        },
+        {
+          "label": "C",
+          "option_text": "Decius Brutus",
+          "is_correct": false,
+          "explanation": "Decius Brutus was a conspirator who was not killed by the mob in this scene."
+        },
+        {
+          "label": "D",
+          "option_text": "Cicero",
+          "is_correct": false,
+          "explanation": "Cicero was later put to death by the Triumvirate, not the mob."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 4 Scene 1",
+        "Lepidus"
+      ],
+      "question_markdown": "When Antony says, ‘He must be taught, and train’d, and bid go forth: A barren-spirited fellow;’ he refers to ___________.",
+      "solution_markdown": "Antony compares Lepidus to a horse or a tool, viewing him as unoriginal and only useful for following orders.",
+      "marking_breakdown": [
+        {
+          "step": "Character identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Antony respects Octavius but disdains Lepidus, which is a key character dynamic in Act 4.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Octavius",
+          "is_correct": false,
+          "explanation": "Antony treats Octavius as an equal/partner."
+        },
+        {
+          "label": "B",
+          "option_text": "Lucilius",
+          "is_correct": false,
+          "explanation": "Lucilius is a follower of Brutus."
+        },
+        {
+          "label": "C",
+          "option_text": "Lucius",
+          "is_correct": false,
+          "explanation": "Lucius is Brutus's servant boy."
+        },
+        {
+          "label": "D",
+          "option_text": "Lepidus",
+          "is_correct": true,
+          "explanation": "Antony explicitly insults Lepidus's intellect and spirit."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 4 Scene 1",
+        "Second Triumvirate"
+      ],
+      "question_markdown": "Who were the members of the Second Triumvirate, formed to rule over Rome after Caesar’s assassination?",
+      "solution_markdown": "The Second Triumvirate consisted of Mark Antony, Octavius Caesar, and Lepidus.",
+      "marking_breakdown": [
+        {
+          "step": "Historical/Plot fact recall",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse the First Triumvirate (Caesar, Crassus, Pompey) with the Second.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Julius Caesar, Crassus, Pompey",
+          "is_correct": false,
+          "explanation": "This was the First Triumvirate."
+        },
+        {
+          "label": "B",
+          "option_text": "Marcus Brutus, Caius Cassius, Casca",
+          "is_correct": false,
+          "explanation": "These were the leading conspirators."
+        },
+        {
+          "label": "C",
+          "option_text": "Mark Antony, Octavius Caesar, Lepidus",
+          "is_correct": true,
+          "explanation": "These three formed the ruling alliance after Caesar's death."
+        },
+        {
+          "label": "D",
+          "option_text": "Octavius Caesar, Julius Caesar, Mark Antony",
+          "is_correct": false,
+          "explanation": "Julius Caesar was dead when the Triumvirate was formed."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 4 Scene 3",
+        "Cassius"
+      ],
+      "question_markdown": "Which of the following words best describes Cassius’s mood when he says:\n‘Come, Antony, and young Octavius, come,\nRevenge yourselves alone on Cassius,’",
+      "solution_markdown": "Cassius is in a state of extreme frustration and emotional distress during his quarrel with Brutus, feeling unloved and ready to die.",
+      "marking_breakdown": [
+        {
+          "step": "Analysis of tone/mood",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Cassius is being melodramatic here to win Brutus's sympathy.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "anxious",
+          "is_correct": false,
+          "explanation": "Anxiety implies worry about the future; here he is expressing current despair."
+        },
+        {
+          "label": "B",
+          "option_text": "regretful",
+          "is_correct": false,
+          "explanation": "He doesn't regret the assassination, but rather the loss of Brutus's friendship."
+        },
+        {
+          "label": "C",
+          "option_text": "fearful",
+          "is_correct": false,
+          "explanation": "He is challenging his enemies to kill him, which is the opposite of fear."
+        },
+        {
+          "label": "D",
+          "option_text": "frustrated",
+          "is_correct": true,
+          "explanation": "His frustration with Brutus leads to this dramatic outburst."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Haunted Houses",
+        "H.W. Longfellow"
+      ],
+      "question_markdown": "In the poem, ‘Haunted Houses’, what does the speaker see at his fireside that the stranger cannot?",
+      "solution_markdown": "The speaker, being the owner/occupant with memories, sees the 'phantoms' or spirits of the past, whereas a stranger only sees the physical room.",
+      "marking_breakdown": [
+        {
+          "step": "Comprehension of poetic theme",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The poem contrasts the physical world (stranger) with the spiritual/memory world (owner).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "the speaker only sees what is physically present",
+          "is_correct": false,
+          "explanation": "This describes the stranger, not the speaker."
+        },
+        {
+          "label": "B",
+          "option_text": "the stranger can see the spirits while the speaker cannot",
+          "is_correct": false,
+          "explanation": "This is the reverse of the poem's premise."
+        },
+        {
+          "label": "C",
+          "option_text": "the speaker sees both the present and the past",
+          "is_correct": true,
+          "explanation": "The speaker perceives the ghosts of former inhabitants alongside the physical reality."
+        },
+        {
+          "label": "D",
+          "option_text": "the stranger sees both the present and the future",
+          "is_correct": false,
+          "explanation": "The poem focuses on the past, not the future."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Glove and the Lions",
+        "Leigh Hunt"
+      ],
+      "question_markdown": "In the poem, ‘The Glove and the Lions’, who does Count de Lorge ‘sigh for’?",
+      "solution_markdown": "Count de Lorge is in love with (or sighs for) the 'beauteous lively dame' who later tests him.",
+      "marking_breakdown": [
+        {
+          "step": "Recall of character relationships",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The 'sighing' happens before the conflict in the pit.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The lions that ramped and roared",
+          "is_correct": false,
+          "explanation": "He does not sigh for the beasts."
+        },
+        {
+          "label": "B",
+          "option_text": "King Francis who loved a royal sport",
+          "is_correct": false,
+          "explanation": "He is a subject of the King, not a lover."
+        },
+        {
+          "label": "C",
+          "option_text": "The nobles who filled the benches",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "The beauteous lively dame",
+          "is_correct": true,
+          "explanation": "She is the object of his affection."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "When Great Trees Fall",
+        "Maya Angelou"
+      ],
+      "question_markdown": "Select the option that shows the correct relationship between Statements (1) and (2) from Maya Angelou’s poem, ‘When Great Trees Fall’:\nStatement 1: When great trees fall, the world is left permanently unstable.\nStatement 2: In the poem, the natural world is depicted as reacting with fear and uncertainty when great trees fall.",
+      "solution_markdown": "Statement 1 is false because the poem suggests that while the world is 'never the same', it eventually reaches a 'clarity'. Statement 2 is true as it describes the shuddering rocks and hunkering lions.",
+      "marking_breakdown": [
+        {
+          "step": "Critical analysis of poem's progression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The word 'permanently' in Statement 1 is the key; the poem moves from instability to a new kind of peace.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(1) is false, but (2) is true.",
+          "is_correct": true,
+          "explanation": "The world is not 'permanently unstable'; it heals. The natural world's fear is explicitly described."
+        },
+        {
+          "label": "B",
+          "option_text": "Both (1) and (2) are false.",
+          "is_correct": false,
+          "explanation": "Statement 2 is clearly supported by the text."
+        },
+        {
+          "label": "C",
+          "option_text": "(1) is true, but (2) is false.",
+          "is_correct": false,
+          "explanation": "Statement 2 is true."
+        },
+        {
+          "label": "D",
+          "option_text": "Both (1) and (2) are true.",
+          "is_correct": false,
+          "explanation": "Statement 1 is an overstatement of the poem's conclusion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Considerable Speck",
+        "Robert Frost"
+      ],
+      "question_markdown": "The poem, A Considerable Speck, expresses Frost’s ___________.",
+      "solution_markdown": "Frost expresses his respect for any form of intelligence or 'mind', even in a tiny mite, contrasting it with the 'mindless' writing of humans.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of central theme",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The poem is less about the bug itself and more about the rarity of 'mind' or intelligence.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "love for the little organism",
+          "is_correct": false,
+          "explanation": "It is respect for its mind, not necessarily 'love' for the bug."
+        },
+        {
+          "label": "B",
+          "option_text": "respect for intelligent life",
+          "is_correct": true,
+          "explanation": "The narrator is moved by the mite's display of 'inclinations' and 'will'."
+        },
+        {
+          "label": "C",
+          "option_text": "indifference to the tiny creature",
+          "is_correct": false,
+          "explanation": "He is far from indifferent; he stops to observe and spare it."
+        },
+        {
+          "label": "D",
+          "option_text": "anger at the mite’s escape",
+          "is_correct": false,
+          "explanation": "He allows it to live; there is no anger."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Power of Music",
+        "Sukumar Ray",
+        "Figures of Speech"
+      ],
+      "question_markdown": "Which of the given options contains the figure of speech that appears in the following line from the poem, ‘The Power of Music’?\nAnd in the sky the feathered fly turn turtle while\nThey’re winging,",
+      "solution_markdown": "The line 'feathered fly' uses alliteration (repetition of 'f' sound). Option A also uses alliteration ('m' sound).",
+      "marking_breakdown": [
+        {
+          "step": "Identification of figure of speech",
+          "marks": 0.5
+        },
+        {
+          "step": "Matching with options",
+          "marks": 0.5
+        }
+      ],
+      "examiner_trap_note": "Look for the repetition of consonant sounds at the beginning of words.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "You’re one month on in the middle of May",
+          "is_correct": true,
+          "explanation": "This uses alliteration with the 'm' sound, matching 'feathered fly'."
+        },
+        {
+          "label": "B",
+          "option_text": "Rainbow-tinted circles of light",
+          "is_correct": false,
+          "explanation": "This is imagery."
+        },
+        {
+          "label": "C",
+          "option_text": "And life is too much like a pathless wood",
+          "is_correct": false,
+          "explanation": "This is a simile."
+        },
+        {
+          "label": "D",
+          "option_text": "The wind lies asleep in the arms of the dawn",
+          "is_correct": false,
+          "explanation": "This is personification."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "With the Photographer",
+        "Stephen Leacock"
+      ],
+      "question_markdown": "In the short story, ‘With the Photographer’, the narrator asks the photographer, “Is it me?” because ___________.",
+      "solution_markdown": "The photographer had retouched the photo so extensively (altering the eyes, mouth, etc.) that the narrator could no longer recognize himself.",
+      "marking_breakdown": [
+        {
+          "step": "Comprehension of situational irony",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The question is asked in disbelief/disgust, not out of genuine confusion about his identity.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He is delighted with the photographer’s skill",
+          "is_correct": false,
+          "explanation": "He is actually very angry."
+        },
+        {
+          "label": "B",
+          "option_text": "He looks very handsome in the photograph",
+          "is_correct": false,
+          "explanation": "The photo is 'better' but it isn't him."
+        },
+        {
+          "label": "C",
+          "option_text": "He is unable to recognise his own face",
+          "is_correct": true,
+          "explanation": "The edits have removed his actual features."
+        },
+        {
+          "label": "D",
+          "option_text": "He is ashamed of how he looks in the picture",
+          "is_correct": false,
+          "explanation": "He is ashamed of the photographer's vanity, not his own face."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Elevator",
+        "William Sleater"
+      ],
+      "question_markdown": "In the short story, ‘The Elevator’, which of the following does Martin’s father NOT do when Martin expresses his fear of the elevator?",
+      "solution_markdown": "Martin's father is dismissive and unsympathetic; he never encourages Martin to take the stairs, as he views that as giving in to cowardice.",
+      "marking_breakdown": [
+        {
+          "step": "Character behavior recall",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The father wants Martin to 'face his fears', so he forces him to use the elevator.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He dismisses Martin’s concerns",
+          "is_correct": false,
+          "explanation": "He does do this."
+        },
+        {
+          "label": "B",
+          "option_text": "He encourages Martin to use the stairs",
+          "is_correct": true,
+          "explanation": "He actually mocks Martin for wanting to use the stairs."
+        },
+        {
+          "label": "C",
+          "option_text": "He tells Martin to grow up and be brave",
+          "is_correct": false,
+          "explanation": "He does do this."
+        },
+        {
+          "label": "D",
+          "option_text": "He watches TV and ignores Martin’s fear",
+          "is_correct": false,
+          "explanation": "He does do this in one of the scenes."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Pedestrian",
+        "Ray Bradbury"
+      ],
+      "question_markdown": "Choose the option that lists the sequence of events from Ray Bradbury’s short story, ‘The Pedestrian’:\n1. One night, as he was nearing home, he was stopped by a police car.\n2. Since his answers were considered odd and unacceptable, he was forced to enter the car and taken away.\n3. Leonard Mead loved to walk through the empty streets at night.\n4. A metallic voice from the car asked him a series of questions.",
+      "solution_markdown": "The story begins with Mead's habit (3), then the specific incident of being stopped (1), the interrogation (4), and the final arrest (2).",
+      "marking_breakdown": [
+        {
+          "step": "Chronological ordering",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure the interrogation (4) happens before the physical removal (2).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "2, 1, 3, 4",
+          "is_correct": false,
+          "explanation": "Incorrect sequence."
+        },
+        {
+          "label": "B",
+          "option_text": "1, 3, 4, 2",
+          "is_correct": false,
+          "explanation": "Incorrect sequence."
+        },
+        {
+          "label": "C",
+          "option_text": "3, 1, 4, 2",
+          "is_correct": true,
+          "explanation": "Correct chronological order."
+        },
+        {
+          "label": "D",
+          "option_text": "4, 1, 2, 3",
+          "is_correct": false,
+          "explanation": "Incorrect sequence."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Girl Who Can",
+        "Ama Ata Aidoo"
+      ],
+      "question_markdown": "Where was Adjoa born?",
+      "solution_markdown": "Adjoa is the protagonist of 'The Girl Who Can', set in a village in Ghana.",
+      "marking_breakdown": [
+        {
+          "step": "Setting identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The story is by a Ghanaian author and set in Ghana.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Nigeria",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "Ghana",
+          "is_correct": true,
+          "explanation": "The story is set in the village of Hasodzi in Ghana."
+        },
+        {
+          "label": "C",
+          "option_text": "Ethiopia",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Kenya",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Last Lesson",
+        "Alphonse Daudet"
+      ],
+      "question_markdown": "Why did M. Hamel have to leave the school after forty years of service?",
+      "solution_markdown": "Following the Franco-Prussian war, an order came from Berlin that only German was to be taught in the schools of Alsace and Lorraine, effectively ending M. Hamel's career as a French teacher.",
+      "marking_breakdown": [
+        {
+          "step": "Recall of plot conflict",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The reason is political/external, not personal or professional failure.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He was not allowed to teach French any longer",
+          "is_correct": true,
+          "explanation": "The Prussian order banned French instruction."
+        },
+        {
+          "label": "B",
+          "option_text": "He had grown tired of his job as a schoolteacher",
+          "is_correct": false,
+          "explanation": "He was deeply saddened to leave."
+        },
+        {
+          "label": "C",
+          "option_text": "He was thought to be too strict in his ways",
+          "is_correct": false,
+          "explanation": "While strict, this was not the reason for his departure."
+        },
+        {
+          "label": "D",
+          "option_text": "He wanted to retire and take up farming",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3 Scene 2",
+        "Antony's Speech"
+      ],
+      "question_markdown": "What does Antony say he is there for? \nWhat does he say he is not there for? \nWhat do you think he is actually there for?",
+      "solution_markdown": "Antony says he is there to bury Caesar. He explicitly states he is not there to praise him. However, his actual purpose is to incite the Roman mob to mutiny and seek revenge against the conspirators by subtly highlighting Caesar's virtues and the conspirators' cruelty.",
+      "marking_breakdown": [
+        {
+          "step": "Stated purpose (to bury)",
+          "marks": 1
+        },
+        {
+          "step": "Stated non-purpose (not to praise)",
+          "marks": 1
+        },
+        {
+          "step": "Actual purpose (incite rebellion/revenge)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Antony uses paralipsis—saying he won't do something while actually doing it."
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3 Scene 1",
+        "Brutus's Conditions"
+      ],
+      "question_markdown": "What were the three conditions that Brutus had laid down before allowing Antony to speak to the citizens of Rome?",
+      "solution_markdown": "The three conditions were:\n1. Antony must speak from the same pulpit as Brutus but only after Brutus has finished his speech.\n2. Antony must state that he speaks by the permission and leave of the conspirators.\n3. Antony must not cast any blame or speak ill of the conspirators in his funeral oration.",
+      "marking_breakdown": [
+        {
+          "step": "Condition 1: Speak after Brutus",
+          "marks": 1
+        },
+        {
+          "step": "Condition 2: Acknowledge permission",
+          "marks": 1
+        },
+        {
+          "step": "Condition 3: Do not blame conspirators",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Brutus's overconfidence in these conditions is his fatal flaw."
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3 Scene 2",
+        "Antony's Arguments"
+      ],
+      "question_markdown": "List the three arguments that Antony uses immediately after he speaks these lines to prove conclusively that Julius Caesar was not ambitious.",
+      "solution_markdown": "Antony provides three proofs against Caesar's ambition:\n1. Caesar brought many captives home to Rome whose ransoms filled the general coffers (financial benefit to the state).\n2. Caesar wept when the poor cried, suggesting a sympathetic heart inconsistent with 'stern' ambition.\n3. On the Lupercal, Caesar was offered a kingly crown three times and refused it three times.",
+      "marking_breakdown": [
+        {
+          "step": "Argument 1: Ransoms/Public wealth",
+          "marks": 1
+        },
+        {
+          "step": "Argument 2: Sympathy for the poor",
+          "marks": 1
+        },
+        {
+          "step": "Argument 3: Refusal of the crown",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students must mention the 'Lupercal' specifically for the crown argument to be precise."
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5 Scene 5",
+        "Brutus's Death"
+      ],
+      "question_markdown": "How does Brutus die? \nHow does his manner of dying contradict the philosophy by which he had lived his life?",
+      "solution_markdown": "Brutus dies by suicide; he asks his servant Strato to hold his sword while he runs upon it. This contradicts his Stoic philosophy, which he previously stated (in Act 5 Scene 1) viewed suicide as a cowardly and impatient act, preferring to endure whatever fate the gods decreed.",
+      "marking_breakdown": [
+        {
+          "step": "Manner of death (running on sword held by Strato)",
+          "marks": 1.5
+        },
+        {
+          "step": "Contradiction of Stoicism (suicide vs endurance)",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": "Note the irony that Brutus criticizes Cato for suicide earlier in the same act."
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Elevator",
+        "Horror Elements"
+      ],
+      "question_markdown": "How does the story end? \nBring out the element of horror in the ending.",
+      "solution_markdown": "The story ends with Martin trapped in the stalled elevator with the large, mysterious woman. The element of horror lies in the fact that the elevator has stopped between floors, leaving Martin helpless, and the woman smiles at him and says, 'Hello, Martin,' revealing she knows his name despite them being strangers, which implies a predatory or supernatural threat.",
+      "marking_breakdown": [
+        {
+          "step": "Plot ending (trapped in stalled elevator)",
+          "marks": 1
+        },
+        {
+          "step": "Horror element (woman knows his name/helplessness)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "The horror is psychological and claustrophobic; focus on the 'stalled' nature and the woman's recognition of him."
+    },
+    {
+      "question_number": "5(v)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Last Lesson",
+        "M. Hamel",
+        "Patriotism"
+      ],
+      "question_markdown": "What does M. Hamel urge his listeners never to forget? \nM. Hamel writes a few words on the board at the end of the lesson. What were they?\nWhat does he hope to inspire through his words and actions on that day?",
+      "solution_markdown": "M. Hamel urges them never to forget their French language, calling it the most beautiful and logical language in the world and the 'key to their prison'. At the end, he writes 'Vive La France!' (Long Live France) on the blackboard. He hopes to inspire a sense of national identity, patriotism, and the will to resist the Prussian occupation through the preservation of their culture.",
+      "marking_breakdown": [
+        {
+          "step": "Urge to remember language",
+          "marks": 1
+        },
+        {
+          "step": "Words: Vive La France!",
+          "marks": 1
+        },
+        {
+          "step": "Inspiration: Patriotism/Resistance",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "The 'key to their prison' metaphor is essential for full marks regarding his urge."
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Glove and the Lions",
+        "Imagery"
+      ],
+      "question_markdown": "“Leigh Hunt uses vivid sound and visual images to describe the contest between the royal beasts in the pit.” Justify with close reference to the text.",
+      "solution_markdown": "Hunt uses visual imagery like 'bloody foam' and 'horrid spears' to show the violence. Sound imagery is present in words like 'ramped and roared', 'smote', and the 'thundering' of the beasts, creating a sensory experience of the dangerous pit.",
+      "marking_breakdown": [
+        {
+          "step": "Visual imagery examples",
+          "marks": 1.5
+        },
+        {
+          "step": "Sound imagery examples",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": "Quote specific words like 'roared' or 'bloody' to justify the 'vivid' nature."
+    },
+    {
+      "question_number": "7(v)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Considerable Speck",
+        "Themes of Mind"
+      ],
+      "question_markdown": "Describe the narrator’s initial response to the speck.\nWhat did he eventually decide to do about it? \nWhy does he make this decision? \nWhat does this decision reveal of his character?",
+      "solution_markdown": "The narrator's initial response was to kill the speck by stopping it with a period of his pen. However, he eventually decides to let it live and 'stay his pen'. He makes this decision because the mite showed signs of 'intelligence'—it hesitated, showed fear, and had a 'will'. This reveals the narrator is a deeply observant, empathetic person who values intellect and 'mind' wherever he finds it, even in the smallest creatures.",
+      "marking_breakdown": [
+        {
+          "step": "Initial response (inclination to kill)",
+          "marks": 1
+        },
+        {
+          "step": "Final decision (spare it)",
+          "marks": 1
+        },
+        {
+          "step": "Reason (recognition of mind/intelligence)",
+          "marks": 1
+        },
+        {
+          "step": "Character revelation (empathy/intellectualism)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The 'why' must link to the mite's display of 'will' or 'intelligence'."
+    }
+  ]
+}

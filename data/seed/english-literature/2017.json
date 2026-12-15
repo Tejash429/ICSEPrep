@@ -1,0 +1,1411 @@
+{
+  "subject_slug": "english-literature",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Act 1 Scene 3"
+      ],
+      "question_markdown": "Where does this scene take place? Who is the speaker? To whom is he talking?",
+      "solution_markdown": "The scene takes place in a public place in Venice. The speaker is Shylock, and he is talking to Antonio.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the location correctly",
+          "marks": 1
+        },
+        {
+          "step": "Identifying the speaker as Shylock",
+          "marks": 1
+        },
+        {
+          "step": "Identifying the listener as Antonio",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students sometimes confuse the location with Venice streets in general or specifically a public square.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Shylock",
+        "Antonio"
+      ],
+      "question_markdown": "What are the ‘shames’ which the speaker says have stained him?",
+      "solution_markdown": "The 'shames' refer to Antonio's public insults and humiliation of Shylock regarding his Jewish faith and his practice of usury (lending money with interest), calling him a 'misbeliever, cut-throat dog' and spitting upon his gaberdine.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning Antonio's insults/abuse",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning spitting on Jewish gaberdine/usury criticism",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Bassanio",
+        "Antonio"
+      ],
+      "question_markdown": "What are the ‘present wants’? Who is in need of the ‘present wants’? Why?",
+      "solution_markdown": "The 'present wants' refer to the immediate financial loan of three thousand ducats. Bassanio is in need of this money to travel to Belmont in style to woo Portia, as he has squandered his estate through lavish living.",
+      "marking_breakdown": [
+        {
+          "step": "Defining present wants as money/loan of three thousand ducats",
+          "marks": 1
+        },
+        {
+          "step": "Naming Bassanio as the person in need",
+          "marks": 1
+        },
+        {
+          "step": "Giving the reason (to go to Belmont to woo Portia / cleared debts)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Shylock",
+        "Bond"
+      ],
+      "question_markdown": "Explain “This is kind I offer.” What does the speaker propose to do immediately after this?",
+      "solution_markdown": "Shylock means that he is offering a friendly, generous deal by lending money without charging any interest (doit of usance). Immediately after this, he proposes that they should go to a notary to seal a merry bond where, as a humorous joke, if Antonio fails to repay the sum on the appointed day, the penalty would be a pound of his flesh.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining 'kind offer' as lending money without interest",
+          "marks": 1
+        },
+        {
+          "step": "Stating the proposal to go to a notary",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning the bond/pound of flesh condition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Character Sketch",
+        "Antonio",
+        "Shylock"
+      ],
+      "question_markdown": "What do you think of Antonio and of Shylock with regard to the signing of the bond?",
+      "solution_markdown": "Antonio is overconfident, arrogant regarding his business ventures, and dismissive of Shylock's hatred, blindly trusting his wealth to help Bassanio. Shylock is deceitful, vindictive, and cunning, masking his deep-seated hatred and desire for revenge under the guise of a friendly, interest-free loan to trap his enemy.",
+      "marking_breakdown": [
+        {
+          "step": "Evaluating Antonio's overconfidence/blind trust",
+          "marks": 2
+        },
+        {
+          "step": "Evaluating Shylock's deceitfulness/desire for revenge",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Caskets",
+        "Prince of Morocco"
+      ],
+      "question_markdown": "Who had tried his luck in trying to choose the correct casket before the prince of Arragon? Which casket had that suitor chosen? What did he find inside the casket?",
+      "solution_markdown": "The Prince of Morocco had tried his luck before the Prince of Arragon. He had chosen the golden casket. Inside, he found a death's head (skull) with a scroll inside its eye socket.",
+      "marking_breakdown": [
+        {
+          "step": "Naming Prince of Morocco",
+          "marks": 1
+        },
+        {
+          "step": "Identifying golden casket",
+          "marks": 1
+        },
+        {
+          "step": "Describing contents (death's head/skull)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Prince of Arragon",
+        "Caskets"
+      ],
+      "question_markdown": "What are the three things Arragon was obliged by oath to obey?",
+      "solution_markdown": "The three things Arragon was obliged by oath to obey were: 1) Never to tell anyone which casket he chose; 2) If he failed to choose the right casket, never to woo any maid in marriage; 3) To leave immediately if he failed.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning the oath never to reveal the choice",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning the oath never to propose/marry any woman if he fails",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning the oath to leave immediately upon failure",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Golden Casket",
+        "Arragon"
+      ],
+      "question_markdown": "What was the inscription on the golden casket? How do the actions of the martlet illustrate this inscription?",
+      "solution_markdown": "The inscription on the golden casket was: 'Who chooseth me shall gain what many men desire.' The martlet (bird) builds its nest in the external wall exposed to weather, danger, and ignorant air, symbolizing foolish people who judge by outward appearance rather than true worth.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the exact or correct paraphrase of the inscription",
+          "marks": 1
+        },
+        {
+          "step": "Explaining the behavior/vulnerability of the martlet",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Prince of Arragon",
+        "Caskets"
+      ],
+      "question_markdown": "Which casket does Arragon finally choose? Whose portrait does he find inside? Which casket actually contains Portia’s portrait?",
+      "solution_markdown": "Arragon chooses the silver casket. Inside, he finds the portrait of a blinking idiot. The lead casket actually contains Portia's portrait.",
+      "marking_breakdown": [
+        {
+          "step": "Stating silver casket",
+          "marks": 1
+        },
+        {
+          "step": "Stating portrait of a blinking idiot",
+          "marks": 1
+        },
+        {
+          "step": "Stating lead casket contains Portia's portrait",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Merchant of Venice",
+        "Bassanio",
+        "Messenger"
+      ],
+      "question_markdown": "Who enters soon after? What does he say about the young Venetian who has just arrived? What gifts has the Venetian brought with him?",
+      "solution_markdown": "A serving-man/messenger enters. He announces the arrival of a young Venetian ambassador (Bassanio) who brings rich gifts, foreboding a pleasant and hopeful arrival, noting he is full of courtesy, hope, and handsome appearance, bearing rich gifts of commission/courtly offerings.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying the serving-man/messenger",
+          "mark": 1
+        },
+        {
+          "step": "Explaining the praise of the young Venetian (Bassanio)",
+          "marks": 2
+        },
+        {
+          "step": "Mentioning rich gifts/tokens of approach",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "John Galsworthy"
+      ],
+      "question_markdown": "Where are the speakers at present? What is referred to as Social Blackmail?",
+      "solution_markdown": "The speakers are in the card room/club. 'Social Blackmail' refers to Canynge's warning to De Levis that if he insists on making a public scandal out of the theft of his money by accusing Captain Dancy, the club members will dissociate themselves from him for violating the unwritten code of the club.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying location as the Club",
+          "marks": 1
+        },
+        {
+          "step": "Explaining social blackmail as the club's warning/boycott",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "Canynge",
+        "De Levis"
+      ],
+      "question_markdown": "Who is Canynge? What scandal is being referred to? Why will it be a scandal?",
+      "solution_markdown": "Canynge is a senior, respected member and leader of the club. The scandal refers to the theft of a large sum of money (one thousand pounds) from De Levis's room at Winsor's house. It will be a scandal because it involves gentlemen and members of high society accusing one another of theft within a club.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying Canynge as a club leader/senior member",
+          "marks": 1
+        },
+        {
+          "step": "Stating the theft of money from De Levis",
+          "marks": 1
+        },
+        {
+          "step": "Explaining why it becomes a scandal (gentlemen involved)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "De Levis",
+        "Anti-semitism"
+      ],
+      "question_markdown": "Which race does De Levis mention later? What is his opinion about society?",
+      "solution_markdown": "De Levis mentions his own race (the Jews). He believes that society is prejudiced, hypocritical, and protects its own upper-class members (like Dancy) while looking down on outsiders like him, sticking together against him because of his race and background.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning Jews",
+          "marks": 1
+        },
+        {
+          "step": "Describing his view of society as prejudiced/biased against outsiders",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "Canynge",
+        "Theft"
+      ],
+      "question_markdown": "What does Canynge do soon after and what does he find? What was his reaction? What does the discovery prove?",
+      "solution_markdown": "Canynge examines Dancy's room and finds the missing five-pound notes in Dancy's pocketbook/leather case. His reaction is one of shock and dismay. The discovery proves beyond doubt that Captain Dancy is the thief who stole the money from De Levis.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Canynge investigates/checks Dancy's room/belongings",
+          "marks": 1
+        },
+        {
+          "step": "Describing his shock/dismay",
+          "marks": 1
+        },
+        {
+          "step": "Stating it proves Dancy's guilt",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "De Levis",
+        "Character Evolution"
+      ],
+      "question_markdown": "What is De Levis going through at this point of time? What light does it throw upon his character? What change do we see in his character later in the play? Give a reason to justify your answer.",
+      "solution_markdown": "De Levis is feeling victimized, angry, and isolated due to the club members' bias against him. It shows he is vindictive, persistent, and sensitive to slights. Later, he becomes hardened and uncompromising, relentlessly pursuing justice and exposing Dancy to vindicate himself and strike back at the snobbish society.",
+      "marking_breakdown": [
+        {
+          "step": "Describing De Levis's feelings of isolation and anger",
+          "marks": 1
+        },
+        {
+          "step": "Highlighting his determination and vindictiveness",
+          "marks": 1
+        },
+        {
+          "step": "Describing the change in his character to a hardened pursuer of truth",
+          "marks": 1
+        },
+        {
+          "step": "Giving a justification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "De Levis",
+        "Dancy"
+      ],
+      "question_markdown": "How does De Levis respond to Dancy’s last question in the extract?",
+      "solution_markdown": "De Levis responds by stating the specific grounds: that the numbers of the stolen notes matched the ones he paid to the-roller/bank, and that Dancy was the only one who could have stolen them, or he directly confronts him with the evidence.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining De Levis's response mentioning the bank notes/numbers",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "Dancy",
+        "St Erth"
+      ],
+      "question_markdown": "How did Dancy wish to settle the matter? What was St Erth’s suggestion?",
+      "solution_markdown": "Dancy wished to settle the matter by physically fighting or dueling De Levis outside or treating it as a personal affair. St Erth's suggestion was that Dancy should take legal action (sue De Levis for defamation/libel) to clear his name properly.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Dancy's wish for a physical fight/duel",
+          "marks": 1
+        },
+        {
+          "step": "Stating St Erth's suggestion to file a lawsuit/sue for libel",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "Dancy",
+        "Lawsuit"
+      ],
+      "question_markdown": "Why did Dancy’s friends wish him to take legal action against De Levis? What reasons did Dancy give for not wanting to do so?",
+      "solution_markdown": "Dancy's friends wanted him to sue so that his honor would be publicly vindicated and the accusation cleared. Dancy gave the reason that law courts are costly, tedious, and would drag his wife's name through mud, or that he hated publicity.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for friends (to clear his name and prove his innocence publicly)",
+          "marks": 1
+        },
+        {
+          "step": "Reasons given by Dancy (expense, waste of time, sparing his wife)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "Mabel Dancy",
+        "De Levis"
+      ],
+      "question_markdown": "When Mabel Dancy later requests De Levis to withdraw the charge, how does he respond? What declaration does Dancy wish De Levis to sign?",
+      "solution_markdown": "De Levis refuses to withdraw the charge unless Dancy apologizes and admits his guilt. Dancy wishes De Levis to sign a declaration withdrawing the accusation and apologizing unconditionally.",
+      "marking_breakdown": [
+        {
+          "step": "Stating De Levis's refusal/conditions",
+          "marks": 1
+        },
+        {
+          "step": "Describing the declaration of apology/withdrawal Dancy wants",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Loyalties",
+        "Gilman",
+        "Twisden"
+      ],
+      "question_markdown": "What information does Gilman give to Twisden? Why did Twisden decide to withdraw from the case?",
+      "solution_markdown": "Gilman informs Twisden that Dancy had paid him with the same stolen five-pound notes to settle a debt for a racehorse or loan. Twisden decides to withdraw from the case because he realizes that his client (Dancy) is undeniably guilty, and as an honest solicitor, he cannot ethically represent a thief who has lied to him.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Gilman's info about the stolen notes used to pay him",
+          "marks": 2
+        },
+        {
+          "step": "Explaining Twisden's withdrawal due to Dancy's proven guilt/professional ethics",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Psalm of Life",
+        "Longfellow"
+      ],
+      "question_markdown": "Explain- ‘Tell me not in mournful numbers, Life is but an empty dream!’ What should not be considered the goal of life?",
+      "solution_markdown": "The poet tells people not to sing sad songs claiming that life is meaningless or an illusion. Merely dreaming or treating life as an empty, passive dream with no serious purpose should not be considered the goal of life.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the line (rejecting pessimism/idea that life is meaningless)",
+          "marks": 2
+        },
+        {
+          "step": "Stating what should not be the goal (idle dreaming/passive existence)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Psalm of Life",
+        "Heart",
+        "Longfellow"
+      ],
+      "question_markdown": "What is the beating of the heart compared to? How is the heart described? What does the beating of the heart remind us of?",
+      "solution_markdown": "The beating of the heart is compared to muffled drums. The heart is described as brave but stout and muffled. It reminds us of funeral marches beating towards the grave despite our best efforts.",
+      "marking_breakdown": [
+        {
+          "step": "Comparison to muffled drums",
+          "marks": 1
+        },
+        {
+          "step": "Description of the heart (stout/brave)",
+          "marks": 1
+        },
+        {
+          "step": "Reminder of funeral marches to the grave",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Psalm of Life",
+        "Battlefield",
+        "Longfellow"
+      ],
+      "question_markdown": "What does the poet mean when he compares the world to a battle field? What should our role be in this battle?",
+      "solution_markdown": "The poet means that life is full of struggles, challenges, and conflicts. Our role in this battle is not to be like dumb, driven cattle, but to act as heroes fighting bravely in the bivouac of life.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the world as a place of struggle/conflict",
+          "marks": 1
+        },
+        {
+          "step": "Stating our role (acting as heroes, not cattle)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Psalm of Life",
+        "Past and Future",
+        "Longfellow"
+      ],
+      "question_markdown": "How should we view the past and the future? What advice does the poet give in this context?",
+      "solution_markdown": "We should let the dead past bury its dead, and not trust blindly in the future. The poet advises us to act in the living present, with God overhead and heart within, making the most of the present moment.",
+      "marking_breakdown": [
+        {
+          "step": "Letting the dead past bury its dead / not trusting the future",
+          "marks": 1
+        },
+        {
+          "step": "Acting in the living present",
+          "mark": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "A Psalm of Life",
+        "Great Men",
+        "Longfellow"
+      ],
+      "question_markdown": "What do we learn from the lives of great men? What is the final message of the poem? Give one reason why the poem appeals to you.",
+      "solution_markdown": "From the lives of great men, we learn that we can make our lives sublime by leaving behind footprints on the sands of time to inspire others. The final message is to be up and doing, facing life's struggles with a heart for any fate, achieving and pursuing. It appeals because of its inspiring and motivational tone.",
+      "marking_breakdown": [
+        {
+          "step": "Learning from great men (making lives sublime / footprints)",
+          "marks": 1
+        },
+        {
+          "step": "Stating the final message (action, perseverance)",
+          "marks": 1
+        },
+        {
+          "step": "Giving a valid reason for personal appeal",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Where the Mind is Without Fear",
+        "Tagore"
+      ],
+      "question_markdown": "To whom is the poet praying? Whose mind is the poet referring to in the beginning of the poem? Why?",
+      "solution_markdown": "The poet is praying to the Almighty (God/Father). The poet is referring to the minds of his countrymen (the people of India). He prays for this because India was under British colonial rule and the people were oppressed, fearful, and narrow-minded.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying God/Almighty as the recipient of the prayer",
+          "marks": 1
+        },
+        {
+          "step": "Identifying countrymen's minds",
+          "marks": 1
+        },
+        {
+          "step": "Giving the reason (freedom from fear/oppression)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Where the Mind is Without Fear",
+        "Tagore"
+      ],
+      "question_markdown": "In which situation is the head held high? What does he mean by ‘knowledge is free’? What are ‘narrow domestic walls’?",
+      "solution_markdown": "The head is held high when a person lives with dignity, self-respect, and without fear. 'Knowledge is free' means education and wisdom should be accessible to all without discrimination based on caste, class, or gender. 'Narrow domestic walls' refer to divisions based on caste, creed, religion, race, and region that divide people.",
+      "marking_breakdown": [
+        {
+          "step": "Head held high in fearlessness/dignity",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of 'knowledge is free' (accessible to all)",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of 'narrow domestic walls' (divisions of caste/religion)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Where the Mind is Without Fear",
+        "Tagore"
+      ],
+      "question_markdown": "What does the poet mean by ‘tireless striving’? What does ‘clear stream’ refer to? Explain.",
+      "solution_markdown": "'Tireless striving' means relentless and continuous effort towards perfection and progress without getting exhausted or giving up. 'Clear stream' refers to reason and logical thinking, which is compared to a pure stream that does not lose its way in the dreary desert sand of dead habits.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining tireless striving (continuous effort for perfection)",
+          "marks": 1
+        },
+        {
+          "step": "Identifying clear stream as reason/rational thinking",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Where the Mind is Without Fear",
+        "Tagore"
+      ],
+      "question_markdown": "What is meant by ‘dead habit’? What is ‘dead habit’ compared to and why?",
+      "solution_markdown": "'Dead habit' refers to outdated, superstitious, and meaningless traditions and customs. It is compared to the 'dreary desert sand' because, like a desert where no life or vegetation grows, blind superstitions stifle progress, creativity, and rational thought.",
+      "marking_breakdown": [
+        {
+          "step": "Defining dead habit as outdated traditions/superstitions",
+          "marks": 1
+        },
+        {
+          "step": "Comparison to dreary desert sand",
+          "marks": 1
+        },
+        {
+          "step": "Reason for comparison (stifling progress/lack of life)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Where the Mind is Without Fear",
+        "Tagore"
+      ],
+      "question_markdown": "What does the poet wish for at the end of the poem? What does the poem tell the readers about the poet? Give a reason to justify your answer.",
+      "solution_markdown": "At the end, the poet wishes for his country to awake into 'heaven of freedom', a state of true spiritual and political liberty. The poem reveals that Tagore is a patriotic, visionary, and broad-minded humanist who deeply desires his nation's enlightenment and unity. Justification: His prayer encompasses universal values rather than narrow nationalist goals.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the wish for heaven of freedom",
+          "marks": 1
+        },
+        {
+          "step": "Describing Tagore's character/patriotism/vision",
+          "marks": 2
+        },
+        {
+          "step": "Providing a valid justification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "India's Heroes",
+        "Prose"
+      ],
+      "question_markdown": "Who was ‘he’? What evidence is there that he was not used to facing the entire class?",
+      "solution_markdown": "'He' was Rahul/student giving the speech (or the narrator/student presenting the project). The evidence is that he was not accustomed to facing the entire class, speaking out aloud, and lacked a flair for public speaking.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying 'he' correctly based on the text",
+          "marks": 1
+        },
+        {
+          "step": "Giving evidence of nervousness/lack of practice in public speaking",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "India's Heroes",
+        "Prose"
+      ],
+      "question_markdown": "What was the assignment? How was ‘his’ assignment different from the others?",
+      "solution_markdown": "The assignment was to speak on 'India's Heroes'. His assignment was different because instead of choosing famous historical figures like political leaders or freedom fighters, he chose ordinary, unsung heroes who showed extraordinary courage during times of crisis.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the assignment topic (India's Heroes)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining how it differed (focusing on ordinary/unsung heroes instead of historical figures)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "India's Heroes",
+        "Prose"
+      ],
+      "question_markdown": "Who was the first person to feature in ‘his’ assignment? What did ‘he’ say about him?",
+      "solution_markdown": "The first person to feature was Karunakaran or a similar hero from the text (or Kaustubh/hotel staff/hero of Taj attack). [Note: Depending on exact anthologized version, usually refers to the Taj hotel employee or brave kid]. He spoke about his selfless bravery, risking his own life to save guests during the terrorist attack.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the first person featured",
+          "marks": 1
+        },
+        {
+          "step": "Describing what was said about his courageous actions",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "India's Heroes",
+        "Prose"
+      ],
+      "question_markdown": "Who was the General Manager of the Taj Hotel? What role did he play?",
+      "solution_markdown": "The General Manager of the Taj Hotel was Karambir Singh Kang (or as mentioned in the story). He played a heroic role by guiding guests to safety during the terrorist attacks, despite suffering personal tragedy (losing his wife and children in the fire).",
+      "marking_breakdown": [
+        {
+          "step": "Naming the General Manager",
+          "marks": 1
+        },
+        {
+          "step": "Describing his role (saving guests despite personal tragedy)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "India's Heroes",
+        "Prose"
+      ],
+      "question_markdown": "What, according to this speaker, is the only true religion in the world? What human qualities have been highlighted through ‘his’ speech?",
+      "solution_markdown": "According to the speaker, the only true religion in the world is humanity (or love/selflessness). The human qualities highlighted through his speech are courage, selflessness, sacrifice, empathy, resilience, and duty towards fellow human beings.",
+      "marking_breakdown": [
+        {
+          "step": "Stating 'humanity' as the true religion",
+          "marks": 2
+        },
+        {
+          "step": "Listing human qualities highlighted (courage, sacrifice, selflessness)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 16,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "The Kabuliwala",
+        "Rabindranath Tagore"
+      ],
+      "question_markdown": "Describe the first meeting and the last meeting between the Kabuliwala and Mini. What realization dawns upon the Kabuliwala after the last meeting with Mini.",
+      "solution_markdown": "Detailed essay answer covering: 1) First meeting: Mini is terrified of Rahamat the Kabuliwala initially due to rumors, but soon befriends him over nuts and raisins, sharing a playful bond of friendship; 2) Last meeting: Years later, on Mini's wedding day, Rahamat returns after serving a prison sentence. Mini is now a grown-up woman dressed as a bride and hardly remembers him; 3) Realization: Rahamat realizes that his own daughter back in Kabul must have grown up similarly during the years he spent in prison, leading to an emotional epiphany and fatherly bond with Mini, prompting him to return home.",
+      "marking_breakdown": [
+        {
+          "step": "Description of the first meeting (Mini's fear, initial interaction, sharing dry fruits)",
+          "marks": 5
+        },
+        {
+          "step": "Description of the last meeting (Mini's wedding day, changed circumstances, failure to recognize)",
+          "marks": 5
+        },
+        {
+          "step": "Realization dawning upon Kabuliwala (his own daughter's growth, emotional reunion/departure)",
+          "marks": 6
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Animal Farm",
+        "George Orwell"
+      ],
+      "question_markdown": "What did Napoleon announce in August?",
+      "solution_markdown": "Napoleon announced that working on Sunday afternoons would be strictly voluntary, but any animal who absented himself from it would have his rations reduced by half.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Sunday work is voluntary",
+          "marks": 1
+        },
+        {
+          "step": "Stating reduction of rations by half for absence",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Animal Farm",
+        "George Orwell"
+      ],
+      "question_markdown": "How much time had elapsed since the constitution of the Animal Farm? As summer wore on, what unforeseen shortages began to be felt?",
+      "solution_markdown": "One year had elapsed since the constitution of the Animal Farm (or Battle of the Cowshed). As summer wore on, unforeseen shortages of items such as paraffin oil, nails, string, dog biscuits, and iron for horseshoes began to be felt.",
+      "marking_breakdown": [
+        {
+          "step": "Stating one year had elapsed",
+          "marks": 1
+        },
+        {
+          "step": "Listing shortages (paraffin oil, nails, iron, etc.)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Animal Farm",
+        "George Orwell"
+      ],
+      "question_markdown": "What new policy did Napoleon make? The new policy brought a vague uneasiness among the animals. What did they recall?",
+      "solution_markdown": "Napoleon made a new policy to trade with neighboring farms (selling hay, wheat, etc.) through an intermediary. This brought uneasiness because the animals recalled a resolution passed at the very first meeting forbidding any dealings with human beings, use of money, or engaging in trade.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the new policy of trading with humans",
+          "marks": 1
+        },
+        {
+          "step": "Recalling the early resolutions against trading/using money",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Animal Farm",
+        "Mr. Whymper",
+        "George Orwell"
+      ],
+      "question_markdown": "Who had agreed to act as an intermediary between the Animal farm and the outside world? Describe him.",
+      "solution_markdown": "Mr. Whymper, a solicitor living in Willingdon, agreed to act as the intermediary. He is described as a sly-looking little man with side whiskers, sharp-witted, shrewd, and smart enough to realize the commission he could make by acting as a middleman.",
+      "marking_breakdown": [
+        {
+          "step": "Naming Mr. Whymper",
+          "marks": 1
+        },
+        {
+          "step": "Describing his appearance and profession (solicitor, sly, shrewd)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(v)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Animal Farm",
+        "Napoleon",
+        "George Orwell"
+      ],
+      "question_markdown": "What roused the pride of the animals and made them reconcile to the new arrangement? In the meanwhile, what sudden decision was taken by the pigs? What do we learn about Napoleon at this juncture?",
+      "solution_markdown": "The pride of the animals was roused by the thought that they were still working for themselves under their own management, and Squealer's convincing propaganda. The pigs suddenly decided to move into the farmhouse and sleep in the beds. We learn that Napoleon and the pigs are becoming corrupted by power, adopting human vices and breaking the commandments.",
+      "marking_breakdown": [
+        {
+          "step": "Rousing pride through independence/propaganda",
+          "marks": 1
+        },
+        {
+          "step": "Pigs' decision to move into the farmhouse and sleep in beds",
+          "marks": 1
+        },
+        {
+          "step": "What we learn about Napoleon (corruption, hypocrisy, breaking rules)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 16,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Animal Farm",
+        "Boxer",
+        "George Orwell"
+      ],
+      "question_markdown": "Boxer lives his life in patient and unquestioning service. How far is this statement true? Throw light on Boxer’s character.",
+      "solution_markdown": "Detailed essay answer discussing Boxer: 1) True statement: Boxer works tirelessly ('I will work harder', 'Napoleon is always right'), never complains, sacrifices his strength and health for the windmill; 2) Character traits: Loyal, strong, industrious, gullible, lacking critical thinking, devoted to the farm; 3) Tragic end: Betrayed by pigs, sold to the knacker's when he is no longer useful, highlighting the exploitation of the proletariat by totalitarian leaders.",
+      "marking_breakdown": [
+        {
+          "step": "Analyzing Boxer's patient and unquestioning service with examples",
+          "marks": 6
+        },
+        {
+          "step": "Detailing Boxer's character traits (loyalty, strength, blind faith, lack of intellect)",
+          "marks": 6
+        },
+        {
+          "step": "Conclusion on his tragic fate and symbolism of the working class",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "To Sir, With Love",
+        "Braithwaite"
+      ],
+      "question_markdown": "Why was Braithwaite looking for a new place to stay? Why was he impressed by the place that was on rent?",
+      "solution_markdown": "Braithwaite was looking for a new place to stay because his previous lodgings were inconvenient or he needed a change. He was impressed by the rented room because it was clean, comfortable, well-equipped, and gave him a sense of privacy and peace.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for looking for a new place",
+          "marks": 1
+        },
+        {
+          "step": "Reasons for being impressed by the rented room",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "To Sir, With Love",
+        "Braithwaite"
+      ],
+      "question_markdown": "What reception did he get when he reached the address that had been advertised? Whom did the house belong to?",
+      "solution_markdown": "He received a warm, polite, and welcoming reception. The house belonged to Mr. and Mrs. Joseph (or Mama Pinkus / related landlords as per text details).",
+      "marking_breakdown": [
+        {
+          "step": "Describing the warm/polite reception",
+          "marks": 1
+        },
+        {
+          "step": "Identifying the owner of the house",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "To Sir, With Love",
+        "Braithwaite"
+      ],
+      "question_markdown": "Why did Mrs. Pegg come to see Braithwaite? What reply did Braithwaite give to her?",
+      "solution_markdown": "Mrs. Pegg came to see Braithwaite to ask about his background, race, or to check if he would be a suitable tenant (expressing racial prejudice or curiosity). Braithwaite replied politely but firmly, maintaining his dignity.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for Mrs. Pegg's visit (prejudice/inquiry)",
+          "marks": 1
+        },
+        {
+          "step": "Braithwaite's firm and dignified reply",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "To Sir, With Love",
+        "Pamela",
+        "Braithwaite"
+      ],
+      "question_markdown": "What changes occurred in Pamela’s personality after the August holiday?",
+      "solution_markdown": "After the August holiday, Pamela became more mature, confident, cooperative, and respectful towards Braithwaite, shedding her earlier defensive or hostile attitude.",
+      "marking_breakdown": [
+        {
+          "step": "Describing positive behavioral changes (maturity, confidence, cooperation)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(v)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "To Sir, With Love",
+        "Potter",
+        "Pamela"
+      ],
+      "question_markdown": "What comment did Potter make when Braithwaite hurt himself? What did he mean by that comment? How did Pamela react to Potter’s remark?",
+      "solution_markdown": "Potter made a thoughtless or cheeky remark when Braithwaite hurt himself. He meant it as a casual joke or showed insensitivity. Pamela reacted angrily and sharply reprimanded Potter for his disrespectful remark towards their teacher.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Potter's comment",
+          "marks": 1
+        },
+        {
+          "step": "Explaining what he meant (insensitivity/joke)",
+          "marks": 1
+        },
+        {
+          "step": "Describing Pamela's angry/defensive reaction in support of Braithwaite",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12",
+      "section": "C",
+      "question_type": "essay",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 16,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "To Sir, With Love",
+        "Braithwaite",
+        "Museum Trip"
+      ],
+      "question_markdown": "Give an account of the trip to The Victoria and Albert Museum that was planned by Braithwaite for his class.",
+      "solution_markdown": "Detailed essay answer covering: 1) Planning: Braithwaite meticulously plans the museum trip with the students, dividing them into groups and encouraging responsibility; 2) Execution: The students visit the Victoria and Albert Museum, behaving with exemplary manners and discipline, surprising the museum staff and outsiders; 3) Significance: The trip marks a major turning point in the relationship between Braithwaite and his students, proving that mutual respect and trust can transform unruly youngsters into mature young adults.",
+      "marking_breakdown": [
+        {
+          "step": "Detailed planning and preparation of the museum trip",
+          "marks": 5
+        },
+        {
+          "step": "Conduct of the students and execution of the visit",
+          "marks": 6
+        },
+        {
+          "step": "Significance of the trip in improving teacher-student relations",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

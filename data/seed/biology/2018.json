@@ -1,0 +1,809 @@
+{
+  "subject_slug": "biology",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Blood",
+        "Circulatory System",
+        "Excretory System",
+        "Nervous System",
+        "Sense Organs",
+        "Transpiration"
+      ],
+      "question_markdown": "Name the following:\n\n(i) The organization which procures and supplies blood during an emergency.\n\n(ii) The blood vessel which supplies blood to the liver.\n\n(iii) The number of chromosomes present in a nerve cell of a human being.\n\n(iv) The layer of the eyeball that forms the transparent Cornea.\n\n(v) The wax-like layer on the epidermis of leaves which reduces transpiration.",
+      "solution_markdown": "(i) Red Cross\n\n(ii) Hepatic artery\n\n(iii) 46 (or 23 pairs)\n\n(iv) Sclerotic layer (or Sclera)\n\n(v) Cuticle",
+      "marking_breakdown": [
+        {
+          "step": "(i) Red Cross",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Hepatic artery",
+          "marks": 1
+        },
+        {
+          "step": "(iii) 46",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Sclerotic layer / Sclera",
+          "marks": 1
+        },
+        {
+          "step": "(v) Cuticle",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Population-Pollution-Evolution",
+        "Sense Organs",
+        "Endocrine System"
+      ],
+      "question_markdown": "Choose the correct answer from each of the four options given below:\n\n(i) The number of Spinal nerves in a human being are:\n\nA. 31 pairs\n\nB. 10 pairs\n\nC. 21 pairs\n\nD. 30 pairs\n\n(ii) Which one of the following is non-biodegradable?\n\nA. DDT\n\nB. Vegetable peel\n\nC. Cardboard\n\nD. Bark of trees\n\n(iii) Aqueous humour is present between the:\n\nA. Lens and Retina\n\nB. Iris and Lens\n\nC. Cornea and Iris\n\nD. Cornea and Lens\n\n(iv) A strong chemical substance which is used on objects and surfaces in our surroundings to kill germs:\n\nA. Cresol\n\nB. Carbolic acid\n\nC. Iodine\n\nD. Mercurochrome\n\n(v) Which one of the following is a Greenhouse gas?\n\nA. Oxygen\n\nB. Methane\n\nC. Sulphur dioxide\n\nD. Nitrogen",
+      "solution_markdown": "(i) A. 31 pairs\n\n(ii) A. DDT\n\n(iii) C. Cornea and Iris\n\n(iv) A. Cresol\n\n(v) B. Methane",
+      "marking_breakdown": [
+        {
+          "step": "(i) Option A",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Option A",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Option C",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Option A",
+          "marks": 1
+        },
+        {
+          "step": "(v) Option B",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "31 pairs",
+          "is_correct": true,
+          "explanation": "There are 31 pairs of spinal nerves."
+        },
+        {
+          "label": "B",
+          "option_text": "10 pairs",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "21 pairs",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "30 pairs",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Starch Test"
+      ],
+      "question_markdown": "Complete the following paragraph by filling in the blanks (i) to (v) with appropriate words:\nTo test a leaf for starch, the leaf is boiled in water to (i)__________. It is then boiled in Methylated spirit to (ii)__________. The leaf is dipped in warm water to soften it. It is placed in a petri dish, and (iii)__________ solution is added. The region of the leaf which contains starch, turns (iv)__________ and the region which does not contain starch, turns (v)__________.",
+      "solution_markdown": "(i) kill the cells\n(ii) dissolve chlorophyll (or decolorize the leaf)\n(iii) iodine\n(iv) blue-black (or dark blue / bluish black)\n(v) brown (or yellowish brown)",
+      "marking_breakdown": [
+        {
+          "step": "(i) kill cells / stop chemical reactions",
+          "marks": 1
+        },
+        {
+          "step": "(ii) dissolve chlorophyll",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Iodine",
+          "marks": 1
+        },
+        {
+          "step": "(iv) blue-black",
+          "marks": 1
+        },
+        {
+          "step": "(v) brown / yellow-brown",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "endocrine-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Endocrine System",
+        "Hormones"
+      ],
+      "question_markdown": "Match the items given in Column A with the most appropriate ones in Column B and rewrite the correct matching pairs.\n\n**Column A**\n(i) Cretinism\n(ii) Diabetes insipidus\n(iii) Exophthalmic Goitre\n(iv) Adrenal virilism\n(v) Dwarfism\n\n**Column B**\n(a) Hypersecretion of adrenal cortex\n(b) Hyposecretion of Thyroxine\n(c) Hyposecretion of growth hormone\n(d) Hyposecretion of Vasopressin\n(e) Hyposecretion of adrenal cortex\n(f) Hypersecretion of Growth hormone\n(g) Hypersecretion of Thyroxine",
+      "solution_markdown": "(i) Cretinism - (b) Hyposecretion of Thyroxine\n(ii) Diabetes insipidus - (d) Hyposecretion of Vasopressin\n(iii) Exophthalmic Goitre - (g) Hypersecretion of Thyroxine\n(iv) Adrenal virilism - (a) Hypersecretion of adrenal cortex\n(v) Dwarfism - (c) Hyposecretion of growth hormone",
+      "marking_breakdown": [
+        {
+          "step": "(i) to (v) correct matching pairs (1 mark each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Nervous System",
+        "Absorption-by-roots",
+        "Photosynthesis",
+        "Genetics"
+      ],
+      "question_markdown": "Correct the following statements by changing the underlined words:\n\n(i) Normal pale yellow colour of the urine is due to the presence of the pigment _Melanin_.\n\n(ii) The outermost layer of Meninges is _Pia mater_.\n\n(iii) The cell sap of root hair is _Hypotonic_.\n\n(iv) _Xylem_ transports starch from the leaves to all parts of the plant body.\n\n(v) _Nitrogen_ bonds are present between the complementary nitrogenous bases of DNA.",
+      "solution_markdown": "(i) Urochrome\n(ii) Dura mater\n(iii) Hypertonic\n(iv) Phloem\n(v) Hydrogen",
+      "marking_breakdown": [
+        {
+          "step": "(i) Urochrome",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Dura mater",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Hypertonic",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Phloem",
+          "marks": 1
+        },
+        {
+          "step": "(v) Hydrogen",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Nervous System",
+        "Transpiration",
+        "Sense Organs",
+        "Circulatory System"
+      ],
+      "question_markdown": "Choose between the two options to answer the question specified in the brackets for the following:\n\n(i) Blood in the renal artery or renal vein (Which one has more urea?)\n\n(ii) Perilymph or endolymph (Which one surrounds the organ of Corti?)\n\n(iii) Lenticels or stomata (Which one remains open always?)\n\n(iv) Sclerotic layer or choroid layer (Which one forms the Iris?)\n\n(v) Blood in the pulmonary artery or pulmonary vein (Which one contains less oxyhaemoglobin?)",
+      "solution_markdown": "(i) Renal artery\n(ii) Endolymph\n(iii) Lenticels\n(iv) Choroid layer\n(v) Pulmonary artery",
+      "marking_breakdown": [
+        {
+          "step": "(i) Renal artery",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Endolymph",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Lenticels",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Choroid layer",
+          "marks": 1
+        },
+        {
+          "step": "(v) Pulmonary artery",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(g)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Ozone Layer"
+      ],
+      "question_markdown": "Given below is a representation of a type of pollution. Study the picture and answer the questions:\n\n(i) Name the type of pollution shown in the picture.\n\n(ii) Name one source of this pollution.\n\n(iii) How does this pollution affect human health?\n\n(iv) Write one measure to reduce this pollution.\n\n(v) State one gaseous compound that leads to the depletion of the ozone layer and creates 'Ozone holes'.",
+      "solution_markdown": "(i) Air pollution\n(ii) Exhaust from vehicles / Smoke from factories (Any one)\n(iii) Causes respiratory problems, asthma, bronchitis, irritation of eyes, etc.\n(iv) Use of unleaded petrol / CNG / public transport / planting more trees (Any one)\n(v) Chlorofluorocarbons (CFCs) [or Methane / Nitrous oxide]",
+      "marking_breakdown": [
+        {
+          "step": "(i) Air pollution",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Source mentioned",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Health effect",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Reduction measure",
+          "marks": 1
+        },
+        {
+          "step": "(v) CFCs / Freons",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Pollution",
+        "Circulatory System",
+        "Nervous System",
+        "Cell-Cycle-Division",
+        "Reproductive-System"
+      ],
+      "question_markdown": "Choose the ODD one out from the following terms given and name the CATEGORY to which the others belong:\n\n(i) Detergents, X-rays, sewage, oil spills\n\n(ii) Lumen, muscular tissue, connective tissue, pericardium\n\n(iii) Dendrites, Medullary Sheath, Axon, Spinal cord\n\n(iv) Centrosome, Cell wall, Cell membrane, Large vacuoles\n\n(v) Prostate gland, Cowper’s gland, seminal vesicle, seminiferous tubules.",
+      "solution_markdown": "(i) Odd Term: X-rays; Category: Water pollutants\n(ii) Odd Term: Lumen; Category: Parts of heart wall / Layers of heart\n(iii) Odd Term: Spinal cord; Category: Parts of a neuron (or nerve cell)\n(iv) Odd Term: Cell wall; Category: Components of an animal cell\n(v) Odd Term: Seminiferous tubules; Category: Accessory glands of the male reproductive system",
+      "marking_breakdown": [
+        {
+          "step": "(i) Odd term (0.5), Category (0.5)",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Odd term (0.5), Category (0.5)",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Odd term (0.5), Category (0.5)",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Odd term (0.5), Category (0.5)",
+          "marks": 1
+        },
+        {
+          "step": "(v) Odd term (0.5), Category (0.5)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "cell-cycle-division",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cell Cycle and Cell Division",
+        "Mitosis"
+      ],
+      "question_markdown": "The diagram given below represents a stage during cell division. Study the same and answer the questions that follow:\n\n(i) Identify whether it is a plant cell or an animal cell. Give a reason in support of your answer.\n\n(ii) Name the stage depicted in the diagram. What is the unique feature observed in this stage?\n\n(iii) Name the type of cell division that occurs during:\n1. Replacement of old leaves by new ones.\n2. Formation of gametes.\n\n(iv) What is the stage that comes before the stage shown in the diagram?\n\n(v) Draw a neat, labelled diagram of the stage mentioned in (iv) above keeping the chromosome number constant.",
+      "solution_markdown": "(i) Animal cell; Reason: Centrosomes/centrioles are present / Astral rays are formed / absence of cell wall.\n(ii) Anaphase; Unique feature: Sister chromatids (daughter chromosomes) separate and move towards opposite poles.\n(iii) 1. Mitosis; 2. Meiosis.\n(iv) Metaphase.\n(v) Metaphase stage diagram with chromosomes aligned at the equatorial plate, attached to spindle fibers via centromere.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Animal cell + reason",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Anaphase + unique feature",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Mitosis, Meiosis (0.5 each)",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Metaphase",
+          "marks": 1
+        },
+        {
+          "step": "(v) Correct diagram of Metaphase with proper labeling",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Sense Organs",
+        "Circulatory System",
+        "Transpiration"
+      ],
+      "question_markdown": "Mention the exact location of the following:\n\n(i) Epididymis\n\n(ii) Lacrimal gland\n\n(iii) Malleus\n\n(iv) Hydathodes\n\n(v) Pulmonary semilunar valve",
+      "solution_markdown": "(i) Surface of the testes (along the posterior border of each testis).\n(ii) Upper lateral part of each eye orbit.\n(iii) Attached to the tympanic membrane (inner side of eardrum) in the middle ear.\n(iv) Margins/tips of leaves.\n(v) At the base of the pulmonary artery originating from the right ventricle.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Epididymis location",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Lacrimal gland location",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Malleus location",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Hydathodes location",
+          "marks": 1
+        },
+        {
+          "step": "(v) Pulmonary semilunar valve location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "reproductive-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reproductive System",
+        "Fertilization",
+        "Embryology"
+      ],
+      "question_markdown": "Given below are diagrams showing the different stages in the process of fertilisation of an egg in the human female reproductive tract. Study the diagrams and answer the questions:\n\n(i) Arrange the letters given below each diagram in a logical sequence to show the correct order in the process of fertilisation.\n\n(ii) Where does fertilisation normally take place? What is 'Implantation' that follows fertilisation?\n\n(iii) Mention the chromosome number of the egg and zygote in humans.\n\n(iv) Explain the term 'Gestation'. How long does Gestation last in humans?\n\n(v) Draw a neat, labelled diagram of a mature human sperm.",
+      "solution_markdown": "(i) B, C, A, D (or B -> C -> A -> D)\n(ii) Fallopian tube (Oviduct); Implantation is the attachment of the early embryo (blastocyst) to the uterine wall.\n(iii) Egg: 23; Zygote: 46\n(iv) Gestation: The period of complete development of the foetus in the uterus from fertilization to birth; Duration: Approximately 280 days (9 months / 40 weeks).\n(v) Diagram of a mature human sperm showing head, middle piece, tail, acrosome, and nucleus.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Sequence B, C, A, D",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Fallopian tube + Definition of implantation",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Egg (23) and Zygote (46)",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Gestation definition + duration",
+          "marks": 1
+        },
+        {
+          "step": "(v) Diagram of sperm with correct labels",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Chloroplast"
+      ],
+      "question_markdown": "A potted plant with variegated leaves was taken in order to prove a factor necessary for photosynthesis. The potted plant was kept in the dark for 24 hours and then placed in bright sunlight for a few hours. Observe the diagrams and answer the questions.\n\n(i) What aspect of photosynthesis is being tested in the above diagram?\n\n(ii) Represent the process of photosynthesis in the form of a balanced equation.\n\n(iii) Why was the plant kept in the dark before beginning the experiment?\n\n(iv) What will be the result of the starch test performed on leaf 'A' shown in the diagram? Give an example of a plant with variegated leaves.\n\n(v) Draw a neat labelled diagram of a chloroplast.",
+      "solution_markdown": "(i) Necessity of chlorophyll for photosynthesis.\n(ii) $6CO_2 + 12H_2O \\xrightarrow[Chloroplast]{Sunlight} C_6H_{12}O_6 + 6O_2 + 6H_2O$\n(iii) To destarch the leaves.\n(iv) The green region turns blue-black, while the pale yellow region remains brown (no starch). Example: Coleus / Geranium / Croton.\n(v) Diagram of a chloroplast showing double membrane, grana, stroma, and thylakoids.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Chlorophyll is necessary for photosynthesis",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Balanced chemical equation",
+          "marks": 1
+        },
+        {
+          "step": "(iii) To destarch leaves",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Starch test result + example",
+          "marks": 1
+        },
+        {
+          "step": "(v) Chloroplast diagram with labels",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "nervous-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nervous System",
+        "Reflex Action"
+      ],
+      "question_markdown": "The diagram given below shows the internal structure of a spinal cord depicting a phenomenon. Study the diagram and answer the questions:\n\n(i) Name the phenomenon that is depicted in the diagram. Define the phenomenon.\n\n(ii) Give the technical term for the point of contact between the two nerve cells.\n\n(iii) Name the parts numbered 1, 2 and 3.\n\n(iv) How does the arrangement of neurons in the spinal cord differ from that of the brain?\n\n(v) Mention two ways by which the spinal cord is protected in our body.",
+      "solution_markdown": "(i) Reflex action; Definition: An automatic, quick, and involuntary response to a stimulus controlled by the spinal cord.\n(ii) Synapse.\n(iii) 1: Sensory neuron (dorsal root nerve fiber); 2: Motor neuron (ventral root nerve fiber); 3: Grey matter (or central canal / white matter).\n(iv) In the spinal cord, grey matter is on the inside and white matter is on the outside, whereas in the brain, grey matter is on the outside and white matter is on the inside.\n(v) Protected by vertebral column (backbone) and meninges (with cerebrospinal fluid).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Reflex action + definition",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Synapse",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Parts 1, 2, 3 identified",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Difference in arrangement",
+          "marks": 1
+        },
+        {
+          "step": "(v) Two protective mechanisms",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Endocrine System",
+        "Absorption-by-roots",
+        "Genetics",
+        "Reproductive-System",
+        "Circulatory System",
+        "Population-Pollution-Evolution"
+      ],
+      "question_markdown": "Give appropriate biological or technical terms for the following:\n\n(i) Process of maintaining water and salt balance in the blood.\n\n(ii) Hormones which regulate the secretion of other endocrine glands.\n\n(iii) Movement of molecules of a substance from their higher concentration to lower concentration when they are in direct contact.\n\n(iv) The condition in which a pair of chromosomes carry similar alleles of a particular character.\n\n(v) The complex consisting of a DNA strand and a core of histones.\n\n(vi) The onset of menstruation in a young girl.\n\n(vii) Squeezing out of white blood cells from the capillaries into the surrounding tissues.\n\n(viii) The fluid which surrounds the foetus.\n\n(ix) The relaxation phase of the heart.\n\n(x) The difference between the birth rate and the death rate.",
+      "solution_markdown": "(i) Osmoregulation\n(ii) Trophic hormones (or Gonadotropins / Tropic hormones)\n(iii) Diffusion\n(iv) Homozygous\n(v) Nucleosome\n(vi) Menarche\n(vii) Diapedesis\n(viii) Amniotic fluid\n(ix) Diastole\n(x) Growth rate (or Population growth rate)",
+      "marking_breakdown": [
+        {
+          "step": "(i) to (x) terms (0.5 marks each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "excretory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Excretory System",
+        "Nephron"
+      ],
+      "question_markdown": "The diagram given below is that of a structure present in a human kidney. Study the same and answer the questions that follow:\n\n(i) Name the structure represented in the diagram.\n\n(ii) What is the liquid entering part '1' called? Name two substances present in this liquid that are reabsorbed in the tubule.\n\n(iii) What is the fluid that comes to part '2' called? Name the main nitrogenous waste in it.\n\n(iv) Mention the three main steps involved in the formation of the fluid mentioned in (iii) above.\n\n(v) Name the substance which may be present in the fluid in part '2' if a person suffers from Diabetes mellitus.",
+      "solution_markdown": "(i) Nephron (or Malpighian capsule / renal tubule system).\n(ii) Blood / Glomerular filtrate; Water, glucose, amino acids, salts (Any two).\n(iii) Urine; Urea (or Uric acid / Creatinine).\n(iv) Ultrafiltration, Selective reabsorption, Tubular secretion.\n(v) Glucose (sugar).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Nephron",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Liquid name + two reabsorbed substances",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Urine + urea",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Three steps of urine formation",
+          "marks": 1
+        },
+        {
+          "step": "(v) Glucose",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "photosynthesis",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Photosynthesis",
+        "Circulatory System",
+        "Endocrine System",
+        "Excretory System",
+        "Absorption-by-roots"
+      ],
+      "question_markdown": "Differentiate between the following pairs on the basis of what is indicated in the brackets.\n\n(i) Leaf and Liver [form in which glucose is stored]\n\n(ii) ATP and AIDS [expand the abbreviations]\n\n(iii) Testosterone and Oestrogen [organ which secretes]\n\n(iv) Ureter and Urethra [function]\n\n(v) Hypotonic solution and Hypertonic solution [condition of a plant cell when placed in them]",
+      "solution_markdown": "(i) Leaf: Starch; Liver: Glycogen.\n(ii) ATP: Adenosine triphosphate; AIDS: Acquired Immuno Deficiency Syndrome.\n(iii) Testosterone: Testis; Oestrogen: Ovary.\n(iv) Ureter: Carries urine from kidney to urinary bladder; Urethra: Passes urine from urinary bladder to the exterior.\n(v) Hypotonic solution: Turgid (or swollen); Hypertonic solution: Plasmolysed (or flaccid).",
+      "marking_breakdown": [
+        {
+          "step": "(i) Leaf and liver storage form",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Abbreviations expansion",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Secretory organs",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Functions",
+          "marks": 1
+        },
+        {
+          "step": "(v) Plant cell condition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "circulatory-system",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Circulatory System",
+        "Blood"
+      ],
+      "question_markdown": "Given below is a diagram of a human blood smear. Study the diagram and answer the questions that follow:\n\n(i) Name the components numbered '1' to '4'.\n\n(ii) Mention two structural differences between the parts '1' and '2'.\n\n(iii) Name the soluble protein found in part '4' which forms insoluble threads during clotting of blood.\n\n(iv) What is the average lifespan of the component numbered '1'?\n\n(v) Component numbered '1' do not have certain organelles but are very efficient in their function. Explain.",
+      "solution_markdown": "(i) 1: RBC (Erythrocyte); 2: WBC (Leucocyte); 3: Blood platelets (Thrombocytes); 4: Blood plasma.\n(ii) RBCs are biconcave and do not have a nucleus, whereas WBCs are amoeboid and possess a nucleus; RBCs contain hemoglobin, WBCs do not.\n(iii) Fibrinogen.\n(iv) 120 days.\n(v) RBCs lack a nucleus, mitochondria, and endoplasmic reticulum, which allows them to accommodate more hemoglobin to transport maximum oxygen efficiently.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Components 1 to 4 identified",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Two structural differences",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Fibrinogen",
+          "marks": 1
+        },
+        {
+          "step": "(iv) 120 days",
+          "marks": 1
+        },
+        {
+          "step": "(v) Explanation of RBC adaptation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "population-pollution-evolution",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Population",
+        "Reproductive System",
+        "Photosynthesis",
+        "Absorption-by-roots",
+        "Sense Organs"
+      ],
+      "question_markdown": "Give biological explanations for the following:\n\n(i) Education is very important for population control.\n\n(ii) The placenta is an important structure for the development of a foetus.\n\n(iii) All the food chains begin with green plants.\n\n(iv) Plants growing in fertilized soil are often found to wilt if the soil is not adequately watered.\n\n(v) We should not put sharp objects into our ears.",
+      "solution_markdown": "(i) Education creates awareness about family planning, birth control methods, and small family norms, reducing population growth.\n(ii) Placenta provides nutrition, oxygen, and removes excretory wastes/carbon dioxide for the foetus.\n(iii) Green plants are producers that can trap solar energy and convert it into chemical energy, which forms the basis for all consumers.\n(iv) High concentration of fertilizers in the soil makes the soil solution hypertonic compared to the root hair cell sap, causing exosmosis and wilting.\n(v) Sharp objects can rupture or damage the tympanic membrane (eardrum) or injure the delicate auditory canal, leading to deafness.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Education reason",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Placenta role",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Food chain starting with plants",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Fertilized soil wilting",
+          "marks": 1
+        },
+        {
+          "step": "(v) Ear protection reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "transpiration",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transpiration",
+        "Guttation"
+      ],
+      "question_markdown": "The diagram below represents a process in plants. The setup was placed in bright sunlight. Answer the following questions:\n\n(i) Name the physiological process depicted in the diagram. Why was oil added to the water?\n\n(ii) When placed in bright sunlight for four hours, what do you observe with regard to the initial and final weight of the plant? Give a suitable reason for your answer.\n\n(iii) What happens to the level of water when this setup is placed in:\n1. Humid conditions?\n2. Windy conditions?\n\n(iv) Mention any three adaptations found in plants to overcome the process mentioned in (i).\n\n(v) Explain the term 'Guttation'.",
+      "solution_markdown": "(i) Transpiration; Oil is added to prevent loss of water by evaporation from the surface of water.\n(ii) Final weight is less than initial weight due to loss of water by transpiration.\n(iii) 1. Humid conditions: Water level decreases very slowly; 2. Windy conditions: Water level decreases rapidly.\n(iv) Sunken stomata, fewer stomata, thick cuticle, narrow leaves, or modification of leaves into spines (Any three).\n(v) Loss of water in the form of liquid droplets from the margins of leaves through hydathodes.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Transpiration + reason for oil",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Weight observation + reason",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Humid and windy conditions (0.5 each)",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Three adaptations",
+          "marks": 1
+        },
+        {
+          "step": "(v) Guttation definition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "genetics",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Genetics",
+        "Mendel's Laws",
+        "Monohybrid Cross"
+      ],
+      "question_markdown": "A pea plant which is homozygous for Green pods which are inflated [GGII] is crossed with a homozygous plant for yellow pods which are constricted [ggii]. Answer the following questions:\n\n(i) Give the phenotype and genotype of the F1 generation. Which type of pollination has occurred to produce F1 generation?\n\n(ii) Write the phenotypic ratio of the F2 generation.\n\n(iii) Write the possible combinations of the gametes that can be obtained if two F1 hybrid plants are crossed.\n\n(iv) State Mendel’s law of 'Segregation of Gametes'.\n\n(v) What is the scientific name of the plant which Mendel used for his experiments on inheritance?",
+      "solution_markdown": "(i) Phenotype: Green and inflated pods; Genotype: GgIi; Type of pollination: Cross pollination.\n(ii) 9 : 3 : 3 : 1 (or phenotypic ratio of dihybrid cross).\n(iii) GI, Gi, gI, gi.\n(iv) Law of Segregation: The two alleles of a pair separate during gamete formation such that each gamete receives only one of the two alleles.\n(v) Pisum sativum.",
+      "marking_breakdown": [
+        {
+          "step": "(i) Phenotype, genotype, type of pollination",
+          "marks": 1
+        },
+        {
+          "step": "(ii) Phenotypic ratio 9:3:3:1",
+          "marks": 1
+        },
+        {
+          "step": "(iii) Gametes combinations (GI, Gi, gI, gi)",
+          "marks": 1
+        },
+        {
+          "step": "(iv) Law of segregation statement",
+          "marks": 1
+        },
+        {
+          "step": "(v) Pisum sativum",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

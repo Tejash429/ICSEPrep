@@ -1,0 +1,1677 @@
+{
+  "subject_slug": "english-literature",
+  "year": 2026,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "What were Julius Caesar’s dying words?",
+      "solution_markdown": "The correct option is (d).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "‘Caesar, now be still…’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "‘Et tu brute? Then fall Caesar!’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "‘This is the most unkindest cut of all;’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "‘By your leave, gods; this is a Roman’s part.’",
+          "is_correct": true,
+          "explanation": "Caesar's dying words in Act 3 Scene 1."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "Which of the following phrases best describes Antony’s mood when he says:\n‘O mighty Caesar! dost thou lie so low?\nAre all thy conquests, glories, triumphs, spoils,\nShrunk to this little measure?’",
+      "solution_markdown": "The correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "frustration and rage",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "grief and sorrow",
+          "is_correct": true,
+          "explanation": "Antony is mourning the death of Caesar."
+        },
+        {
+          "label": "C",
+          "option_text": "hate and anger",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "remorse and regret",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "Which of the following does Antony NOT say about Caesar in his funeral speech?",
+      "solution_markdown": "The correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Caesar was ambitious and wanted to be crowned king.",
+          "is_correct": true,
+          "explanation": "Antony refutes the claim that Caesar was ambitious."
+        },
+        {
+          "label": "B",
+          "option_text": "Caesar had compassion for the poor and cried when they cried.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Caesar was valiant in battle and had brought riches to the Roman treasury.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Caesar had left seventy-five drachmas to every Roman citizen.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 4"
+      ],
+      "question_markdown": "Antony says, ‘These many then shall die; their names are prick’d.’ These words reveal that he is ___________.",
+      "solution_markdown": "The correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "ruthless",
+          "is_correct": true,
+          "explanation": "Pricking names of people to be executed shows ruthlessness."
+        },
+        {
+          "label": "B",
+          "option_text": "anxious",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "frustrated",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "angry",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-4",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 4"
+      ],
+      "question_markdown": "During their quarrel, Brutus says to Cassius, ‘Away, slight man!’ Brutus’s tone in the above line can be best described as ___________.",
+      "solution_markdown": "The correct option is (d).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "disappointed",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "argumentative",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "vengeful",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "dismissive",
+          "is_correct": true,
+          "explanation": "'Slight man' shows a dismissive tone."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5"
+      ],
+      "question_markdown": "Towards the end of the play, Pindarus reports that Titinius had been captured by enemy troops. What does Cassius do on hearing this news?",
+      "solution_markdown": "The correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He orders an immediate attack to rescue Titinius.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Fearing defeat, he decides to flee the battlefield.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "He persuades Pindarus to help him take his life.",
+          "is_correct": true,
+          "explanation": "Cassius asks Pindarus to kill him."
+        },
+        {
+          "label": "D",
+          "option_text": "He surrenders to Antony’s forces to save his men.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose"
+      ],
+      "question_markdown": "What did Martin dislike about the elevator in his apartment building?",
+      "solution_markdown": "The correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The unpleasant smell",
+          "is_correct": true,
+          "explanation": "From 'The Elevator'."
+        },
+        {
+          "label": "B",
+          "option_text": "Its dirty floor",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Its small size",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "The poor ventilation",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "With the Photographer"
+      ],
+      "question_markdown": "Choose the option that lists the sequence of events from Stephen Leacock’s short story, ‘With the Photographer’ in the correct order:\n1. Even as he was protesting, the photographer managed to take a candid photograph with which he was very pleased.\n2. At the studio, the photographer’s criticism of his face, made the author feel worthless and unattractive.\n3. Disturbed and upset by the photographer’s criticisms and instructions, the author voiced his protest.\n4. The author wanted to have his photograph taken.",
+      "solution_markdown": "The correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "3, 2, 1, 4",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "4, 2, 3, 1",
+          "is_correct": true,
+          "explanation": "Chronological order of the story."
+        },
+        {
+          "label": "C",
+          "option_text": "2, 3, 4, 1",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "1, 4, 3, 2",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Girl Who Can"
+      ],
+      "question_markdown": "‘Nana has many voices. There is a special one she uses to shut everyone up.’\nWhat do these lines from Ama Ata Aidoo’s short story, ‘The Girl Who Can’, tell us about Nana?",
+      "solution_markdown": "The correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "She is a loud, rude woman.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "She has a strong, powerful voice.",
+          "is_correct": true,
+          "explanation": "Reflects the strength and dominance in her voice."
+        },
+        {
+          "label": "C",
+          "option_text": "She can speak many languages.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "She dominates the household.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Pedestrian"
+      ],
+      "question_markdown": "What were the people in Mead’s neighbourhood doing when he was out walking at night?",
+      "solution_markdown": "The correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Watching television",
+          "is_correct": true,
+          "explanation": "They were locked inside watching the grey television light."
+        },
+        {
+          "label": "B",
+          "option_text": "Reading magazines",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Driving to the gas station",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Staring out of their windows",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Last Lesson"
+      ],
+      "question_markdown": "In Alphonse Daudet’s short story, ‘The Last Lesson’, Franz says that ‘all our bad news had come from there.’ What does ‘there’ refer to?",
+      "solution_markdown": "The correct option is (b).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The school building",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "The bulletin board",
+          "is_correct": true,
+          "explanation": "The bulletin board outside the town hall displayed bad news for years."
+        },
+        {
+          "label": "C",
+          "option_text": "The clock tower",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "The town hall",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "Haunted Houses"
+      ],
+      "question_markdown": "Which of the given options contains the figure of speech that appears in the following lines from Longfellow’s poem, ‘Haunted Houses’?\n‘The spirit-world around this world of sense\nFloats like an atmosphere, …’",
+      "solution_markdown": "The correct option is (d).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "‘Strange, it is a huge nothing that we fear.’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "‘When Frost was spectre-gray’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "‘An hundred years should go to praise / Thine eyes’",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "‘She sways like a flower in the wind of our song;’",
+          "is_correct": true,
+          "explanation": "Contains a simile ('like a flower'), matching the simile ('like an atmosphere') in the prompt."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "When Great Trees Fall"
+      ],
+      "question_markdown": "The mood in the poem, ‘When Great Trees Fall’, moves from __________.",
+      "solution_markdown": "The correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "hurt to wonder",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "calm to distress",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "hope to despair",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "fear to hope",
+          "is_correct": true,
+          "explanation": "The poem moves from grief/despair towards comforting realization and hope at the end."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Glove and the Lions"
+      ],
+      "question_markdown": "In the poem, ‘The Glove and the Lions’, King Francis exclaims, ‘rightly done!’. What action of Count de Lorge does he applaud when he says this?",
+      "solution_markdown": "The correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Leaping into the pit full of angry lions.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Retrieving the lady’s glove from the pit.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Flinging the glove angrily in the lady’s face.",
+          "is_correct": true,
+          "explanation": "The king approves of returning the glove in her face to reject her vanity."
+        },
+        {
+          "label": "D",
+          "option_text": "Sighing for the ‘beauteous lively dame’.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "A Considerable Speck"
+      ],
+      "question_markdown": "Select the option that shows the correct relationship between Statement 1 and Statement 2 based on the poem, ‘A Considerable Speck’.\nStatement 1: The mite on the paper ran, crept, faltered, hesitated and cowered.\nStatement 2: The poet-narrator realised that it was an intelligent living creature.",
+      "solution_markdown": "The correct option is (c).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Statement 1 is true and Statement 2 is false.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Statement 1 is false and Statement 2 is true.",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Statement 1 is the reason for Statement 2.",
+          "is_correct": true,
+          "explanation": "The actions of the mite made the poet realize its intelligence."
+        },
+        {
+          "label": "D",
+          "option_text": "Statement 2 is a contradiction of Statement 1.",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Power of Music"
+      ],
+      "question_markdown": "Sukumar Ray’s poem, ‘The Power of Music’ can be classified as _________.",
+      "solution_markdown": "The correct option is (a).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "nonsense verse",
+          "is_correct": true,
+          "explanation": "Sukumar Ray is renowned for Bengali nonsense verse."
+        },
+        {
+          "label": "B",
+          "option_text": "a sonnet",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "a lyrical poem",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "an ode",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "Why does Antony say, ‘Pardon me, Julius!’ ?",
+      "solution_markdown": "Antony apologizes to the dead body of Caesar for being gentle and friendly with his murderers (the conspirators) right after the assassination, shaking hands with them and speaking mildly, out of diplomatic necessity.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning Antony's friendly interaction with the conspirators",
+          "marks": 2
+        },
+        {
+          "step": "Stating his guilt or diplomatic necessity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "Where was Caesar ‘bay’d’? Explain the meaning of the words, ‘Here wast thou bay’d, brave heart;’",
+      "solution_markdown": "Caesar was bayed at the Capitol (near the base of Pompey's statue). The phrase means that Caesar, like a noble deer or hart, was trapped and cornered by his attackers ('hounds') who were barking and closing in on him.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the location (Capitol / near Pompey's statue)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining 'bay'd' (cornered / trapped by baying hounds)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "Name any two of the ‘hunters’ who were present at the scene. Why are they described as being, ‘sign’d’ and crimson’d’?",
+      "solution_markdown": "Two of the hunters present were Brutus and Cassius (or Casca, Trebonius, etc.). They are described as 'sign'd' (marked) and 'crimson'd' because their hands and swords are stained with Caesar's blood.",
+      "marking_breakdown": [
+        {
+          "step": "Naming two conspirators",
+          "marks": 1
+        },
+        {
+          "step": "Explaining 'sign'd and crimson'd' (stained with Caesar's blood)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "What does Cassius ask Antony immediately after this exchange? How does Antony respond to his question?",
+      "solution_markdown": "Cassius asks Antony whether he will be on their side or how many parts he would stand with them. Antony responds that he will be friend to all of them and asks to be permitted to speak at Caesar's funeral.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Cassius's question regarding Antony's allegiance/intentions",
+          "marks": 1
+        },
+        {
+          "step": "Stating Antony's response (friendship/desire to speak at the funeral)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-3",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 3"
+      ],
+      "question_markdown": "What request does Antony make to Brutus a little later in the scene? Who warns Brutus against granting this request? What reason does this person give for doing so? What does this tell us about this person’s character?",
+      "solution_markdown": "Antony requests permission to take Caesar's body to the marketplace and deliver a funeral speech. Cassius warns Brutus against granting this, stating that Antony will sway the public emotions against them. This shows Cassius's pragmatic, suspicious, and shrewd character.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Antony's request to speak at the funeral",
+          "marks": 1
+        },
+        {
+          "step": "Identifying Cassius as the person who warns",
+          "marks": 1
+        },
+        {
+          "step": "Reason given by Cassius (people might be moved by Antony's words)",
+          "marks": 1
+        },
+        {
+          "step": "Trait revealed about Cassius (pragmatic, perceptive, cautious)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5"
+      ],
+      "question_markdown": "Explain what Brutus means when he says,\n‘O Julius Caesar, thou art mighty yet!\nThy spirit walks abroad, and turns our swords\nIn our own proper entrails’.",
+      "solution_markdown": "Brutus means that even though Caesar is dead, his ghost or influence is active, driving the conspirators (and Brutus/Cassius) to turn their own swords against themselves in suicide/defeat, proving Caesar is still powerful in death.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining Caesar's enduring power / ghost's influence",
+          "marks": 2
+        },
+        {
+          "step": "Connecting it to suicide/self-destruction of the conspirators",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5"
+      ],
+      "question_markdown": "What were Cassius’ last thoughts before he died? How did Titinius honour the dead Cassius?",
+      "solution_markdown": "Cassius's last thoughts were about Caesar, noting that with the same sword that killed Caesar, he is now killing himself. Titinius honors the dead Cassius by placing a laurel wreath upon his head (crowning him) and then killing himself with Cassius's sword.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Cassius's final reflection on Caesar and his sword",
+          "marks": 1
+        },
+        {
+          "step": "Stating Titinius crowning Cassius with a wreath",
+          "marks": 1
+        },
+        {
+          "step": "Stating Titinius's suicide over Cassius's body",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5"
+      ],
+      "question_markdown": "What does Brutus promise when he says, ‘I shall find time, Cassius, I shall find time.’? Why does he make this promise? What aspect of Brutus’ character does this reveal to us?",
+      "solution_markdown": "Brutus promises to mourn Cassius properly and commit suicide when the right time comes. He makes this promise because the battle is still ongoing and he must attend to military duties first. This reveals his sense of duty, stoicism, and loyalty.",
+      "marking_breakdown": [
+        {
+          "step": "Stating Brutus's promise to mourn and commit suicide later",
+          "marks": 1
+        },
+        {
+          "step": "Reason (raging battle / priority of military duties)",
+          "marks": 1
+        },
+        {
+          "step": "Aspect of character (stoic, dutiful, resolute)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5"
+      ],
+      "question_markdown": "Explain the term ‘funerals’. Why does Brutus not want to hold ‘his funerals’ in their camp? Where will ‘his funerals’ be held?",
+      "solution_markdown": "'Funerals' here refers to funeral rites and burial. Brutus does not want to hold Cassius's funeral in their camp because it would dishearten and lower the morale of the soldiers. His funeral will be held at Thasos to avoid discouraging the army.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining the term 'funerals' (funeral rites/service)",
+          "marks": 1
+        },
+        {
+          "step": "Reason for not holding it in camp (demoralizing troops)",
+          "marks": 1
+        },
+        {
+          "step": "Stating where it will be held (Thasos)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(v)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "julius-caesar-act-5",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Julius Caesar",
+        "Act 5"
+      ],
+      "question_markdown": "How does Lucilius demonstrate his loyalty to Brutus at the end of the play? What does this tell you about Brutus’ character? How is Lucilius rewarded for his loyalty by Antony? What does this reveal to us of Antony’s character?",
+      "solution_markdown": "Lucilius impersonates Brutus in battle to protect him and is captured. This shows that Brutus commands deep love and loyalty from his followers. Antony spares Lucilius's life and keeps him as a friend, revealing Antony's generosity, wisdom, and magnanimity.",
+      "marking_breakdown": [
+        {
+          "step": "Lucilius impersonating Brutus",
+          "marks": 1
+        },
+        {
+          "step": "What it shows about Brutus (inspiring deep loyalty/noble nature)",
+          "marks": 1
+        },
+        {
+          "step": "Antony sparing and rewarding Lucilius",
+          "marks": 1
+        },
+        {
+          "step": "What it reveals about Antony (magnanimous, appreciative of loyalty)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Girl Who Can"
+      ],
+      "question_markdown": "Where was Adjoa born? Who were her ‘two favourite people’?",
+      "solution_markdown": "Adjoa was born in Hasodzi, a village in the glossy and bright land of the Gold Coast (Ghana). Her two favourite people were her mother and Nana (her grandmother).",
+      "marking_breakdown": [
+        {
+          "step": "Naming the birthplace (Hasodzi)",
+          "marks": 1
+        },
+        {
+          "step": "Naming the two favourite people (Nana and her mother)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Girl Who Can"
+      ],
+      "question_markdown": "What ‘issue’ did her two favourite people fight over? Why?",
+      "solution_markdown": "They fought over Adjoa's legs. Nana thought Adjoa's legs were too thin and spindly like those of ants, claiming they were unsuited for a future woman, while Adjoa's mother defended her.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying the issue (Adjoa's legs)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining why (Nana's view that they are too thin and useless for childbearing/womanhood)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Girl Who Can"
+      ],
+      "question_markdown": "What other issue concerning Adjoa, did Nana and Adjoa’s mother disagree on? What opinion did each of them have on this issue?",
+      "solution_markdown": "They disagreed on whether Adjoa was old enough to go to school. Nana felt she was too young and small, whereas Adjoa's mother believed she was old enough and should start attending school.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the other issue (going to school / age)",
+          "marks": 1
+        },
+        {
+          "step": "Nana's opinion (too small/young)",
+          "marks": 1
+        },
+        {
+          "step": "Mother's opinion (old enough to go)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Girl Who Can"
+      ],
+      "question_markdown": "Mention three little clues in Nana’s behaviour that led Adjoa to realise that Nana’s views on her legs had changed.",
+      "solution_markdown": "Three clues were: Nana ran all the way from the village to the stadium to see her race, she bought a pair of underwear with her own money for Adjoa, and she proudly carried Adjoa's heavy bronze medal on the way back home.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning running to the stadium",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning buying underwear for her",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning proudly carrying the medal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(v)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Girl Who Can"
+      ],
+      "question_markdown": "How does Adjoa’s success as a runner bring about a change in the traditional views held by Nana? Mention two of Nana’s character traits that make her a remarkable person.",
+      "solution_markdown": "Adjoa's success proves that thin legs are not useless but useful for running and winning medals, shattering Nana's traditional prejudice that a woman's body is only valued for bearing children. Two remarkable traits of Nana are her outspokenness (strong voice) and her ability to change her viewpoint when confronted with facts.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining how success changes Nana's view on legs",
+          "marks": 2
+        },
+        {
+          "step": "Stating two character traits of Nana",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Pedestrian"
+      ],
+      "question_markdown": "In which year is Bradbury’s story set? What did Leonard Mead ‘most dearly love to do’?",
+      "solution_markdown": "The story is set in A.D. 2053. Leonard Mead most dearly loved to walk for hours and miles through the city streets at night.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the year (2053)",
+          "marks": 1
+        },
+        {
+          "step": "Stating Mead's favorite activity (walking through streets at night)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Pedestrian"
+      ],
+      "question_markdown": "In the given extract, what does Bradbury compare Mead’s experience of walking through the city late at night to? List two reasons why you would consider the comparison suitable.",
+      "solution_markdown": "Bradbury compares it to walking through a graveyard. The comparison is suitable because the houses are completely dark and lifeless, and the inhabitants are glued to their television screens, making them seem like corpses or lifeless entities.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the comparison (walking through a graveyard)",
+          "marks": 1
+        },
+        {
+          "step": "Providing two reasons (dark/lifeless houses, inert people)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Pedestrian"
+      ],
+      "question_markdown": "Which three responses from Mead are viewed with suspicion by the police car?",
+      "solution_markdown": "Mead's responses that he is walking just for air/pleasure, that he has no profession/destination, and that he wears sneakers instead of hard heels are viewed with suspicion.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning walking for air/pleasure",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning having no destination/job",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning wearing sneakers/soft shoes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Pedestrian"
+      ],
+      "question_markdown": "Where is Mead taken to at the end of the story? What observation does the author make about Mead’s house as the police car drives through the street?",
+      "solution_markdown": "Mead is taken to the Psychiatric Center for Research on Regressive Tendencies. The author observes that Mead's house is the only house in the entire city with every light brightly lit, welcoming and warm amidst the darkness.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the destination (Psychiatric Center)",
+          "marks": 1
+        },
+        {
+          "step": "Stating observation about Mead's house (all lights glowing/warm)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(v)",
+      "section": "C",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-prose",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Prose",
+        "The Pedestrian"
+      ],
+      "question_markdown": "Mention two dangers that the author is warning us against, through this story. Suggest an alternative title for the story. Give one reason for your choice.",
+      "solution_markdown": "The author warns against over-reliance on technology and the loss of human connection/individuality. An alternative title could be 'The Last Walker', because Mead is the sole person left who walks outside in a mechanized society.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning two dangers of technology/alienation",
+          "marks": 2
+        },
+        {
+          "step": "Suggesting an alternative title",
+          "marks": 1
+        },
+        {
+          "step": "Giving a valid reason for the title",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "When Great Trees Fall"
+      ],
+      "question_markdown": "What three images from the natural world does Angelou use to describe the effect of great trees falling?",
+      "solution_markdown": "The three images are: rocks on distant hills shuddering, lions hunkering down in tall grasses, and elephants lumbering after safety.",
+      "marking_breakdown": [
+        {
+          "step": "Rocks shuddering on distant hills",
+          "marks": 1
+        },
+        {
+          "step": "Lions hunkering down",
+          "marks": 1
+        },
+        {
+          "step": "Elephants lumbering after safety",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "When Great Trees Fall"
+      ],
+      "question_markdown": "Angelou compares great trees to great souls. Mention two ways in which this comparison is appropriate. What is the mood created by the lines in the above extract?",
+      "solution_markdown": "Great trees provide shelter, stability, and nourishment to the environment just as great souls provide support, guidance, and inspiration to humanity. The mood created is one of shock, distress, and immense disruption.",
+      "marking_breakdown": [
+        {
+          "step": "Stating two reasons for the comparison (providing shelter/stability/nourishment)",
+          "marks": 2
+        },
+        {
+          "step": "Describing the mood (shock, awe, distress)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "When Great Trees Fall"
+      ],
+      "question_markdown": "What words does the poet use to describe the condition of the air around us when great souls die? What feeling is being expressed in the line, ‘We breathe, briefly’?",
+      "solution_markdown": "The poet describes the air as 'sterile', 'nourished', and 'sharp'. The line 'We breathe, briefly' expresses feelings of suffocation, shock, grief, and the fragility of human existence after a profound loss.",
+      "marking_breakdown": [
+        {
+          "step": "Describing the condition of the air (sterile, sharp, rare)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining the feeling in 'We breathe, briefly' (fragility, suffocation, grief)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "When Great Trees Fall"
+      ],
+      "question_markdown": "What, according to the poet, are the two things we remember and regret when a great soul dies? What happens to our souls when great souls die?",
+      "solution_markdown": "We remember and regret our unkindness and our short-comings towards them. When great souls die, our souls eventually become humbled, enlightened, and reality fills our spaces with peace and courage.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the two regrets (short-comings, unkindness)",
+          "marks": 2
+        },
+        {
+          "step": "Stating what happens to our souls (humbled, healed, spaces filled)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(v)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "When Great Trees Fall"
+      ],
+      "question_markdown": "‘Angelou’s poem is about the lasting influence of great souls.’ Explain the above statement briefly. What aspect of the poem appeals to you? Give one reason for your response.",
+      "solution_markdown": "The poem shows that though great souls pass away, their impact remains forever; they leave behind spaces that eventually nurture us, and our minds thrive under their enduring legacy. The realistic portrayal of grief appeals because it offers genuine comfort.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining lasting influence",
+          "marks": 2
+        },
+        {
+          "step": "Stating appealing aspect",
+          "marks": 1
+        },
+        {
+          "step": "Giving reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Power of Music"
+      ],
+      "question_markdown": "What is Bhisma Lochan Sharma known for? When can one hear him? Explain the following words from the given extract: ‘You catch his strain’.",
+      "solution_markdown": "Bhisma Lochan Sharma is known for his terrible, deafening singing. One can hear him when summer comes. 'You catch his strain' means that his loud musical notes/tunes can be heard from far away places.",
+      "marking_breakdown": [
+        {
+          "step": "Stating what he is known for (singing loudly/terribly)",
+          "marks": 1
+        },
+        {
+          "step": "When he is heard (summer)",
+          "marks": 1
+        },
+        {
+          "step": "Explaining 'You catch his strain' (his tune/song reaches you)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Power of Music"
+      ],
+      "question_markdown": "How can we tell that his singing was not appreciated by the people who heard him?",
+      "solution_markdown": "We can tell because people fled in terror, animals fell unconscious, trees split, and everyone begged him to stop singing to save their lives.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning people fleeing/suffering",
+          "marks": 2
+        },
+        {
+          "step": "Mentioning animals/nature's distressed reaction",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Power of Music"
+      ],
+      "question_markdown": "The poet uses ridiculous images to exaggerate the effect of Bhisma Lochan Sharma’s voice on his listeners. Mention any three such images.",
+      "solution_markdown": "Three ridiculous images are: fish diving deep into water to escape the noise, trees splitting and tumbling down, and the whole creation getting stunned/paralyzed into unconsciousness.",
+      "marking_breakdown": [
+        {
+          "step": "First ridiculous image (fish hiding in water/madly diving)",
+          "marks": 1
+        },
+        {
+          "step": "Second ridiculous image (trees splitting/crumbling)",
+          "marks": 1
+        },
+        {
+          "step": "Third ridiculous image (people/creatures fainting or running away)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Power of Music"
+      ],
+      "question_markdown": "How does the poet describe the billy goat which appears at the end of the poem? What does it do to help bring relief to the suffering people?",
+      "solution_markdown": "The billy goat is described as majestic and wise, shaking his head and charging fiercely. It brings relief by aggressively lowering its horns and ramming Bhisma Lochan Sharma, thereby silencing his dreadful singing forever.",
+      "marking_breakdown": [
+        {
+          "step": "Describing the billy goat (wise, majestic, charging)",
+          "marks": 1
+        },
+        {
+          "step": "What it does to bring relief (rams/butts Sharma to stop his song)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(v)",
+      "section": "D",
+      "question_type": "short",
+      "unit_slug": "treasure-chest-poetry",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treasure Chest",
+        "Poetry",
+        "The Power of Music"
+      ],
+      "question_markdown": "Bring out the significance of the title of the poem. Do you feel sympathy for Bhisma Lochan Sharma or for those who listened to him? Give reasons for your response.",
+      "solution_markdown": "The title is ironic, as 'power of music' usually implies a divine, soothing art, whereas here it denotes a destructive, weaponized noise. Sympathy lies with the listeners, as they suffer endlessly under his unbearable, inescapable singing.",
+      "marking_breakdown": [
+        {
+          "step": "Explaining title significance (irony of destructive noise vs art)",
+          "marks": 2
+        },
+        {
+          "step": "Stating who sympathy is felt for (listeners)",
+          "marks": 1
+        },
+        {
+          "step": "Giving reasons",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}
