@@ -241,7 +241,8 @@
           "is_correct": false,
           "explanation": "P[0][0] corresponds to Mouse."
         }
-      ]
+      ],
+      "diagram_path": "computer-applications/2025/1-v.png"
     },
     {
       "question_number": "1(vi)",
@@ -575,7 +576,8 @@
           "is_correct": false,
           "explanation": "Conditional branching."
         }
-      ]
+      ],
+      "diagram_path": "computer-applications/2025/1-xii.png"
     },
     {
       "question_number": "1(xiii)",

@@ -288,7 +288,8 @@
           "is_correct": false,
           "explanation": "Perfectly inelastic supply is a vertical line."
         }
-      ]
+      ],
+      "diagram_path": "economics/2024/1-vi.png"
     },
     {
       "question_number": "1(vii)",
@@ -961,7 +962,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2024/3-iv.png"
     },
     {
       "question_number": "4(i)",

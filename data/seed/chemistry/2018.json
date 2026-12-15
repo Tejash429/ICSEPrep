@@ -509,7 +509,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2018/1-d-i.png"
     },
     {
       "question_number": "1(d)(ii)",

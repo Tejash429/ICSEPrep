@@ -192,7 +192,8 @@
           "is_correct": false,
           "explanation": "Anti-defection law relates to changing political parties, not general unruly behavior."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2025/1-iv.png"
     },
     {
       "question_number": "1(v)",
@@ -480,7 +481,8 @@
           "is_correct": false,
           "explanation": "Associated with revolutionary nationalism and later spiritualism."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2025/1-x.png"
     },
     {
       "question_number": "1(xi)",
@@ -673,7 +675,8 @@
           "is_correct": false,
           "explanation": "Focuses on labor standards."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2025/1-xiv.png"
     },
     {
       "question_number": "1(xv)",
@@ -770,7 +773,8 @@
           "is_correct": true,
           "explanation": "The headline describes the event that triggered the Sarajevo Crisis."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2025/1-xvi.png"
     },
     {
       "question_number": "2(i)",
@@ -1333,7 +1337,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "history-civics/2025/8-i.png"
     },
     {
       "question_number": "8(ii)",

@@ -96,7 +96,8 @@
           "is_correct": false,
           "explanation": "Demand is responsive to a minor extent, not perfectly elastic."
         }
-      ]
+      ],
+      "diagram_path": "economics/2026/1-ii.png"
     },
     {
       "question_number": "1(iii)",
@@ -192,7 +193,8 @@
           "is_correct": false,
           "explanation": "Fewer producers reduce market supply (leftward shift)."
         }
-      ]
+      ],
+      "diagram_path": "economics/2026/1-iv.png"
     },
     {
       "question_number": "1(v)",
@@ -851,7 +853,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2026/2-iv.png"
     },
     {
       "question_number": "3(i)",
@@ -947,7 +950,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2026/3-iv.png"
     },
     {
       "question_number": "4(i)",
@@ -1118,7 +1122,8 @@
           "marks": 3
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2026/6-i.png"
     },
     {
       "question_number": "6(ii)",

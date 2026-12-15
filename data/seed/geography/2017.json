@@ -66,7 +66,8 @@
         }
       ],
       "examiner_trap_note": "Ensure the Tropic of Cancer passes through the Rann of Kutch and Mizoram. For the NE monsoon, arrows must point towards the sea from the land.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2017/2.png"
     },
     {
       "question_number": "3(a)",
@@ -477,7 +478,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2017/6-d.png"
     },
     {
       "question_number": "7(a)",

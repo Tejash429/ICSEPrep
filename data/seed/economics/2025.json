@@ -560,7 +560,8 @@
           "is_correct": false,
           "explanation": "This is only one part of the depicted process."
         }
-      ]
+      ],
+      "diagram_path": "economics/2025/1-xii.png"
     },
     {
       "question_number": "1(xiii)",
@@ -850,7 +851,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2025/2-iv.png"
     },
     {
       "question_number": "3(i)",
@@ -901,7 +903,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2025/3-ii.png"
     },
     {
       "question_number": "3(iii)",
@@ -1123,7 +1126,8 @@
           "marks": 2
         }
       ],
-      "examiner_trap_note": "Ensure the price remains constant in the diagram to show an 'increase' (shift) rather than 'expansion' (movement)."
+      "examiner_trap_note": "Ensure the price remains constant in the diagram to show an 'increase' (shift) rather than 'expansion' (movement).",
+      "diagram_path": "economics/2025/6-i.png"
     },
     {
       "question_number": "6(ii)",
@@ -1199,7 +1203,8 @@
           "marks": 3
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "economics/2025/7-ii.png"
     },
     {
       "question_number": "8(i)",

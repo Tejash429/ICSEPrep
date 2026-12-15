@@ -87,7 +87,8 @@
         }
       ],
       "examiner_trap_note": "Ensure the river Narmada is drawn within its specific valley and does not cross the Tapti. For monsoon winds, arrows must show the correct direction of flow.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2018/2.png"
     },
     {
       "question_number": "3(a)",

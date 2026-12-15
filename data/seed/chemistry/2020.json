@@ -1338,7 +1338,8 @@
           "marks": 4
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2020/7-c.png"
     }
   ]
 }

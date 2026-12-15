@@ -96,7 +96,8 @@
           "is_correct": false,
           "explanation": "The Monsoon Session occurs in July-September."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2026/1-ii.png"
     },
     {
       "question_number": "1(iii)",
@@ -192,7 +193,8 @@
           "is_correct": false,
           "explanation": "The judiciary does not recommend the imposition of President's Rule."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2026/1-iv.png"
     },
     {
       "question_number": "1(v)",
@@ -530,7 +532,8 @@
           "is_correct": false,
           "explanation": "Awadh was not annexed through a direct war in 1856."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2026/1-xi.png"
     },
     {
       "question_number": "1(xii)",
@@ -723,7 +726,8 @@
           "is_correct": false,
           "explanation": "This organ is currently inactive."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2026/1-xv.png"
     },
     {
       "question_number": "1(xvi)",
@@ -849,7 +853,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Ensure you don't confuse the year of partition (1905) with the year it was annulled (1911)."
+      "examiner_trap_note": "Ensure you don't confuse the year of partition (1905) with the year it was annulled (1911).",
+      "diagram_path": "history-civics/2026/2-iii.png"
     },
     {
       "question_number": "2(iv)",
@@ -1536,7 +1541,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Do not confuse the immediate cause of WWI (Sarajevo) with WWII (Invasion of Poland)."
+      "examiner_trap_note": "Do not confuse the immediate cause of WWI (Sarajevo) with WWII (Invasion of Poland).",
+      "diagram_path": "history-civics/2026/9-i.png"
     },
     {
       "question_number": "9(ii)",

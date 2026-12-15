@@ -253,7 +253,8 @@
         }
       ],
       "examiner_trap_note": "Use arrows for rivers to show direction. Ensure labels are written clearly next to the shaded areas.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/2.png"
     },
     {
       "question_number": "3(i)",
@@ -726,7 +727,8 @@
           "is_correct": false,
           "explanation": null
         }
-      ]
+      ],
+      "diagram_path": "geography/2026/3-x.png"
     },
     {
       "question_number": "4(i)(a)",
@@ -793,7 +795,8 @@
         }
       ],
       "examiner_trap_note": "Do not confuse North-East monsoon with South-West monsoon.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/4-ii-a.png"
     },
     {
       "question_number": "4(ii)(b)",
@@ -820,7 +823,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/4-ii-b.png"
     },
     {
       "question_number": "4(iii)(a)",
@@ -956,7 +960,8 @@
         }
       ],
       "examiner_trap_note": "Khadar is found in the floodplain (A), Bhangar is on the higher terrace (B).",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/5-i-a.png"
     },
     {
       "question_number": "5(i)(b)",
@@ -978,7 +983,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/5-i-b.png"
     },
     {
       "question_number": "5(ii)(a)",
@@ -1246,7 +1252,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/6-iii-a.png"
     },
     {
       "question_number": "6(iii)(b)",
@@ -1268,7 +1275,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/6-iii-b.png"
     },
     {
       "question_number": "6(iii)(c)",
@@ -1290,7 +1298,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/6-iii-c.png"
     },
     {
       "question_number": "6(iv)(a)",
@@ -2340,7 +2349,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/12-ii-a.png"
     },
     {
       "question_number": "12(ii)(b)",
@@ -2362,7 +2372,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2026/12-ii-b.png"
     },
     {
       "question_number": "12(iii)",

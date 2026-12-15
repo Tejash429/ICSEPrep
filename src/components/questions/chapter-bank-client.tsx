@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { Filter, RotateCcw } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Filter, RotateCcw } from 'lucide-react';
 import { QuestionCard } from '@/components/questions/question-card';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -31,6 +31,8 @@ interface ChapterBankClientProps {
   initialUnitSlug?: string;
 }
 
+const PAGE_SIZE = 15;
+
 export function ChapterBankClient({
   units,
   questions,
@@ -42,6 +44,7 @@ export function ChapterBankClient({
   const [yearFilter, setYearFilter] = useState<string>('all');
   const [hideOutOfSyllabus, setHideOutOfSyllabus] = useState<boolean>(true);
   const [hideCompleted, setHideCompleted] = useState<boolean>(false);
+  const [page, setPage] = useState<number>(1);
 
   const { progress, toggleQuestionBookmark, toggleQuestionCompleted } =
     useLocalProgress();
@@ -68,6 +71,19 @@ export function ChapterBankClient({
     progress.completedQuestionIds,
   ]);
 
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+  const startIdx = (currentPage - 1) * PAGE_SIZE;
+  const paginatedQuestions = useMemo(
+    () => filtered.slice(startIdx, startIdx + PAGE_SIZE),
+    [filtered, startIdx]
+  );
+
+  function goToPage(nextPage: number) {
+    setPage(Math.max(1, Math.min(totalPages, nextPage)));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   function resetFilters() {
     setUnitFilter('all');
     setSectionFilter('all');
@@ -75,6 +91,7 @@ export function ChapterBankClient({
     setYearFilter('all');
     setHideOutOfSyllabus(true);
     setHideCompleted(false);
+    setPage(1);
   }
 
   const filterControls = (
@@ -83,7 +100,13 @@ export function ChapterBankClient({
         <label className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
           Chapter / Unit
         </label>
-        <Select value={unitFilter} onValueChange={(v) => setUnitFilter(v ?? 'all')}>
+        <Select
+          value={unitFilter}
+          onValueChange={(v) => {
+            setUnitFilter(v ?? 'all');
+            setPage(1);
+          }}
+        >
           <SelectTrigger className="min-h-11 w-full bg-card">
             <SelectValue>
               {unitFilter === 'all'
@@ -107,7 +130,13 @@ export function ChapterBankClient({
           <label className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
             Section
           </label>
-          <Select value={sectionFilter} onValueChange={(v) => setSectionFilter(v ?? 'all')}>
+          <Select
+            value={sectionFilter}
+            onValueChange={(v) => {
+              setSectionFilter(v ?? 'all');
+              setPage(1);
+            }}
+          >
             <SelectTrigger className="min-h-11 w-full bg-card">
               <SelectValue>
                 {sectionFilter === 'all'
@@ -214,8 +243,18 @@ export function ChapterBankClient({
       <div className="space-y-4 lg:col-span-3">
         <div className="flex items-center justify-between gap-3">
           <p className="text-sm font-medium text-muted-foreground">
-            Showing <span className="font-semibold text-foreground">{filtered.length}</span>{' '}
-            {filtered.length === 1 ? 'question' : 'questions'}
+            {filtered.length === 0 ? (
+              '0 questions'
+            ) : (
+              <>
+                Showing{' '}
+                <span className="font-semibold text-foreground">
+                  {startIdx + 1}–{Math.min(startIdx + PAGE_SIZE, filtered.length)}
+                </span>{' '}
+                of <span className="font-semibold text-foreground">{filtered.length}</span>{' '}
+                {filtered.length === 1 ? 'question' : 'questions'}
+              </>
+            )}
           </p>
 
           {/* Mobile Filter Drawer */}
@@ -261,18 +300,53 @@ export function ChapterBankClient({
             </CardContent>
           </Card>
         ) : (
-          <div className="space-y-4">
-            {filtered.map((q) => (
-              <QuestionCard
-                key={q.id}
-                question={q}
-                isCompleted={progress.completedQuestionIds.includes(q.id)}
-                isBookmarked={progress.bookmarkedQuestionIds.includes(q.id)}
-                onToggleComplete={toggleQuestionCompleted}
-                onToggleBookmark={toggleQuestionBookmark}
-              />
-            ))}
-          </div>
+          <>
+            <div className="space-y-4">
+              {paginatedQuestions.map((q) => (
+                <QuestionCard
+                  key={q.id}
+                  question={q}
+                  isCompleted={progress.completedQuestionIds.includes(q.id)}
+                  isBookmarked={progress.bookmarkedQuestionIds.includes(q.id)}
+                  onToggleComplete={toggleQuestionCompleted}
+                  onToggleBookmark={toggleQuestionBookmark}
+                />
+              ))}
+            </div>
+
+            {totalPages > 1 && (
+              <div className="flex items-center justify-between gap-3 rounded-lg border border-border bg-card px-4 py-3">
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  disabled={currentPage <= 1}
+                  onClick={() => goToPage(currentPage - 1)}
+                  className="min-h-10 gap-1"
+                >
+                  <ChevronLeft className="size-4" />
+                  Previous
+                </Button>
+
+                <span className="text-sm font-medium text-muted-foreground">
+                  Page <span className="font-semibold text-foreground">{currentPage}</span> of{' '}
+                  <span className="font-semibold text-foreground">{totalPages}</span>
+                </span>
+
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  disabled={currentPage >= totalPages}
+                  onClick={() => goToPage(currentPage + 1)}
+                  className="min-h-10 gap-1"
+                >
+                  Next
+                  <ChevronRight className="size-4" />
+                </Button>
+              </div>
+            )}
+          </>
         )}
       </div>
     </div>

@@ -791,7 +791,8 @@
         }
       ],
       "examiner_trap_note": "When $i = C$, the ray must be drawn along the interface, not reflected or refracted into the air at an angle.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2017/7-b.png"
     },
     {
       "question_number": "7(c)",
@@ -823,7 +824,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2017/7-c.png"
     },
     {
       "question_number": "8(a)",

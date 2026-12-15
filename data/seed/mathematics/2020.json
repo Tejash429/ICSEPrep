@@ -221,7 +221,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2020/3-a.png"
     },
     {
       "question_number": "3(b)",
@@ -540,7 +541,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2020/6-b.png"
     },
     {
       "question_number": "6(c)",
@@ -665,7 +667,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2020/7-c.png"
     },
     {
       "question_number": "8(a)",
@@ -990,7 +993,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2020/11-b.png"
     },
     {
       "question_number": "11(c)",

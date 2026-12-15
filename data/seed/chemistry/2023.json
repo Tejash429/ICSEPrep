@@ -794,7 +794,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2023/2-ii.png"
     },
     {
       "question_number": "2(iii)",

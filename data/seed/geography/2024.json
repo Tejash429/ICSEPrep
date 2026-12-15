@@ -66,7 +66,8 @@
         }
       ],
       "examiner_trap_note": "Use specific symbols for peaks (triangle) and cities (dot). Ensure the river Krishna does not cross into the wrong drainage basin.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2024/2.png"
     },
     {
       "question_number": "3(i)",
@@ -998,7 +999,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2024/7-iv.png"
     },
     {
       "question_number": "8(i)",
@@ -1474,7 +1476,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2024/12-i.png"
     },
     {
       "question_number": "12(ii)",

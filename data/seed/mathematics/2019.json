@@ -523,7 +523,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2019/6-a.png"
     },
     {
       "question_number": "6(b)",
@@ -593,7 +594,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2019/6-c.png"
     },
     {
       "question_number": "7(a)",
@@ -625,7 +627,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2019/7-a.png"
     },
     {
       "question_number": "7(b)",
@@ -1063,7 +1066,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2019/11-c.png"
     }
   ]
 }

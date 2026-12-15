@@ -432,7 +432,8 @@
           "is_correct": true,
           "explanation": "Sympathetic nervous system causes bronchodilation to allow more oxygen intake."
         }
-      ]
+      ],
+      "diagram_path": "biology/2026/1-ix.png"
     },
     {
       "question_number": "1(x)",
@@ -529,7 +530,8 @@
           "is_correct": false,
           "explanation": "Protective covering."
         }
-      ]
+      ],
+      "diagram_path": "biology/2026/1-xi.png"
     },
     {
       "question_number": "1(xii)",
@@ -803,7 +805,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/2-ii.png"
     },
     {
       "question_number": "2(iii)",
@@ -884,7 +887,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/2-iv.png"
     },
     {
       "question_number": "2(v)",
@@ -923,7 +927,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/2-v.png"
     },
     {
       "question_number": "3(i)",
@@ -974,7 +979,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/3-ii.png"
     },
     {
       "question_number": "3(iii)",
@@ -1197,7 +1203,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/4-v.png"
     },
     {
       "question_number": "5(i)",
@@ -1334,7 +1341,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/5-v.png"
     },
     {
       "question_number": "6(i)",
@@ -1384,7 +1392,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/6-ii.png"
     },
     {
       "question_number": "6(iii)",
@@ -1470,7 +1479,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/6-v.png"
     },
     {
       "question_number": "7(i)",
@@ -1608,7 +1618,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/7-v.png"
     },
     {
       "question_number": "8(i)",
@@ -1687,7 +1698,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/8-iii.png"
     },
     {
       "question_number": "8(iv)",
@@ -1746,7 +1758,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2026/8-v.png"
     }
   ]
 }

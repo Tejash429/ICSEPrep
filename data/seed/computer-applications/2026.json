@@ -423,7 +423,8 @@
           "is_correct": false,
           "explanation": ""
         }
-      ]
+      ],
+      "diagram_path": "computer-applications/2026/1-ix.png"
     },
     {
       "question_number": "1(x)",
@@ -800,7 +801,8 @@
           "is_correct": false,
           "explanation": ""
         }
-      ]
+      ],
+      "diagram_path": "computer-applications/2026/1-xvii.png"
     },
     {
       "question_number": "1(xviii)",

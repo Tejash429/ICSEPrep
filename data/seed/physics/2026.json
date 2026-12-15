@@ -196,7 +196,8 @@
           "is_correct": false,
           "explanation": "This would be $_B\\mu_A$."
         }
-      ]
+      ],
+      "diagram_path": "physics/2026/1-iv.png"
     },
     {
       "question_number": "1(v)",
@@ -436,7 +437,8 @@
           "is_correct": false,
           "explanation": "In series with $L_3$."
         }
-      ]
+      ],
+      "diagram_path": "physics/2026/1-ix.png"
     },
     {
       "question_number": "1(x)",
@@ -627,7 +629,8 @@
           "is_correct": false,
           "explanation": "Compass 1 is correct."
         }
-      ]
+      ],
+      "diagram_path": "physics/2026/1-xiii.png"
     },
     {
       "question_number": "1(xiv)",
@@ -825,7 +828,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2026/3-i.png"
     },
     {
       "question_number": "3(ii)",
@@ -983,7 +987,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "In the position of minimum deviation, the ray inside the prism is parallel to the base (for an equilateral prism)."
+      "examiner_trap_note": "In the position of minimum deviation, the ray inside the prism is parallel to the base (for an equilateral prism).",
+      "diagram_path": "physics/2026/3-vii.png"
     },
     {
       "question_number": "4(i)",
@@ -1069,7 +1074,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Check the angle of incidence at the slanted face carefully using geometry."
+      "examiner_trap_note": "Check the angle of incidence at the slanted face carefully using geometry.",
+      "diagram_path": "physics/2026/4-iii.png"
     },
     {
       "question_number": "5(i)",
@@ -1168,7 +1174,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2026/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1198,7 +1205,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Clockwise moments are taken as negative, anticlockwise as positive."
+      "examiner_trap_note": "Clockwise moments are taken as negative, anticlockwise as positive.",
+      "diagram_path": "physics/2026/6-i.png"
     },
     {
       "question_number": "6(ii)",
@@ -1228,7 +1236,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "In Case 1, if the force is always towards the center (tension), work is zero. If the force $F$ is constant in direction, the calculation changes, but usually, these problems imply centripetal force."
+      "examiner_trap_note": "In Case 1, if the force is always towards the center (tension), work is zero. If the force $F$ is constant in direction, the calculation changes, but usually, these problems imply centripetal force.",
+      "diagram_path": "physics/2026/6-ii.png"
     },
     {
       "question_number": "6(iii)",
@@ -1350,7 +1359,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "For (a)2, the question asks for the time B hears the *gunshot* (direct sound), not the echo of A's shot."
+      "examiner_trap_note": "For (a)2, the question asks for the time B hears the *gunshot* (direct sound), not the echo of A's shot.",
+      "diagram_path": "physics/2026/7-iii.png"
     },
     {
       "question_number": "8(i)",
@@ -1380,7 +1390,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2026/8-i.png"
     },
     {
       "question_number": "8(ii)",
@@ -1410,7 +1421,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Appliances still work if Live and Neutral are swapped because it's AC, but it is extremely dangerous."
+      "examiner_trap_note": "Appliances still work if Live and Neutral are swapped because it's AC, but it is extremely dangerous.",
+      "diagram_path": "physics/2026/8-ii.png"
     },
     {
       "question_number": "8(iii)",
@@ -1436,7 +1448,8 @@
           "marks": 2
         }
       ],
-      "examiner_trap_note": "When the switch is closed, the junction points are at the same potential, effectively putting the first two resistors in parallel and the last two in parallel."
+      "examiner_trap_note": "When the switch is closed, the junction points are at the same potential, effectively putting the first two resistors in parallel and the last two in parallel.",
+      "diagram_path": "physics/2026/8-iii.png"
     },
     {
       "question_number": "9(i)",
@@ -1492,7 +1505,8 @@
           "marks": 1.5
         }
       ],
-      "examiner_trap_note": "Induced EMF depends on the *relative* motion between the coil and the magnet."
+      "examiner_trap_note": "Induced EMF depends on the *relative* motion between the coil and the magnet.",
+      "diagram_path": "physics/2026/9-ii.png"
     },
     {
       "question_number": "9(iii)",

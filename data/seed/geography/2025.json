@@ -162,7 +162,8 @@
         }
       ],
       "examiner_trap_note": "Use appropriate symbols (dots for cities, lines for rivers, shading for plateaus). Ensure the Standard Meridian is a straight line passing through Mirzapur.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2025/2.png"
     },
     {
       "question_number": "3(i)",
@@ -306,7 +307,8 @@
           "is_correct": false,
           "explanation": null
         }
-      ]
+      ],
+      "diagram_path": "geography/2025/3-iii.png"
     },
     {
       "question_number": "3(iv)",
@@ -721,7 +723,8 @@
         }
       ],
       "examiner_trap_note": "Observe the arrow direction carefully: Figure A arrows come from the Indian Ocean; Figure B arrows come from the landmass.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2025/4-iii.png"
     },
     {
       "question_number": "4(iv)",
@@ -1185,7 +1188,8 @@
         }
       ],
       "examiner_trap_note": "The diagram shows a dam with spillway gates and a reservoir, which are clear indicators of a hydroelectric plant.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "geography/2025/8-iv.png"
     },
     {
       "question_number": "9(i)",

@@ -144,7 +144,8 @@
           "is_correct": false,
           "explanation": "Incorrect."
         }
-      ]
+      ],
+      "diagram_path": "physics/2024/1-iii.png"
     },
     {
       "question_number": "1(iv)",
@@ -433,7 +434,8 @@
           "is_correct": false,
           "explanation": "Incorrect."
         }
-      ]
+      ],
+      "diagram_path": "physics/2024/1-ix.png"
     },
     {
       "question_number": "1(x)",
@@ -674,7 +676,8 @@
           "is_correct": true,
           "explanation": "Correct. $Q/\\Delta T = C$, which is heat capacity."
         }
-      ]
+      ],
+      "diagram_path": "physics/2024/1-xiv.png"
     },
     {
       "question_number": "1(xv)",
@@ -722,7 +725,8 @@
           "is_correct": false,
           "explanation": "Incorrect."
         }
-      ]
+      ],
+      "diagram_path": "physics/2024/1-xv.png"
     },
     {
       "question_number": "2(i)(a)",
@@ -772,7 +776,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/2-i-b.png"
     },
     {
       "question_number": "2(ii)",
@@ -828,7 +833,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/2-iii.png"
     },
     {
       "question_number": "2(iv)",
@@ -1174,7 +1180,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/4-iii.png"
     },
     {
       "question_number": "5(i)",
@@ -1268,7 +1275,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1331,7 +1339,8 @@
         }
       ],
       "examiner_trap_note": "Students often confuse conservation of mechanical energy with conservation of total energy. Total energy is conserved in both, but mechanical energy is conserved only in frictionless paths.",
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/6-ii.png"
     },
     {
       "question_number": "6(iii)",
@@ -1364,7 +1373,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/6-iii.png"
     },
     {
       "question_number": "7(i)",
@@ -1396,7 +1406,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/7-i.png"
     },
     {
       "question_number": "7(ii)",
@@ -1464,7 +1475,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/7-iii.png"
     },
     {
       "question_number": "8(i)",
@@ -1528,7 +1540,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/8-ii.png"
     },
     {
       "question_number": "8(iii)",
@@ -1564,7 +1577,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/8-iii.png"
     },
     {
       "question_number": "9(i)",
@@ -1665,7 +1679,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2024/9-iii.png"
     }
   ]
 }

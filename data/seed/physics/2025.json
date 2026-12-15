@@ -574,7 +574,8 @@
           "is_correct": true,
           "explanation": "In circuit Y, the same current flows through both resistors (series). In circuit Z, they are connected across the same potential difference (parallel)."
         }
-      ]
+      ],
+      "diagram_path": "physics/2025/1-xii.png"
     },
     {
       "question_number": "1(xiii)",
@@ -718,7 +719,8 @@
           "is_correct": false,
           "explanation": "Incorrect."
         }
-      ]
+      ],
+      "diagram_path": "physics/2025/1-xv.png"
     },
     {
       "question_number": "2(i)(a)",
@@ -873,7 +875,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/2-ii.png"
     },
     {
       "question_number": "2(iii)",
@@ -900,7 +903,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/2-iii.png"
     },
     {
       "question_number": "3(i)",
@@ -1031,7 +1035,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/3-v.png"
     },
     {
       "question_number": "3(vi)",
@@ -1088,7 +1093,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/3-vii.png"
     },
     {
       "question_number": "4(i)",
@@ -1118,7 +1124,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/4-i.png"
     },
     {
       "question_number": "4(ii)",
@@ -1152,7 +1159,8 @@
           "marks": 0.5
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/4-ii.png"
     },
     {
       "question_number": "4(iii)",
@@ -1239,7 +1247,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/5-ii.png"
     },
     {
       "question_number": "5(iii)",
@@ -1333,7 +1342,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/6-ii.png"
     },
     {
       "question_number": "6(iii)",
@@ -1364,7 +1374,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/6-iii.png"
     },
     {
       "question_number": "7(i)",
@@ -1458,7 +1469,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/7-iii.png"
     },
     {
       "question_number": "8(i)",
@@ -1489,7 +1501,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/8-i.png"
     },
     {
       "question_number": "8(ii)",
@@ -1519,7 +1532,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/8-ii.png"
     },
     {
       "question_number": "8(iii)",
@@ -1550,7 +1564,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/8-iii.png"
     },
     {
       "question_number": "9(i)",
@@ -1645,7 +1660,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2025/9-iii.png"
     }
   ]
 }

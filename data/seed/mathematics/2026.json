@@ -332,7 +332,8 @@
           "is_correct": false,
           "explanation": "Inverted ratio."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2026/1-vii.png"
     },
     {
       "question_number": "1 (viii)",
@@ -380,7 +381,8 @@
           "is_correct": true,
           "explanation": "Angle at centre is twice the angle at circumference."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2026/1-viii.png"
     },
     {
       "question_number": "1 (ix)",
@@ -619,7 +621,8 @@
           "is_correct": false,
           "explanation": "Incorrect."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2026/1-xiii.png"
     },
     {
       "question_number": "1 (xiv)",
@@ -809,7 +812,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/2-iii.png"
     },
     {
       "question_number": "3 (i)",
@@ -867,7 +871,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/3-ii.png"
     },
     {
       "question_number": "3 (iii)",
@@ -995,7 +1000,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/4-iii.png"
     },
     {
       "question_number": "5 (i)",
@@ -1026,7 +1032,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/5-i.png"
     },
     {
       "question_number": "5 (ii)",
@@ -1211,7 +1218,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/7-i.png"
     },
     {
       "question_number": "7 (ii)",
@@ -1403,7 +1411,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/9-ii.png"
     },
     {
       "question_number": "9 (iii)",
@@ -1434,7 +1443,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/9-iii.png"
     },
     {
       "question_number": "10 (i)",
@@ -1530,7 +1540,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2026/10-iii.png"
     }
   ]
 }

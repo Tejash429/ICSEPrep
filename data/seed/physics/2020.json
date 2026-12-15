@@ -108,7 +108,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/1-d.png"
     },
     {
       "question_number": "1(e)",
@@ -214,7 +215,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/2-c.png"
     },
     {
       "question_number": "2(d)",
@@ -430,7 +432,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/4-a.png"
     },
     {
       "question_number": "4(b)",
@@ -539,7 +542,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/4-e.png"
     },
     {
       "question_number": "5(a)",
@@ -571,7 +575,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/5-a.png"
     },
     {
       "question_number": "5(b)",
@@ -665,7 +670,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/6-a.png"
     },
     {
       "question_number": "6(b)",
@@ -696,7 +702,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/6-b.png"
     },
     {
       "question_number": "6(c)",
@@ -846,7 +853,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/8-a.png"
     },
     {
       "question_number": "8(b)",
@@ -910,7 +918,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/8-c.png"
     },
     {
       "question_number": "9(a)",
@@ -969,7 +978,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2020/9-b.png"
     },
     {
       "question_number": "9(c)",

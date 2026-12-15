@@ -391,7 +391,8 @@
           "is_correct": false,
           "explanation": ""
         }
-      ]
+      ],
+      "diagram_path": "chemistry/2025/1-viii.png"
     },
     {
       "question_number": "1(ix)",
@@ -752,7 +753,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/2-i-a.png"
     },
     {
       "question_number": "2(i)(b)",
@@ -775,7 +777,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/2-i-b.png"
     },
     {
       "question_number": "2(i)(c)",
@@ -798,7 +801,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/2-i-c.png"
     },
     {
       "question_number": "2(i)(d)",
@@ -821,7 +825,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/2-i-d.png"
     },
     {
       "question_number": "2(i)(e)",
@@ -844,7 +849,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/2-i-e.png"
     },
     {
       "question_number": "2(ii)(a)",
@@ -1143,7 +1149,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/2-v-b.png"
     },
     {
       "question_number": "3(i)",
@@ -1385,7 +1392,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/4-iv.png"
     },
     {
       "question_number": "5(i)",
@@ -1505,7 +1513,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/5-iv.png"
     },
     {
       "question_number": "6(i)",
@@ -1537,7 +1546,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/6-i.png"
     },
     {
       "question_number": "6(ii)",
@@ -1569,7 +1579,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "chemistry/2025/6-ii.png"
     },
     {
       "question_number": "6(iii)",

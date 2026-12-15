@@ -27,7 +27,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/1-a.png"
     },
     {
       "question_number": "1(b)",
@@ -268,7 +269,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/2-e.png"
     },
     {
       "question_number": "3(a)",
@@ -431,7 +433,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/4-a.png"
     },
     {
       "question_number": "4(b)",
@@ -485,7 +488,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/4-c.png"
     },
     {
       "question_number": "4(d)",
@@ -601,7 +605,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/5-b.png"
     },
     {
       "question_number": "5(c)",
@@ -637,7 +642,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/5-c.png"
     },
     {
       "question_number": "6(a)",
@@ -824,7 +830,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/7-c.png"
     },
     {
       "question_number": "8(a)",
@@ -884,7 +891,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/8-b.png"
     },
     {
       "question_number": "8(c)",
@@ -920,7 +928,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/8-c.png"
     },
     {
       "question_number": "9(a)",
@@ -1109,7 +1118,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "physics/2019/10-c.png"
     }
   ]
 }

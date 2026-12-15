@@ -288,7 +288,8 @@
           "is_correct": false,
           "explanation": "Z is methane (saturated)."
         }
-      ]
+      ],
+      "diagram_path": "chemistry/2026/1-vi.png"
     },
     {
       "question_number": "1(vii)",
@@ -740,7 +741,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2026/2-i-a.png"
     },
     {
       "question_number": "2(i)(b)",
@@ -1470,7 +1472,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2026/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1694,7 +1697,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2026/7-iv.png"
     },
     {
       "question_number": "8(i)",
@@ -1806,7 +1810,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2026/8-iv.png"
     }
   ]
 }

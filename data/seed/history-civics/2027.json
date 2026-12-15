@@ -96,7 +96,8 @@
           "is_correct": false,
           "explanation": "The Prime Minister is the head of the executive, not the legislative body that amends the constitution."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2027/1-ii.png"
     },
     {
       "question_number": "1(iii)",
@@ -192,7 +193,8 @@
           "is_correct": true,
           "explanation": "The jigsaw puzzle represents collective responsibility where the Council of Ministers works as a single unit."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2027/1-iv.png"
     },
     {
       "question_number": "1(v)",
@@ -531,7 +533,8 @@
           "is_correct": false,
           "explanation": "UNDP focuses on global development and poverty reduction."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2027/1-xi.png"
     },
     {
       "question_number": "1(xii)",
@@ -675,7 +678,8 @@
           "is_correct": false,
           "explanation": "Britain (UK) is a permanent member with Veto power."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2027/1-xiv.png"
     },
     {
       "question_number": "1(xv)",
@@ -771,7 +775,8 @@
           "is_correct": false,
           "explanation": "Nehru was not the founder of the Forward Bloc."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2027/1-xvi.png"
     },
     {
       "question_number": "2(i)",
@@ -888,7 +893,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "history-civics/2027/2-v.png"
     },
     {
       "question_number": "2(vi)",
@@ -1389,7 +1395,8 @@
           "marks": 2
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "history-civics/2027/9-i.png"
     },
     {
       "question_number": "9(ii)",

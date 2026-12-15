@@ -371,7 +371,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2019/1-f.png"
     },
     {
       "question_number": "1(g)",
@@ -459,7 +460,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2019/2-b.png"
     },
     {
       "question_number": "2(c)",
@@ -481,7 +483,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Ensure you use the letters provided in the table extract, not the actual chemical symbols of the elements."
+      "examiner_trap_note": "Ensure you use the letters provided in the table extract, not the actual chemical symbols of the elements.",
+      "diagram_path": "chemistry/2019/2-c.png"
     },
     {
       "question_number": "3(a)",
@@ -680,7 +683,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2019/5-c.png"
     },
     {
       "question_number": "6(a)",
@@ -807,7 +811,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Reaction C represents the thermal dissociation of ammonium chloride."
+      "examiner_trap_note": "Reaction C represents the thermal dissociation of ammonium chloride.",
+      "diagram_path": "chemistry/2019/7-b.png"
     },
     {
       "question_number": "7(c)",
@@ -830,7 +835,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "In (ii) and (iv), ensure the catalyst (Iron for Haber, Vanadium pentoxide for Contact) is mentioned along with the balanced reversible equation."
+      "examiner_trap_note": "In (ii) and (iv), ensure the catalyst (Iron for Haber, Vanadium pentoxide for Contact) is mentioned along with the balanced reversible equation.",
+      "diagram_path": "chemistry/2019/7-c.png"
     }
   ]
 }

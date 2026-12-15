@@ -48,7 +48,8 @@
           "is_correct": false,
           "explanation": "Polygon is a class."
         }
-      ]
+      ],
+      "diagram_path": "computer-applications/2024/1-i.png"
     },
     {
       "question_number": "1 (ii)",

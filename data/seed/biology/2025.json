@@ -625,7 +625,8 @@
           "is_correct": false,
           "explanation": ""
         }
-      ]
+      ],
+      "diagram_path": "biology/2025/1-xiii.png"
     },
     {
       "question_number": "1(xiv)",
@@ -720,7 +721,8 @@
           "is_correct": false,
           "explanation": ""
         }
-      ]
+      ],
+      "diagram_path": "biology/2025/1-xv.png"
     },
     {
       "question_number": "2(i)",
@@ -797,7 +799,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/2-ii.png"
     },
     {
       "question_number": "2(iii)",
@@ -912,7 +915,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/2-v.png"
     },
     {
       "question_number": "3(i)",
@@ -962,7 +966,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/3-ii.png"
     },
     {
       "question_number": "3(iii)",
@@ -1119,7 +1124,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/4-iii.png"
     },
     {
       "question_number": "4(iv)",
@@ -1173,7 +1179,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/4-v.png"
     },
     {
       "question_number": "5(i)",
@@ -1276,7 +1283,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/5-iv.png"
     },
     {
       "question_number": "5(v)",
@@ -1410,7 +1418,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/6-iv.png"
     },
     {
       "question_number": "6(v)",
@@ -1441,7 +1450,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/6-v.png"
     },
     {
       "question_number": "7(i)",
@@ -1489,7 +1499,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/7-ii.png"
     },
     {
       "question_number": "7(iii)",
@@ -1569,7 +1580,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/7-v.png"
     },
     {
       "question_number": "8(i)",
@@ -1694,7 +1706,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "biology/2025/8-v.png"
     }
   ]
 }

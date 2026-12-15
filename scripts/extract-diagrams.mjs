@@ -8,11 +8,11 @@
  *
  * Usage:
  *   node scripts/extract-diagrams.mjs <subject-slug> <year> <pdf-path> [--upload]
- *   node scripts/extract-diagrams.mjs --all [--upload]
+ *   node scripts/extract-diagrams.mjs --all [--subject <slug>] [--upload]
  *
  * Example:
  *   node scripts/extract-diagrams.mjs physics 2025 ./pdfs/physics/2025.pdf --upload
- *   node scripts/extract-diagrams.mjs --all --upload
+ *   node scripts/extract-diagrams.mjs --all --subject biology --upload
  */
 
 import fs from 'node:fs/promises';
@@ -44,36 +44,29 @@ function sanitizeFilename(qNum) {
     .replace(/^-+|-+$/g, '');
 }
 
-async function renderPdfPages(pdfPath, scale = 2.0) {
+async function renderSpecificPdfPages(pdfPath, pageNumbers, scale = 2.0) {
   const pdfjsLib = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const bytes = new Uint8Array(await fs.readFile(pdfPath));
   const pdf = await pdfjsLib.getDocument({ data: bytes, useSystemFont: true }).promise;
 
-  const pages = [];
-  for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+  const pageMap = new Map();
+  for (const pageNum of pageNumbers) {
+    if (pageNum < 1 || pageNum > pdf.numPages || pageMap.has(pageNum)) continue;
     const page = await pdf.getPage(pageNum);
     const viewport = page.getViewport({ scale });
     const canvas = createCanvas(Math.ceil(viewport.width), Math.ceil(viewport.height));
     const context = canvas.getContext('2d');
 
-    // Fill white background so transparent PDFs don't turn black
     context.fillStyle = '#ffffff';
     context.fillRect(0, 0, canvas.width, canvas.height);
 
     await page.render({ canvas, canvasContext: context, viewport }).promise;
-    const pngBuffer = canvas.toBuffer('image/png');
-    pages.push({
-      pageNum,
-      width: canvas.width,
-      height: canvas.height,
-      canvas,
-      base64: pngBuffer.toString('base64'),
-    });
+    pageMap.set(pageNum, canvas);
   }
-  return pages;
+  return pageMap;
 }
 
-async function detectDiagramBoxes(apiKey, pages, diagramQuestions) {
+async function detectDiagramBoxes(apiKey, pdfPath, diagramQuestions) {
   const questionList = diagramQuestions
     .map(
       (q) =>
@@ -81,8 +74,7 @@ async function detectDiagramBoxes(apiKey, pages, diagramQuestions) {
     )
     .join('\n');
 
-  const prompt = `You are locating diagrams/figures in an ICSE Class 10 exam paper.
-The pages below are numbered 1 to ${pages.length} in order.
+  const prompt = `You are locating diagrams/figures in this ICSE Class 10 exam paper PDF.
 
 Find the diagram/figure for each of these questions:
 ${questionList}
@@ -90,51 +82,78 @@ ${questionList}
 Rules:
 - Return ONLY valid JSON matching:
   { "diagrams": [ { "question_number": string, "page": number, "box_2d": [ymin, xmin, ymax, xmax] } ] }
-- "page" is the 1-based page number.
+- "page" is the 1-based page number in the PDF.
 - "box_2d" uses normalized 0..1000 coordinates [ymin, xmin, ymax, xmax] tightly enclosing ONLY the diagram/figure and its labels (exclude surrounding question prose).
 - If a question has no visible diagram on any page, omit it.`;
 
-  const parts = [{ text: prompt }];
-  for (const p of pages) {
-    parts.push({ text: `--- Page ${p.pageNum} ---` });
-    parts.push({ inlineData: { mimeType: 'image/png', data: p.base64 } });
-  }
+  const pdfBytes = await fs.readFile(pdfPath);
+  const parts = [
+    { text: prompt },
+    { inlineData: { mimeType: 'application/pdf', data: pdfBytes.toString('base64') } },
+  ];
 
-  const models = ['gemini-2.5-flash', 'gemini-2.5-pro'];
+  const models = [
+    'gemini-3.5-flash-lite',
+    'gemini-3.1-flash-lite',
+    'gemini-3.5-flash',
+    'gemini-3.6-flash',
+    'gemini-3.7-flash',
+    'gemini-pro-latest',
+  ];
   let lastError = null;
 
   for (const model of models) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts }],
-        generationConfig: {
-          temperature: 0.1,
-          responseMimeType: 'application/json',
-        },
-      }),
-    });
+    for (let attempt = 0; attempt < 2; attempt++) {
+      let res;
+      try {
+        res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ role: 'user', parts }],
+            generationConfig: {
+              temperature: 0.1,
+              responseMimeType: 'application/json',
+            },
+          }),
+          signal: AbortSignal.timeout(120_000),
+        });
+      } catch (err) {
+        lastError = err;
+        console.warn(`Gemini (${model}) failed/timed out: ${err.message}`);
+        break;
+      }
 
-    if (!res.ok) {
-      lastError = new Error(`Gemini (${model}) ${res.status}: ${await res.text()}`);
-      continue;
+      if (!res.ok) {
+        const errText = await res.text();
+        lastError = new Error(`Gemini (${model}) ${res.status}: ${errText}`);
+        if (res.status === 503 && attempt === 0) {
+          console.warn(`Gemini (${model}) 503, retrying in 4s...`);
+          await new Promise((r) => setTimeout(r, 4000));
+          continue;
+        }
+        console.warn(lastError.message);
+        break;
+      }
+
+      const payload = await res.json();
+      const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!rawText) {
+        lastError = new Error(`Empty Gemini response (${model})`);
+        break;
+      }
+
+      const cleaned = rawText
+        .replace(/^```json\s*/i, '')
+        .replace(/^```\s*/i, '')
+        .replace(/```$/i, '')
+        .trim();
+      const parsed = JSON.parse(cleaned);
+      const list = Array.isArray(parsed) ? parsed : (parsed.diagrams ?? []);
+      console.log(`Gemini (${model}) returned ${list.length} diagram detection(s).`);
+      return list;
     }
-
-    const payload = await res.json();
-    const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (!rawText) {
-      lastError = new Error(`Empty Gemini response (${model})`);
-      continue;
-    }
-
-    const cleaned = rawText
-      .replace(/^```json\s*/i, '')
-      .replace(/^```\s*/i, '')
-      .replace(/```$/i, '')
-      .trim();
-    return JSON.parse(cleaned).diagrams ?? [];
   }
 
   throw lastError ?? new Error('Gemini diagram detection failed.');
@@ -175,19 +194,18 @@ async function processPaper({
   const seedRaw = await fs.readFile(seedPath, 'utf8');
   const seedData = JSON.parse(seedRaw);
 
-  const diagramQuestions = (seedData.questions ?? []).filter((q) => q.has_diagram);
+  const diagramQuestions = (seedData.questions ?? []).filter(
+    (q) => q.has_diagram && !q.diagram_path
+  );
   if (diagramQuestions.length === 0) {
-    console.log(`[${subjectSlug} ${year}] No has_diagram: true questions, skipping.`);
+    console.log(`[${subjectSlug} ${year}] No pending diagram questions, skipping.`);
     return 0;
   }
 
-  console.log(`[${subjectSlug} ${year}] Rendering ${pdfPath}...`);
-  const pages = await renderPdfPages(pdfPath);
-  console.log(
-    `[${subjectSlug} ${year}] Rendered ${pages.length} pages. Detecting ${diagramQuestions.length} diagrams...`
-  );
-
-  const detections = await detectDiagramBoxes(apiKey, pages, diagramQuestions);
+  console.log(`[${subjectSlug} ${year}] Detecting ${diagramQuestions.length} diagrams from ${path.basename(pdfPath)}...`);
+  const detections = await detectDiagramBoxes(apiKey, pdfPath, diagramQuestions);
+  const neededPages = [...new Set(detections.map((d) => Number(d.page)).filter((n) => n > 0))];
+  const pageMap = await renderSpecificPdfPages(pdfPath, neededPages);
   const outDir = path.resolve('diagrams', subjectSlug, String(year));
   await fs.mkdir(outDir, { recursive: true });
 
@@ -211,12 +229,20 @@ async function processPaper({
 
   let savedCount = 0;
   for (const det of detections) {
-    const pageObj = pages.find((p) => p.pageNum === det.page);
-    if (!pageObj || !Array.isArray(det.box_2d) || det.box_2d.length !== 4) continue;
+    const pageNum = Number(det.page);
+    const pageCanvas = pageMap.get(pageNum);
+    let box = det.box_2d ?? det.bbox ?? det.bounding_box;
+    if (Array.isArray(box) && Array.isArray(box[0])) {
+      box = box[0];
+    }
+    if (!pageCanvas || !Array.isArray(box) || box.length !== 4) {
+      console.warn(`[${subjectSlug} ${year}] Skipping invalid detection:`, JSON.stringify(det));
+      continue;
+    }
 
     const fileName = `${sanitizeFilename(det.question_number)}.png`;
     const storagePath = `${subjectSlug}/${year}/${fileName}`;
-    const pngBuffer = cropCanvas(pageObj.canvas, det.box_2d);
+    const pngBuffer = cropCanvas(pageCanvas, box.map(Number));
     await fs.writeFile(path.join(outDir, fileName), pngBuffer);
 
     const qEntry = seedData.questions.find((q) => q.question_number === det.question_number);
@@ -273,7 +299,11 @@ async function main() {
   const args = process.argv.slice(2);
   const shouldUpload = args.includes('--upload');
   const runAll = args.includes('--all');
-  const positional = args.filter((a) => !a.startsWith('--'));
+  const subjectIdx = args.indexOf('--subject');
+  const onlySubject = subjectIdx !== -1 ? args[subjectIdx + 1] : null;
+  const positional = args.filter(
+    (a, i) => !a.startsWith('--') && (subjectIdx === -1 || i !== subjectIdx + 1)
+  );
 
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
@@ -299,6 +329,7 @@ async function main() {
     for (const dir of subjectDirs) {
       if (!dir.isDirectory()) continue;
       const subjectSlug = dir.name;
+      if (onlySubject && subjectSlug !== onlySubject) continue;
       const files = await fs.readdir(path.join(seedRoot, subjectSlug));
 
       for (const file of files) {
@@ -312,15 +343,19 @@ async function main() {
           continue;
         }
         const seedPath = path.join(seedRoot, subjectSlug, file);
-        totalSaved += await processPaper({
-          subjectSlug,
-          year,
-          pdfPath,
-          seedPath,
-          apiKey,
-          shouldUpload,
-          supabase,
-        });
+        try {
+          totalSaved += await processPaper({
+            subjectSlug,
+            year,
+            pdfPath,
+            seedPath,
+            apiKey,
+            shouldUpload,
+            supabase,
+          });
+        } catch (err) {
+          console.error(`[${subjectSlug} ${year}] Failed: ${err.message}`);
+        }
       }
     }
 

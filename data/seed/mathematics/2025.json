@@ -287,7 +287,8 @@
           "is_correct": false,
           "explanation": "Incorrect."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2025/1-vi.png"
     },
     {
       "question_number": "1(vii)",
@@ -527,7 +528,8 @@
           "is_correct": false,
           "explanation": "Incorrect ratio calculation."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2025/1-xi.png"
     },
     {
       "question_number": "1(xii)",
@@ -826,7 +828,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/2-iii.png"
     },
     {
       "question_number": "3(i)",
@@ -934,7 +937,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/3-iii.png"
     },
     {
       "question_number": "4(i)",
@@ -1121,7 +1125,8 @@
         }
       ],
       "examiner_trap_note": "Students often confuse curved surface area with total surface area of individual components.",
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1196,7 +1201,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/6-ii.png"
     },
     {
       "question_number": "7(i)",
@@ -1259,7 +1265,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/7-ii.png"
     },
     {
       "question_number": "7(iii)",
@@ -1419,7 +1426,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/9-i.png"
     },
     {
       "question_number": "9(ii)",
@@ -1488,7 +1496,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/9-iii.png"
     },
     {
       "question_number": "10(i)",
@@ -1547,7 +1556,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/10-ii.png"
     },
     {
       "question_number": "10(iii)",
@@ -1584,7 +1594,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2025/10-iii.png"
     }
   ]
 }

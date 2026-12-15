@@ -97,7 +97,8 @@
         }
       ],
       "examiner_trap_note": "Students often forget to consider the case where chords are on the same side of the centre, though opposite sides is standard.",
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2017/1c.png"
     },
     {
       "question_number": "2a",
@@ -357,7 +358,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2017/4b.png"
     },
     {
       "question_number": "4c",
@@ -721,7 +723,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2017/8b.png"
     },
     {
       "question_number": "8c",
@@ -783,7 +786,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2017/9a.png"
     },
     {
       "question_number": "9b",
@@ -914,7 +918,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2017/10b.png"
     },
     {
       "question_number": "11a",
@@ -981,7 +986,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": []
+      "mcq_options": [],
+      "diagram_path": "mathematics/2017/11b.png"
     },
     {
       "question_number": "11c",

@@ -526,7 +526,8 @@
           "is_correct": false,
           "explanation": "Incorrect calculation."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2027/1-xi.png"
     },
     {
       "question_number": "1(xii)",
@@ -923,7 +924,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2027/3-iii.png"
     },
     {
       "question_number": "4(i)",
@@ -1111,7 +1113,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2027/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1171,7 +1174,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2027/6-ii.png"
     },
     {
       "question_number": "6(iii)",
@@ -1262,7 +1266,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2027/7-ii.png"
     },
     {
       "question_number": "7(iii)",
@@ -1355,7 +1360,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Reject the value x = 19 because it exceeds the dimensions of the rectangle."
+      "examiner_trap_note": "Reject the value x = 19 because it exceeds the dimensions of the rectangle.",
+      "diagram_path": "mathematics/2027/8-ii.png"
     },
     {
       "question_number": "8(iii)",
@@ -1391,7 +1397,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2027/8-iii.png"
     },
     {
       "question_number": "9(i)",
@@ -1519,7 +1526,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2027/10-ii.png"
     },
     {
       "question_number": "10(iii)",

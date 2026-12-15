@@ -287,7 +287,8 @@
           "is_correct": true,
           "explanation": "Ray Y has a larger angle of incidence than Ray X ($47^\\circ$)."
         }
-      ]
+      ],
+      "diagram_path": "physics/2027/1-vi.png"
     },
     {
       "question_number": "1(vii)",
@@ -622,7 +623,8 @@
           "is_correct": false,
           "explanation": null
         }
-      ]
+      ],
+      "diagram_path": "physics/2027/1-xiii.png"
     },
     {
       "question_number": "1(xiv)",
@@ -717,7 +719,8 @@
           "is_correct": false,
           "explanation": null
         }
-      ]
+      ],
+      "diagram_path": "physics/2027/1-xv.png"
     },
     {
       "question_number": "2(i)",
@@ -798,7 +801,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/2-iii.png"
     },
     {
       "question_number": "3(i)",
@@ -825,7 +829,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/3-i.png"
     },
     {
       "question_number": "3(ii)",
@@ -852,7 +857,8 @@
         }
       ],
       "examiner_trap_note": "Ensure power is converted from Watts to kiloWatts to match the kWh unit.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/3-ii.png"
     },
     {
       "question_number": "3(iii)",
@@ -878,7 +884,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/3-iii.png"
     },
     {
       "question_number": "3(iv)",
@@ -905,7 +912,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/3-iv.png"
     },
     {
       "question_number": "3(v)",
@@ -1022,7 +1030,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/4-i.png"
     },
     {
       "question_number": "4(ii)",
@@ -1049,7 +1058,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/4-ii.png"
     },
     {
       "question_number": "4(iii)",
@@ -1115,7 +1125,8 @@
         }
       ],
       "examiner_trap_note": "Arrows on rays are mandatory for full marks.",
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/5-i.png"
     },
     {
       "question_number": "5(ii)",
@@ -1146,7 +1157,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/5-ii.png"
     },
     {
       "question_number": "5(iii)",
@@ -1207,7 +1219,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/6-i.png"
     },
     {
       "question_number": "6(ii)",
@@ -1295,7 +1308,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/7-i.png"
     },
     {
       "question_number": "7(ii)",
@@ -1325,7 +1339,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/7-ii.png"
     },
     {
       "question_number": "7(iii)",
@@ -1387,7 +1402,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/8-i.png"
     },
     {
       "question_number": "8(ii)",
@@ -1418,7 +1434,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/8-ii.png"
     },
     {
       "question_number": "8(iii)",
@@ -1515,7 +1532,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/9-ii.png"
     },
     {
       "question_number": "9(iii)",
@@ -1547,7 +1565,8 @@
         }
       ],
       "examiner_trap_note": null,
-      "mcq_options": null
+      "mcq_options": null,
+      "diagram_path": "physics/2027/9-iii.png"
     }
   ]
 }

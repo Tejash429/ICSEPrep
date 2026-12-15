@@ -574,7 +574,8 @@
           "is_correct": true,
           "explanation": "Calculated using properties of isosceles triangles and parallel lines."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2024/1-xii.png"
     },
     {
       "question_number": "1(xiii)",
@@ -670,7 +671,8 @@
           "is_correct": false,
           "explanation": "Incorrect calculation."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2024/1-xiv.png"
     },
     {
       "question_number": "1(xv)",
@@ -718,7 +720,8 @@
           "is_correct": false,
           "explanation": "Incorrect similarity pair."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2024/1-xv.png"
     },
     {
       "question_number": "2(i)",
@@ -783,7 +786,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Forgetting to add the area of the two new rectangular faces created by the vertical cut is a common error."
+      "examiner_trap_note": "Forgetting to add the area of the two new rectangular faces created by the vertical cut is a common error.",
+      "diagram_path": "mathematics/2024/2-ii.png"
     },
     {
       "question_number": "2(iii)",
@@ -882,7 +886,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/3-ii.png"
     },
     {
       "question_number": "3(iii)",
@@ -1044,7 +1049,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/5-i.png"
     },
     {
       "question_number": "5(ii)",
@@ -1074,7 +1080,8 @@
           "marks": 2
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/5-ii.png"
     },
     {
       "question_number": "6(i)",
@@ -1168,7 +1175,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/6-iii.png"
     },
     {
       "question_number": "7(i)",
@@ -1199,7 +1207,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/7-i.png"
     },
     {
       "question_number": "7(ii)",
@@ -1264,7 +1273,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/7-iii.png"
     },
     {
       "question_number": "8(i)",
@@ -1358,7 +1368,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/8-iii.png"
     },
     {
       "question_number": "9(i)",
@@ -1387,7 +1398,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2024/9-i.png"
     },
     {
       "question_number": "9(ii)",

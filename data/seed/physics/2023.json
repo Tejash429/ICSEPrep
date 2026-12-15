@@ -796,7 +796,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Students must identify that $F_1$ is perpendicular to the lever arm AB."
+      "examiner_trap_note": "Students must identify that $F_1$ is perpendicular to the lever arm AB.",
+      "diagram_path": "physics/2023/2-iii.png"
     },
     {
       "question_number": "2(iv)",
@@ -976,7 +977,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Students often confuse Left Hand Rule (force) with Right Hand Rule (induced current)."
+      "examiner_trap_note": "Students often confuse Left Hand Rule (force) with Right Hand Rule (induced current).",
+      "diagram_path": "physics/2023/3-iii.png"
     },
     {
       "question_number": "3(iv)",
@@ -1057,7 +1059,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Students must remember that 'equilateral' implies $A = 60^\\circ$."
+      "examiner_trap_note": "Students must remember that 'equilateral' implies $A = 60^\\circ$.",
+      "diagram_path": "physics/2023/4-i.png"
     },
     {
       "question_number": "4(ii)",
@@ -1087,7 +1090,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Check the geometry carefully; the angle of incidence at the second face is $60^\\circ$, not $30^\\circ$."
+      "examiner_trap_note": "Check the geometry carefully; the angle of incidence at the second face is $60^\\circ$, not $30^\\circ$.",
+      "diagram_path": "physics/2023/4-ii.png"
     },
     {
       "question_number": "4(iii)",
@@ -1117,7 +1121,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Parallel incident rays of different colors do not remain parallel after refraction in a dispersive medium."
+      "examiner_trap_note": "Parallel incident rays of different colors do not remain parallel after refraction in a dispersive medium.",
+      "diagram_path": "physics/2023/4-iii.png"
     },
     {
       "question_number": "5(i)",
@@ -1206,7 +1211,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "physics/2023/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1266,7 +1272,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "The question implies the scale is non-uniform because it balances at 40cm without external weights."
+      "examiner_trap_note": "The question implies the scale is non-uniform because it balances at 40cm without external weights.",
+      "diagram_path": "physics/2023/6-ii.png"
     },
     {
       "question_number": "6(iii)",
@@ -1484,7 +1491,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Ensure internal resistance is added to the total resistance before calculating current."
+      "examiner_trap_note": "Ensure internal resistance is added to the total resistance before calculating current.",
+      "diagram_path": "physics/2023/8-iii.png"
     },
     {
       "question_number": "9(i)",
@@ -1578,7 +1586,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Carefully observe the direction of the magnetic field lines in the diagram to determine current direction."
+      "examiner_trap_note": "Carefully observe the direction of the magnetic field lines in the diagram to determine current direction.",
+      "diagram_path": "physics/2023/9-iii.png"
     }
   ]
 }

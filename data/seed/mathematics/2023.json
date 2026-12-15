@@ -155,7 +155,8 @@
           "is_correct": true,
           "explanation": "Angle PQS = 30° (Alternate Segment Theorem). In triangle PSQ, 180 - (60 + 30) = 90°."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2023/1-iii.png"
     },
     {
       "question_number": "1(iv)",
@@ -309,7 +310,8 @@
           "is_correct": false,
           "explanation": "This is the ratio of DB:PD."
         }
-      ]
+      ],
+      "diagram_path": "mathematics/2023/1-vi.png"
     },
     {
       "question_number": "1(vii)",
@@ -849,7 +851,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Always state the geometric reason for each angle found to secure full marks."
+      "examiner_trap_note": "Always state the geometric reason for each angle found to secure full marks.",
+      "diagram_path": "mathematics/2023/2-iii.png"
     },
     {
       "question_number": "3(i)",
@@ -1052,7 +1055,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2023/4-iii.png"
     },
     {
       "question_number": "5(i)",
@@ -1143,7 +1147,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2023/5-iii.png"
     },
     {
       "question_number": "6(i)",
@@ -1230,7 +1235,8 @@
           "marks": 1.5
         }
       ],
-      "examiner_trap_note": "Ensure the ratio m1:m2 is applied to the correct coordinates (A is (x1, y1) and B is (x2, y2))."
+      "examiner_trap_note": "Ensure the ratio m1:m2 is applied to the correct coordinates (A is (x1, y1) and B is (x2, y2)).",
+      "diagram_path": "mathematics/2023/6-iii.png"
     },
     {
       "question_number": "7(i)",
@@ -1320,7 +1326,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "mathematics/2023/7-iii.png"
     },
     {
       "question_number": "8(i)",
@@ -1498,7 +1505,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": "Ensure you use the correct trigonometric ratio (tan) and round to the nearest metre as requested."
+      "examiner_trap_note": "Ensure you use the correct trigonometric ratio (tan) and round to the nearest metre as requested.",
+      "diagram_path": "mathematics/2023/9-iii.png"
     },
     {
       "question_number": "10(i)",

@@ -142,7 +142,8 @@
           "is_correct": false,
           "explanation": "This is a macro-advantage not directly shown by the handshake."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2024/1-iii.png"
     },
     {
       "question_number": "1(iv)",
@@ -764,7 +765,8 @@
           "is_correct": false,
           "explanation": "This happened in early 1939 but did not immediately start the world war."
         }
-      ]
+      ],
+      "diagram_path": "history-civics/2024/1-xvi.png"
     },
     {
       "question_number": "2(i)",
@@ -1321,7 +1323,8 @@
           "marks": 2
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "history-civics/2024/8-i.png"
     },
     {
       "question_number": "8(ii)",

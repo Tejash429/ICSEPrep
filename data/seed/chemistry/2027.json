@@ -97,7 +97,8 @@
           "is_correct": true,
           "explanation": "Direct absorption in water produces a mist of acid; hence SO3 is absorbed in conc. H2SO4 to form oleum, followed by dilution with water."
         }
-      ]
+      ],
+      "diagram_path": "chemistry/2027/1-ii.png"
     },
     {
       "question_number": "1(iii)",
@@ -241,7 +242,8 @@
           "is_correct": true,
           "explanation": "Zn + 2HCl -> ZnCl2 + H2. H2 reduces CuO to Cu."
         }
-      ]
+      ],
+      "diagram_path": "chemistry/2027/1-v.png"
     },
     {
       "question_number": "1(vi)",
@@ -677,7 +679,8 @@
           "is_correct": false,
           "explanation": ""
         }
-      ]
+      ],
+      "diagram_path": "chemistry/2027/1-xiv.png"
     },
     {
       "question_number": "1(xv)",
@@ -747,7 +750,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2027/2-i-a.png"
     },
     {
       "question_number": "2(i)(b)",
@@ -1215,7 +1219,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2027/3-iii-a.png"
     },
     {
       "question_number": "3(iii)(b)",
@@ -1793,7 +1798,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2027/6-iii-a.png"
     },
     {
       "question_number": "6(iii)(b)",
@@ -1912,7 +1918,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2027/7-ii.png"
     },
     {
       "question_number": "7(iii)(a)",
@@ -2181,7 +2188,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "chemistry/2027/8-iii-a.png"
     },
     {
       "question_number": "8(iii)(b)",

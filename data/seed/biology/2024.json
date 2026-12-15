@@ -573,7 +573,8 @@
           "is_correct": false,
           "explanation": "Incorrect division."
         }
-      ]
+      ],
+      "diagram_path": "biology/2024/1-xii.png"
     },
     {
       "question_number": "1(xiii)",
@@ -963,7 +964,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "biology/2024/2-iii.png"
     },
     {
       "question_number": "2(iv)(a)",
@@ -1208,7 +1210,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "biology/2024/3-v.png"
     },
     {
       "question_number": "4(i)",
@@ -1323,7 +1326,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "biology/2024/4-v.png"
     },
     {
       "question_number": "5(i)",
@@ -1441,7 +1445,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "biology/2024/5-v.png"
     },
     {
       "question_number": "6(i)",
@@ -1533,7 +1538,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "biology/2024/6-iv.png"
     },
     {
       "question_number": "6(v)",
@@ -1799,7 +1805,8 @@
           "marks": 1
         }
       ],
-      "examiner_trap_note": null
+      "examiner_trap_note": null,
+      "diagram_path": "biology/2024/8-v.png"
     }
   ]
 }
