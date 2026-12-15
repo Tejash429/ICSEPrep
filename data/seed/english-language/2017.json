@@ -1,0 +1,173 @@
+{
+  "subject_slug": "english-language",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 25,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Narrative",
+        "Descriptive",
+        "Argumentative"
+      ],
+      "question_markdown": "Write a composition (350 - 400 words) on any one of the following:\n(a) Write an original short story that begins with the words: “It was raining hard that night. In my hurry to get into the house, I didn’t notice the black car parked across the road. I realized something was wrong when……….”\n(b) “School days are the happiest days of our lives.” Express your views either for or against this statement.\n(c) Narrate an incident from your own experience when you helped a friend who was in trouble. Explain what happened. What did you do to make the situation better?\n(d) There has been heavy rain in your city/town. You went to school but found that it was closed because of the rain. Describe the sights and sounds near the school and narrate how you finally reached home and spent the rest of the day.\n(e) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Answers may vary based on student choice.",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Letter Writing",
+        "Formal Letter",
+        "Informal Letter"
+      ],
+      "question_markdown": "Select any one of the following:\n(a) A number of loose electric wires are hanging from a lamp post near the main gate of your school. Write a letter to the Municipal Commissioner explaining the problem, the danger it poses and suggest a quick solution.\n(b) You were a part of an organizing committee for an inter-school event which was very successful. You and the other committee members were congratulated and praised at the school assembly by the Principal. Write a letter to your grandmother telling her about the event and your feelings at being recognized and praised in front of the school.",
+      "solution_markdown": "Answers may vary based on format and student choice.",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "Give the meaning of the following words as used in the passage:\nOne word answers or short phrases will be accepted.\n(i) persisted (line 9)\n(ii) decade (line 42)\n(iii) intruder (line 48)",
+      "solution_markdown": "(i) continued firmly / lasted\n(ii) a period of ten years\n(iii) a person who enters a building or place illegally, or uninvited",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 12,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Short Answers"
+      ],
+      "question_markdown": "Answer the following questions briefly in your own words.\n(i) How did Bipin Chowdhury find time to read five books a week? [2]\n(ii) How did he get rid of visitors who stayed late? [2]\n(iii) Which sentence tells you that Bipin Babu was uncomfortable? [2]\n(iv) What strong argument did Bipin Babu give to prove that he was not in Ranchi at that time? [2]\n(v) What does Bipin Babu regret? [2]\n(vi) What are Bipin Babu’s feelings at the end of the passage? [2]",
+      "solution_markdown": "(i) He bought at least five books every Monday on his way back from work to last him through the week, and read them every night after dinner.\n(ii) He would tell them around eight o’clock that he was under doctor’s orders to have dinner at eight-thirty.\n(iii) 'Bipin Babu felt ill at ease.'\n(iv) He argued that he had spent October 1958 with a friend in Kanpur.\n(v) He regretted having paid so much attention to the intruder.\n(vi) He feels bewildered, doubting his own memory, and fears that he might be losing his mind.",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary",
+        "Title Justification"
+      ],
+      "question_markdown": "(i) What memories of the trip does Parimal Ghose evoke to prove that Bipin Babu was indeed in Ranchi? Answer in not more than 60 words. [8]\n(ii) Give a title to your summary in 3(c)(i). Give a reason to justify your choice of the title. [2]",
+      "solution_markdown": "(i) Parimal Ghose recalled that Bipin Babu fell at Hudroo and cut his right knee, for which Ghose brought iodine. He mentioned a car ride to Netarhat, staying in a bungalow, disliking hotel food, meeting Mr. Dinesh Mukherjee, carrying a book bag, and talking about his family.\n(ii) Title: The Unwelcome Encounter / A Disputed Memory. Reason: The summary revolves around an encounter where a stranger insists on memories that the protagonist completely denies.",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tenses",
+        "Fill in the blanks",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage, but write in correct serial order the word or phrase appropriate to the blank space.\nMy mother (0) started (start) school when she (1) _________ (be) six and (2) _________ (stop) the same term. She was unusual in the village as she had a father and brother who (3) _________ (encourage) her to go to school. She was the only girl in a class of boys and claims she was brighter than the boys. But every day she (4) _________ (will) leave behind her girl cousins (5) _________ (play) at home and she (6) _________ (envy) them. There (7) _________ (seem) to be no point in (8) _________ (go) to school just to end up doing housework.",
+      "solution_markdown": "(1) was\n(2) stopped\n(3) encouraged\n(4) would\n(5) playing\n(6) envied\n(7) seemed\n(8) going",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prepositions",
+        "Phrasal Verbs",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Fill in each blank with an appropriate word:\n(i) She shouted angrily __________ the disobedient boy.\n(ii) I asked them to provide us ___________ a guide.\n(iii) The tree grew at a dangerous slant and had to be cut __________.\n(iv) My daughter believes __________ fairies.\n(v) He drew a beautiful diagram __________ the board.\n(vi) She battled her way __________ the crowd.\n(vii) We were asked to gather __________ the teacher.\n(viii) They had to climb __________ the steep pathway to reach the top.",
+      "solution_markdown": "(i) at\n(ii) with\n(iii) down\n(iv) in\n(v) on\n(vi) through\n(vii) around / before\n(viii) up",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Join the following sentences to make one complete sentence without using and, but or so:\n(i) This is the hospital. I was born here.\n(ii) The children have been sick for a week. They were unable to go to school.\n(iii) Mrs. Kumar has been a teacher for thirty years. She will now retire.\n(iv) We have had no respect for nature. Now we are suffering from the effects of global warming.",
+      "solution_markdown": "(i) This is the hospital where I was born.\n(ii) Being sick for a week, the children were unable to go to school. / Because the children have been sick for a week, they were unable to go to school.\n(iii) Having been a teacher for thirty years, Mrs. Kumar will now retire.\n(iv) Having had no respect for nature, we are now suffering from the effects of global warming.",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Transformation",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Re-write the following sentences according to the instructions given after each. Make other changes that may be necessary, but do not change the meaning of each sentence.\n(i) Not many people read for pleasure these days.\n(Begin: Few........................)\n(ii) Since her childhood Meera has been good in Mathematics.\n(End: ........................childhood.)\n(iii) “We have had no rain since January”, Ramu said.\n(Begin: Ramu said that they........................)\n(iv) It is dangerous as well as illegal to drive a motorcycle without a helmet.\n(Begin: It is not........................)\n(v) He had plenty of wealth but he was not happy.\n(Begin: In spite........................)\n(vi) He was so tired that he could not stand.\n(Use: too)\n(vii) Every one of them was an experienced mountaineer.\n(Begin: There was no........................)\n(viii) I have never seen a film as bad as this.\n(Begin: This is........................)",
+      "solution_markdown": "(i) Few people read for pleasure these days.\n(ii) Meera has been good in Mathematics since her childhood.\n(iii) Ramu said that they had had no rain since January.\n(iv) It is not only dangerous but also illegal to drive a motorcycle without a helmet.\n(v) In spite of having plenty of wealth, he was not happy. / In spite of his wealth, he was not happy.\n(vi) He was too tired to stand.\n(vii) There was no one among them who was not an experienced mountaineer. / There was no inexperienced mountaineer among them.\n(viii) This is the worst film I have ever seen.",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

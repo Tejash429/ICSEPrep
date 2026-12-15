@@ -1,0 +1,318 @@
+{
+  "subject_slug": "english-language",
+  "year": 2020,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Story Writing",
+        "Descriptive Writing",
+        "Argumentative Writing"
+      ],
+      "question_markdown": "Write a composition (300 - 350 words) on any one of the following:\n\n(a) Write an original short story entitled ‘The Secret’.\n\n(b) ‘A family without pets is an incomplete family’. Express your views either for or against this statement.\n\n(c) Which do you prefer – morning, afternoon, evening or night? Describe your favourite time of the day. What are the sights, sounds, smells and feelings that you associate with your favourite time of the day? Why do you like this part of the day better than the others.\n\n(d) Have you ever said or done something that changed the life of another person? Give an account of your words or actions that led to this change and describe how the experience made you feel.\n\n(e) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Open-ended composition question evaluated based on content, expression, structure, and grammatical accuracy.",
+      "marking_breakdown": [
+        {
+          "step": "Content and relevance to the topic",
+          "marks": 10
+        },
+        {
+          "step": "Expression, vocabulary, and sentence structure",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": "Ensure word limits (300-350 words) are strictly adhered to. For picture composition, make sure there is a direct and logical connection to the visual provided.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Formal Letter",
+        "Informal Letter",
+        "Letter Writing"
+      ],
+      "question_markdown": "Select any one of the following:\n\n(a) You have changed your school recently. Write a letter to your friend in your old school telling him / her what you like about your new school but also what you miss about your old school.\n\n(b) Some taps in your locality are left open all day resulting in a tremendous waste of water. Write a letter to the Municipal Commissioner of your town / city, complaining about the problem. Suggest ways in which this waste of water can be prevented.",
+      "solution_markdown": "Open-ended letter writing. Evaluated on format, content, expression, and layout.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, date, salutation, subscription, etc.)",
+          "marks": 3
+        },
+        {
+          "step": "Content and relevant details",
+          "marks": 4
+        },
+        {
+          "step": "Expression and grammatical accuracy",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "For formal letters, ensure proper designation and address format are used. For informal letters, maintain a friendly and personal tone.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing"
+      ],
+      "question_markdown": "Your school is organising a fete / carnival to raise funds for victims of the recent floods in your State. Write a notice to be put up on the school notice board giving details of the event.",
+      "solution_markdown": "Notice format must include Name of Institution, Heading (NOTICE), Date, Title/Subject of the Event, Body (date, time, venue, purpose), and Signatory (Name and Designation).",
+      "marking_breakdown": [
+        {
+          "step": "Format (Name of institution, heading, date, notice title, signature/designation)",
+          "marks": 2
+        },
+        {
+          "step": "Content (Details of event, purpose, date, time, venue)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and grammatical accuracy",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Failing to box the notice or omitting key details like time and venue leads to a loss of marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Email Writing"
+      ],
+      "question_markdown": "Write an e-mail to the Principal of a neighbouring school, inviting him/ her to send their students to attend the fete / carnival.",
+      "solution_markdown": "Email format should include To, Subject, Salutation, Body of the email, and Closing/Sign-off.",
+      "marking_breakdown": [
+        {
+          "step": "Format (To, Subject line, Salutation, Closing)",
+          "marks": 2
+        },
+        {
+          "step": "Content (Clear invitation, event details, purpose)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and grammatical accuracy",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure the email address provided in the 'To' field looks realistic and formal.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Vocabulary"
+      ],
+      "question_markdown": "Give the meaning of the following words as used in the passage:\nOne-word answers or short phrases will be accepted.\n(i) assigned (line 3)\n(ii) ideal (line 19)\n(iii) independent (line 24)",
+      "solution_markdown": "(i) assigned: allotted / given / designated\n(ii) ideal: perfect / best possible / model\n(iii) independent: self-reliant / free / not dependent",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of 'assigned'",
+          "marks": 1
+        },
+        {
+          "step": "Meaning of 'ideal'",
+          "marks": 1
+        },
+        {
+          "step": "Meaning of 'independent'",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Answers must fit the context of the passage, not just general dictionary meanings.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 9,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Short Answer Questions"
+      ],
+      "question_markdown": "Answer the following questions briefly in your own words.\n(i) What was unusual about the seating arrangement? [2]\n(ii) How did the method of teaching help the teacher? [2]\n(iii) Why did the pupils enjoy their lessons at this school? [2]\n(iv) What different things did the first-grade pupils do? [2]\n(v) Which sentence in the passage tells us that the boy had difficulty in walking like other children? [1]",
+      "solution_markdown": "(i) Pupils could sit anywhere they liked at any time, unlike their previous school where each pupil was assigned a specific desk.\n(ii) It enabled the teachers to observe what the children were interested in, their way of thinking, and their character as they progressed.\n(iii) They loved being able to start with their favourite subject and had all day to cope with subjects they disliked.\n(iv) Some copied letters of the alphabet, some drew pictures, some read books, and some even did physical exercises.\n(v) 'The boy dragged his leg, and his whole body swayed from side to side.'",
+      "marking_breakdown": [
+        {
+          "step": "Answer to (i)",
+          "marks": 2
+        },
+        {
+          "step": "Answer to (ii)",
+          "marks": 2
+        },
+        {
+          "step": "Answer to (iii)",
+          "marks": 2
+        },
+        {
+          "step": "Answer to (iv)",
+          "marks": 2
+        },
+        {
+          "step": "Answer to (v)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Answers should be written in the candidate's own words where specified, rather than lifting long sentences directly from the passage.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Summary Writing"
+      ],
+      "question_markdown": "In not more than 50 words, describe how the children were taught.",
+      "solution_markdown": "The teacher listed problems and questions from subjects to be studied each day. Children could start with any subject of their choice. Study was independent, with pupils working alone and consulting teachers when necessary, allowing them to manage their schedule and learn at their own pace.",
+      "marking_breakdown": [
+        {
+          "step": "Content points included (list of questions, choice of subject, independent study, teacher consultation)",
+          "marks": 6
+        },
+        {
+          "step": "Language and word limit adherence (under 50 words)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exceeding the 50-word limit will result in negative marking. Ensure bullet points are not used unless required; draft a coherent paragraph.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Tenses",
+        "Verb Forms"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage but write in correct serial order the word or phrase appropriate to the blank space.\n\nExample:\n(0) taught\n\nBy the time she was three, Matilda had (0) ____________ (teach) herself to read by (1) ____________ (study) newspapers and magazines that (2) ____________ (lie) around the house. At the age of four, she could (3) ____________ (read) fast and well and she naturally began (4) ____________ (hanker) after books. The only book in the whole of this enlightened household was something called Easy Cooking (5) ____________ (belong) to her mother, and when she had read this from cover to cover and had (6) ____________ (learn) all the recipes by heart, she (7) ____________ (decide) she (8) ____________ (want) something more interesting.",
+      "solution_markdown": "(1) studying\n(2) lay / were lying\n(3) read\n(4) hankering / to hanker\n(5) belonging\n(6) learnt / learned\n(7) decided\n(8) wanted",
+      "marking_breakdown": [
+        {
+          "step": "Each correct blank (0.5 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Students must write the answers in correct serial order, numbering them 1 to 8 clearly.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Prepositions",
+        "Phrasal Verbs"
+      ],
+      "question_markdown": "Fill in the blanks with appropriate words.\n(i) It has been raining __________ two hours.\n(ii) He just scraped __________ his examination.\n(iii) Mrs. Kapoor was bent __________ attending the meeting.\n(iv) She is proud and looks __________ on her colleagues.\n(v) Rahul plays football __________ his grandfather.\n(vi) The mother was sitting ____________ the sick child all night.\n(vii) Monica is leaning ____________ the wall.\n(viii) Rosie is very good ____________ art and craft.",
+      "solution_markdown": "(i) for\n(ii) through\n(iii) on\n(iv) down\n(v) with\n(vi) beside / by\n(vii) against\n(viii) at",
+      "marking_breakdown": [
+        {
+          "step": "Each correct preposition/word (0.5 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Pay close attention to phrasal verbs and prepositional usage.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Synthesis"
+      ],
+      "question_markdown": "Join the following sentences to make one complete sentence without using **and**, **but** or **so**:\n\n(i) Sarah and Tyra are twins. They look exactly alike.\n(ii) Rohan does not like to play cricket. He does not like to play hockey either.\n(iii) Sania pushed as hard as she could. The door would not open.\n(iv) The school bus drove through the gate. The clock was striking eight at that moment.",
+      "solution_markdown": "(i) Being twins, Sarah and Tyra look exactly alike. / Sarah and Tyra, being twins, look exactly alike.\n(ii) Rohan likes neither to play cricket nor hockey. / Neither does Rohan like to play cricket nor hockey.\n(iii) Though Sania pushed as hard as she could, the door would not open. / Despite pushing as hard as she could, the door would not open.\n(iv) The school bus drove through the gate as the clock was striking eight. / While the clock was striking eight, the school bus drove through the gate.",
+      "marking_breakdown": [
+        {
+          "step": "Each correctly combined sentence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Using 'and', 'but', or 'so' results in immediate loss of marks for that sub-part.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Transformation"
+      ],
+      "question_markdown": "Re-write the following sentences according to the instructions given after each. Make other changes that may be necessary, but do not change the meaning of each sentence.\n\n(i) The librarian orders books for the school library every year.\n(Begin: Books…)\n(ii) No one will deny that the children have worked very hard this year.\n(Begin: Everyone…)\n(iii) As soon as the teacher enters, she is greeted by her students.\n(Begin: No sooner….)\n(iv) She is so busy that she finds no time to entertain her friends.\n(Rewrite using ‘too’)\n(v) In spite of the very hot weather, Kevin stepped out to buy some bread.\n(Begin: Despite….)\n(vi) Sheela will be selected for the competition only if she goes for the auditions.\n(Begin: Unless….)\n(vii) I would rather eat fruit than a lot of unhealthy junk food.\n(Begin: I prefer….)\n(viii) The tree was cut down ruthlessly.\n(Begin: They…)",
+      "solution_markdown": "(i) Books are ordered for the school library by the librarian every year.\n(ii) Everyone will agree that the children have worked very hard this year.\n(iii) No sooner does the teacher enter than she is greeted by her students.\n(iv) She is too busy to find time to entertain her friends.\n(v) Despite the very hot weather, Kevin stepped out to buy some bread. / Despite the weather being very hot, Kevin stepped out to buy some bread.\n(vi) Unless Sheela goes for the auditions, she will not be selected for the competition.\n(vii) I prefer eating fruit to a lot of unhealthy junk food.\n(viii) They cut down the tree ruthlessly.",
+      "marking_breakdown": [
+        {
+          "step": "Each correctly transformed sentence",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure spelling and punctuation are correct, especially with correlative conjunctions like 'No sooner... than' and 'Unless'.",
+      "mcq_options": []
+    }
+  ]
+}

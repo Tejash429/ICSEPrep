@@ -1,0 +1,1039 @@
+{
+  "subject_slug": "english-language",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Story Writing",
+        "Descriptive Writing",
+        "Argumentative Writing"
+      ],
+      "question_markdown": "Write a composition (300 - 350 words) on any one of the following:\n(i) Write an original short story in which two children and their school teacher are the main characters.\n(ii) Imagine a situation where you get an opportunity to change one thing in your school. What would it be? Why do you want to change it? How would you bring about the change?\n(iii) 'School examinations do not test intelligence.' Express your views either for or against this statement.\n(iv) You are a regular visitor to your school library. Describe your library. Give details of the familiar sights. What do you see and feel as different students come in and check out the books? Why is this place so important?\n(v) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture, or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Open-ended composition question evaluated based on content, vocabulary, sentence structure, and spelling.",
+      "marking_breakdown": [
+        {
+          "step": "Content and relevance to the topic",
+          "marks": 8
+        },
+        {
+          "step": "Organization and flow",
+          "marks": 4
+        },
+        {
+          "step": "Vocabulary and expression",
+          "marks": 4
+        },
+        {
+          "step": "Grammar and spelling",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Ensure word count limits (300-350 words) are strictly followed. For the picture composition, ensure a clear and direct link to the provided image.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Letter Writing",
+        "Informal Letter",
+        "Formal Letter"
+      ],
+      "question_markdown": "Select any one of the following:\n(i) You have had to shift to a new house recently. Write a letter to your grandmother telling her what you miss about your old house. Tell her also what you like about your new house and what you plan to do to make it comfortable for yourself.\n(ii) A certain book / chapter has been included in your syllabus. You have heard that a film version is now available. Write a letter to the Manager of a film theatre near your school, requesting that the film be shown. Tell him / her why it will be beneficial to the students.",
+      "solution_markdown": "Open-ended letter writing evaluated based on format, layout, content, and expression.",
+      "marking_breakdown": [
+        {
+          "step": "Format and Layout",
+          "marks": 3
+        },
+        {
+          "step": "Content",
+          "marks": 4
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Ensure correct format for formal vs informal letters. Address, salutation, subscription, and tone must match the required type.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing"
+      ],
+      "question_markdown": "Write a notice to be put up in your school informing the pupils of Classes IX and X about the Remedial Classes to be held after the school hours and asking them to register their names for it.",
+      "solution_markdown": "Must include heading, date, target audience, event details (time, venue, purpose), and issuing authority name/designation within a box.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Heading, Date, Venue, Time, Name of issuing authority)",
+          "marks": 2
+        },
+        {
+          "step": "Content",
+          "marks": 2
+        },
+        {
+          "step": "Expression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Notice must be enclosed in a box. Word limit (usually 50 words) should be adhered to.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Email Writing"
+      ],
+      "question_markdown": "Write an email to the Principal of a neighbouring school inviting their pupils to attend the classes if they so wish. Give all details of the classes to be held.",
+      "solution_markdown": "Must include proper email format (To, Subject, Salutation, Body, Closing, Sender's name).",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender, Recipient, Subject, Salutation, Subscription)",
+          "marks": 2
+        },
+        {
+          "step": "Content",
+          "marks": 2
+        },
+        {
+          "step": "Expression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure proper email address format in 'To' field and clear subject line.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)1",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\n1. summoned (line 1)\n(a) totalled\n(b) ordered\n(c) requested\n(d) shout",
+      "solution_markdown": "The correct option is (b) ordered.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Choose the meaning as used in the context of the passage, not the literal dictionary definition out of context.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "totalled",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "ordered",
+          "is_correct": true,
+          "explanation": "Summoned means to call upon authoritatively, similar to ordered in this context."
+        },
+        {
+          "label": "C",
+          "option_text": "requested",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "shout",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(i)2",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "2. aversion (line 10)\n(a) hatred\n(b) fear\n(c) politeness\n(d) creation",
+      "solution_markdown": "The correct option is (a) hatred.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Aversion implies a strong dislike or disinclination, closest to hatred.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "hatred",
+          "is_correct": true,
+          "explanation": "Aversion means a strong dislike or disinclination."
+        },
+        {
+          "label": "B",
+          "option_text": "fear",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "politeness",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "creation",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(i)3",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "3. restored (line 25)\n(a) helped\n(b) returned\n(c) permit\n(d) victory",
+      "solution_markdown": "The correct option is (b) returned.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Restored in context means brought back or returned.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "helped",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "returned",
+          "is_correct": true,
+          "explanation": "Restored means brought back or returned."
+        },
+        {
+          "label": "C",
+          "option_text": "permit",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "victory",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(ii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Why did no one confess to having removed the missing bell?",
+      "solution_markdown": "No one confessed because it could have meant expulsion.",
+      "marking_breakdown": [
+        {
+          "step": "For stating it could have meant expulsion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Answer should be concise and directly from the text.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Why did suspicion fall on the Sports Captain?",
+      "solution_markdown": "Suspicion fell on the Sports Captain because of the students' aversion to morning PT.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning aversion to morning PT",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Ensure both key elements (suspicion and PT) are mentioned.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "What made Brian think that it was Mr. Sharma?",
+      "solution_markdown": "Brian thought it was Mr. Sharma because Mr. Sharma was known to walk in his sleep.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning Mr. Sharma's sleepwalking habit",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Must reference Mr. Sharma being a sleepwalker.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Which sentence in the passage tells you that Mr. Knight thought poorly of Tata’s academic performance?",
+      "solution_markdown": "The sentence is: 'When did you ever concentrate on your studies, Tata?'",
+      "marking_breakdown": [
+        {
+          "step": "Quoting the exact sentence correctly",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exact quotation or close phrasing is required.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Why was the accountant a popular man?",
+      "solution_markdown": "The accountant was popular because he ran the school's tuck shop and allowed most students a certain amount of credit.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning running the tuck shop and allowing credit",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Both details (tuck shop and credit) should ideally be included for full marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary Writing",
+        "Comprehension"
+      ],
+      "question_markdown": "In not more than 50 words describe the effects of the lost bell.",
+      "solution_markdown": "When the bell went missing, everyone woke up late, missing morning PT and breakfast. Confusion reigned as teachers mixed up classes. Later, the hockey team won their matches, and month-end exits were restored.",
+      "marking_breakdown": [
+        {
+          "step": "Content (covering main effects within word limit)",
+          "marks": 6
+        },
+        {
+          "step": "Language and grammar",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Strictly adhere to the 50-word limit. Do not include extraneous details from the story.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tenses",
+        "Verb Forms",
+        "Grammar"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage but write in correct serial order the word or phrase appropriate to the blank space.\nIn the morning, they (1) ____________ (think) of a plan. They (2) _________ (make) themselves look dirty with grease and dirt. Then they (3) ___________ (go) to the Dean and (4) __________ (say) they (5) _________ (go) out to a wedding last night and on their way back the tyre of their car burst and they had to push the car all the way back. \nThe Dean thought for a minute and said that they could have the re-test after three days. They (6) ____________ (thank) him and said they would be ready. \nOn the day of the test, they were made to sit in separate rooms. They agreed as they (7) ___________ (prepare) well. But they (8) _________ (get) a rude shock!",
+      "solution_markdown": "(1) thought\n(2) made\n(3) went\n(4) said\n(5) had gone / went\n(6) thanked\n(7) had prepared\n(8) got",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct blank (1 to 8)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Check narrative tense consistency. Blank 5 and 7 require past perfect tense in proper context.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prepositions",
+        "Grammar"
+      ],
+      "question_markdown": "Fill in the blanks with appropriate words.\n(a) A bird ___________ hand is worth two in the bush.\n(b) The boy is crazy ___________ football.\n(c) She was tired __________ fighting and struggling all the time.\n(d) He opted __________ of the race.\n(e) We borrowed the bikes ___________ our uncle.\n(f) The police station is ________ the right.\n(g) I looked at the stars ________ the telescope.\n(h) There was an accident __________ the crossroads.",
+      "solution_markdown": "(a) in\n(b) about / on\n(c) of\n(d) out\n(e) from\n(f) on\n(g) through\n(h) at",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct preposition (a to h)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Ensure common idiomatic prepositions are correctly identified.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)1",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Grammar"
+      ],
+      "question_markdown": "Join the following sentences to make one complete sentence without using and, but or so. Choose the correct option.\n1. He jumped up. He ran away.\n(a) He jumped up before he ran away.\n(b) Jumping up, he ran away.\n(c) He ran away after jumping.\n(d) He ran away because he jumped up.",
+      "solution_markdown": "The correct option is (b) Jumping up, he ran away.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Must combine without using and, but, or so while retaining exact meaning.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He jumped up before he ran away.",
+          "is_correct": false,
+          "explanation": "Changes chronological order/meaning."
+        },
+        {
+          "label": "B",
+          "option_text": "Jumping up, he ran away.",
+          "is_correct": true,
+          "explanation": "Combines sentences correctly using a participle without forbidden conjunctions."
+        },
+        {
+          "label": "C",
+          "option_text": "He ran away after jumping.",
+          "is_correct": false,
+          "explanation": "Changes meaning."
+        },
+        {
+          "label": "D",
+          "option_text": "He ran away because he jumped up.",
+          "is_correct": false,
+          "explanation": "Introduces a causal relationship not present in original."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)2",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Grammar"
+      ],
+      "question_markdown": "2. He has failed many times. Still, he hopes to succeed.\n(a) He succeeds after he failed many times.\n(b) Despite of failing, he hopes to succeed.\n(c) In spite of many failures, he hopes to succeed.\n(d) He failed many times even though he hopes to succeed.",
+      "solution_markdown": "The correct option is (c) In spite of many failures, he hopes to succeed.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "'Despite of' is grammatically incorrect (it should be 'Despite failing'), making option (c) correct.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He succeeds after he failed many times.",
+          "is_correct": false,
+          "explanation": "Changes meaning."
+        },
+        {
+          "label": "B",
+          "option_text": "Despite of failing, he hopes to succeed.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect ('Despite of' is invalid)."
+        },
+        {
+          "label": "C",
+          "option_text": "In spite of many failures, he hopes to succeed.",
+          "is_correct": true,
+          "explanation": "Grammatically correct and preserves meaning."
+        },
+        {
+          "label": "D",
+          "option_text": "He failed many times even though he hopes to succeed.",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)3",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Grammar"
+      ],
+      "question_markdown": "3. Do not be a jeweller. Do not be a goldsmith.\n(a) Be neither a jeweller nor a goldsmith.\n(b) Be both a jeweller and a goldsmith.\n(c) Either be a jeweller or a goldsmith.\n(d) Be a jeweller as well as a goldsmith.",
+      "solution_markdown": "The correct option is (a) Be neither a jeweller nor a goldsmith.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Negative imperative sentences convert using 'neither...nor'.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Be neither a jeweller nor a goldsmith.",
+          "is_correct": true,
+          "explanation": "Accurately combines negative commands."
+        },
+        {
+          "label": "B",
+          "option_text": "Be both a jeweller and a goldsmith.",
+          "is_correct": false,
+          "explanation": "Opposite meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "Either be a jeweller or a goldsmith.",
+          "is_correct": false,
+          "explanation": "Alters meaning."
+        },
+        {
+          "label": "D",
+          "option_text": "Be a jeweller as well as a goldsmith.",
+          "is_correct": false,
+          "explanation": "Opposite meaning."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)4",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Grammar"
+      ],
+      "question_markdown": "4. A cottager and his wife had a hen. The hen laid an egg every day.\n(a) Everyday, a hen laid an egg for a cottager and his wife.\n(b) A cottager and his wife had a hen who laid an egg every day.\n(c) The cottager and his wife had an egg every day because they had a hen.\n(d) A cottager and his wife had a hen which laid an egg every day.",
+      "solution_markdown": "The correct option is (d) A cottager and his wife had a hen which laid an egg every day.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Use relative pronoun 'which' for animals/things.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Everyday, a hen laid an egg for a cottager and his wife.",
+          "is_correct": false,
+          "explanation": "Misses initial ownership context."
+        },
+        {
+          "label": "B",
+          "option_text": "A cottager and his wife had a hen who laid an egg every day.",
+          "is_correct": false,
+          "explanation": "'Who' is used for persons, not animals."
+        },
+        {
+          "label": "C",
+          "option_text": "The cottager and his wife had an egg every day because they had a hen.",
+          "is_correct": false,
+          "explanation": "Changes structure and causal relationship."
+        },
+        {
+          "label": "D",
+          "option_text": "A cottager and his wife had a hen which laid an egg every day.",
+          "is_correct": true,
+          "explanation": "Correct relative clause usage."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)1",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Direct and Indirect Speech",
+        "Grammar"
+      ],
+      "question_markdown": "1. He said to me, “I don’t believe you.”\n(Begin: He said………)\n(a) He said he doesn’t want to believe in me.\n(b) He said that he didn’t believe me.\n(c) He said that he didn’t believe in me.\n(d) He said I don’t believe you.",
+      "solution_markdown": "The correct option is (b) He said that he didn’t believe me.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Change tense from present simple to past simple and pronouns appropriately.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He said he doesn’t want to believe in me.",
+          "is_correct": false,
+          "explanation": "Incorrect tense and phrasing."
+        },
+        {
+          "label": "B",
+          "option_text": "He said that he didn’t believe me.",
+          "is_correct": true,
+          "explanation": "Correct indirect speech conversion."
+        },
+        {
+          "label": "C",
+          "option_text": "He said that he didn’t believe in me.",
+          "is_correct": false,
+          "explanation": "Added unnecessary preposition 'in'."
+        },
+        {
+          "label": "D",
+          "option_text": "He said I don’t believe you.",
+          "is_correct": false,
+          "explanation": "Failed to change tense and pronouns."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)2",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Active and Passive Voice",
+        "Grammar"
+      ],
+      "question_markdown": "2. Some boys were helping the wounded man.\n(Begin: The wounded…………)\n(a) The wounded man was helping some boys.\n(b) The wounded man were helping some boys.\n(c) The wounded man was being helped by some boys.\n(d) The wounded boys were helping the man.",
+      "solution_markdown": "The correct option is (c) The wounded man was being helped by some boys.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Past continuous passive requires 'was/were being + past participle'.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The wounded man was helping some boys.",
+          "is_correct": false,
+          "explanation": "Reverses subject and object incorrectly."
+        },
+        {
+          "label": "B",
+          "option_text": "The wounded man were helping some boys.",
+          "is_correct": false,
+          "explanation": "Grammatical mismatch (man is singular, were is plural)."
+        },
+        {
+          "label": "C",
+          "option_text": "The wounded man was being helped by some boys.",
+          "is_correct": true,
+          "explanation": "Correct passive voice conversion."
+        },
+        {
+          "label": "D",
+          "option_text": "The wounded boys were helping the man.",
+          "is_correct": false,
+          "explanation": "Alters the original meaning."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)3",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Degrees of Comparison",
+        "Grammar"
+      ],
+      "question_markdown": "3. He is as wise as Solomon.\n(Use: ‘wiser’)\n(a) Solomon was wiser than he is.\n(b) He and Solomon are wiser.\n(c) Solomon was the wisest.\n(d) Solomon was not wiser than he is.",
+      "solution_markdown": "The correct option is (d) Solomon was not wiser than he is.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Transforming positive degree ('as wise as') into comparative degree ('wiser') without changing meaning.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Solomon was wiser than he is.",
+          "is_correct": false,
+          "explanation": "Changes the meaning (implies Solomon is wiser)."
+        },
+        {
+          "label": "B",
+          "option_text": "He and Solomon are wiser.",
+          "is_correct": false,
+          "explanation": "Incorrect grammar and meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "Solomon was the wisest.",
+          "is_correct": false,
+          "explanation": "Changes degree to superlative."
+        },
+        {
+          "label": "D",
+          "option_text": "Solomon was not wiser than he is.",
+          "is_correct": true,
+          "explanation": "Maintains equality using comparative degree correctly."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)4",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Grammar"
+      ],
+      "question_markdown": "4. If the boys do not reach the school on time, they will be punished.\n(Begin: Unless ……)\n(a) Unless the boys reach the school on time, they will not be punished.\n(b) Unless the boys are punished, they will not reach the school on time.\n(c) Unless the school punished the boys, they will not reach on time.\n(d) Unless the boys reach the school on time, they will be punished.",
+      "solution_markdown": "The correct option is (d) Unless the boys reach the school on time, they will be punished.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "'Unless' already carries a negative meaning, so the main clause should not add another 'not'.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Unless the boys reach the school on time, they will not be punished.",
+          "is_correct": false,
+          "explanation": "Changes the meaning regarding punishment."
+        },
+        {
+          "label": "B",
+          "option_text": "Unless the boys are punished, they will not reach the school on time.",
+          "is_correct": false,
+          "explanation": "Nonsensical meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "Unless the school punished the boys, they will not reach on time.",
+          "is_correct": false,
+          "explanation": "Tense mismatch and wrong meaning."
+        },
+        {
+          "label": "D",
+          "option_text": "Unless the boys reach the school on time, they will be punished.",
+          "is_correct": true,
+          "explanation": "Correct use of 'unless' replacing 'if...not'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)5",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Grammar"
+      ],
+      "question_markdown": "5. As soon as he reaches home, his friends call him.\n(Begin: Hardly………..)\n(a) Hardly does he reach home when his friends call him.\n(b) Hardly had he reached home than his friends called him.\n(c) Hardly, he reaches home, his friends call him.\n(d) Hardly when he reaches home than his friends call him.",
+      "solution_markdown": "The correct option is (a) Hardly does he reach home when his friends call him.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "'Hardly' is followed by 'when' (not 'than') and requires inversion with 'does' for present tense.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Hardly does he reach home when his friends call him.",
+          "is_correct": true,
+          "explanation": "Correct structure matching present tense."
+        },
+        {
+          "label": "B",
+          "option_text": "Hardly had he reached home than his friends called him.",
+          "is_correct": false,
+          "explanation": "Tense mismatch (past instead of present) and uses 'than'."
+        },
+        {
+          "label": "C",
+          "option_text": "Hardly, he reaches home, his friends call him.",
+          "is_correct": false,
+          "explanation": "Incorrect syntax."
+        },
+        {
+          "label": "D",
+          "option_text": "Hardly when he reaches home than his friends call him.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)6",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Grammar"
+      ],
+      "question_markdown": "6. She is weak, but she is courageous.\n(Begin: Despite………)\n(a) Despite of being weak she is courageous.\n(b) Despite being weak, she is courageous.\n(c) Despite being courageous, she is not weak.\n(d) Despite weak, she is courageous.",
+      "solution_markdown": "The correct option is (b) Despite being weak, she is courageous.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "'Despite' is never followed by 'of'.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Despite of being weak she is courageous.",
+          "is_correct": false,
+          "explanation": "'Despite of' is incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "Despite being weak, she is courageous.",
+          "is_correct": true,
+          "explanation": "Correct prepositional phrase usage."
+        },
+        {
+          "label": "C",
+          "option_text": "Despite being courageous, she is not weak.",
+          "is_correct": false,
+          "explanation": "Alters the original clauses."
+        },
+        {
+          "label": "D",
+          "option_text": "Despite weak, she is courageous.",
+          "is_correct": false,
+          "explanation": "Missing gerund 'being'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)7",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Grammar"
+      ],
+      "question_markdown": "7. We will never forget what we saw.\n(Begin: Never…………….)\n(a) Never forget what we see.\n(b) Never will we forget what we had seen.\n(c) Never will we see what we forget.\n(d) Never will we forget what we saw.",
+      "solution_markdown": "The correct option is (d) Never will we forget what we saw.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Starting with a negative adverb requires subject-auxiliary inversion ('Never will we...').",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Never forget what we see.",
+          "is_correct": false,
+          "explanation": "Changes tense and mood."
+        },
+        {
+          "label": "B",
+          "option_text": "Never will we forget what we had seen.",
+          "is_correct": false,
+          "explanation": "Incorrect tense shift ('had seen')."
+        },
+        {
+          "label": "C",
+          "option_text": "Never will we see what we forget.",
+          "is_correct": false,
+          "explanation": "Alters the meaning entirely."
+        },
+        {
+          "label": "D",
+          "option_text": "Never will we forget what we saw.",
+          "is_correct": true,
+          "explanation": "Correct inversion and tense preservation."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)8",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Grammar"
+      ],
+      "question_markdown": "8. Jaswant’s grandfather is too old to take up this job.\n(Use: …….so….…..that…)\n(a) Jaswant’s grandfather is so old that he could not take up this job.\n(b) Jaswant’s grandfather is so old that he cannot take up this job.\n(c) Jaswant’s grandfather is so old that he could take up this job.\n(d) Jaswant’s grandfather is so old that he can take up this job.",
+      "solution_markdown": "The correct option is (b) Jaswant’s grandfather is so old that he cannot take up this job.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Match the present tense 'is' with 'cannot' rather than past tense 'could not'.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Jaswant’s grandfather is so old that he could not take up this job.",
+          "is_correct": false,
+          "explanation": "Tense mismatch ('could not' is past)."
+        },
+        {
+          "label": "B",
+          "option_text": "Jaswant’s grandfather is so old that he cannot take up this job.",
+          "is_correct": true,
+          "explanation": "Correct tense and structure."
+        },
+        {
+          "label": "C",
+          "option_text": "Jaswant’s grandfather is so old that he could take up this job.",
+          "is_correct": false,
+          "explanation": "Changes the meaning to positive capability."
+        },
+        {
+          "label": "D",
+          "option_text": "Jaswant’s grandfather is so old that he can take up this job.",
+          "is_correct": false,
+          "explanation": "Changes the meaning to positive capability."
+        }
+      ]
+    }
+  ]
+}

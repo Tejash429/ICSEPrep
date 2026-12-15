@@ -181,7 +181,7 @@ async function main() {
   }
 
   const primaryModel = process.env.GEMINI_MODEL ?? 'gemini-3.5-flash-lite';
-  const fallbackModels = [primaryModel, 'gemini-3-flash-preview', 'gemini-2.5-pro'].filter(
+  const fallbackModels = [primaryModel, 'gemini-3-flash-preview', 'gemini-3.8-flash'].filter(
     (m, i, arr) => arr.indexOf(m) === i
   );
   let parsed = null;
@@ -189,7 +189,7 @@ async function main() {
     const modelsForAttempt =
       parseAttempt === 0
         ? fallbackModels
-        : ['gemini-3-flash-preview', 'gemini-2.5-pro'];
+        : ['gemini-3-flash-preview', 'gemini-3.8-flash'];
     const payload = await callGeminiWithRetry(modelsForAttempt, {
       contents: [{ role: 'user', parts }],
       generationConfig: {

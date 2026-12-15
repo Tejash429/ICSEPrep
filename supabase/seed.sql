@@ -118,7 +118,7 @@ on conflict (subject_id, slug) do update set
   weightage_min = excluded.weightage_min,
   weightage_max = excluded.weightage_max;
 
--- 3. Papers (2016–2026 + Specimen + 2022 Sem 1/2) for the 4 active subjects
+-- 3. Papers (2017–2026 + Specimen) for the active subjects
 with active_subjects as (
   select id from public.subjects where is_active = true
 ),
@@ -132,8 +132,7 @@ paper_templates (year, paper_type, title, has_marking_scheme, has_solutions, syl
     (2020, 'board', '2020 ICSE Board Paper', true, true, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
     (2019, 'board', '2019 ICSE Board Paper', true, false, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
     (2018, 'board', '2018 ICSE Board Paper', true, false, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
-    (2017, 'board', '2017 ICSE Board Paper', false, false, 'Pre-2021 syllabus: check out-of-syllabus tags.'),
-    (2016, 'board', '2016 ICSE Board Paper', false, false, 'Pre-2021 syllabus: check out-of-syllabus tags.')
+    (2017, 'board', '2017 ICSE Board Paper', false, false, 'Pre-2021 syllabus: check out-of-syllabus tags.')
 )
 insert into public.papers (subject_id, year, paper_type, title, has_marking_scheme, has_solutions, syllabus_warning)
 select s.id, t.year, t.paper_type, t.title, t.has_marking_scheme, t.has_solutions, t.syllabus_warning

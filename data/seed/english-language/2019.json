@@ -1,0 +1,172 @@
+{
+  "subject_slug": "english-language",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Story Writing",
+        "Argumentative Writing",
+        "Descriptive Writing"
+      ],
+      "question_markdown": "Write a composition (300 - 350 words) on any one of the following:\n(a) Write an original short story in which two children and their Grandfather are the main characters.\n(b) Closed Circuit Television (CCTV) must be installed in every class room. Give your views either for or against this statement.\n(c) Your class had to conduct a Morning Assembly. Write an account of how you prepared for it, what your role was and what you gained from the experience.\n(d) Summers are becoming hotter with each passing year. Write a description of one such very hot day. What did you see and hear as you walked outside? How were birds and animals affected?\n(e) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Answers may vary based on student's choice of topic.",
+      "marking_breakdown": [
+        {
+          "step": "Content and relevance to the chosen topic",
+          "marks": 10
+        },
+        {
+          "step": "Expression, grammar, and vocabulary",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": "Word count should be strictly adhered to (300-350 words). Penality for deviation.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Letter Writing",
+        "Formal Letter",
+        "Informal Letter"
+      ],
+      "question_markdown": "Select any one of the following:\n(a) You want to start a new club in your school. Write a letter to your Principal requesting permission to start the club, explain your role in it and give reasons to prove that the club will be beneficial for the school.\n(b) Your friend has not fared well in the recent examinations. Write a letter to him / her expressing your concern. Give him / her some advice on how to score better marks and offer to help him / her to improve his / her performance.",
+      "solution_markdown": "Answers may vary based on format and student choice.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, date, receiver's address, salutation, subscription)",
+          "marks": 3
+        },
+        {
+          "step": "Content (Reason, explanation, benefits/advice)",
+          "marks": 4
+        },
+        {
+          "step": "Expression and grammar",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Ensure correct format for formal vs informal letters. For formal letter, appropriate designation and subject line are required.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing",
+        "Email Writing"
+      ],
+      "question_markdown": "(a) Your school is hosting an Inter-School Quiz Competition. Write out a notice to be displayed in your school giving all details for the event. [5]\n(b) Write an e-mail to the Principal of a neighbouring school requesting him / her to send a team of three members to participate in the Quiz Competition. [5]",
+      "solution_markdown": "Answers will vary based on candidate's draft.",
+      "marking_breakdown": [
+        {
+          "step": "Notice format (Heading, Date, Event details, Signature/Designation)",
+          "marks": 2
+        },
+        {
+          "step": "Notice content",
+          "marks": 3
+        },
+        {
+          "step": "Email format (To, Subject, Salutation, Complimentary close)",
+          "marks": 2
+        },
+        {
+          "step": "Email content",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Notice must be enclosed in a box. Email should include a clear subject line and professional tone.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Vocabulary",
+        "Summary"
+      ],
+      "question_markdown": "Read the following passage carefully and answer the questions that follow:\n(Passage text as provided in the paper)\n(a) Give the meaning of the following words as used in the passage: One-word answers or short phrases will be accepted.\n(i) splendid (line 7)\n(ii) spotted (line 20)\n(iii) automatically (line 29) [3]\n(b) Answer the following questions briefly in your own words.\n(i) How did the porter assist Billy? [2]\n(ii) Why did Billy want to do everything briskly? [2]\n(iii) Why did Billy think animals were a good sign in a place like this? [2]\n(iv) Which sentence tells you that something strange happened to Billy? [2]\n(v) How much did the room cost? [1]\n(c) In not more than 50 words, give a brief account of what Billy saw as he looked through the window of the room. [8]",
+      "solution_markdown": "Solutions based on passage analysis.",
+      "marking_breakdown": [
+        {
+          "step": "Vocabulary meanings",
+          "marks": 3
+        },
+        {
+          "step": "Short answers (b)(i) to (b)(v)",
+          "marks": 9
+        },
+        {
+          "step": "Summary / Summary content and word limit (c)",
+          "marks": 8
+        }
+      ],
+      "examiner_trap_note": "For summary, exceeding the 50-word limit will result in a penalty.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Tenses",
+        "Prepositions",
+        "Joining Sentences",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "(a) Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage, but write in correct serial order the word or phrase appropriate to the blank space.\nExample:\n(0) roamed\nOnce upon a time, in the days when genies and giants (0)___________ (roam) the land, there (1) ____________ (live) a farmer (2)____________ (name) Baba Ayub. He lived with his family in a little village by the name of Maidan Sabz. Because he had a large family to feed, Baba Ayub (3) ____________ (see) his days (4) ____________ (consume) by hard work. Every day, he (5)___________ (labour) from dawn to sundown, (6)____________ (plow) his field and (7) ____________ (turn) the soil and (8)___________ (tend) to his meagre pistachio trees. [4]\n\n(b) Fill in each blank with an appropriate word:\n(i) The puppy was hiding __________ the sofa.\n(ii) Stop worrying __________ your future.\n(iii) When I stepped __________ the lift, I found it had stopped working.\n(iv) We had to use a bridge to go __________ the river.\n(v) I have lived in this town __________ ten years.\n(vi) Please switch __________ all lights and fans when you leave the room.\n(vii) Ronnie is married __________ my cousin.\n(viii) The gift came __________ a birthday card. [4]\n\n(c) Join the following sentences to make one complete sentence without using and, but or so:\n(i) He was very ill. He did not take any medicine.\n(ii) You come back from your holiday. We will discuss the problem.\n(iii) He remained absent on Friday. It was foolish of him.\n(iv) Rahul ran all the way to the bus stop. He missed the bus. [4]\n\n(d) Re-write the following sentences according to the instructions given after each. Make other changes that may be necessary, but do not change the meaning of each sentence.\n(i) The old woman said to Arun, “Can you help me to cross the street?” (Begin: The old woman asked Arun …………………)\n(ii) As soon as the sun rose over the hills, the fog disappeared. (Begin: No sooner…………………)\n(iii) It rained so heavily that they could not go for the picnic. (Rewrite: Using ‘too …………………to’)\n(iv) If your friends get here before 7 o’clock we can take them out for dinner. (Rewrite: Using ‘unless’.)\n(v) The school captain was elected by the students of classes XI and XII. (Begin: The students…………………)\n(vi) Greenland is the largest island in the world. (Rewrite: Using ‘larger’.)\n(vii) How cruel Shylock was to demand his pound of flesh! (Begin: It was cruel…………………)\n(viii) Arun was asked by his mother to explain the missing buttons on his shirt. (Rewrite: Using ‘explanation’) [8]",
+      "solution_markdown": "Answers for grammar items based on standard English rules.",
+      "marking_breakdown": [
+        {
+          "step": "Part (a) verb forms (0.5 mark each)",
+          "marks": 4
+        },
+        {
+          "step": "Part (b) prepositions/appropriate words (0.5 mark each)",
+          "marks": 4
+        },
+        {
+          "step": "Part (c) sentence joining (1 mark each)",
+          "marks": 4
+        },
+        {
+          "step": "Part (d) sentence transformation (1 mark each)",
+          "marks": 8
+        }
+      ],
+      "examiner_trap_note": "Strict penalty for spelling errors in verb forms or incorrect prepositions.",
+      "mcq_options": []
+    }
+  ]
+}

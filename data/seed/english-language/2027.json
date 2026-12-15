@@ -1,0 +1,1188 @@
+{
+  "subject_slug": "english-language",
+  "year": 2027,
+  "questions": [
+    {
+      "question_number": "1 (i)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Narrative Writing",
+        "Story Writing",
+        "Creativity"
+      ],
+      "question_markdown": "Write an original short story that begins with the words: ‘He was the funniest boy I had ever met…’ (300 - 350 words)",
+      "solution_markdown": "The story must be original and must begin with the suggested words. The funny or strange behaviour of the child must be brought out. The plot/story outline should be clear and structured.",
+      "marking_breakdown": [
+        {
+          "step": "Content and Plot Outline",
+          "marks": 10
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1 (ii)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Narrative Writing",
+        "Personal Account",
+        "Creativity"
+      ],
+      "question_markdown": "You were punished for something you had not done. Give an account of the incident and how you proved your innocence. (300 - 350 words)",
+      "solution_markdown": "This is a first-person account and must be narrated from within the plausible experience of a Class X candidate. Pupils must describe the incident clearly, bringing out/highlighting the part where things went wrong. The steps taken to prove his/her innocence must be included.",
+      "marking_breakdown": [
+        {
+          "step": "Content and Narrative Flow",
+          "marks": 10
+        },
+        {
+          "step": "Expression and Vocabulary",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1 (iii)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Argumentative Writing",
+        "Evaluation"
+      ],
+      "question_markdown": "‘Too many cooks spoil the broth’. Express your views either **for** or **against** this statement. (300 - 350 words)",
+      "solution_markdown": "Views either for or against are to be accepted. The candidate should take a clear stand and give valid reasons for whatever stand he/she takes. There should be a cohesive, well-constructed logical argument and ideas based on logical reasoning and personal experience.",
+      "marking_breakdown": [
+        {
+          "step": "Argumentation and Ideas",
+          "marks": 10
+        },
+        {
+          "step": "Expression and Structure",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1 (iv)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Descriptive Writing",
+        "Evaluation"
+      ],
+      "question_markdown": "You recently took part in an interesting class project. Describe how your group planned and carried out the task. Explain how this will help you in the future. (300 - 350 words)",
+      "solution_markdown": "Mention the project, number of pupils in the group, the sights and sounds must form the main body of this composition (while planning the project). Explain how it would be beneficial.",
+      "marking_breakdown": [
+        {
+          "step": "Content and Details",
+          "marks": 10
+        },
+        {
+          "step": "Expression and Language",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1 (v)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Picture Composition",
+        "Creativity"
+      ],
+      "question_markdown": "Study the picture given below. Write a story, a description, or an account of what it suggests to you. Your composition may be about the subject of the picture, or you may take suggestions from it; however, there must be a clear connection between the picture and your composition. (300 - 350 words)\n\n*(Note: Refer to page 3 of the PDF for the picture of a smiling child carrying another child on their back.)*",
+      "solution_markdown": "A wide interpretation will be accepted. Any relevant ideas taken from the picture should be accepted. However, a mere itemization / listing / description of the picture is to be avoided.",
+      "marking_breakdown": [
+        {
+          "step": "Interpretation and Content",
+          "marks": 10
+        },
+        {
+          "step": "Expression and Creativity",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": "A mere itemization, listing, or plain description of the picture without an underlying story or narrative connection must be penalized.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Informal Letter",
+        "Recall & Analysis"
+      ],
+      "question_markdown": "Write a letter to your grandfather who has always encouraged you to play outdoor games. Tell him about a game you enjoyed playing with your friends. Share how the experience made you feel and what you learned from it.",
+      "solution_markdown": "Friendly/Informal letter format, content, and expression are important. Content should include: thanking your grandfather (using words like 'grateful', 'thoughtful'), describing what game you played and how you enjoyed it, and sharing your feelings at the end along with what you learned.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, Date, Salutation, Subscription)",
+          "marks": 3
+        },
+        {
+          "step": "Content",
+          "marks": 4
+        },
+        {
+          "step": "Expression",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2 (ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Formal Letter",
+        "Recall & Analysis"
+      ],
+      "question_markdown": "You recently visited the Museum in your city and noticed the poor condition of some of the exhibits on display. Write a letter to the Director of the Museum, bringing the matter to his attention. Request him to take necessary action to ensure that these valuable objects are properly preserved.",
+      "solution_markdown": "Formal letter format, content, and expression are important. Content should include: name of the museum, description of the condition of the artefacts (specifics like crumbling stonework, faded paint), and steps to be taken to restore them (cleaning, stabilization, repair).",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, Date, Receiver's address, Subject, Salutation, Subscription)",
+          "marks": 3
+        },
+        {
+          "step": "Content",
+          "marks": 4
+        },
+        {
+          "step": "Expression",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing",
+        "Recall & Application"
+      ],
+      "question_markdown": "Your school is hosting a poster designing competition. Write a notice informing students about the event.",
+      "solution_markdown": "Notice format: Creative Title, Event (Inter School Poster Designing Competition), Date, Time, Venue, and Target Participants with registration details.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Heading, Date, Time, Venue, Name of issuing authority)",
+          "marks": 2
+        },
+        {
+          "step": "Content",
+          "marks": 2
+        },
+        {
+          "step": "Expression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3 (ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Email Writing",
+        "Recall & Application"
+      ],
+      "question_markdown": "Write an email to a well-known artist, inviting her/him to judge the event.",
+      "solution_markdown": "Email format: E-mail ID, Subject, Salutation, Opening sentence, Body (incorporating all details of the notice), Closing sentence, Subscription. All details of the notice must be included.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Email ID, Subject, Salutation, Subscription)",
+          "marks": 2
+        },
+        {
+          "step": "Content",
+          "marks": 2
+        },
+        {
+          "step": "Expression",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (i) 1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Understanding"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\n\n**avoided** (line 10)",
+      "solution_markdown": "(d) stayed away from",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "steering clear away",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "a huge hole or gap",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "to not include",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "stayed away from",
+          "is_correct": true,
+          "explanation": "In the context of avoiding pneumonia, staying away from it is the correct meaning."
+        }
+      ]
+    },
+    {
+      "question_number": "4 (i) 2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Understanding"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\n\n**following** (line 18)",
+      "solution_markdown": "(b) paying attention",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "running after",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "paying attention",
+          "is_correct": true,
+          "explanation": "In the text, 'not following' means not paying attention to the reading."
+        },
+        {
+          "label": "C",
+          "option_text": "distracted",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "one after another",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "4 (ii)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Understanding"
+      ],
+      "question_markdown": "Which word in the passage means the opposite of the word ‘concluded’?",
+      "solution_markdown": "(b) commenced",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "evidently",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "commenced",
+          "is_correct": true,
+          "explanation": "'Commenced' means to begin or start, which is the antonym of 'concluded'."
+        },
+        {
+          "label": "C",
+          "option_text": "waiting",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "relaxed",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "4 (iii) (a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Understanding"
+      ],
+      "question_markdown": "Why did the narrator ask Schatz what the matter was?",
+      "solution_markdown": "Schatz looked very ill, he was shivering, looked pale, and walking slowly as if it hurt him to move.",
+      "marking_breakdown": [
+        {
+          "step": "Valid reason provided from text",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iii) (b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Understanding"
+      ],
+      "question_markdown": "How did the doctor reassure the family?",
+      "solution_markdown": "The doctor reassured the family by saying there was nothing to worry about as long as the fever did not rise above one hundred and four degrees. He also said it was only a mild flu and not dangerous if pneumonia was avoided.",
+      "marking_breakdown": [
+        {
+          "step": "Valid explanation of doctor's reassurance",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iii) (c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Recall & Analysis"
+      ],
+      "question_markdown": "What did the narrator read from? Why did he feel Schatz might be feeling lightheaded?",
+      "solution_markdown": "The narrator read from Howard Pyle’s Book of Pirates. He felt Schatz might be lightheaded because the boy was not paying attention to the story and seemed distant and serious.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning the book",
+          "marks": 1
+        },
+        {
+          "step": "Reason for feeling lightheaded",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iii) (d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Recall"
+      ],
+      "question_markdown": "Which sentence in the passage tells us that Schatz probably thought what he had was infectious?",
+      "solution_markdown": "The boy had refused to let anyone come into the room because they ‘mustn’t get what I have.’",
+      "marking_breakdown": [
+        {
+          "step": "Accurate sentence quotation/reference",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iii) (e)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Analysis"
+      ],
+      "question_markdown": "Why do you think Schatz cried over little things of no importance the next day?",
+      "solution_markdown": "Schatz cried over small things the next day because he had been under great emotional strain, believing he was going to die. Once he understood the truth, his fear was released, making him emotionally sensitive / he had held himself tightly when he was afraid of a far more serious thing.",
+      "marking_breakdown": [
+        {
+          "step": "Valid explanation of emotional release",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4 (iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary Writing",
+        "Understanding"
+      ],
+      "question_markdown": "In not more than 50 words, explain how the narrator understood why Schatz was upset and how he got rid of his doubts.",
+      "solution_markdown": "Schatz asked what time he would die, revealing his confusion over temperature scales. The narrator explained the difference between Celsius and Fahrenheit (comparing it to miles and kilometres), which cleared Schatz’s misunderstanding and removed his fear.",
+      "marking_breakdown": [
+        {
+          "step": "Content points covered (understanding cause and removal of doubt)",
+          "marks": 6
+        },
+        {
+          "step": "Expression and word count compliance",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exceeding the word limit of 50 words results in a deduction of expression/content marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tenses",
+        "Verb Forms",
+        "Application"
+      ],
+      "question_markdown": "Fill in each numbered blank with the correct form of the word given in brackets after it. Do not copy the passage. Write the numbers in the correct serial order, and against each, the word/s appropriate to the blank it stands for.\n\nExample:\n(0) was\n\nThe sun (0) __________(be) near rising, and at the early hour of the morning all the jungle folk were on the move. Under a nearby tree I (1) __________ (find) a dry spot to which the saturating dew had not penetrated and with Robin (2) __________ (stretch) out at my feet, when suddenly a deer started (3) __________ (call) some sixty yards to our left front. Robin sat up and slowly turning his head looked at me, and, on (4) __________ (catch) my eye, as slowly, turned back in the direction of the calling deer. He (5) __________ (travel) far along the road of experience since that day he had first (6) __________ (hear) the alarm call of a langur and he (7) __________ (know) now, as did every bird and animal within hearing, that the deer (8) __________ (warn) the jungle folk of the presence of a leopard.",
+      "solution_markdown": "(1) found\n(2) stretched\n(3) calling\n(4) catching\n(5) had travelled\n(6) heard\n(7) knew\n(8) was warning",
+      "marking_breakdown": [
+        {
+          "step": "Each correct blank (0.5 marks per blank across 8 blanks)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prepositions",
+        "Phrasal Verbs",
+        "Application"
+      ],
+      "question_markdown": "Fill in each blank with an appropriate word. You are required to write only one word.\n(a) Our brave soldiers prefer death __________ dishonour.\n(b) I intend to dispose __________ all my old notebooks after the annual examination.\n(c) Mrs Ray impressed __________ us the value of discipline.\n(d) He was sitting __________ his desk writing laboriously when I entered the room.\n(e) I am sorry I cannot comply __________ your request.\n(f) The old man was quarrelling with the shopkeeper __________ the price of vegetables.\n(g) One should not go __________ appearances.\n(h) The publishers recently brought __________ a new edition of the dictionary.",
+      "solution_markdown": "(a) to\n(b) of\n(c) upon\n(d) at\n(e) with\n(f) over\n(g) by\n(h) out",
+      "marking_breakdown": [
+        {
+          "step": "Each correct prepositions/word (0.5 marks each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5 (iii) 1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Synthesis",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using **and, but or so**.\n\nThe Chief Guest arrived. The school band started playing immediately.",
+      "solution_markdown": "(c) No sooner did the Chief Guest arrive than the school band started playing.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Hardly had the Chief Guest arrived than the school band started playing.",
+          "is_correct": false,
+          "explanation": "'Hardly' takes 'when', not 'than'."
+        },
+        {
+          "label": "B",
+          "option_text": "No sooner did the Chief Guest arrive when the school band started playing.",
+          "is_correct": false,
+          "explanation": "'No sooner' takes 'than', not 'when'."
+        },
+        {
+          "label": "C",
+          "option_text": "No sooner did the Chief Guest arrive than the school band started playing.",
+          "is_correct": true,
+          "explanation": "Correct correlative conjunction pairing ('No sooner ... than')."
+        },
+        {
+          "label": "D",
+          "option_text": "The Chief Guest arrived, the school band started playing soon.",
+          "is_correct": false,
+          "explanation": "Does not use required synthetic transformation."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iii) 2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Synthesis",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using **and, but or so**.\n\nArjun does not know the rules of the gaming competition. Arif does not know the rules of the gaming competition.",
+      "solution_markdown": "(c) Neither Arjun nor Arif knows the rules of the gaming competition.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Arjun and Arif, both does not know the rules of the gaming competition.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect verb agreement."
+        },
+        {
+          "label": "B",
+          "option_text": "Arjun as well as Arif, does not know the rules of the gaming competition.",
+          "is_correct": false,
+          "explanation": "Uses comma and incorrect verb form."
+        },
+        {
+          "label": "C",
+          "option_text": "Neither Arjun nor Arif knows the rules of the gaming competition.",
+          "is_correct": true,
+          "explanation": "'Neither... nor' takes a singular verb ('knows') when both subjects are singular."
+        },
+        {
+          "label": "D",
+          "option_text": "Neither Arjun nor Arif know the rules of the gaming competition.",
+          "is_correct": false,
+          "explanation": "Plural verb 'know' is incorrect here."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iii) 3",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Synthesis",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using **and, but or so**.\n\nThe pupil was impolite. The teacher admonished her.",
+      "solution_markdown": "(b) The teacher admonished the pupil because she was impolite.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Being impolite the teacher admonished the pupil.",
+          "is_correct": false,
+          "explanation": "Misplaced participle phrase implying the teacher was impolite."
+        },
+        {
+          "label": "B",
+          "option_text": "The teacher admonished the pupil because she was impolite.",
+          "is_correct": true,
+          "explanation": "Correctly shows cause and effect without restricted words."
+        },
+        {
+          "label": "C",
+          "option_text": "Though the pupil was impolite, the teacher admonished her.",
+          "is_correct": false,
+          "explanation": "Changes the logic to concession."
+        },
+        {
+          "label": "D",
+          "option_text": "The pupil was impolite yet the teacher admonished her.",
+          "is_correct": false,
+          "explanation": "Uses 'yet' which functions similarly to 'but'."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iii) 4",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Synthesis",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using **and, but or so**.\n\nIt was dark and windy. It was getting late.",
+      "solution_markdown": "(c) Besides being dark and windy, it was getting late.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Besides getting late, it was also dark and very windy.",
+          "is_correct": false,
+          "explanation": "Alters the order of clauses/information."
+        },
+        {
+          "label": "B",
+          "option_text": "Beside being dark and windy, it was getting late.",
+          "is_correct": false,
+          "explanation": "'Beside' means next to; 'Besides' means in addition to."
+        },
+        {
+          "label": "C",
+          "option_text": "Besides being dark and windy, it was getting late.",
+          "is_correct": true,
+          "explanation": "Uses 'Besides' correctly to combine sentences."
+        },
+        {
+          "label": "D",
+          "option_text": "Not only was it dark and windy but also it was getting late.",
+          "is_correct": false,
+          "explanation": "Grammatically awkward inversion pairing for these two independent clauses."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Indirect Speech",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nHeena said, ‘Sohini, why did you not reach the office before 8 o’ clock?’\n*(Begin with: Heena asked Sohini…)*",
+      "solution_markdown": "(b) Heena asked Sohini why she had not reached the office before 8 o’ clock.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Heena asked Sohini that why had she not reached the office before 8 o’ clock.",
+          "is_correct": false,
+          "explanation": "Double interrogative/conjunction error ('that why')."
+        },
+        {
+          "label": "B",
+          "option_text": "Heena asked Sohini why she had not reached the office before 8 o’ clock.",
+          "is_correct": true,
+          "explanation": "Correct indirect speech conversion with past perfect tense change and proper word order."
+        },
+        {
+          "label": "C",
+          "option_text": "Heena asked Sohini why had she not reached the office before 8 o’ clock.",
+          "is_correct": false,
+          "explanation": "Incorrect word order in reported clause."
+        },
+        {
+          "label": "D",
+          "option_text": "Heena asked Sohini why she did not reach the office before 8 o’ clock.",
+          "is_correct": false,
+          "explanation": "Tense does not shift back appropriately."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Active and Passive Voice",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nThe students were discussing the examination results.\n*(Begin with: The examination results …)*",
+      "solution_markdown": "(b) The examination results were being discussed by the students.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The examination results were discussed by the students.",
+          "is_correct": false,
+          "explanation": "Changes past continuous tense to simple past."
+        },
+        {
+          "label": "B",
+          "option_text": "The examination results were being discussed by the students.",
+          "is_correct": true,
+          "explanation": "Correct passive voice for past continuous tense."
+        },
+        {
+          "label": "C",
+          "option_text": "The examination results had been discussed by the students.",
+          "is_correct": false,
+          "explanation": "Incorrect tense."
+        },
+        {
+          "label": "D",
+          "option_text": "The examination results are discussed by the students.",
+          "is_correct": false,
+          "explanation": "Incorrect tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 3",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Degrees of Comparison",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nVery few pupils in the class can paint as well as Abhilash.\n*(Begin with: Abhilash…)*",
+      "solution_markdown": "(b) Abhilash paints better than most other pupils in the class.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Abhilash paints better than all other pupils in the class.",
+          "is_correct": false,
+          "explanation": "Corresponds to 'No other pupil', not 'Very few'."
+        },
+        {
+          "label": "B",
+          "option_text": "Abhilash paints better than most other pupils in the class.",
+          "is_correct": true,
+          "explanation": "Correct comparative transformation for 'Very few'."
+        },
+        {
+          "label": "C",
+          "option_text": "Abhilash cannot paint as well as some of the pupils in the class.",
+          "is_correct": false,
+          "explanation": "Changes the meaning completely."
+        },
+        {
+          "label": "D",
+          "option_text": "Abhilash is the best painter in the class.",
+          "is_correct": false,
+          "explanation": "Superlative form is incorrect for 'Very few'."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 4",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Prepositional Phrases",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nThe puppy made several attempts but it could not climb over the fence.\n*(Begin with: In spite of…)*",
+      "solution_markdown": "(a) In spite of making several attempts, the puppy could not climb over the fence.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "In spite of making several attempts, the puppy could not climb over the fence.",
+          "is_correct": true,
+          "explanation": "Accurately transforms the coordinate clause into a prepositional phrase."
+        },
+        {
+          "label": "B",
+          "option_text": "In spite of not being able to climb over the fence, the puppy made several attempts.",
+          "is_correct": false,
+          "explanation": "Alters cause and effect logic."
+        },
+        {
+          "label": "C",
+          "option_text": "In spite of her several attempts, the puppy cannot climb over the fence.",
+          "is_correct": false,
+          "explanation": "Changes tense and pronoun."
+        },
+        {
+          "label": "D",
+          "option_text": "In spite of several attempts the puppy makes, it cannot climb over the fence.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect structure."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 5",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Conditionals",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nUnless we leave early, we might get caught in traffic.\n*(Begin with: ‘If’)*",
+      "solution_markdown": "(a) If we do not leave early, we will get caught in traffic.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "If we do not leave early, we will get caught in traffic.",
+          "is_correct": true,
+          "explanation": "Correct conditional equivalent for 'Unless'."
+        },
+        {
+          "label": "B",
+          "option_text": "If we leave early, lest we could get caught in traffic.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect combination of 'If' and 'lest'."
+        },
+        {
+          "label": "C",
+          "option_text": "If we do not get caught in traffic, let us leave early.",
+          "is_correct": false,
+          "explanation": "Alters meaning."
+        },
+        {
+          "label": "D",
+          "option_text": "If we leave early, we will not get caught in traffic.",
+          "is_correct": false,
+          "explanation": "Changes 'might' to definitive 'will not'."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 6",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Correlative Conjunctions",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nHardly had Ranjan lifted the heavy box when he felt a pain in his back.\n*(Begin with: No sooner…)*",
+      "solution_markdown": "(c) No sooner had Rajan lifted the heavy box than he felt a pain in his back.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "No sooner was the heavy box been lifted by Rajan that he felt a pain in his back.",
+          "is_correct": false,
+          "explanation": "Incorrect voice change and grammar."
+        },
+        {
+          "label": "B",
+          "option_text": "No sooner did Rajan lift the heavy box when he felt a pain in his back.",
+          "is_correct": false,
+          "explanation": "Uses 'when' instead of 'than'."
+        },
+        {
+          "label": "C",
+          "option_text": "No sooner had Rajan lifted the heavy box than he felt a pain in his back.",
+          "is_correct": true,
+          "explanation": "Correctly transforms using 'No sooner... than' maintaining past perfect tense."
+        },
+        {
+          "label": "D",
+          "option_text": "No sooner had Rajan lifted the heavy box, he felt a pain in his back.",
+          "is_correct": false,
+          "explanation": "Missing correlative conjunction 'than'."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 7",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Degree of Adverbs",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nHe is too shy to participate in the play.\n*(Use: so…that)*",
+      "solution_markdown": "(c) He is so shy that he cannot participate in the play.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He is so shy that he could not participate in the play.",
+          "is_correct": false,
+          "explanation": "Incorrect tense ('could' instead of 'can')."
+        },
+        {
+          "label": "B",
+          "option_text": "He is too shy so that is why he cannot participate in the play.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect structure."
+        },
+        {
+          "label": "C",
+          "option_text": "He is so shy that he cannot participate in the play.",
+          "is_correct": true,
+          "explanation": "Correct conversion of 'too... to' to 'so... that... cannot'."
+        },
+        {
+          "label": "D",
+          "option_text": "He is so shy that he does not participate in plays.",
+          "is_correct": false,
+          "explanation": "Alters the specific reference of the play."
+        }
+      ]
+    },
+    {
+      "question_number": "5 (iv) 8",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Question Tags",
+        "Application"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\nWe often go out for dinner on weekends.\n*(Rewrite the sentence adding a question tag.)*",
+      "solution_markdown": "(b) We often go out for dinner on weekends, don’t we?",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "We often go out for dinner on weekends, can’t we?",
+          "is_correct": false,
+          "explanation": "Incorrect auxiliary verb."
+        },
+        {
+          "label": "B",
+          "option_text": "We often go out for dinner on weekends, don’t we?",
+          "is_correct": true,
+          "explanation": "Correct question tag for present simple affirmative statement with 'we'."
+        },
+        {
+          "label": "C",
+          "option_text": "We often go out for dinner on weekends, won’t we?",
+          "is_correct": false,
+          "explanation": "Incorrect tense/auxiliary."
+        },
+        {
+          "label": "D",
+          "option_text": "We often go out for dinner on weekends, shouldn’t we?",
+          "is_correct": false,
+          "explanation": "Incorrect modal tag."
+        }
+      ]
+    }
+  ]
+}

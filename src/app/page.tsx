@@ -9,27 +9,24 @@ export default async function HomePage() {
   const upcomingSubjects = subjects.filter((s) => !s.is_active);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
-      {/* Hero + Global Search */}
-      <section className="space-y-4">
-        <div className="space-y-2.5">
-          <Badge variant="secondary" className="font-medium">
-            Class 10 ICSE • 2016–2026 Papers
-          </Badge>
-          <h1 className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Active ICSE Revision, Zero Login Walls
+    <div className="mx-auto max-w-6xl px-4 py-5 sm:px-6 sm:py-7">
+      {/* Compact Header + Global Search */}
+      <section className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h1 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+            Class 10 ICSE
           </h1>
-          <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
-            Clean CISCE PDFs, chapter-wise board questions, and official marking scheme insights.
-          </p>
+          <Badge variant="secondary" className="font-medium">
+            2017–2026 Papers
+          </Badge>
         </div>
 
         <GlobalSearchBar />
       </section>
 
       {/* Active Subject Grid */}
-      <section className="mt-7 space-y-4">
-        <h2 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+      <section className="mt-6 space-y-3">
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
           Subjects
         </h2>
 

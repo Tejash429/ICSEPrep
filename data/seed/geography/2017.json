@@ -1,0 +1,983 @@
+{
+  "subject_slug": "geography",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 20,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "topographical maps",
+        "grid reference",
+        "drainage patterns",
+        "settlements"
+      ],
+      "question_markdown": "Study the extract of the Survey of India Map sheet No. 45D/10 and answer the following questions:\n(a) Give the six figure grid reference for:\n(i) The highest point in this map extract.\n(ii) Surveyed tree north of Rampura Khera.\n(b) On which bank of Sukli Nadi lies:\n(i) Butri\n(ii) Padrugarh\n(c) Differentiate between the drainage pattern shown in grid square:\n(i) 0704\n(ii) 0705\n(d) The region in this map extract receives seasonal rainfall. Give two reasons for your answer.\n(e) Calculate the distance in km between settlement Bhatana and Makawal along the cart track.\n(f) State the Compass direction of the following:\n(i) Dattani from Marol.\n(ii) Dhavli from Makawal.\n(g) (i) Mention a social activity of people living in Marol.\n(ii) What is the main occupation of the people living in this region?\n(h) What do you understand by:\n(i) The black broken line in 0807\n(ii) The vertical black line close to Easting 10\n(i) What is the main source of water supply to Bhatana? Give a reason for your answer\n(j) (i) Name one natural feature in the grid square 0905.\n(ii) Identify one man made feature in the grid square 1003.",
+      "solution_markdown": "(a) (i) 061018 (ii) 098043 (approximate based on map sheet 45D/10).\n(b) (i) Left Bank (ii) Right Bank.\n(c) (i) 0704: Dendritic (ii) 0705: Radial.\n(d) 1. Presence of dry streams/broken ground. 2. Presence of dry tanks/perennial lined wells.\n(e) Measure the distance using twine and compare with the graphical scale (approx 4.5 km to 5 km).\n(f) (i) North-West (ii) North-East.\n(g) (i) Attending the annual fair (indicated by 'Fair' in red). (ii) Agriculture.\n(h) (i) Disappearing stream/seasonal stream. (ii) Line of Longitude.\n(i) Perennial lined wells, as indicated by blue circles in the settlement.\n(j) (i) Broken ground / seasonal stream. (ii) Permanent huts / Cart track.",
+      "marking_breakdown": [
+        {
+          "step": "Correct grid references",
+          "marks": 2
+        },
+        {
+          "step": "Correct identification of river banks",
+          "marks": 2
+        },
+        {
+          "step": "Correct drainage patterns",
+          "marks": 2
+        },
+        {
+          "step": "Reasons for seasonal rainfall",
+          "marks": 2
+        },
+        {
+          "step": "Accurate distance calculation",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Students often confuse Eastings and Northings when giving 6-figure grid references. Always read Eastings first. For river banks, imagine facing downstream to determine left and right.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 10,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "map work",
+        "rivers",
+        "mountains",
+        "soil"
+      ],
+      "question_markdown": "On the outline map of India provided:\n(a) Draw and name the Tropic of Cancer.\n(b) Label the river Godavari.\n(c) Mark and name the Garo Hills.\n(d) Mark C on the coal fields in Jharia.\n(e) Mark with an arrow and name the NE monsoon over the Bay of Bengal.\n(f) Shade and name the Gulf of Kutch.\n(g) Shade and name the coastal plain that receives rainfall in October-November.\n(h) Mark with a dot and name Delhi.\n(i) Shade a region with Black Cotton Soil.\n(j) Use an arrow to point at a densely populated state in South India.",
+      "solution_markdown": "(a) Line passing through the middle of India ($23\\frac{1}{2}^{\\circ} N$).\n(b) River flowing through Maharashtra, Telangana, and Andhra Pradesh into the Bay of Bengal.\n(c) Located in Meghalaya.\n(d) Located in Jharkhand.\n(e) Arrows pointing from NE to SW over the Bay of Bengal.\n(f) Inlet of the Arabian Sea along the west coast of India, state of Gujarat.\n(g) Coromandel Coast.\n(h) Dot located in North India (NCR).\n(i) Deccan Plateau region (Maharashtra/Gujarat).\n(j) Kerala or Tamil Nadu.",
+      "marking_breakdown": [
+        {
+          "step": "Correct location and naming of each feature",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": "Ensure the Tropic of Cancer passes through the Rann of Kutch and Mizoram. For the NE monsoon, arrows must point towards the sea from the land.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "seasons"
+      ],
+      "question_markdown": "Mention the four seasons that prevail in India stating the months for each.",
+      "solution_markdown": "1. The Cold Weather Season (December to February).\n2. The Hot Weather Season (March to May).\n3. The Southwest Monsoon Season (June to September).\n4. The Season of Retreating Monsoon (October and November).",
+      "marking_breakdown": [
+        {
+          "step": "Naming all four seasons correctly with months",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "local winds",
+        "agriculture"
+      ],
+      "question_markdown": "State the agricultural benefits derived from:\n(i) The Westerly Depressions in Punjab.\n(ii) The Kalbaisakhi in Assam.",
+      "solution_markdown": "(i) Westerly Depressions: They bring light winter rainfall which is highly beneficial for the Rabi crops, especially wheat.\n(ii) Kalbaisakhi: These pre-monsoon showers are beneficial for the cultivation of tea in Assam and jute in West Bengal.",
+      "marking_breakdown": [
+        {
+          "step": "Benefit of Westerly Depressions",
+          "marks": 1
+        },
+        {
+          "step": "Benefit of Kalbaisakhi",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "rainfall distribution",
+        "monsoon",
+        "thar desert"
+      ],
+      "question_markdown": "Give a reason for each of the following:\n(i) Kolkata receives heavier rain than Lucknow.\n(ii) The Summer Monsoon winds blows over the Arabian Sea from the SouthWest.\n(iii) Thar is a desert.",
+      "solution_markdown": "(i) Kolkata is closer to the Bay of Bengal and receives moisture-laden winds earlier than Lucknow, which is further inland; the moisture content of the winds decreases as they move up the Ganga Valley.\n(ii) Due to the intense low pressure over Central Asia and North-West India during summer, the SE Trade winds from the Southern Hemisphere cross the Equator and are deflected to the right (Coriolis force), becoming the SW Monsoons.\n(iii) The Aravalli Range lies parallel to the direction of the SW Monsoon winds (Arabian Sea branch), providing no barrier to force the winds to rise and cause rain.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for Kolkata vs Lucknow rain",
+          "marks": 1
+        },
+        {
+          "step": "Reason for SW Monsoon direction",
+          "marks": 1
+        },
+        {
+          "step": "Reason for Thar desert",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "For the Thar desert, mention both the Aravallis being parallel and the winds being dry by the time they reach the region.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "3(d)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "climate-of-india",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "climatic data",
+        "temperature range"
+      ],
+      "question_markdown": "Study the climatic data given below and answer the questions that follow:\n\n| Month | JAN | FEB | MAR | APR | MAY | JUN | JUL | AUG | SEP | OCT | NOV | DEC |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Temp. °C | 12.0 | 25.5 | 26.3 | 27.1 | 30.0 | 36.2 | 36.0 | 35.9 | 30.3 | 28.4 | 21.0 | 16.6 |\n| Rainfall cm | 1.5 | 0.1 | 0.0 | 1.4 | 1.1 | 21.0 | 25.3 | 27.2 | 24.0 | 9.4 | 1.5 | 0.4 |\n\n(i) What is the annual range temperature of the station?\n(ii) What is the total annual rainfall experienced by the station?\n(iii) Why would it be correct to presume that the station lies in the interior and not on the coast?",
+      "solution_markdown": "(i) Annual Range of Temperature = Maximum Temp - Minimum Temp = $36.2^{\\circ}C - 12.0^{\\circ}C = 24.2^{\\circ}C$.\n(ii) Total Annual Rainfall = Sum of all monthly rainfall = $1.5 + 0.1 + 0.0 + 1.4 + 1.1 + 21.0 + 25.3 + 27.2 + 24.0 + 9.4 + 1.5 + 0.4 = 112.9$ cm.\n(iii) The station has a high annual range of temperature ($24.2^{\\circ}C$), indicating an extreme or continental climate typical of the interior, whereas coastal stations have a low range due to the moderating influence of the sea.",
+      "marking_breakdown": [
+        {
+          "step": "Correct calculation of range",
+          "marks": 1
+        },
+        {
+          "step": "Correct calculation of total rainfall",
+          "marks": 1
+        },
+        {
+          "step": "Correct reasoning for interior location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Check the units (cm for rainfall, °C for temperature). A common error is summing the rainfall incorrectly.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "alluvial soil",
+        "black soil"
+      ],
+      "question_markdown": "Mention two differences between Alluvial Soil and Black Cotton Soil.",
+      "solution_markdown": "1. **Origin**: Alluvial soil is formed by the deposition of river silt (transported soil), while Black soil is formed by the weathering of volcanic igneous rocks (residual soil).\n2. **Color/Composition**: Alluvial soil varies from light grey to ash grey and is rich in potash, while Black soil is black in color and rich in iron, lime, and magnesium.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid points of difference",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "soil erosion"
+      ],
+      "question_markdown": "Name an area in India in which each of the following processes take place:\n(i) Sheet erosion\n(ii) Gully erosion",
+      "solution_markdown": "(i) Sheet erosion: Foothills of the Himalayas or the Nilgiris.\n(ii) Gully erosion: Chambal Valley (Chambal ravines) in Madhya Pradesh and Rajasthan.",
+      "marking_breakdown": [
+        {
+          "step": "Area for sheet erosion",
+          "marks": 1
+        },
+        {
+          "step": "Area for gully erosion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "soil conservation"
+      ],
+      "question_markdown": "What is soil conservation? State a method of soil conservation in the:\n(i) Arid and Semi-Arid region.\n(ii) river valleys prone to flood.",
+      "solution_markdown": "Soil conservation is the prevention of soil loss from erosion or reduced fertility caused by over-usage, acidification, salinization or other chemical soil contamination.\n(i) Arid/Semi-Arid: Shelter belts (planting rows of trees) or Mulching.\n(ii) River valleys: Construction of check dams or embankments.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of soil conservation",
+          "marks": 1
+        },
+        {
+          "step": "Method for arid region",
+          "marks": 1
+        },
+        {
+          "step": "Method for river valleys",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "4(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "soil types"
+      ],
+      "question_markdown": "Name the soil which:\n(i) is good for cultivation of sugarcane.\n(ii) is acidic in nature.\n(iii) occurs exsitu.",
+      "solution_markdown": "(i) Alluvial Soil (or Black Soil).\n(ii) Laterite Soil.\n(iii) Alluvial Soil.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of each soil type",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Ex-situ means 'transported'. Alluvial soil is the primary example in the Indian context.",
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "desert forests",
+        "adaptations"
+      ],
+      "question_markdown": "How do trees in the Tropical desert forests adapt themselves to the dry climate?",
+      "solution_markdown": "1. They have long tap roots that go deep into the ground to reach the water table.\n2. They have thick succulent stems to store water and small, waxy leaves or thorns to reduce transpiration.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid adaptations",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "forest types",
+        "tree species"
+      ],
+      "question_markdown": "Name the tree as per its characteristics given below:\n(i) The wood is hard and suitable for ship building.\n(ii) The stilt roots are underwater during high tide.",
+      "solution_markdown": "(i) Teak.\n(ii) Sundari tree (or Mangrove trees).",
+      "marking_breakdown": [
+        {
+          "step": "Identification of each tree",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "deforestation"
+      ],
+      "question_markdown": "Explain why the forest cover in India is shrinking?",
+      "solution_markdown": "1. **Expansion of Agriculture**: Increasing demand for food has led to the clearing of forests for cultivation.\n2. **Urbanization and Industrialization**: Construction of roads, railways, and cities requires large tracts of forest land.\n3. **Overgrazing**: Excessive grazing by livestock prevents the regeneration of forests.",
+      "marking_breakdown": [
+        {
+          "step": "Three valid reasons for shrinking forest cover",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "5(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "vegetation regions"
+      ],
+      "question_markdown": "Name the natural vegetation found in the following regions:\n(i) The western slopes of the Western Ghats.\n(ii) The Nilgiris.\n(iii) Western Rajasthan.",
+      "solution_markdown": "(i) Tropical Evergreen Forests.\n(ii) Montane Forests (Sholas).\n(iii) Tropical Desert / Thorn Forests.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of vegetation for each region",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "irrigation"
+      ],
+      "question_markdown": "Give a reason for the significance of irrigation in:\n(i) Punjab.\n(ii) Rajasthan.",
+      "solution_markdown": "(i) Punjab: To support intensive agriculture and the cultivation of water-intensive crops like wheat and rice throughout the year, especially during the dry winter months.\n(ii) Rajasthan: Due to very low and uncertain rainfall, irrigation is essential for any form of cultivation and to prevent crop failure.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for Punjab",
+          "marks": 1
+        },
+        {
+          "step": "Reason for Rajasthan",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "irrigation methods"
+      ],
+      "question_markdown": "Name a state where:\n(i) Tube wells are common.\n(ii) Tank irrigation is popular.",
+      "solution_markdown": "(i) Uttar Pradesh (or Punjab/Haryana).\n(ii) Andhra Pradesh (or Tamil Nadu/Telangana).",
+      "marking_breakdown": [
+        {
+          "step": "State for tube wells",
+          "marks": 1
+        },
+        {
+          "step": "State for tank irrigation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "irrigation techniques"
+      ],
+      "question_markdown": "Give one Geographical reason for each of the following:\n(i) Sprinkler irrigation is practised in arid and semi-arid regions.\n(ii) A tube well should be installed in a fertile and productive region.\n(iii) Canal irrigation is more suitable in the Northern Plains.",
+      "solution_markdown": "(i) It prevents water loss through evaporation and seepage, ensuring efficient use of scarce water resources.\n(ii) To ensure that the high cost of installation and operation (electricity/fuel) is justified by high crop yields.\n(iii) The Northern Plains have perennial rivers, soft soil that is easy to dig, and a flat terrain that allows for gravity-flow canals.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for sprinkler irrigation",
+          "marks": 1
+        },
+        {
+          "step": "Reason for tube well location",
+          "marks": 1
+        },
+        {
+          "step": "Reason for canal irrigation in plains",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "6(d)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "water-resources",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "rainwater harvesting"
+      ],
+      "question_markdown": "Study the diagram below and answer the questions that follow:\n(i) Name the activity shown in the diagram.\n(ii) Give two objectives of the activity named in (d) (i).",
+      "solution_markdown": "(i) Rooftop Rainwater Harvesting.\n(ii) 1. To recharge the groundwater table. 2. To meet the increasing demand for water and reduce surface run-off.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the activity",
+          "marks": 1
+        },
+        {
+          "step": "Two objectives",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "iron ore"
+      ],
+      "question_markdown": "Give the names of four important types of iron ore found in India.",
+      "solution_markdown": "1. Haematite\n2. Magnetite\n3. Limonite\n4. Siderite",
+      "marking_breakdown": [
+        {
+          "step": "Naming all four types",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "petroleum"
+      ],
+      "question_markdown": "Name the following:\n(i) An offshore oil field in the Gulf of Cambay.\n(ii) An oil refinery in Bihar.",
+      "solution_markdown": "(i) Aliabet.\n(ii) Barauni.",
+      "marking_breakdown": [
+        {
+          "step": "Offshore oil field",
+          "marks": 1
+        },
+        {
+          "step": "Oil refinery",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse Mumbai High (offshore Mumbai) with Aliabet (Gulf of Cambay).",
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "limestone"
+      ],
+      "question_markdown": "(i) Name the state that produces the largest amount of limestone.\n(ii) State two uses of limestone.",
+      "solution_markdown": "(i) Rajasthan (or Madhya Pradesh/Andhra Pradesh depending on current data; Rajasthan is a major producer).\n(ii) 1. Used as a primary raw material in the cement industry. 2. Used as a flux in the iron and steel industry.",
+      "marking_breakdown": [
+        {
+          "step": "State name",
+          "marks": 1
+        },
+        {
+          "step": "Two uses",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "7(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "industrial minerals"
+      ],
+      "question_markdown": "State an important industrial use of:\n(i) Manganese\n(ii) Coal\n(iii) Aluminium",
+      "solution_markdown": "(i) Manganese: Used for making steel alloys (ferro-manganese) and bleaching powder.\n(ii) Coal: Used as a fuel for thermal power generation and as a reducing agent in smelting iron ore.\n(iii) Aluminium: Used in the aircraft industry and for making electrical wires due to its light weight and conductivity.",
+      "marking_breakdown": [
+        {
+          "step": "Use of Manganese",
+          "marks": 1
+        },
+        {
+          "step": "Use of Coal",
+          "marks": 1
+        },
+        {
+          "step": "Use of Aluminium",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "mixed farming"
+      ],
+      "question_markdown": "What is Mixed farming? Mention any one benefit of Mixed farming.",
+      "solution_markdown": "Mixed farming is a system of farming which involves the cultivation of crops as well as the raising of livestock on the same farm.\nBenefit: It provides a continuous source of income to the farmer and ensures better utilization of farm resources (e.g., animal dung as manure).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of mixed farming",
+          "marks": 1
+        },
+        {
+          "step": "One benefit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse Mixed Farming with Mixed Cropping (growing two crops together).",
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "sugarcane"
+      ],
+      "question_markdown": "Give the Geographical requirements for the cultivation of Sugarcane.",
+      "solution_markdown": "1. **Temperature**: $20^{\\circ}C$ to $28^{\\circ}C$.\n2. **Rainfall**: 75 cm to 150 cm.\n3. **Soil**: Deep rich loamy or alluvial soil.",
+      "marking_breakdown": [
+        {
+          "step": "Temperature and Rainfall requirements",
+          "marks": 1
+        },
+        {
+          "step": "Soil requirement",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "agricultural processes"
+      ],
+      "question_markdown": "Explain the following terms and name the crop with which each is associated:\n(i) Retting\n(ii) Ratooning\n(iii) Ginning",
+      "solution_markdown": "(i) Retting: The process of soaking the stalks in water to loosen the fiber from the stem. Associated with **Jute**.\n(ii) Ratooning: A method of harvesting a crop which leaves the roots and the lower parts of the plant uncut to allow the plant to grow again. Associated with **Sugarcane**.\n(iii) Ginning: The process of separating cotton fibers from the seeds. Associated with **Cotton**.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation and crop for Retting",
+          "marks": 1
+        },
+        {
+          "step": "Explanation and crop for Ratooning",
+          "marks": 1
+        },
+        {
+          "step": "Explanation and crop for Ginning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "8(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "crop management"
+      ],
+      "question_markdown": "Give geographical reasons for the following:\n(i) Regular pruning is essential for tea bushes.\n(ii) Coffee beans are roasted.\n(iii) Millets are known as dry crops.",
+      "solution_markdown": "(i) Pruning encourages the growth of new tender leaves (flushes) and maintains the bush at a height convenient for plucking.\n(ii) Roasting gives coffee its characteristic aroma, flavor, and color.\n(iii) Millets can grow in areas with low rainfall, high temperatures, and poor soil quality where other crops fail.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for tea pruning",
+          "marks": 1
+        },
+        {
+          "step": "Reason for coffee roasting",
+          "marks": 1
+        },
+        {
+          "step": "Reason for millets as dry crops",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "industry classification"
+      ],
+      "question_markdown": "Differentiate between Mineral-based Industry and Agro-based industry giving one example for each.",
+      "solution_markdown": "1. **Mineral-based Industry**: Uses minerals as raw materials. Example: Iron and Steel Industry.\n2. **Agro-based Industry**: Uses agricultural products as raw materials. Example: Sugar Industry or Cotton Textile Industry.",
+      "marking_breakdown": [
+        {
+          "step": "Difference with examples",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "sugar industry"
+      ],
+      "question_markdown": "‘Though Uttar Pradesh has the largest number of sugar mills yet Maharashtra is the largest producer of sugar.’ Give any two reasons to justify the statement.",
+      "solution_markdown": "1. The sucrose content in the sugarcane grown in Maharashtra is higher due to the maritime climate.\n2. The crushing season in Maharashtra is longer than in Uttar Pradesh.\n3. Sugar mills in Maharashtra are mostly in the cooperative sector and are better managed.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid reasons",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "silk industry",
+        "sugar by-products"
+      ],
+      "question_markdown": "Give the geographic term for each of the following:\n(i) Non-mulberry silk produced in Madhya Pradesh.\n(ii) Rejected cane after crushing.\n(iii) The rearing of silk worms to obtain silk.",
+      "solution_markdown": "(i) Tussar Silk.\n(ii) Bagasse.\n(iii) Sericulture.",
+      "marking_breakdown": [
+        {
+          "step": "Correct term for each",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "9(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cotton textile industry"
+      ],
+      "question_markdown": "With reference to the cotton textile industry answer the following questions:\n(i) Give two reasons why Mumbai is an important cotton textile industry.\n(ii) Mention two more important centres of cotton textile industry in India.",
+      "solution_markdown": "(i) 1. Proximity to the cotton-growing hinterland of the Deccan Plateau. 2. Humid climate which prevents the yarn from breaking. 3. Excellent port facilities for export and import of machinery.\n(ii) Ahmedabad and Coimbatore (or Kanpur/Madurai).",
+      "marking_breakdown": [
+        {
+          "step": "Two reasons for Mumbai",
+          "marks": 2
+        },
+        {
+          "step": "Two other centres",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "iron and steel industry"
+      ],
+      "question_markdown": "‘The Iron and Steel industry constitutes the backbone of modern industrial economy.’ Give two reasons to justify the statement.",
+      "solution_markdown": "1. It provides the basic raw material (steel) for all other industries like automobiles, construction, and machinery.\n2. It generates large-scale employment and contributes significantly to the national GDP.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid reasons",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "iron and steel industry",
+        "rourkela"
+      ],
+      "question_markdown": "(i) Name an Iron and Steel Industry set up in Orissa with the help of a famous German firm.\n(ii) From where does the industry named in b (i) get its iron ore and manganese?",
+      "solution_markdown": "(i) Rourkela Steel Plant.\n(ii) Iron ore: Sundargarh and Keonjhar districts. Manganese: Barajmda.",
+      "marking_breakdown": [
+        {
+          "step": "Name of industry",
+          "marks": 1
+        },
+        {
+          "step": "Sources of raw materials",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "industrial centres"
+      ],
+      "question_markdown": "Name a manufacturing centre for each of the following industries:\n(i) Aircraft\n(ii) HMT\n(iii) Railway coaches",
+      "solution_markdown": "(i) Bengaluru (HAL).\n(ii) Bengaluru (or Pinjore/Kalamassery).\n(iii) Perambur (Integral Coach Factory) or Kapurthala.",
+      "marking_breakdown": [
+        {
+          "step": "Centre for each industry",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "10(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "industrial products"
+      ],
+      "question_markdown": "Name two products each of the following industries:\n(i) petrochemical industry.\n(ii) heavy engineering industry.\n(iii) electronic industry.",
+      "solution_markdown": "(i) Synthetic rubber, plastics, detergents.\n(ii) Heavy machinery, cranes, tractors, ships.\n(iii) Computers, televisions, mobile phones, transistors.",
+      "marking_breakdown": [
+        {
+          "step": "Two products for each industry",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "11(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "railways",
+        "airways"
+      ],
+      "question_markdown": "Mention two reasons why more people use railways rather than airways.",
+      "solution_markdown": "1. Railways are much cheaper and more affordable for the general public compared to airways.\n2. Railways have a much larger carrying capacity for both passengers and heavy/bulky goods.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid reasons",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "11(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "waterways"
+      ],
+      "question_markdown": "Why is inland waterways declining in its importance? Give two reasons for your answer.",
+      "solution_markdown": "1. Diversion of river water for irrigation has reduced the depth and navigability of rivers.\n2. Competition from faster and more reliable modes of transport like railways and roadways.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid reasons",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "11(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "waste management terms"
+      ],
+      "question_markdown": "What do you mean by the following:\n(i) Sewage.\n(ii) Eutrophication.\n(iii) Recycling.",
+      "solution_markdown": "(i) Sewage: Waste water and excrement conveyed in sewers.\n(ii) Eutrophication: Excessive richness of nutrients in a lake or other body of water, frequently due to run-off from the land, which causes a dense growth of plant life and death of animal life from lack of oxygen.\n(iii) Recycling: The process of converting waste materials into new materials and objects.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Sewage",
+          "marks": 1
+        },
+        {
+          "step": "Definition of Eutrophication",
+          "marks": 1
+        },
+        {
+          "step": "Definition of Recycling",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    },
+    {
+      "question_number": "11(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "methane",
+        "pollution"
+      ],
+      "question_markdown": "‘Methane is an air pollutant that causes Green House effect.’ Name three sources of this gas.",
+      "solution_markdown": "1. Paddy fields (wetland rice cultivation).\n2. Livestock (enteric fermentation in cattle).\n3. Landfills (decomposition of organic waste).",
+      "marking_breakdown": [
+        {
+          "step": "Three valid sources",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": null
+    }
+  ]
+}

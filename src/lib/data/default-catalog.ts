@@ -13,7 +13,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 1,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -26,7 +26,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 2,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -39,7 +39,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 3,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -52,7 +52,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 4,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -65,7 +65,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 5,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -78,7 +78,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 6,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -91,7 +91,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 7,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -104,7 +104,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 8,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -117,7 +117,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 9,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
   {
@@ -130,7 +130,7 @@ export const DEFAULT_SUBJECTS: SubjectWithCounts[] = [
     is_active: true,
     display_order: 10,
     created_at: NOW,
-    paper_count: 10,
+    paper_count: 9,
     question_count: 0,
   },
 ];
@@ -146,7 +146,6 @@ export function buildDefaultPapersForSubject(subject: SubjectWithCounts): Paper[
     { year: 2019, paper_type: 'board', title: '2019 ICSE Board Paper', warning: 'Pre-2021 syllabus: check out-of-syllabus tags.' },
     { year: 2018, paper_type: 'board', title: '2018 ICSE Board Paper', warning: 'Pre-2021 syllabus: check out-of-syllabus tags.' },
     { year: 2017, paper_type: 'board', title: '2017 ICSE Board Paper', warning: 'Pre-2021 syllabus: check out-of-syllabus tags.' },
-    { year: 2016, paper_type: 'board', title: '2016 ICSE Board Paper', warning: 'Pre-2021 syllabus: check out-of-syllabus tags.' },
   ];
 
   return entries.map((e, idx) => ({

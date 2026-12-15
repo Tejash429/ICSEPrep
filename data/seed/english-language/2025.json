@@ -1,0 +1,1033 @@
+{
+  "subject_slug": "english-language",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Narrative",
+        "Descriptive",
+        "Argumentative",
+        "Picture Composition"
+      ],
+      "question_markdown": "Write a composition (300 - 350 words) on any one of the following:\n\n(i) Write an original short story in which a poor tailor wins an award which changes his/her life.\n\n(ii) Your friends once played a harmless prank on you. Give an account of what happened, your response to the prank and what you learnt from the experience.\n\n(iii) Describe what you see and hear as you move about the corridors and compound during your school break time. How does the scene change after the bell rings?\n\n(iv) ‘More collaboration, less competition is the need of the hour’. Express your views either for or against this statement.\n\n(v) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture, or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Open-ended composition question evaluated based on content, expression, accuracy, and relevance.",
+      "marking_breakdown": [
+        {
+          "step": "Content and relevance to the topic",
+          "marks": 10
+        },
+        {
+          "step": "Expression, grammar, and vocabulary",
+          "marks": 10
+        }
+      ],
+      "examiner_trap_note": "Students often exceed the word limit (300-350 words), leading to loss of marks due to repetitive content or grammatical errors. Ensure proper paragraphing.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Letter Writing",
+        "Formal Letter",
+        "Informal Letter"
+      ],
+      "question_markdown": "Select any one of the following:\n\n(i) Your grandmother has taught you a special skill. Write a letter thanking her. Explain how you will use that skill and why it is important to you.\n\n(ii) There is no bus stop in your locality. Write a letter to the Municipal Commissioner of your town/city complaining about the problem. Offer possible solutions.",
+      "solution_markdown": "Open-ended letter evaluated based on correct format, proper salutation, body paragraphs covering all prompts, and appropriate closing.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, date, salutation, subscription)",
+          "marks": 3
+        },
+        {
+          "step": "Content (Addressing all points required by the prompt)",
+          "marks": 4
+        },
+        {
+          "step": "Expression and grammatical accuracy",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Failing to follow the correct layout or mixing up formal and informal letter formats will result in a deduction of marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing"
+      ],
+      "question_markdown": "Your school is hosting an Inter School Story Writing Competition. Write a notice informing the students about the event.",
+      "solution_markdown": "Notice must include: Name of the institution, Heading (NOTICE), Date, Title/Subject of the event, Body (Date, time, venue, eligibility), and Signature with designation inside a box.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Box, Heading, Date, Signature/Designation)",
+          "marks": 2
+        },
+        {
+          "step": "Content (Event details: what, when, where, who)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and grammar",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Omitting the enclosing box or failing to include essential details like time and venue leads to a loss of marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Email Writing"
+      ],
+      "question_markdown": "Write an email to a famous person inviting him/her to be the Judge on the occasion.",
+      "solution_markdown": "Email must include: To, Subject, Salutation, Opening, Body detailing the event and the invitation, Closing, and Sender's name.",
+      "marking_breakdown": [
+        {
+          "step": "Format (To, Subject, Salutation, Complimentary close)",
+          "marks": 2
+        },
+        {
+          "step": "Content (Clear invitation with details of the event)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and language",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Not including a proper subject line or using overly informal language when inviting a distinguished guest results in docked marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)1",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension",
+        "Vocabulary"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\nsatchels (line 2)",
+      "solution_markdown": "Satchels refer to small bags used for carrying school books.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "snatching",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        },
+        {
+          "label": "B",
+          "option_text": "scarves",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "school bags",
+          "is_correct": true,
+          "explanation": "Satchels are school bags."
+        },
+        {
+          "label": "D",
+          "option_text": "sweaters",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        }
+      ]
+    },
+    {
+      "question_number": "4(i)2",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension",
+        "Vocabulary"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\nspare (line 10)",
+      "solution_markdown": "In the context of 'when he had a few moments to spare', 'spare' means extra or free time.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "share",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        },
+        {
+          "label": "B",
+          "option_text": "offer",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "thin",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        },
+        {
+          "label": "D",
+          "option_text": "extra",
+          "is_correct": true,
+          "explanation": "Extra/free moments."
+        }
+      ]
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension",
+        "Antonyms"
+      ],
+      "question_markdown": "Which word in the passage is the opposite of ‘closed’?",
+      "solution_markdown": "The word opposite to closed is opened.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "behind",
+          "is_correct": false,
+          "explanation": "Incorrect antonym."
+        },
+        {
+          "label": "B",
+          "option_text": "fascinated",
+          "is_correct": false,
+          "explanation": "Incorrect antonym."
+        },
+        {
+          "label": "C",
+          "option_text": "opened",
+          "is_correct": true,
+          "explanation": "Opened is the direct opposite of closed."
+        },
+        {
+          "label": "D",
+          "option_text": "revealing",
+          "is_correct": false,
+          "explanation": "Incorrect antonym."
+        }
+      ]
+    },
+    {
+      "question_number": "4(iii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "How were the school children dressed?",
+      "solution_markdown": "The school children wore the same clothes - grey shorts or skirts and light blue shirts or blouses, which were faded and mended, and their hair was oiled and combed down very flat.",
+      "marking_breakdown": [
+        {
+          "step": "Accurate description based on text",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Failing to mention details about their clothing being faded/mended or hair being oiled may result in partial marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "In what way was Jagu kind to Hari?",
+      "solution_markdown": "Jagu looked at Hari with less hostility and sometimes handed him a glass of tea in the middle of the day.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning the tea and less hostility",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "What did the song tell Hari about Jagu?",
+      "solution_markdown": "The song told Hari that Jagu too had a village somewhere that he called home.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning that Jagu also had a village he called home",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "Which sentence in the passage tells us that Jagu was not a talkative man?",
+      "solution_markdown": "\"He was just that he was a silent, hardworking, worried man and had no time and no gift for speech.\"",
+      "marking_breakdown": [
+        {
+          "step": "Quoting or correctly identifying the correct sentence",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "Why were there no customers at that time of the day?",
+      "solution_markdown": "It was during the hot, still hours of the afternoon.",
+      "marking_breakdown": [
+        {
+          "step": "Identifying the hot, still afternoon hours",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension",
+        "Summary"
+      ],
+      "question_markdown": "In not more than 50 words describe how Mr. Panwallah introduced Hari to watch mending.",
+      "solution_markdown": "Mr. Panwallah called Hari to his shop bench and invited him to see inside a rare grandfather clock. He showed him its broken machinery, explained the problem, and offered to take him on as an apprentice for two hours a day to learn watch mending.",
+      "marking_breakdown": [
+        {
+          "step": "Main points included (grandfather clock, showing machinery, offering apprenticeship)",
+          "marks": 6
+        },
+        {
+          "step": "Word limit compliance (under 50 words)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exceeding 50 words will incur a penalty. Ensure concise phrasing.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Tenses",
+        "Verb Forms"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage but write in correct serial order the word or phrase appropriate to the blank space.\n\nWe (1) __________ (find) a dead mouse (2) __________ (lie) among our treasures. It (3) __________ (be) an exciting discovery. A boy took it up by its tail and (4) __________ (wave) it in front of our faces.\n\n“What shall we do with it?” he (5) __________ (cry). “It stinks!” someone (6) __________ (shout).\n\n“Throw it out of the window quick!”\n\nHe (7) __________ (hesitate). They all (8) __________ (look) at me.",
+      "solution_markdown": "(1) found\n(2) lying\n(3) was\n(4) waved\n(5) cried\n(6) shouted\n(7) hesitated\n(8) looked",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct blank",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Spelling errors or incorrect tense forms will lose marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Prepositions",
+        "Phrasal Verbs"
+      ],
+      "question_markdown": "Fill in the blanks with appropriate words.\n\n(a) My best friend, John is named __________ his grandfather.\n(b) A grey mist hung __________ the fields.\n(c) The little girl spoke __________ against the bully.\n(d) They accused him ___________ theft.\n(e) The police got the fire ___________ control.\n(f) There is a bridge ___________ the river.\n(g) The driver jumped __________ the car.\n(h) I have not seen my uncle __________ last summer.",
+      "solution_markdown": "(a) after\n(b) over / above\n(c) out\n(d) of\n(e) under\n(f) across\n(g) from / out of\n(h) since",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct preposition/word",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Prepositions can be tricky; ensure the context of the sentence is fully understood.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Synthesis"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using and, but or so.\n\n1. These are fresh mangoes. I bought them yesterday.",
+      "solution_markdown": "Option (a) correctly combines the sentences using a relative clause without and, but, or so.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "These are fresh mangoes which I bought yesterday.",
+          "is_correct": true,
+          "explanation": "Correct synthesis."
+        },
+        {
+          "label": "B",
+          "option_text": "These mangoes were fresher when I bought them yesterday.",
+          "is_correct": false,
+          "explanation": "Alters meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "These are fresh mangoes which were bought yesterday.",
+          "is_correct": false,
+          "explanation": "Misses the specific agent 'I'."
+        },
+        {
+          "label": "D",
+          "option_text": "These are fresh mangoes brought by me yesterday.",
+          "is_correct": false,
+          "explanation": "Grammatically less appropriate than relative clause."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Synthesis"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using and, but or so.\n\n2. The debating teams were very happy. They were declared joint champions.",
+      "solution_markdown": "Option (c) uses past tense correctly ('had been declared') to show cause-and-effect relationship.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The debating teams were very happy as they have been declared joint champions.",
+          "is_correct": false,
+          "explanation": "Incorrect tense."
+        },
+        {
+          "label": "B",
+          "option_text": "The debating teams are very happy as they are declared joint champions.",
+          "is_correct": false,
+          "explanation": "Incorrect tense."
+        },
+        {
+          "label": "C",
+          "option_text": "The debating teams were very happy as they had been declared joint champions.",
+          "is_correct": true,
+          "explanation": "Correct past tense synthesis."
+        },
+        {
+          "label": "D",
+          "option_text": "The debating teams will be very happy as they will be declared joint champions.",
+          "is_correct": false,
+          "explanation": "Incorrect future tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)3",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Synthesis"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using and, but or so.\n\n3. The rain came down. All the people ran away.",
+      "solution_markdown": "Option (d) uses the nominative absolute construction correctly.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "When the rain came down, all the people ran away.",
+          "is_correct": false,
+          "explanation": "Uses a subordinating conjunction 'when' but option D is a more direct synthesis form often tested."
+        },
+        {
+          "label": "B",
+          "option_text": "When it rained, the people ran away.",
+          "is_correct": false,
+          "explanation": "Changes vocabulary."
+        },
+        {
+          "label": "C",
+          "option_text": "The rain had come down all the people ran away.",
+          "is_correct": false,
+          "explanation": "Run-on sentence."
+        },
+        {
+          "label": "D",
+          "option_text": "The rain having come, all the people ran away.",
+          "is_correct": true,
+          "explanation": "Correct absolute phrase construction."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)4",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Synthesis"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using and, but or so.\n\n4. The disciple was wise. The teacher did not trust him.",
+      "solution_markdown": "Option (d) correctly uses 'Although' to show contrast without using 'but'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Although the disciple was wise yet the teacher trusted him.",
+          "is_correct": false,
+          "explanation": "Changes meaning of trust and includes 'yet'."
+        },
+        {
+          "label": "B",
+          "option_text": "Although the disciple was not wise the teacher trusted him.",
+          "is_correct": false,
+          "explanation": "Contradicts original facts."
+        },
+        {
+          "label": "C",
+          "option_text": "Although the disciple is wise, the teacher trusted him.",
+          "is_correct": false,
+          "explanation": "Tense mismatch."
+        },
+        {
+          "label": "D",
+          "option_text": "Although the disciple was wise, the teacher did not trust him.",
+          "is_correct": true,
+          "explanation": "Correct synthesis retaining original meaning and tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Direct and Indirect Speech"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n1. The teacher said, “Come early tomorrow, the examination begins at eight o’clock.”\n(Begin: The teacher told us to…….)",
+      "solution_markdown": "Option (a) correctly changes direct speech to indirect speech with appropriate backshifting and adverb changes ('tomorrow' -> 'the next day').",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The teacher told us to come early the next day as the examination would begin at eight o’clock.",
+          "is_correct": true,
+          "explanation": "Correct indirect speech conversion."
+        },
+        {
+          "label": "B",
+          "option_text": "The teacher told us to come early tomorrow as the examination begins at eight o’clock.",
+          "is_correct": false,
+          "explanation": "'Tomorrow' is not changed to 'the next day'."
+        },
+        {
+          "label": "C",
+          "option_text": "The teacher told us the examination will begin at eight o’clock so come early tomorrow.",
+          "is_correct": false,
+          "explanation": "Incorrect structure."
+        },
+        {
+          "label": "D",
+          "option_text": "The teacher told us to come by eight o’clock as the examination will begin early the next day.",
+          "is_correct": false,
+          "explanation": "Alters the meaning of 'come early'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n2. Rahul not only plays the guitar but also the drums.\n(Use: ‘as well as’)",
+      "solution_markdown": "Option (a) correctly uses 'as well as'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Rahul plays the guitar as well as the drums.",
+          "is_correct": true,
+          "explanation": "Correct transformation."
+        },
+        {
+          "label": "B",
+          "option_text": "Rahul plays the guitar as well the drums.",
+          "is_correct": false,
+          "explanation": "Missing 'as'."
+        },
+        {
+          "label": "C",
+          "option_text": "Rahul plays the guitar as well as he does the drums.",
+          "is_correct": false,
+          "explanation": "Unnecessarily wordy."
+        },
+        {
+          "label": "D",
+          "option_text": "Rahul play’s the guitar and the drums as well.",
+          "is_correct": false,
+          "explanation": "Grammatical error in 'play's'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)3",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Question Tags"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n3. She said she would not be available.\n(Add a question tag)",
+      "solution_markdown": "Option (c) correctly adds the question tag matching the main clause 'She said'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often wrongly tag the subordinate clause instead of the main clause ('said').",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Didn’t she say that she would not be available?",
+          "is_correct": false,
+          "explanation": "Turns it into an interrogative sentence rather than adding a question tag."
+        },
+        {
+          "label": "B",
+          "option_text": "She said she would not be available, did she?",
+          "is_correct": false,
+          "explanation": "Incorrect polarity."
+        },
+        {
+          "label": "C",
+          "option_text": "She said she would not be available, didn’t she?",
+          "is_correct": true,
+          "explanation": "Correct question tag."
+        },
+        {
+          "label": "D",
+          "option_text": "She said she would not be available, wouldn’t she?",
+          "is_correct": false,
+          "explanation": "Incorrect auxiliary verb."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)4",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Degrees of Comparison"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n4. This is the most beautiful painting in the exhibition.\n(Begin: No other……)",
+      "solution_markdown": "Option (d) correctly transforms superlative to positive degree starting with 'No other'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "No other painting is as beautiful as this exhibition.",
+          "is_correct": false,
+          "explanation": "Compares painting to exhibition instead of another painting."
+        },
+        {
+          "label": "B",
+          "option_text": "No other painting in this exhibition is beautiful.",
+          "is_correct": false,
+          "explanation": "Changes the meaning entirely."
+        },
+        {
+          "label": "C",
+          "option_text": "No other painting is beautiful as this painting in the exhibition.",
+          "is_correct": false,
+          "explanation": "Missing 'as'."
+        },
+        {
+          "label": "D",
+          "option_text": "No other painting in the exhibition is as beautiful as this one.",
+          "is_correct": true,
+          "explanation": "Correct positive degree transformation."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)5",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n5. I prefer aerobics to yoga.\n(Use: ‘rather’)",
+      "solution_markdown": "Option (b) correctly uses 'would rather... than'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "I would rather do aerobics to yoga.",
+          "is_correct": false,
+          "explanation": "Incorrect pairing with 'to'."
+        },
+        {
+          "label": "B",
+          "option_text": "I would rather do aerobics than yoga.",
+          "is_correct": true,
+          "explanation": "Correct use of 'would rather ... than'."
+        },
+        {
+          "label": "C",
+          "option_text": "I would rather prefer aerobics than yoga.",
+          "is_correct": false,
+          "explanation": "Redundant use of 'rather' and 'prefer'."
+        },
+        {
+          "label": "D",
+          "option_text": "I would rather do yoga than aerobics.",
+          "is_correct": false,
+          "explanation": "Reverses preference."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)6",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Active and Passive Voice"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n6. The coach taught the children the rules of the game.\n(Begin: The rules…….)",
+      "solution_markdown": "Option (d) correctly converts the double-object active voice sentence into passive voice starting with 'The rules'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The rules have being taught by the coach to the children.",
+          "is_correct": false,
+          "explanation": "Incorrect tense and spelling ('being')."
+        },
+        {
+          "label": "B",
+          "option_text": "The rules of the game have been taught by the children to the coach.",
+          "is_correct": false,
+          "explanation": "Alters meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "The rules of the game is taught by the coach to the children.",
+          "is_correct": false,
+          "explanation": "Incorrect tense (is taught instead of were taught)."
+        },
+        {
+          "label": "D",
+          "option_text": "The rules of the game were taught by the coach to the children.",
+          "is_correct": true,
+          "explanation": "Correct passive voice conversion."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)7",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n7. No sooner did the film star arrive than the crowd cheered.\n(Begin: As soon as…….)",
+      "solution_markdown": "Option (d) correctly changes 'No sooner... than' to 'As soon as' with proper past tense forms.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "As soon as the film star arrived then the crowd cheered.",
+          "is_correct": false,
+          "explanation": "Incorrect use of 'then' with 'As soon as'."
+        },
+        {
+          "label": "B",
+          "option_text": "As soon as the film star arrives the crowd starts cheering.",
+          "is_correct": false,
+          "explanation": "Incorrect present tense."
+        },
+        {
+          "label": "C",
+          "option_text": "As soon as the crowd cheers the film star arrives.",
+          "is_correct": false,
+          "explanation": "Reverses clauses and tense."
+        },
+        {
+          "label": "D",
+          "option_text": "As soon as the film star arrived the crowd cheered.",
+          "is_correct": true,
+          "explanation": "Correct transformation retaining past tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)8",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "Choose the correct option and rewrite the sentence according to the instruction given after each.\n\n8. School bags are often too heavy for students to carry.\n(Use: ‘so’)",
+      "solution_markdown": "Option (b) correctly replaces 'too... to' with 'so... that'.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "School bags are so heavy students cannot carry them.",
+          "is_correct": false,
+          "explanation": "Missing 'that'."
+        },
+        {
+          "label": "B",
+          "option_text": "School bags are often so heavy that students cannot carry them.",
+          "is_correct": true,
+          "explanation": "Correct structure using 'so... that'."
+        },
+        {
+          "label": "C",
+          "option_text": "School bags are often so heavy for students to carry.",
+          "is_correct": false,
+          "explanation": "Incorrect combination with 'so'."
+        },
+        {
+          "label": "D",
+          "option_text": "School bags are heavy so students cannot carry them.",
+          "is_correct": false,
+          "explanation": "Changes meaning by using conjunction 'so'."
+        }
+      ]
+    }
+  ]
+}

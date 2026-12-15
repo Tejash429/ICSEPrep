@@ -1,0 +1,1538 @@
+{
+  "subject_slug": "history-civics",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Council of Ministers",
+        "Collective Responsibility"
+      ],
+      "question_markdown": "The Council of Ministers is *collectively responsible* to the ___________.",
+      "solution_markdown": "The Council of Ministers is collectively responsible to the Lok Sabha (the lower house of Parliament).",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Lok Sabha",
+          "is_correct": true,
+          "explanation": "According to the Constitution, the Council of Ministers is collectively responsible to the Lok Sabha."
+        },
+        {
+          "label": "B",
+          "option_text": "President",
+          "is_correct": false,
+          "explanation": "Ministers hold office during the pleasure of the President, but are collectively responsible to the Lok Sabha."
+        },
+        {
+          "label": "C",
+          "option_text": "Rajya Sabha",
+          "is_correct": false,
+          "explanation": "The Council of Ministers is not responsible to the Upper House."
+        },
+        {
+          "label": "D",
+          "option_text": "Prime Minister",
+          "is_correct": false,
+          "explanation": "The Prime Minister heads the Council, but the collective responsibility is to the House of the People."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Rajya Sabha",
+        "Qualifications for Membership"
+      ],
+      "question_markdown": "Given below are details of a few Indian Citizens.\n\n| Person | Age (In years) | Description |\n| :--- | :--- | :--- |\n| W | 25 | Is a famous journalist |\n| X | 45 | Is an industrialist |\n| Y | 35 | Has declared insolvency |\n| Z | 50 | Has taken citizenship of another country |\n\nSelect the one who is eligible to be a member of the Rajya Sabha.",
+      "solution_markdown": "Person X is eligible. Qualifications for Rajya Sabha include being a citizen of India, being at least 30 years of age, and not being an undischarged insolvent or holding foreign citizenship.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students must remember that the minimum age for Rajya Sabha is 30, whereas for Lok Sabha it is 25.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "X",
+          "is_correct": true,
+          "explanation": "X is over 30 years old and has no disqualifications mentioned."
+        },
+        {
+          "label": "B",
+          "option_text": "W",
+          "is_correct": false,
+          "explanation": "W is 25, which is below the minimum age of 30 for Rajya Sabha."
+        },
+        {
+          "label": "C",
+          "option_text": "Y",
+          "is_correct": false,
+          "explanation": "An undischarged insolvent is disqualified from being a member."
+        },
+        {
+          "label": "D",
+          "option_text": "Z",
+          "is_correct": false,
+          "explanation": "A person who has voluntarily acquired the citizenship of a foreign state is disqualified."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supreme Court",
+        "Judicial Review"
+      ],
+      "question_markdown": "With reference to the Supreme Court of India, complete the following:\nAdvisory Jurisdiction : Advice the President : : Judicial Review : __________",
+      "solution_markdown": "Judicial Review refers to the power of the Supreme Court to examine the constitutionality of legislative enactments and executive orders.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Review its own judgements.",
+          "is_correct": false,
+          "explanation": "This is the Power of Self-Correction/Review Jurisdiction."
+        },
+        {
+          "label": "B",
+          "option_text": "Review the judgements of the High Court.",
+          "is_correct": false,
+          "explanation": "This falls under Appellate Jurisdiction."
+        },
+        {
+          "label": "C",
+          "option_text": "Review the laws passed by the Parliament.",
+          "is_correct": true,
+          "explanation": "Judicial Review is the power to check the validity of laws passed by the legislature."
+        },
+        {
+          "label": "D",
+          "option_text": "Review the administration of the Government.",
+          "is_correct": false,
+          "explanation": "While it can review executive actions, the primary definition in this context is reviewing legislative acts."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Speaker of Lok Sabha",
+        "Powers of the Speaker"
+      ],
+      "question_markdown": "Observe the given picture. In case of a similar unruly situation in the Lok Sabha, choose the action that may be taken by the Speaker.",
+      "solution_markdown": "In case of grave disorder or lack of discipline, the Speaker has the power to adjourn the House.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Distinguish between 'adjourn' (temporary suspension) and 'dissolve' (ending the life of the house). Only the President can dissolve the Lok Sabha.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "adjourn the house for lack of quorum.",
+          "is_correct": false,
+          "explanation": "Quorum refers to the minimum number of members required to be present, not discipline."
+        },
+        {
+          "label": "B",
+          "option_text": "dissolve the Lok Sabha.",
+          "is_correct": false,
+          "explanation": "The Speaker cannot dissolve the Lok Sabha; only the President can."
+        },
+        {
+          "label": "C",
+          "option_text": "adjourn the house for lack of discipline.",
+          "is_correct": true,
+          "explanation": "The Speaker can adjourn the house or suspend the sitting in case of grave disorder."
+        },
+        {
+          "label": "D",
+          "option_text": "disqualify the members under Anti-defection law.",
+          "is_correct": false,
+          "explanation": "Anti-defection law relates to changing political parties, not general unruly behavior."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Parliamentary Motions",
+        "Adjournment Motion"
+      ],
+      "question_markdown": "If an Adjournment Motion is passed in the Lok Sabha __________.",
+      "solution_markdown": "An Adjournment Motion is moved to draw the attention of the House to a matter of urgent public importance.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "the Lok Sabha will be dissolved.",
+          "is_correct": false,
+          "explanation": "Passing an adjournment motion does not lead to dissolution."
+        },
+        {
+          "label": "B",
+          "option_text": "the House will discuss a matter of urgent public importance.",
+          "is_correct": true,
+          "explanation": "The primary purpose of this motion is to set aside normal business to discuss an urgent matter."
+        },
+        {
+          "label": "C",
+          "option_text": "the President ends the session.",
+          "is_correct": false,
+          "explanation": "Ending a session is called 'prorogation', which is done by the President."
+        },
+        {
+          "label": "D",
+          "option_text": "the Government will fall.",
+          "is_correct": false,
+          "explanation": "While it involves an element of censure, it doesn't automatically result in the fall of the government like a No-Confidence Motion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President of India",
+        "Emergency Powers"
+      ],
+      "question_markdown": "Which emergency will be declared by the President if the security of the Nation is under threat?",
+      "solution_markdown": "A General Emergency (National Emergency) is declared under Article 352 if the security of India is threatened by war, external aggression, or armed rebellion.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "General Emergency",
+          "is_correct": true,
+          "explanation": "Also known as National Emergency, it is declared due to threats to national security."
+        },
+        {
+          "label": "B",
+          "option_text": "Financial Emergency",
+          "is_correct": false,
+          "explanation": "Declared when the financial stability or credit of India is threatened."
+        },
+        {
+          "label": "C",
+          "option_text": "Constitutional Emergency",
+          "is_correct": false,
+          "explanation": "Declared when the constitutional machinery in a State fails (President's Rule)."
+        },
+        {
+          "label": "D",
+          "option_text": "President’s Rule",
+          "is_correct": false,
+          "explanation": "This is another name for Constitutional Emergency in a state."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Partition of Bengal",
+        "Lord Curzon"
+      ],
+      "question_markdown": "Read the statements given below and select the option that shows the correct relationship between (A) and (R).\n\nAssertion (A): Lord Curzon partitioned Bengal in 1905.\nReason (R): The Nationalists felt that the British wanted to divide the Hindus and the Muslims.",
+      "solution_markdown": "Lord Curzon partitioned Bengal in 1905 (Assertion). The Nationalists perceived this as a 'Divide and Rule' tactic to create a rift between Hindus and Muslims (Reason). Thus, the action (A) led to the nationalist interpretation (R).",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "(A) is true and (R) is false.",
+          "is_correct": false,
+          "explanation": "Both statements are historically accurate."
+        },
+        {
+          "label": "B",
+          "option_text": "(R) is true but (A) is false.",
+          "is_correct": false,
+          "explanation": "Assertion (A) is true; the partition happened in 1905."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are independent of each other.",
+          "is_correct": false,
+          "explanation": "They are closely related as the reason explains the nationalist reaction to the assertion."
+        },
+        {
+          "label": "D",
+          "option_text": "(A) is the reason for (R).",
+          "is_correct": true,
+          "explanation": "The act of partitioning Bengal (A) was the cause/reason for the Nationalists feeling that the British wanted to divide them (R)."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "first-war-of-independence",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subsidiary Alliance",
+        "Lord Wellesley"
+      ],
+      "question_markdown": "Read the description and identify the person.\n\nHe introduced the Subsidiary Alliance to expand the British control over India.",
+      "solution_markdown": "Lord Wellesley introduced the Subsidiary Alliance system.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse Subsidiary Alliance (Wellesley) with the Doctrine of Lapse (Dalhousie).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Lord Dalhousie",
+          "is_correct": false,
+          "explanation": "He is known for the Doctrine of Lapse."
+        },
+        {
+          "label": "B",
+          "option_text": "Lord Canning",
+          "is_correct": false,
+          "explanation": "He was the Governor-General during the 1857 Revolt."
+        },
+        {
+          "label": "C",
+          "option_text": "Lord Wellesley",
+          "is_correct": true,
+          "explanation": "He introduced the Subsidiary Alliance in 1798."
+        },
+        {
+          "label": "D",
+          "option_text": "Lord Curzon",
+          "is_correct": false,
+          "explanation": "He is associated with the Partition of Bengal."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Assertive Nationalists",
+        "Early Nationalists"
+      ],
+      "question_markdown": "Identify the odd one out of the following Assertive Nationalists Leaders.",
+      "solution_markdown": "Dadabhai Naoroji was an Early Nationalist (Moderate), while the others belong to the Assertive (Extremist) group.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Remember the 'Lal-Bal-Pal' trio as Assertive Nationalists.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Bipin Chandra Pal",
+          "is_correct": false,
+          "explanation": "He was part of the Assertive Nationalist trio."
+        },
+        {
+          "label": "B",
+          "option_text": "Lala Lajpat Rai",
+          "is_correct": false,
+          "explanation": "He was part of the Assertive Nationalist trio."
+        },
+        {
+          "label": "C",
+          "option_text": "Dadabhai Naoroji",
+          "is_correct": true,
+          "explanation": "He was a prominent leader of the Early Nationalists (Moderates)."
+        },
+        {
+          "label": "D",
+          "option_text": "Bal Gangadhar Tilak",
+          "is_correct": false,
+          "explanation": "He was part of the Assertive Nationalist trio."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Social Reformers",
+        "Jyotiba Phule"
+      ],
+      "question_markdown": "Who among the following is MOST associated with this picture? (Picture shows 'EDUCATION FOR GIRLS')",
+      "solution_markdown": "Jyotiba Phule was a pioneer in women's education in India and opened the first school for girls in Pune in 1848.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Jyotiba Phule",
+          "is_correct": true,
+          "explanation": "He worked extensively for the education of girls and lower castes."
+        },
+        {
+          "label": "B",
+          "option_text": "Raja Ram Mohan Roy",
+          "is_correct": false,
+          "explanation": "Known for the abolition of Sati."
+        },
+        {
+          "label": "C",
+          "option_text": "Swami Dayanand Saraswati",
+          "is_correct": false,
+          "explanation": "Founded the Arya Samaj and focused on Vedic education."
+        },
+        {
+          "label": "D",
+          "option_text": "Aurobindo Ghosh",
+          "is_correct": false,
+          "explanation": "Associated with revolutionary nationalism and later spiritualism."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "gandhian-era",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subhash Chandra Bose",
+        "INA",
+        "Forward Bloc"
+      ],
+      "question_markdown": "Identify the contributions of Subhash Chandra Bose:\nP. Was the Supreme Commander of INA\nQ. Signed the Lucknow Pact\nR. Led the Quit India Movement\nS. Founded the Forward Bloc",
+      "solution_markdown": "Subhash Chandra Bose was the Supreme Commander of the Indian National Army (INA) and founded the Forward Bloc within the Congress.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Lucknow Pact (1916) and Quit India Movement (1942) were not led by Bose.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "P and Q",
+          "is_correct": false,
+          "explanation": "Q is incorrect; Lucknow Pact was signed in 1916."
+        },
+        {
+          "label": "B",
+          "option_text": "Q and R",
+          "is_correct": false,
+          "explanation": "Both Q and R are incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "P and S",
+          "is_correct": true,
+          "explanation": "Both P (INA) and S (Forward Bloc) are correct contributions of Bose."
+        },
+        {
+          "label": "D",
+          "option_text": "R and S",
+          "is_correct": false,
+          "explanation": "R is incorrect; Quit India was led by Gandhi."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Swadeshi Movement",
+        "Assertive Nationalists"
+      ],
+      "question_markdown": "The market of a small industrial town X has been dominated by many products of foreign companies. The local residents decide to save the Indian industries by helping them increase their sales. Which method of the Assertive Nationalists must they follow to become self-reliant?",
+      "solution_markdown": "Swadeshi means 'of one's own country'. It involves using goods produced in India to promote local industries and achieve self-reliance.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Passive Resistance",
+          "is_correct": false,
+          "explanation": "This refers to non-violent opposition to authority."
+        },
+        {
+          "label": "B",
+          "option_text": "National Education",
+          "is_correct": false,
+          "explanation": "This refers to education on national lines, not industrial sales."
+        },
+        {
+          "label": "C",
+          "option_text": "Swadeshi",
+          "is_correct": true,
+          "explanation": "Swadeshi specifically targets the use of indigenous products to support local industry."
+        },
+        {
+          "label": "D",
+          "option_text": "Revivalism",
+          "is_correct": false,
+          "explanation": "This refers to reviving past glory and traditions."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "united-nations",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "United Nations",
+        "Objectives of UN"
+      ],
+      "question_markdown": "Which of the following is NOT an objective of the United Nations Organisation?",
+      "solution_markdown": "The UN objectives include maintaining peace, disarmament, decolonization, and development. 'Disengage' is not a standard stated objective.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Disarm",
+          "is_correct": false,
+          "explanation": "Disarmament is a key objective of the UN."
+        },
+        {
+          "label": "B",
+          "option_text": "Disengage",
+          "is_correct": true,
+          "explanation": "This is not a formal objective of the UN."
+        },
+        {
+          "label": "C",
+          "option_text": "Decolonise",
+          "is_correct": false,
+          "explanation": "The UN played a major role in the decolonization process."
+        },
+        {
+          "label": "D",
+          "option_text": "Develop",
+          "is_correct": false,
+          "explanation": "Promoting social and economic development is a core objective."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "united-nations",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UNESCO",
+        "UN Agencies"
+      ],
+      "question_markdown": "Which agency of the United Nations Organisation is associated with this picture? (Picture shows various heritage sites like Taj Mahal, Qutub Minar, etc.)",
+      "solution_markdown": "UNESCO (United Nations Educational, Scientific and Cultural Organization) is responsible for identifying and protecting World Heritage Sites.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "UNESCO",
+          "is_correct": true,
+          "explanation": "UNESCO preserves cultural and natural heritage."
+        },
+        {
+          "label": "B",
+          "option_text": "UNICEF",
+          "is_correct": false,
+          "explanation": "Focuses on children's welfare."
+        },
+        {
+          "label": "C",
+          "option_text": "WHO",
+          "is_correct": false,
+          "explanation": "Focuses on global health."
+        },
+        {
+          "label": "D",
+          "option_text": "ILO",
+          "is_correct": false,
+          "explanation": "Focuses on labor standards."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Rise of Dictatorship",
+        "Fascism",
+        "Nazism"
+      ],
+      "question_markdown": "Which of the following is a common cause for the rise of dictatorship?",
+      "solution_markdown": "Economic crises, such as the Great Depression, led to instability and allowed dictators to rise to power by promising stability.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Faith in Democracy",
+          "is_correct": false,
+          "explanation": "Loss of faith in democracy usually leads to dictatorship."
+        },
+        {
+          "label": "B",
+          "option_text": "Economic Crisis",
+          "is_correct": true,
+          "explanation": "Economic instability is a major factor in the rise of totalitarian regimes."
+        },
+        {
+          "label": "C",
+          "option_text": "Freedom of Press",
+          "is_correct": false,
+          "explanation": "Dictatorships usually suppress the press."
+        },
+        {
+          "label": "D",
+          "option_text": "Political Stability",
+          "is_correct": false,
+          "explanation": "Political instability, not stability, leads to the rise of dictators."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "First World War",
+        "Sarajevo Crisis"
+      ],
+      "question_markdown": "Which of the following causes of the First World War is connected to this headline? (Headline: SERB STUDENT ASSASSINATES ARCHDUKE AND HIS DUCHESS)",
+      "solution_markdown": "The assassination of Archduke Franz Ferdinand in Sarajevo by a Serbian student was the immediate cause of WWI, known as the Sarajevo Crisis.",
+      "marking_breakdown": [
+        {
+          "step": "Correct Option",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Imperialism",
+          "is_correct": false,
+          "explanation": "This was a long-term cause."
+        },
+        {
+          "label": "B",
+          "option_text": "Aggressive Nationalism",
+          "is_correct": false,
+          "explanation": "While related, the specific event in the headline is the Sarajevo Crisis."
+        },
+        {
+          "label": "C",
+          "option_text": "Armament Race",
+          "is_correct": false,
+          "explanation": "This was a long-term cause."
+        },
+        {
+          "label": "D",
+          "option_text": "Sarajevo Crisis",
+          "is_correct": true,
+          "explanation": "The headline describes the event that triggered the Sarajevo Crisis."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prime Minister",
+        "Cabinet"
+      ],
+      "question_markdown": "Mention *any two* powers of the Prime Minister with reference to the Cabinet.",
+      "solution_markdown": "Two powers of the Prime Minister with reference to the Cabinet are:\n1. **Formation of the Cabinet:** The Prime Minister selects the ministers and advises the President on their appointment.\n2. **Presides over Meetings:** The Prime Minister presides over Cabinet meetings and decides the agenda of the meetings.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid powers (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Early Nationalists",
+        "Methods of Struggle"
+      ],
+      "question_markdown": "Imagine you are an Early Nationalist leader. Mention *any two* methods you would follow to fight against the British.",
+      "solution_markdown": "As an Early Nationalist leader, I would follow:\n1. **Constitutional Agitation:** Sending petitions, memorials, and resolutions to the British government.\n2. **3Ps Method:** Prayer, Petition, and Protest to influence British public opinion and the government.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid methods (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Ensure the methods mentioned are specific to Early Nationalists (Moderates) and not Assertive Nationalists (like Boycott/Swadeshi)."
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Muslim League",
+        "Factors for Formation"
+      ],
+      "question_markdown": "Mention *any two* factors that led to the formation of the Muslim League.",
+      "solution_markdown": "Two factors that led to the formation of the Muslim League were:\n1. **British Policy of Divide and Rule:** The British encouraged communal feelings to weaken the national movement.\n2. **Educational and Economic Backwardness of Muslims:** The feeling that Muslims needed a separate platform to safeguard their interests and demand representation.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid factors (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Forward Bloc",
+        "Objectives"
+      ],
+      "question_markdown": "Mention *any two* objectives of the Forward Bloc.",
+      "solution_markdown": "Two objectives of the Forward Bloc were:\n1. **Liberation of India:** To achieve complete independence for India with the support of workers and peasants.\n2. **Establishment of a Socialist State:** To reorganize agriculture and industry on socialist lines after independence.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid objectives (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treaty of Versailles",
+        "Germany"
+      ],
+      "question_markdown": "Mention *any two* ways in which the Treaty of Versailles affected the German Military Force.",
+      "solution_markdown": "The Treaty of Versailles affected the German military in the following ways:\n1. **Reduction in Strength:** The German army was restricted to 100,000 men.\n2. **Demilitarization:** The Rhineland was to be permanently demilitarized, and Germany was forbidden from having an air force or submarines.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid military restrictions (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(vi)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "non-aligned-movement",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Non-Alignment",
+        "NAM"
+      ],
+      "question_markdown": "What is meant by the term *Non-Alignment*?",
+      "solution_markdown": "Non-Alignment refers to a policy of not joining any of the military alliances (Power Blocs) led by the USA or the USSR during the Cold War, while maintaining an independent stand on international issues based on merit.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Non-Alignment",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Clarify that Non-Alignment is not 'neutrality' or 'isolationism'; it is an active participation in world affairs without joining blocs."
+    },
+    {
+      "question_number": "2(vii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Independence of Judiciary"
+      ],
+      "question_markdown": "When a judicial system is correctly calibrated, the law is applied by judges fearlessly, without favour or fear and with respect. That is why judicial security of tenure is so fundamental. It is also why judges must be properly paid without any interference from the Executive or Legislature. \n— (The Need for Independent Judiciary) UNODC\n\nFrom the passage, deduce and mention *any two* ways in which the Constitution ensures the independence of the Judiciary.",
+      "solution_markdown": "Based on the passage, the Constitution ensures independence through:\n1. **Security of Tenure:** Judges cannot be removed easily, allowing them to work fearlessly.\n2. **Fixed Salaries/Financial Independence:** Judges are properly paid, and their salaries cannot be reduced to their disadvantage, preventing interference from the Executive or Legislature.",
+      "marking_breakdown": [
+        {
+          "step": "Deduction 1 from passage",
+          "marks": 1
+        },
+        {
+          "step": "Deduction 2 from passage",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The answer must be deduced *from the passage* provided."
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Parliament",
+        "Legislative Powers",
+        "State List"
+      ],
+      "question_markdown": "Mention *any three* circumstances under which the Parliament can make laws on subjects in the state list.",
+      "solution_markdown": "Parliament can legislate on State List subjects under these circumstances:\n1. **National Interest:** If the Rajya Sabha passes a resolution by a two-thirds majority that it is necessary in the national interest.\n2. **Proclamation of Emergency:** When a Proclamation of Emergency is in operation.\n3. **Failure of Constitutional Machinery:** When President's Rule is imposed in a state.\n4. **Request by States:** If two or more states request the Parliament to do so.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid circumstances (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Parliamentary Procedures"
+      ],
+      "question_markdown": "Explain the following terms:\n(a) Question Hour\n(b) Quorum\n(c) No Confidence Motion",
+      "solution_markdown": "(a) **Question Hour:** The first hour of every parliamentary sitting reserved for members to ask questions to ministers regarding government policies.\n(b) **Quorum:** The minimum number of members (one-tenth of the total membership) required to be present to conduct the business of the House.\n(c) **No Confidence Motion:** A motion moved by the opposition expressing lack of confidence in the Council of Ministers. If passed, the government must resign.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of Question Hour",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of Quorum",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of No Confidence Motion",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "union-parliament",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Powers of Parliament"
+      ],
+      "question_markdown": "When can the term of the Lok Sabha be extended? \nMention *any three* powers of the Lok Sabha which show its superiority over the Rajya Sabha.",
+      "solution_markdown": "The term of the Lok Sabha can be extended during a **Proclamation of Emergency** for a period not exceeding one year at a time.\n\nSuperiority of Lok Sabha over Rajya Sabha:\n1. **Money Bills:** Money bills can only be introduced in the Lok Sabha. The Rajya Sabha can only delay it for 14 days.\n2. **Control over Executive:** The Council of Ministers is collectively responsible only to the Lok Sabha. A No-Confidence Motion can only be passed in the Lok Sabha.\n3. **Joint Sitting:** In case of a deadlock during a joint sitting, the Lok Sabha usually prevails due to its larger membership.",
+      "marking_breakdown": [
+        {
+          "step": "Condition for term extension",
+          "marks": 1
+        },
+        {
+          "step": "Three powers showing superiority (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President of India",
+        "Impeachment"
+      ],
+      "question_markdown": "Explain the impeachment process through which the Parliament can remove the President from power.",
+      "solution_markdown": "The impeachment process (Article 61) involves:\n1. **Charge:** A charge for 'violation of the Constitution' can be preferred by either House.\n2. **Resolution:** The resolution must be signed by at least one-fourth of the total members of the House and a 14-day notice must be given.\n3. **Voting:** It must be passed by a majority of not less than two-thirds of the total membership of that House. The other House then investigates the charge. If the second House also passes it with a two-thirds majority, the President stands removed.",
+      "marking_breakdown": [
+        {
+          "step": "Grounds and initiation",
+          "marks": 1
+        },
+        {
+          "step": "Notice and first house voting",
+          "marks": 1
+        },
+        {
+          "step": "Investigation and second house voting",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "The specific majority required (two-thirds of the *total* membership) is a common point of error."
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vice President",
+        "Rajya Sabha"
+      ],
+      "question_markdown": "Mention *any three* powers of the Vice President in her/his role as the Chairman of the Rajya Sabha.",
+      "solution_markdown": "As Chairman of the Rajya Sabha, the Vice President:\n1. **Presides over meetings:** Conducts the proceedings of the House.\n2. **Maintains Order:** Adjourns the House or suspends sitting in case of disorder.\n3. **Casting Vote:** Does not vote in the first instance but can exercise a casting vote in case of a tie.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid powers (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "union-executive",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President of India",
+        "Powers of President"
+      ],
+      "question_markdown": "With reference to the powers of President, mention:\n(a) Any two Financial Powers\n(b) Any two Executive Powers",
+      "solution_markdown": "(a) **Financial Powers:**\n1. Money Bills can be introduced in the Lok Sabha only on the recommendation of the President.\n2. The President causes the Annual Financial Statement (Budget) to be laid before the Parliament.\n\n(b) **Executive Powers:**\n1. All executive actions of the Government of India are formally taken in the President's name.\n2. The President appoints the Prime Minister and other ministers on the PM's advice.",
+      "marking_breakdown": [
+        {
+          "step": "Two Financial Powers (1 mark each)",
+          "marks": 2
+        },
+        {
+          "step": "Two Executive Powers (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "High Court",
+        "Original Jurisdiction"
+      ],
+      "question_markdown": "What is meant by the term *Original Jurisdiction* of the High Court? Mention *any two* cases which fall under this jurisdiction.",
+      "solution_markdown": "Original Jurisdiction means the power of a High Court to hear and decide a case in the first instance, rather than by way of appeal.\nCases include:\n1. Matters relating to State Legislative Assembly elections.\n2. Enforcement of Fundamental Rights (Writ Jurisdiction).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Original Jurisdiction",
+          "marks": 1
+        },
+        {
+          "step": "Two valid cases (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lok Adalat",
+        "Subordinate Courts"
+      ],
+      "question_markdown": "Mention *any two* advantages of the Lok Adalat. Mention *any one* difference between the Sessions Court and the Court of the District Judge.",
+      "solution_markdown": "Advantages of Lok Adalat:\n1. **Speedy Justice:** Cases are settled quickly through compromise.\n2. **Inexpensive:** No court fees are required.\n\nDifference:\nThe **Court of the District Judge** deals with civil cases, whereas the **Sessions Court** deals with criminal cases.",
+      "marking_breakdown": [
+        {
+          "step": "Two advantages of Lok Adalat (1 mark each)",
+          "marks": 2
+        },
+        {
+          "step": "One valid difference",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Note that the same judge often acts as both District Judge and Sessions Judge depending on the nature of the case."
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "judiciary",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "High Court",
+        "Revisory Jurisdiction",
+        "Court of Record"
+      ],
+      "question_markdown": "Explain the following with reference to the High Court:\n(a) Revisory Jurisdiction\n(b) Court of Record",
+      "solution_markdown": "(a) **Revisory Jurisdiction:** The High Court can call for the record of any case decided by a subordinate court to satisfy itself as to the correctness, legality, or propriety of any finding or order.\n(b) **Court of Record:** The High Court's judgments and proceedings are recorded for perpetual memory and testimony. These records are admitted to be of evidentiary value and cannot be questioned when produced before any subordinate court. It also has the power to punish for contempt of itself.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of Revisory Jurisdiction",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of Court of Record",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Revolt of 1857",
+        "Doctrine of Lapse"
+      ],
+      "question_markdown": "What was the *Doctrine of Lapse*? Who introduced it?",
+      "solution_markdown": "The Doctrine of Lapse was an annexation policy which stated that if an Indian ruler of a dependent state died without a natural heir, the state would 'lapse' or pass back to the British. It was introduced by **Lord Dalhousie**.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Doctrine of Lapse",
+          "marks": 2
+        },
+        {
+          "step": "Identification of Lord Dalhousie",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Revolt of 1857",
+        "Socio-religious causes"
+      ],
+      "question_markdown": "The British Government interfered in the social and religious matters of the Indians. Mention *any three* socio religious causes to justify this statement.",
+      "solution_markdown": "Socio-religious causes of the 1857 Revolt:\n1. **Abolition of Sati:** The 1829 act was seen as interference in Hindu customs.\n2. **Widow Remarriage Act:** The 1856 act was perceived as a threat to traditional social structures.\n3. **Introduction of Western Education:** It was seen as an attempt to undermine traditional learning and promote Christianity.\n4. **Taxing Religious Lands:** Levying taxes on lands belonging to temples and mosques.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid causes (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "first-war-of-independence",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Revolt of 1857",
+        "Military causes"
+      ],
+      "question_markdown": "Mention *any four* military causes which led to this Revolt.",
+      "solution_markdown": "Military causes of the 1857 Revolt:\n1. **Ill-treatment of Indian Soldiers:** Indian sepoys were treated with contempt by British officers.\n2. **Lower Salaries:** Indian soldiers were paid significantly less than British soldiers of the same rank.\n3. **General Service Enlistment Act:** This required sepoys to serve overseas, which violated the religious beliefs of many Hindus (crossing the 'black water').\n4. **Greased Cartridges:** The introduction of Enfield rifles with cartridges greased with cow and pig fat (immediate cause).",
+      "marking_breakdown": [
+        {
+          "step": "Any four valid military causes (1 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lord Lytton",
+        "Growth of Nationalism"
+      ],
+      "question_markdown": "The repressive policies of Lord Lytton became a catalyst to the growth of nationalism. Mention *any three* of his repressive policies to justify this statement.",
+      "solution_markdown": "Repressive policies of Lord Lytton:\n1. **Vernacular Press Act (1878):** Restricted the freedom of Indian language newspapers.\n2. **Arms Act (1878):** Made it a criminal offense for Indians to carry arms without a license, while exempting Europeans.\n3. **Grand Delhi Durbar (1877):** Held during a severe famine, showing British indifference to Indian suffering.\n4. **Reduction of Age for Civil Services:** Lowered the maximum age from 21 to 19 to make it harder for Indians to enter.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid policies (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Role of Press",
+        "Nationalism"
+      ],
+      "question_markdown": "Mention *any three* ways in which the Press promoted nationalism.",
+      "solution_markdown": "The Press promoted nationalism by:\n1. **Spreading Awareness:** Educating people about British exploitative policies.\n2. **Fostering Unity:** Connecting people from different parts of the country through shared ideas.\n3. **Criticizing Government:** Highlighting the failures and injustices of the colonial administration.\n4. **Promoting National Ideals:** Spreading the message of liberty, equality, and self-rule.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid ways (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Indian National Congress",
+        "Objectives of INC"
+      ],
+      "question_markdown": "Who presided over the second session of the Indian National Congress? \nMention *any three* objectives of the Congress.",
+      "solution_markdown": "**Dadabhai Naoroji** presided over the second session of the INC in 1886.\n\nObjectives of the Congress:\n1. **Promote National Unity:** To bring together people from different parts of India.\n2. **Formulate Demands:** To present the grievances of the people before the British government.\n3. **Train Public Opinion:** To educate the masses about political issues.\n4. **Develop National Spirit:** To foster a sense of national identity among Indians.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of Dadabhai Naoroji",
+          "marks": 1
+        },
+        {
+          "step": "Any three valid objectives (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Jallianwala Bagh Massacre",
+        "Non-Cooperation Movement"
+      ],
+      "question_markdown": "Look at the given picture and answer the questions that follows: (Picture shows the Jallianwala Bagh Massacre)\nIdentify the above incident. Which Gandhian movement did it lead to? Which incident led to the suspension of that movement?",
+      "solution_markdown": "1. **Incident:** Jallianwala Bagh Massacre (1919).\n2. **Movement:** It led to the **Non-Cooperation Movement**.\n3. **Suspension Incident:** The **Chauri Chaura incident** (1922) led to the suspension of the movement.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of incident",
+          "marks": 1
+        },
+        {
+          "step": "Identification of movement",
+          "marks": 1
+        },
+        {
+          "step": "Identification of suspension incident",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Rowlatt Act"
+      ],
+      "question_markdown": "Mention *any three* repressive provisions of the Rowlatt Act.",
+      "solution_markdown": "Repressive provisions of the Rowlatt Act:\n1. **Arrest without warrant:** Police could arrest anyone without a warrant.\n2. **Detention without trial:** Suspects could be detained for up to two years without trial.\n3. **In-camera trials:** Trials were held in secret without a jury.\n4. **Restriction on movement:** Suspects could be restricted from entering certain areas.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid provisions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "gandhian-era",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quit India Movement",
+        "Civil Disobedience Movement"
+      ],
+      "question_markdown": "Mention the following:\n(a) Any two causes of the Quit India Movement.\n(b) Any two causes of the Civil Disobedience Movement.",
+      "solution_markdown": "(a) **Causes of Quit India Movement:**\n1. **Failure of the Cripps Mission:** The mission failed to provide a concrete plan for Indian independence.\n2. **Threat of Japanese Invasion:** Gandhi felt that British presence in India was an invitation to Japan to attack.\n\n(b) **Causes of Civil Disobedience Movement:**\n1. **Simon Commission:** The all-white commission was boycotted and led to widespread protests.\n2. **Demand for Purna Swaraj:** The 1929 Lahore session declared complete independence as the goal, which the British ignored.",
+      "marking_breakdown": [
+        {
+          "step": "Two causes of Quit India (1 mark each)",
+          "marks": 2
+        },
+        {
+          "step": "Two causes of Civil Disobedience (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Second World War",
+        "Manchuria Incident"
+      ],
+      "question_markdown": "Read the passage given and answer the following questions:\nIn an effort to secure resources for its expanding industries, Japan invaded the northern Chinese province of Manchuria. Although many Western nations protested the Japanese action, most members of the League of Nations, including Canada, opposed any form of military intervention to defend Chinese sovereignty. A League of Nations commission, headed by the British diplomat Lord Lytton, was dispatched to Manchuria to investigate. \n— Loyal Edmonton Regiment Museum\n\nHow did the incident being described above become a cause for the Second World War?",
+      "solution_markdown": "The Manchuria incident became a cause for WWII because:\n1. **Failure of Collective Security:** It showed that the League of Nations was powerless to stop aggression by a major power.\n2. **Encouragement to Aggressors:** The lack of military intervention encouraged other dictators (like Hitler and Mussolini) to pursue their expansionist goals.\n3. **Japan's Withdrawal:** Japan left the League of Nations, further weakening the international order.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of League's failure",
+          "marks": 1
+        },
+        {
+          "step": "Impact on other dictators",
+          "marks": 1
+        },
+        {
+          "step": "Weakening of international order",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Second World War",
+        "Invasion of Poland"
+      ],
+      "question_markdown": "Mention *any three* reasons for Hitler’s attack on Poland.",
+      "solution_markdown": "Reasons for Hitler's attack on Poland:\n1. **Danzig Port:** Hitler demanded the return of the Free City of Danzig to Germany.\n2. **Polish Corridor:** Germany wanted to connect East Prussia with the rest of Germany by taking over the Polish Corridor.\n3. **Lebensraum:** Hitler's desire for 'living space' in the East.\n4. **Nazi-Soviet Pact:** The secret agreement with the USSR to divide Poland gave Hitler the confidence to attack.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid reasons (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(iii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "League of Nations",
+        "Failure of League"
+      ],
+      "question_markdown": "Mention *any four* reasons for the failure of the League of Nations.",
+      "solution_markdown": "Reasons for the failure of the League of Nations:\n1. **Absence of Major Powers:** The USA never joined, and others like Germany and USSR joined late or left early.\n2. **Lack of Military Force:** The League had no army of its own to enforce its decisions.\n3. **Rise of Dictatorships:** The League could not stop the aggressive expansion of Italy, Germany, and Japan.\n4. **Self-Interest of Members:** Britain and France often pursued their own interests rather than collective security.",
+      "marking_breakdown": [
+        {
+          "step": "Any four valid reasons (1 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "General Assembly",
+        "UN Organs"
+      ],
+      "question_markdown": "What is the composition of the General Assembly?",
+      "solution_markdown": "The General Assembly consists of all the member states of the United Nations. Each member state can send up to five representatives, but has only one vote.",
+      "marking_breakdown": [
+        {
+          "step": "Membership (all states)",
+          "marks": 1
+        },
+        {
+          "step": "Number of representatives",
+          "marks": 1
+        },
+        {
+          "step": "Voting power (one vote)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "International Court of Justice",
+        "UN Organs"
+      ],
+      "question_markdown": "Mention *any three* functions of the International Court of Justice.",
+      "solution_markdown": "Functions of the ICJ:\n1. **Settling Legal Disputes:** Resolving disputes submitted by member states in accordance with international law.\n2. **Advisory Opinions:** Giving advisory opinions on legal questions referred to it by UN organs or specialized agencies.\n3. **Interpretation of Treaties:** Interpreting international treaties and conventions.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid functions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(iii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "united-nations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UNICEF",
+        "UN Agencies"
+      ],
+      "question_markdown": "Give the full form of UNICEF. Mention *any three* of its functions.",
+      "solution_markdown": "**Full Form:** United Nations International Children's Emergency Fund (now officially United Nations Children's Fund).\n\nFunctions of UNICEF:\n1. **Child Health:** Providing immunization and preventing diseases among children.\n2. **Nutrition:** Providing balanced diets and food to children in underdeveloped areas.\n3. **Education:** Promoting primary education for children, especially girls.\n4. **Emergency Relief:** Providing aid to children and mothers during natural disasters or wars.",
+      "marking_breakdown": [
+        {
+          "step": "Correct full form",
+          "marks": 1
+        },
+        {
+          "step": "Any three valid functions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    }
+  ]
+}

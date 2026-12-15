@@ -17,7 +17,7 @@ export async function getSubjectsWithCounts(): Promise<SubjectWithCounts[]> {
     const supabase = createPublicClient();
     const { data: subjects, error } = await supabase
       .from('subjects')
-      .select('*, papers(count)')
+      .select('*, papers(year)')
       .order('display_order', { ascending: true });
 
     if (error || !subjects || subjects.length === 0) {
@@ -25,10 +25,13 @@ export async function getSubjectsWithCounts(): Promise<SubjectWithCounts[]> {
     }
 
     return subjects.map((row) => {
-      const paperAgg = Array.isArray(row.papers) ? row.papers[0] : undefined;
+      const paperList = Array.isArray(row.papers) ? row.papers : [];
+      const activePaperCount = paperList.filter(
+        (p: { year?: number }) => typeof p?.year === 'number' && p.year >= 2017
+      ).length;
       return {
         ...row,
-        paper_count: typeof paperAgg?.count === 'number' ? paperAgg.count : 0,
+        paper_count: activePaperCount,
         question_count: 0,
       };
     });
@@ -89,6 +92,7 @@ export async function getSubjectHubData(slug: string): Promise<{
         .from('papers')
         .select('*')
         .eq('subject_id', subject.id)
+        .gte('year', 2017)
         .order('year', { ascending: false }),
       supabase
         .from('units')

@@ -1,0 +1,1064 @@
+{
+  "subject_slug": "history-civics",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Money Bill"
+      ],
+      "question_markdown": "Name the bill that cannot originate in the Rajya Sabha.",
+      "solution_markdown": "Money Bill",
+      "marking_breakdown": [
+        {
+          "step": "For naming Money Bill correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Quorum"
+      ],
+      "question_markdown": "What is meant by the term ‘quorum’?",
+      "solution_markdown": "Quorum is the minimum number of members required to be present in the House before it can transact any business.",
+      "marking_breakdown": [
+        {
+          "step": "For correct definition of quorum",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Sessions"
+      ],
+      "question_markdown": "What is the maximum gap allowed between the two parliamentary sessions?",
+      "solution_markdown": "Six months",
+      "marking_breakdown": [
+        {
+          "step": "For stating six months correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "President"
+      ],
+      "question_markdown": "Who administers the oath of office to the Council of Ministers?",
+      "solution_markdown": "The President",
+      "marking_breakdown": [
+        {
+          "step": "For naming the President",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "Ordinance"
+      ],
+      "question_markdown": "What is an Ordinance?",
+      "solution_markdown": "An ordinance is a temporary law promulgated by the President of India when the Parliament is not in session.",
+      "marking_breakdown": [
+        {
+          "step": "For correct definition of an ordinance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "President Election"
+      ],
+      "question_markdown": "State any one reason why the President is elected indirectly.",
+      "solution_markdown": "Direct election of the President would mean duplication of the system and would involve enormous time, energy, and money, as he is only a constitutional/nominal head.",
+      "marking_breakdown": [
+        {
+          "step": "For stating any valid reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "Cabinet"
+      ],
+      "question_markdown": "State any one administrative function of the Cabinet.",
+      "solution_markdown": "To formulate policies for the country or implement laws passed by the Parliament.",
+      "marking_breakdown": [
+        {
+          "step": "For stating any valid administrative function",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Writs"
+      ],
+      "question_markdown": "Name any two writs issued by the Supreme Court.",
+      "solution_markdown": "Habeas Corpus and Mandamus (or Certiorari, Quo-Warranto, Prohibition)",
+      "marking_breakdown": [
+        {
+          "step": "For naming any two writs correctly",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Subordinate Courts"
+      ],
+      "question_markdown": "Name the highest criminal court in a district.",
+      "solution_markdown": "Court of Sessions Judge",
+      "marking_breakdown": [
+        {
+          "step": "For naming the Court of Sessions",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(j)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Lok Adalat"
+      ],
+      "question_markdown": "What is meant by Lok Adalats?",
+      "solution_markdown": "Lok Adalats are alternative dispute resolution forums (People's Courts) set up to settle disputes amicably and speedily outside the regular court system.",
+      "marking_breakdown": [
+        {
+          "step": "For correct explanation of Lok Adalats",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nationalism",
+        "Economic factors"
+      ],
+      "question_markdown": "Mention any two economic factors responsible for the growth of nationalism in India.",
+      "solution_markdown": "1. Economic exploitation of India by the British.\n2. Destruction of traditional Indian handicrafts and cottage industries.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid economic factor",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Early Nationalists",
+        "INC Sessions"
+      ],
+      "question_markdown": "Name the two Presidents under whom the first two sessions of the Indian National Congress were held.",
+      "solution_markdown": "1. W. C. Bonnerjee (First session, Bombay, 1885)\n2. Dadabhai Naoroji (Second session, Calcutta, 1886)",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correct President",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Assertive Nationalists",
+        "Bal Gangadhar Tilak"
+      ],
+      "question_markdown": "Name the nationalist who said, ‘Swaraj is my birthright and I shall have it’. State any one of his contributions to the National Movement.",
+      "solution_markdown": "Bal Gangadhar Tilak. Contribution: Popularised the Ganpati and Shivaji festivals, or founded the Home Rule League, or spread aggressive nationalism through newspapers like Kesari and Mahratta.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for identifying Bal Gangadhar Tilak",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for any one contribution",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Muslim League"
+      ],
+      "question_markdown": "State any two objectives of the Muslim League.",
+      "solution_markdown": "1. To promote among Muslims of India feelings of loyalty to the British Government.\n2. To protect and advance the political rights and interests of Muslims in India.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each objective",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Civil Disobedience Movement"
+      ],
+      "question_markdown": "State any two causes that led to the Civil Disobedience Movement in 1930.",
+      "solution_markdown": "1. Arrival of the Simon Commission with no Indian member.\n2. The failure of the Irwin Declaration and the British refusal to accept the Nehru Report.\n3. The Great Depression of 1929 affecting Indian agriculture.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid cause",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Independence Act 1947"
+      ],
+      "question_markdown": "Name the last Viceroy of India. State any one of the provisions of the Indian Independence Act of 1947.",
+      "solution_markdown": "Lord Mountbatten. Provision: Partition of British India into two independent dominions, India and Pakistan, from August 15, 1947.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for naming Lord Mountbatten",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for any one provision",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Dictatorships",
+        "Nazism",
+        "Fascism"
+      ],
+      "question_markdown": "Give any two similarities between the ideologies of Nazism and Fascism.",
+      "solution_markdown": "1. Both believed in totalitarian state control and rejected democracy.\n2. Both glorified war and aggression, and opposed pacifism/communism.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each similarity",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "World War II",
+        "Axis Bloc"
+      ],
+      "question_markdown": "Name the countries that formed the Axis Bloc, during World War II.",
+      "solution_markdown": "Germany, Italy, and Japan",
+      "marking_breakdown": [
+        {
+          "step": "For mentioning Germany, Italy, and Japan correctly",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UN Agencies",
+        "UNESCO"
+      ],
+      "question_markdown": "Give the full form of UNESCO.",
+      "solution_markdown": "United Nations Educational, Scientific and Cultural Organization",
+      "marking_breakdown": [
+        {
+          "step": "For writing the full form accurately",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(j)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "non-aligned-movement",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Non-Aligned Movement",
+        "Panchsheel"
+      ],
+      "question_markdown": "State any two principles of ‘Panchsheel’ in the Non-Aligned Movement.",
+      "solution_markdown": "1. Mutual respect for each other's territorial integrity and sovereignty.\n2. Non-interference in each other's internal affairs.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each principle",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Lok Sabha",
+        "Rajya Sabha"
+      ],
+      "question_markdown": "How many members may be nominated to the Lok Sabha and the Rajya Sabha? Give one reason as to why they may be nominated to the Lok Sabha.",
+      "solution_markdown": "Lok Sabha: 2 members from the Anglo-Indian community (note: later removed by constitutional amendment, but historically expected in this syllabus). Rajya Sabha: 12 members.\nReason for Lok Sabha nomination: To ensure adequate representation of the Anglo-Indian community if they are not adequately represented through elections.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for Lok Sabha nominated members",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for Rajya Sabha nominated members",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for the reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Lok Sabha Qualifications"
+      ],
+      "question_markdown": "Mention any three qualifications required for a member to be elected to the Lok Sabha.",
+      "solution_markdown": "1. Must be a citizen of India.\n2. Must not be less than 25 years of age.\n3. Must have his name on the electoral rolls in any constituency in India.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid qualification",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Sessions"
+      ],
+      "question_markdown": "What is meant by the term ‘Session’? Name the three Sessions of the Union Parliament.",
+      "solution_markdown": "A 'session' is the period of time between the commencement of a House of Parliament and its prorogation or dissolution.\nThree Sessions:\n1. Budget Session\n2. Monsoon Session\n3. Winter Session",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for defining 'Session'",
+          "marks": 1
+        },
+        {
+          "step": "3 marks for naming the three sessions correctly",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "Vice-President"
+      ],
+      "question_markdown": "State any three qualifications required for a candidate to be elected as the Vice-President of India.",
+      "solution_markdown": "1. Must be a citizen of India.\n2. Must have completed 35 years of age.\n3. Must be qualified for election as a member of the Rajya Sabha.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid qualification",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "Vice-President Functions"
+      ],
+      "question_markdown": "State the three functions of the Vice-President.",
+      "solution_markdown": "1. Acts as the ex-officio Chairman of the Rajya Sabha.\n2. Acts as the President of India when the office falls vacant due to death, resignation, or removal.\n3. Performs functions of the President when the President is unable to discharge duties due to illness or absence.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each function",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Executive",
+        "President Powers"
+      ],
+      "question_markdown": "Explain briefly any two Legislative and any two Executive powers of the President.",
+      "solution_markdown": "Legislative powers:\n1. Summons, prorogues the Parliament and dissolves the Lok Sabha.\n2. Nominates 12 members to the Rajya Sabha and addresses the first session after each general election.\nExecutive powers:\n1. Appoints the Prime Minister and other ministers on the advice of the PM.\n2. Appoints important officials like the Attorney General, Governors, and Comptroller and Auditor General.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each power explained (2 legislative + 2 executive)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Supreme Court",
+        "Original Jurisdiction"
+      ],
+      "question_markdown": "Any three types of cases in which the Supreme Court exercises its Original Jurisdiction.",
+      "solution_markdown": "1. Disputes between the Government of India and one or more States.\n2. Disputes between the Government of India and any State(s) on one side and one or more other States on the other.\n3. Disputes between two or more States.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each type of case",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Independence of Judiciary"
+      ],
+      "question_markdown": "Any three ways by which the Constitution ensures the Independence of the Judiciary.",
+      "solution_markdown": "1. Mode of appointment of judges (consultation with judicial authorities).\n2. Security of tenure (judges cannot be easily removed except through impeachment).\n3. Salaries and allowances are charged upon the Consolidated Fund of India and cannot be altered to their disadvantage.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each way",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Advisory Jurisdiction",
+        "Revisory Jurisdiction"
+      ],
+      "question_markdown": "‘Advisory’ and ‘Revisory’ Jurisdiction of the Supreme Court.",
+      "solution_markdown": "Advisory Jurisdiction: The President can refer any question of law or fact of public importance to the Supreme Court for its opinion/advice.\nRevisory Jurisdiction: The Supreme Court has the power to review any judgment or order made by it to correct any patent error or injustice.",
+      "marking_breakdown": [
+        {
+          "step": "2 marks for explaining Advisory Jurisdiction",
+          "marks": 2
+        },
+        {
+          "step": "2 marks for explaining Revisory Jurisdiction",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "First War of Independence",
+        "Political Causes"
+      ],
+      "question_markdown": "Explain any three political causes of the Revolt of 1857.",
+      "solution_markdown": "1. Lord Dalhousie's Doctrine of Lapse (annexation of Satara, Jhansi, Nagpur).\n2. Disrespect shown to the Mughal Emperor Bahadur Shah Zafar.\n3. Policy of Subsidiary Alliance which deprived Indian rulers of their independence and military power.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each political cause explained",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "First War of Independence",
+        "Immediate Cause"
+      ],
+      "question_markdown": "Briefly explain the immediate cause of the Great Revolt.",
+      "solution_markdown": "The introduction of the Enfield rifle. The greased cartridges were rumored to be greased with cow and pig fat, which offended both Hindu and Muslim sepoys who had to bite off the paper ends before loading.",
+      "marking_breakdown": [
+        {
+          "step": "For explaining the Enfield rifle and greased cartridges issue",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "First War of Independence",
+        "Consequences"
+      ],
+      "question_markdown": "State any four changes in the administration of the British Government as a consequence of the Revolt.",
+      "solution_markdown": "1. Transfer of power from the East India Company to the British Crown.\n2. Creation of the office of the Secretary of State for India assisted by a 15-member India Council.\n3. The Governor-General was given the additional title of Viceroy.\n4. Policy of non-interference in social and religious matters and respecting the rights of Indian princes.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid change",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quit India Movement"
+      ],
+      "question_markdown": "State two reasons for the launching of the Quit India Movement.",
+      "solution_markdown": "1. Failure of the Cripps Mission.\n2. Growing threat of Japanese invasion of India and the need to save India from Japanese aggression by ensuring complete self-rule.",
+      "marking_breakdown": [
+        {
+          "step": "1.5 marks for each reason (or 2 reasons total for 3 marks)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quit India Movement",
+        "Effects"
+      ],
+      "question_markdown": "Give any three effects of the Quit India Movement launched by Gandhi in 1942 that was significant to the last phase of the National Movement of India.",
+      "solution_markdown": "1. It demonstrated the depth of nationalist feeling and the determination of the Indian masses to achieve independence.\n2. It paralyzed British administration and made it clear that British rule could not continue long.\n3. It brought women, youth, and workers into the forefront of the freedom struggle.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each effect",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mountbatten Plan"
+      ],
+      "question_markdown": "Give any four clauses of the Mountbatten Plan of 1947.",
+      "solution_markdown": "1. India would be partitioned into two independent dominions: India and Pakistan.\n2. Princely states would have the option to join either India or Pakistan or remain independent (though encouraged to join one).\n3. A Boundary Commission would be set up to demarcate boundaries.\n4. Power would be transferred earlier than June 1948 (set for August 15, 1947).",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each clause",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subhash Chandra Bose",
+        "Forward Bloc",
+        "INA"
+      ],
+      "question_markdown": "Study the picture given below and answer the following questions:\n\n(a) Identify the leader given in the picture. Name the Political party and the Military Organisation that he formed.",
+      "solution_markdown": "Leader: Subhash Chandra Bose.\nPolitical party: Forward Bloc.\nMilitary Organisation: Indian National Army (INA) / Azad Hind Fauj.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for identifying Subhash Chandra Bose",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for naming Forward Bloc",
+          "marks": 1
+        },
+        {
+          "step": "1 mark for naming INA",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subhash Chandra Bose",
+        "Forward Bloc Objectives"
+      ],
+      "question_markdown": "State any three objectives of the Political party that he founded.",
+      "solution_markdown": "1. Liberation of India with the support of workers, peasants, and youth.\n2. Establishment of a socialist state after independence.\n3. Reorganization of agriculture and industry on socialist lines.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each objective",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subhash Chandra Bose",
+        "INA Objectives"
+      ],
+      "question_markdown": "Mention any four objectives of the Military Organisation that he formed.",
+      "solution_markdown": "1. To organize an armed revolution and fight the British Army to free India.\n2. To mobilize all Indian manpower and resources available outside India.\n3. To establish a Provisional Government of Free India (Arzad Hind).\n4. To achieve total independence (Purna Swaraj) for India.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each objective",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "World War I",
+        "Nationalism",
+        "Imperialism"
+      ],
+      "question_markdown": "Explain briefly the causes of World War I with reference to Nationalism and Imperialism.",
+      "solution_markdown": "Nationalism: Extreme aggressive nationalism (such as Pan-Slav movement) created deep rivalries in Europe.\nImperialism: Fierce competition among European powers for colonies, markets, and raw materials in Asia and Africa led to friction and hostility.",
+      "marking_breakdown": [
+        {
+          "step": "1.5 marks for Nationalism",
+          "marks": 1.5
+        },
+        {
+          "step": "1.5 marks for Imperialism",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "World War I",
+        "Territorial Rearrangements"
+      ],
+      "question_markdown": "Explain briefly the territorial rearrangements as a result of World War I.",
+      "solution_markdown": "1. Fall of four major empires: German, Austro-Hungarian, Ottoman, and Russian.\n2. Creation of new independent nation-states in Europe like Poland, Czechoslovakia, Yugoslavia, and Finland.\n3. Redistribution of German colonies as mandates under the League of Nations.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each point",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "World War II",
+        "Causes"
+      ],
+      "question_markdown": "State any four causes that led to the Second World War.",
+      "solution_markdown": "1. Humiliating Treaty of Versailles imposed on Germany.\n2. Rise of aggressive Fascism and Nazism in Italy and Germany.\n3. Policy of Appeasement followed by Britain and France towards Hitler.\n4. Hitler's invasion of Poland in 1939 as the immediate trigger.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each cause",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "United Nations",
+        "ICJ"
+      ],
+      "question_markdown": "Mention any three functions of the International Court of Justice.",
+      "solution_markdown": "1. Settles legal disputes submitted by states in accordance with international law.\n2. Gives advisory opinions on legal questions referred to it by authorized UN organs and specialized agencies.\n3. Interprets international treaties and conventions.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each function",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "United Nations",
+        "General Assembly"
+      ],
+      "question_markdown": "State the composition of the General Assembly.",
+      "solution_markdown": "Consists of all member states of the United Nations (currently 193 members). Each member state has up to 5 representatives in the Assembly, but only 1 vote.",
+      "marking_breakdown": [
+        {
+          "step": "1.5 marks for all member states representation",
+          "marks": 1.5
+        },
+        {
+          "step": "1.5 marks for representatives and voting rule (1 vote per state)",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UN Agencies",
+        "UNICEF",
+        "WHO"
+      ],
+      "question_markdown": "State any two functions of the UNICEF and any two functions of WHO.",
+      "solution_markdown": "UNICEF functions:\n1. Provides long-term humanitarian and developmental assistance to mothers and children in developing countries.\n2. Helps in protecting children against preventable diseases through immunization programs.\nWHO functions:\n1. Directs and coordinates international health work and fights major diseases like malaria, tuberculosis, and AIDS.\n2. Promotes improvement of nutritional standards, living conditions, and environmental health globally.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each function of UNICEF (2 marks total)",
+          "marks": 2
+        },
+        {
+          "step": "1 mark for each function of WHO (2 marks total)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

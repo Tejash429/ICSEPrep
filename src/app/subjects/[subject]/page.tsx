@@ -28,7 +28,7 @@ export async function generateMetadata({
   if (!data) return { title: 'Subject Not Found' };
 
   return {
-    title: `ICSE Class 10 ${data.subject.name} Past Papers (2016–2026) & Chapter Weightage`,
+    title: `ICSE Class 10 ${data.subject.name} Past Papers (2017–2026) & Chapter Weightage`,
     description: `Download free ICSE Class 10 ${data.subject.name} board & specimen PDFs, view chapter-wise marks weightage, and practice tagged questions.`,
   };
 }

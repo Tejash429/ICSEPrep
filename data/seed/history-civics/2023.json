@@ -1,0 +1,1560 @@
+{
+  "subject_slug": "history-civics",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Ordinance",
+        "Union Parliament"
+      ],
+      "question_markdown": "An ordinance has to be approved by the Parliament within __________ weeks.",
+      "solution_markdown": "Six",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Two",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Three",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Six",
+          "is_correct": true,
+          "explanation": "An ordinance promulgated by the President must be approved by Parliament within six weeks of its reassembly."
+        },
+        {
+          "label": "D",
+          "option_text": "Eight",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Council of Ministers",
+        "Union Executive"
+      ],
+      "question_markdown": "The junior category of ministers who assist senior ministers:",
+      "solution_markdown": "Deputy Ministers",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Cabinet Ministers",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Ministers of State",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Deputy Ministers",
+          "is_correct": true,
+          "explanation": "Deputy ministers are the junior-most category of ministers who assist senior ministers."
+        },
+        {
+          "label": "D",
+          "option_text": "Council of Ministers",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Parliamentary Motions",
+        "Union Parliament"
+      ],
+      "question_markdown": "A major natural calamity has taken place and the opposition wants the house to lay aside all other business and take up this matter of urgent importance. Which motion should the house move to allow this?",
+      "solution_markdown": "Adjournment Motion",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Adjournment Motion",
+          "is_correct": true,
+          "explanation": "An adjournment motion is introduced to draw the attention of the House to a recent matter of urgent public importance."
+        },
+        {
+          "label": "B",
+          "option_text": "No-confidence Motion",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Confidence Motion",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Censure Motion",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supreme Court",
+        "Judiciary"
+      ],
+      "question_markdown": "When the Supreme Court reviews any judgement made by it to remove an error, it falls under __________ jurisdiction.",
+      "solution_markdown": "Revisory",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Advisory",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Revisory",
+          "is_correct": true,
+          "explanation": "The Supreme Court has revisory jurisdiction to review any judgment or order made by it to remove any error."
+        },
+        {
+          "label": "C",
+          "option_text": "Original",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Appellate",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "President"
+      ],
+      "question_markdown": "The __________ has the power to summon the Houses of Parliament.",
+      "solution_markdown": "President",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Speaker",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "President",
+          "is_correct": true,
+          "explanation": "The President has the power to summon and prorogue each House of Parliament."
+        },
+        {
+          "label": "C",
+          "option_text": "Vice President",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Chief Justice of India",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subordinate Courts",
+        "Judiciary"
+      ],
+      "question_markdown": "Court of District Judge : Civil Cases : : Sessions Court : __________ Cases",
+      "solution_markdown": "Criminal",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Advisory",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Criminal",
+          "is_correct": true,
+          "explanation": "The Sessions Court deals with criminal cases at the district level."
+        },
+        {
+          "label": "C",
+          "option_text": "Constitutional",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Appellate",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Muslim League",
+        "National Movement"
+      ],
+      "question_markdown": "Formation of Congress : 1885 : : Formation of Muslim League : __________",
+      "solution_markdown": "1906",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "1905",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "1906",
+          "is_correct": true,
+          "explanation": "The All-India Muslim League was founded in December 1906."
+        },
+        {
+          "label": "C",
+          "option_text": "1907",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "1908",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Partition of Bengal",
+        "National Movement"
+      ],
+      "question_markdown": "The plan of Partition of Bengal was proposed by __________.",
+      "solution_markdown": "Lord Curzon",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Lord Canning",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Lord Dalhousie",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Lord Curzon",
+          "is_correct": true,
+          "explanation": "Lord Curzon proposed the partition of Bengal in 1905."
+        },
+        {
+          "label": "D",
+          "option_text": "Lord Ripon",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "gandhian-era",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Simon Commission",
+        "Gandhian Era"
+      ],
+      "question_markdown": "People protested against the __________ because it had seven British members and no Indian representation.",
+      "solution_markdown": "Simon Commission",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Simon Commission",
+          "is_correct": true,
+          "explanation": "The Simon Commission was boycotted because it consisted exclusively of British members with no Indian representation."
+        },
+        {
+          "label": "B",
+          "option_text": "Lucknow Pact",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Ilbert Bill",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Cabinet Mission",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Assertive Nationalists",
+        "National Movement"
+      ],
+      "question_markdown": "The main objective of the Assertive Nationalists was _________.",
+      "solution_markdown": "Self-government under British Rule",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Constitutional agitation",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Peaceful protests",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Purna Swaraj",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Self-government under British Rule",
+          "is_correct": true,
+          "explanation": "Assertive nationalists aimed at complete Swaraj or self-government, though initially distinct from absolute independence, or demanded Swaraj."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Early Nationalists",
+        "National Movement"
+      ],
+      "question_markdown": "Identify the Early Nationalist leader.",
+      "solution_markdown": "Gopal Krishna Gokhale",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Gopal Krishna Gokhale",
+          "is_correct": true,
+          "explanation": "Gopal Krishna Gokhale was a prominent Early Nationalist leader."
+        },
+        {
+          "label": "B",
+          "option_text": "Bipin Chandra Pal",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Jyotiba Phule",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Bal Gangadhar Tilak",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lucknow Pact",
+        "National Movement"
+      ],
+      "question_markdown": "The Lucknow Pact was signed between __________.",
+      "solution_markdown": "The Congress and the Muslim League",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The British and the Congress",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "The Congress and the Muslim League",
+          "is_correct": true,
+          "explanation": "The Lucknow Pact was an agreement reached between the Indian National Congress and the Muslim League in 1916."
+        },
+        {
+          "label": "C",
+          "option_text": "The Early and the Assertive Nationalists",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "The Muslim League and the British",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "gandhian-era",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Quit India Movement",
+        "Gandhian Era"
+      ],
+      "question_markdown": "__________ was one of the causes of the Quit India Movement.",
+      "solution_markdown": "Failure of the Cripps Mission",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Failure of the Second Round Table Conference",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Rowlatt Act",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Mountbatten Plan",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Failure of the Cripps Mission",
+          "is_correct": true,
+          "explanation": "The failure of the Cripps Mission was a major immediate cause that led to the launch of the Quit India Movement."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "united-nations",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "International Court of Justice",
+        "United Nations"
+      ],
+      "question_markdown": "The International Court of Justice has __________ judges.",
+      "solution_markdown": "15",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "5",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "10",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "12",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "15",
+          "is_correct": true,
+          "explanation": "The International Court of Justice consists of 15 judges elected to nine-year terms."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "non-aligned-movement",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Non-Aligned Movement",
+        "Architects"
+      ],
+      "question_markdown": "Which of these leaders was an architect of the Non-Aligned Movement?",
+      "solution_markdown": "Abdel Nasser",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Joseph Stalin",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Abdel Nasser",
+          "is_correct": true,
+          "explanation": "Gamal Abdel Nasser of Egypt was one of the key architects of the Non-Aligned Movement along with Nehru, Tito, Sukarno, and Nkrumah."
+        },
+        {
+          "label": "C",
+          "option_text": "Winston Churchill",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "D",
+          "option_text": "Franklin Roosevelt",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "First World War",
+        "World Wars"
+      ],
+      "question_markdown": "The immediate cause of the First World War was __________.",
+      "solution_markdown": "Sarajevo Crisis",
+      "marking_breakdown": [
+        {
+          "step": "Correct option identification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Imperialism",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "B",
+          "option_text": "Alliance System",
+          "is_correct": false,
+          "explanation": ""
+        },
+        {
+          "label": "C",
+          "option_text": "Sarajevo Crisis",
+          "is_correct": true,
+          "explanation": "The assassination of Archduke Franz Ferdinand at Sarajevo on June 28, 1914, was the immediate cause of the First World War."
+        },
+        {
+          "label": "D",
+          "option_text": "Arms Race",
+          "is_correct": false,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Judiciary",
+        "Constitution"
+      ],
+      "question_markdown": "Mention any two ways in which the Constitution ensures the independence of the Judiciary from the Executive.",
+      "solution_markdown": "1. Judges of the Supreme Court and High Courts are appointed by the President in consultation with the judicial authorities (Collegium system), minimizing executive interference.\n2. Security of tenure: Judges cannot be removed easily except through a rigorous process of impeachment by Parliament.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning any one way",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning the second way",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cabinet",
+        "Legislative Powers"
+      ],
+      "question_markdown": "State any two legislative powers of the Cabinet.",
+      "solution_markdown": "1. It frames and introduces most of the important bills in Parliament.\n2. It decides the dates for summoning and proroguing the Houses of Parliament and advises the President on issuing ordinances.",
+      "marking_breakdown": [
+        {
+          "step": "State one legislative power",
+          "marks": 1
+        },
+        {
+          "step": "State second legislative power",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lord Lytton",
+        "National Movement"
+      ],
+      "question_markdown": "Mention any two repressive policies of Lord Lytton.",
+      "solution_markdown": "1. The Vernacular Press Act (1878) which curbed the freedom of the Indian press.\n2. The Arms Act (1878) which made it a criminal offence for Indians to keep or bear arms without a license.",
+      "marking_breakdown": [
+        {
+          "step": "Mention one repressive policy",
+          "marks": 1
+        },
+        {
+          "step": "Mention second repressive policy",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mountbatten Plan",
+        "Gandhian Era"
+      ],
+      "question_markdown": "Give two reasons for the acceptance of the Mountbatten Plan by the Congress.",
+      "solution_markdown": "1. The continuous communal riots and violence made the partition seem a necessary evil to restore peace.\n2. Acceptance of the plan prevented further balkanization of India and ensured a strong central government for the rest of the country.",
+      "marking_breakdown": [
+        {
+          "step": "Give one reason",
+          "marks": 1
+        },
+        {
+          "step": "Give second reason",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Muslim League",
+        "Objectives"
+      ],
+      "question_markdown": "State any two objectives of the Muslim League.",
+      "solution_markdown": "1. To promote among Muslims of India feelings of loyalty to the British Government.\n2. To protect and advance the political rights and interests of the Muslims of India.",
+      "marking_breakdown": [
+        {
+          "step": "State one objective",
+          "marks": 1
+        },
+        {
+          "step": "State second objective",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vi)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treaty of Versailles",
+        "World Wars"
+      ],
+      "question_markdown": "Mention any two clauses of the Treaty of Versailles.",
+      "solution_markdown": "1. Germany was held solely responsible for causing the war and all its damages (War Guilt Clause).\n2. Germany's military strength was severely restricted (army limited to 100,ers, navy limited, air force banned).",
+      "marking_breakdown": [
+        {
+          "step": "Mention one clause",
+          "marks": 1
+        },
+        {
+          "step": "Mention second clause",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "First World War",
+        "Alliances"
+      ],
+      "question_markdown": "Name the two alliances formed in Europe before the beginning of the First World War.",
+      "solution_markdown": "1. The Triple Alliance (Germany, Austria-Hungary, and Italy)\n2. The Triple Entente (Britain, France, and Russia)",
+      "marking_breakdown": [
+        {
+          "step": "Name the first alliance",
+          "marks": 1
+        },
+        {
+          "step": "Name the second alliance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lok Sabha",
+        "Qualifications",
+        "Union Parliament"
+      ],
+      "question_markdown": "Mr. Raj wants to be a member of the Lok Sabha. Mention any three qualifications required to contest elections for the Lok Sabha.",
+      "solution_markdown": "1. He must be a citizen of India.\n2. He must not be less than 25 years of age.\n3. He must have his name on the electoral rolls in any constituency in India.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid qualifications (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Legislative Powers"
+      ],
+      "question_markdown": "Mention any three legislative powers of the Union Parliament.",
+      "solution_markdown": "1. It has the power to make laws on subjects included in the Union List and Concurrent List.\n2. It can make laws on subjects in the State List during a Proclamation of Emergency.\n3. It can pass ordinances or approve ordinances promulgated by the President.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid legislative powers (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Union Parliament",
+        "Executive Control"
+      ],
+      "question_markdown": "The Parliament controls the Executive. Mention any four ways in which it exercises its control.",
+      "solution_markdown": "1. **Interpellation:** Asking questions, supplementary questions, calling attention motions, and during Zero Hour.\n2. **No-Confidence Motion:** Passing a vote of no-confidence against the Council of Ministers.\n3. **Adjournment Motion:** Discussing a matter of urgent public importance.\n4. **Budgetary Control:** Rejecting or cutting the budget or financial bills proposed by the government.",
+      "marking_breakdown": [
+        {
+          "step": "Any four valid ways of control (1 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President",
+        "Emergencies"
+      ],
+      "question_markdown": "What are the three types of emergencies that can be proclaimed by the President?",
+      "solution_markdown": "1. National Emergency (Article 352)\n2. Breakdown of Constitutional Machinery in a State / President's Rule (Article 356)\n3. Financial Emergency (Article 360)",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning each type of emergency (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President",
+        "Legislative Powers"
+      ],
+      "question_markdown": "Mention any three legislative powers of the President.",
+      "solution_markdown": "1. The President summons and prorogues both Houses of Parliament and can dissolve the Lok Sabha.\n2. The President nominates members to the Rajya Sabha (12 members) and Anglo-Indian community members (historically to Lok Sabha).\n3. The President gives assent to bills passed by Parliament, turning them into acts, or promulgates ordinances when Parliament is not in session.",
+      "marking_breakdown": [
+        {
+          "step": "Any three valid legislative powers (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President",
+        "Election"
+      ],
+      "question_markdown": "Give any two reasons to justify the need for indirect election of the President. What is the composition of the Electoral College which elects the President?",
+      "solution_markdown": "**Reasons for indirect election:**\n1. Since the President is only a nominal head, a direct election would involve massive expenditure of time, money, and energy, which is unnecessary.\n2. A direct election might create a rivalry of power between the Prime Minister (elected by the people) and the President if both claimed direct popular mandates.\n\n**Composition of the Electoral College:**\n1. Elected members of both Houses of Parliament (Lok Sabha and Rajya Sabha).\n2. Elected members of the Legislative Assemblies of all States and Union Territories (Delhi and Puducherry).",
+      "marking_breakdown": [
+        {
+          "step": "Two reasons for indirect election (1 mark each)",
+          "marks": 2
+        },
+        {
+          "step": "Composition of Electoral College",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "High Court",
+        "Judges",
+        "Judiciary"
+      ],
+      "question_markdown": "Who appoints the judges of the High Court? Mention any two qualifications required for a person to be appointed as a judge of a High Court.",
+      "solution_markdown": "**Appointment:**\nAppointed by the President of India in consultation with the Chief Justice of India and the Governor of the State.\n\n**Qualifications (any two):**\n1. Must be a citizen of India.\n2. Must have held a judicial office in the territory of India for at least 10 years, OR must have been an advocate of a High Court for at least 10 years.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the appointing authority (President)",
+          "marks": 1
+        },
+        {
+          "step": "Two qualifications (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "High Court",
+        "Original Jurisdiction",
+        "Judiciary"
+      ],
+      "question_markdown": "Mention any three cases that come under the Original Jurisdiction of the High Court.",
+      "solution_markdown": "1. Disputes relating to Fundamental Rights.\n2. Disputes arising out of maritime matters, wills, divorce, marriage, and company law.\n3. Disputes regarding election petitions of members of Parliament and State Legislative Assemblies.",
+      "marking_breakdown": [
+        {
+          "step": "Any three cases under original jurisdiction (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lok Adalats",
+        "Subordinate Courts",
+        "Judiciary"
+      ],
+      "question_markdown": "What are Lok Adalats? Mention any three advantages of the Lok Adalats.",
+      "solution_markdown": "**Definition:**\nLok Adalats (People's Courts) are an alternative dispute resolution mechanism set up to settle disputes amicably through compromise outside the regular court system.\n\n**Advantages (any three):**\n1. They provide speedy and inexpensive justice as there are no court fees.\n2. They reduce the burden of backlog cases on regular courts.\n3. The decisions are binding and there is no provision for appeal, which prevents prolonged litigation.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Lok Adalats",
+          "marks": 1
+        },
+        {
+          "step": "Three advantages (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "1857 Revolt",
+        "British Policies"
+      ],
+      "question_markdown": "Mention any three policies used by the British to expand their political power in India.",
+      "solution_markdown": "1. Subsidiary Alliance system introduced by Lord Wellesley.\n2. Doctrine of Lapse introduced by Lord Dalhousie.\n3. Outright wars of conquest and annexation (e.g., annexation of Punjab, Sindh, Awadh on grounds of misgovernance).",
+      "marking_breakdown": [
+        {
+          "step": "Any three political expansion policies (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "1857 Revolt",
+        "Military Causes"
+      ],
+      "question_markdown": "The Revolt of 1857 is also known as the Sepoy Mutiny. Mention any three military causes which led to the uprising.",
+      "solution_markdown": "1. Ill-treatment and racial discrimination against Indian soldiers by British officers.\n2. Low salary and bleak prospects of promotion compared to British soldiers.\n3. The General Service Enlistment Act (1856) which required Indian soldiers to serve overseas, violating their religious beliefs.",
+      "marking_breakdown": [
+        {
+          "step": "Any three military causes (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "1857 Revolt",
+        "Economic Causes"
+      ],
+      "question_markdown": "Mention any four economic causes of the Revolt.",
+      "solution_markdown": "1. Drain of wealth from India to Britain.\n2. Destruction of traditional Indian handicrafts and cottage industries due to cheap machine-made British goods.\n3. Exploitative land revenue systems (Permanent Settlement, Ryotwari, Mahalwari) which impoverished peasants.\n4. Unemployment among traditional scholars, artists, and craftsmen who lost patronage due to the annexation of princely states.",
+      "marking_breakdown": [
+        {
+          "step": "Any four economic causes (1 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Dandi March",
+        "Civil Disobedience Movement",
+        "Gandhian Era"
+      ],
+      "question_markdown": "Look at the picture given below and answer the following questions:\n\nName the march being led by Gandhiji in the above picture. Which movement did this march launch?",
+      "solution_markdown": "1. **Name of the march:** Dandi March (Salt March)\n2. **Movement launched:** Civil Disobedience Movement",
+      "marking_breakdown": [
+        {
+          "step": "Naming the march correctly",
+          "marks": 1
+        },
+        {
+          "step": "Naming the movement launched",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Non-Cooperation Movement",
+        "Gandhian Era"
+      ],
+      "question_markdown": "What were the three causes of the Non-Cooperation Movement? Name the incident which led to the suspension of this movement.",
+      "solution_markdown": "**Three causes:**\n1. Dissatisfaction with the Government of India Act 1919 (Montagu-Chelmsford Reforms).\n2. Rowlatt Act and the Jallianwala Bagh massacre.\n3. Khilafat grievance (mistreatment of Turkey by the British after World War I).\n\n**Incident leading to suspension:**\nChauri Chaura incident (where a police station was set on fire by a mob, resulting in the death of policemen).",
+      "marking_breakdown": [
+        {
+          "step": "Any three causes (1 mark each)",
+          "marks": 3
+        },
+        {
+          "step": "Naming the Chauri Chaura incident",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Gandhi-Irwin Pact",
+        "Gandhian Era"
+      ],
+      "question_markdown": "Mahatma Gandhi and Lord Irwin signed a pact in 1931. Mention any two conditions that the Congress agreed to and two conditions that the British Government agreed to according to this pact.",
+      "solution_markdown": "**Conditions agreed to by the Congress:**\n1. To suspend the Civil Disobedience Movement.\n2. To participate in the Second Round Table Conference in London.\n\n**Conditions agreed to by the British Government:**\n1. To release all political prisoners not convicted of violence.\n2. To permit peaceful picketing of liquor and foreign cloth shops and the collection of salt by people living near the coast for personal use.",
+      "marking_breakdown": [
+        {
+          "step": "Two conditions agreed to by Congress (1 mark each)",
+          "marks": 2
+        },
+        {
+          "step": "Two conditions agreed to by the British Government (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Forward Bloc",
+        "Subhash Chandra Bose"
+      ],
+      "question_markdown": "Mention any three objectives of the Forward Bloc.",
+      "solution_markdown": "1. To liberate India with the support of the masses and establish a socialist state.\n2. Reorganization of agriculture and industry on socialist lines.\n3. Abolition of the zamindari system and liquidation of rural indebtedness.",
+      "marking_breakdown": [
+        {
+          "step": "Any three objectives (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subhash Chandra Bose",
+        "Contributions"
+      ],
+      "question_markdown": "Mention any three contributions of Subhash Chandra Bose.",
+      "solution_markdown": "1. He formed the Forward Bloc within the Congress in 1939.\n2. He reorganized the Indian National Army (Azad Hind Fauj) and inspired Indians with the slogan 'Dilli Chalo' and 'Jai Hind'.\n3. He established the Provisional Government of Free India (Azad Hind Government) in Singapore.",
+      "marking_breakdown": [
+        {
+          "step": "Any three contributions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Indian National Army",
+        "Subhash Chandra Bose"
+      ],
+      "question_markdown": "Who was the founder of the Indian National Army? Mention any three of its objectives.",
+      "solution_markdown": "**Founder:**\nCaptain Mohan Singh (later revitalized and led by Subhash Chandra Bose).\n\n**Objectives (any three):**\n1. To organize an armed revolution and fight the British army for the freedom of India.\n2. To mobilize all resources of Indians living abroad for total freedom.\n3. To establish a provisional government of free India.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the founder",
+          "marks": 1
+        },
+        {
+          "step": "Any three objectives (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Fascism",
+        "Nazism",
+        "World Wars"
+      ],
+      "question_markdown": "Mention any three similarities between the ideologies of Fascism and Nazism.",
+      "solution_markdown": "1. Both had extreme faith in totalitarianism and a single-party dictatorship under one supreme leader (Duce / Fuhrer).\n2. Both vehemently opposed democracy, liberalism, and communism.\n3. Both glorified war and aggressive nationalism, believing that the state was supreme.",
+      "marking_breakdown": [
+        {
+          "step": "Any three similarities (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Second World War",
+        "Consequences",
+        "World Wars"
+      ],
+      "question_markdown": "State the three consequences of the Second World War.",
+      "solution_markdown": "1. Defeat of the Axis Powers (Germany, Italy, Japan) and division of Germany and Berlin among Allied powers.\n2. Rise of two superpowers (USA and USSR) leading to the Cold War.\n3. Establishment of the United Nations Organisation (UNO) to maintain world peace.",
+      "marking_breakdown": [
+        {
+          "step": "Any three consequences (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Second World War",
+        "Causes",
+        "World Wars"
+      ],
+      "question_markdown": "Mention any four causes of the Second World War.",
+      "solution_markdown": "1. Humiliation caused by the Treaty of Versailles on Germany.\n2. Rise of Fascism in Italy and Nazism in Germany and their aggressive expansionist policies.\n3. Failure of the League of Nations to prevent aggression by major powers.\n4. Hitler's invasion of Poland in September 1939, which served as the immediate cause.",
+      "marking_breakdown": [
+        {
+          "step": "Any four causes (1 mark each)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Security Council",
+        "United Nations"
+      ],
+      "question_markdown": "What is the composition of the Security Council? What is the term of the non-permanent members?",
+      "solution_markdown": "**Composition:**\nIt consists of 15 members: 5 permanent members (USA, UK, France, Russia, China) and 10 non-permanent members.\n\n**Term:**\n2 years.",
+      "marking_breakdown": [
+        {
+          "step": "Stating the total members and permanent/non-permanent split",
+          "marks": 2
+        },
+        {
+          "step": "Stating the term of non-permanent members (2 years)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "General Assembly",
+        "United Nations"
+      ],
+      "question_markdown": "Mention any three functions of the General Assembly.",
+      "solution_markdown": "1. It discusses any question relating to international peace and security and makes recommendations.\n2. It considers and approves the budget of the United Nations.\n3. It elects the non-permanent members of the Security Council, members of the Economic and Social Council, and appoints the Secretary-General upon recommendation of the Security Council.",
+      "marking_breakdown": [
+        {
+          "step": "Any three functions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(iii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UNESCO",
+        "Specialized Agencies",
+        "United Nations"
+      ],
+      "question_markdown": "Give the full form of UNESCO. Mention any three of its functions.",
+      "solution_markdown": "**Full Form:**\nUnited Nations Educational, Scientific and Cultural Organization.\n\n**Functions (any three):**\n1. Promotion of education, including eradication of illiteracy and promotion of primary education worldwide.\n2. Preservation of world cultural and natural heritage (World Heritage Sites).\n3. Promotion of scientific research and communication freedom globally.",
+      "marking_breakdown": [
+        {
+          "step": "Full form of UNESCO",
+          "marks": 1
+        },
+        {
+          "step": "Any three functions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

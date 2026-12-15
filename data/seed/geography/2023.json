@@ -1,0 +1,2527 @@
+{
+  "subject_slug": "geography",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1(i)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Grid References"
+      ],
+      "question_markdown": "Study the extract of the Survey of India Map Sheet No. G43S7 and answer the following questions:\n(i) (a) Give the four-figure grid reference for $\\Delta 224$.",
+      "solution_markdown": "2508",
+      "marking_breakdown": [
+        {
+          "step": "Correct four-figure grid reference",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(i)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Contours"
+      ],
+      "question_markdown": "(b) What is the contour interval used in the given map extract?",
+      "solution_markdown": "20 metres",
+      "marking_breakdown": [
+        {
+          "step": "Correct contour interval with unit",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(ii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Man-made Features"
+      ],
+      "question_markdown": "(ii) (a) Mention two man made features seen in grid square 2706.",
+      "solution_markdown": "Settlement / Temple / Hut / Permanent hut (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning any two correct man-made features (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(ii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Natural Features"
+      ],
+      "question_markdown": "(b) Mention two natural features seen in grid square 2905.",
+      "solution_markdown": "River / Stream / Broken ground / Tree (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning any two correct natural features (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(iii)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Scale"
+      ],
+      "question_markdown": "(iii) (a) What do you understand by 1:50,000 printed below the map extract?",
+      "solution_markdown": "1 cm on the map represents 50,000 cm (or 0.5 km) on the ground.",
+      "marking_breakdown": [
+        {
+          "step": "Correct statement of Representative Fraction scale",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(iii)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Drainage Pattern"
+      ],
+      "question_markdown": "(b) What is the pattern of drainage seen in the grid square 2505?",
+      "solution_markdown": "Dendritic",
+      "marking_breakdown": [
+        {
+          "step": "Correct drainage pattern",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(iv)(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Conventional Signs"
+      ],
+      "question_markdown": "(iv) (a) What do you understand by .10r in 2709?",
+      "solution_markdown": "Relative height of 10 metres with a stony waste/river island (r stands for relative height / relative depth / stony waste).",
+      "marking_breakdown": [
+        {
+          "step": "Correct explanation of relative height and symbol notation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(iv)(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Compass Direction"
+      ],
+      "question_markdown": "(b) What is the compass direction of Mahudi Nani (2604) from Panswala (2909)?",
+      "solution_markdown": "South-West (SW)",
+      "marking_breakdown": [
+        {
+          "step": "Correct direction",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "toposheet",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Toposheet",
+        "Area Calculation"
+      ],
+      "question_markdown": "Calculate the area in kilometre square of the region enclosed between Easting 26 to 29 and Northing 05 to 11.",
+      "solution_markdown": "Number of grid squares = 3 (Eastings 26 to 29 = 3 units) $\\times$ 6 (Northings 05 to 11 = 6 units) = 18 sq km.",
+      "marking_breakdown": [
+        {
+          "step": "Correct number of squares calculated",
+          "marks": 1
+        },
+        {
+          "step": "Correct final area in square kilometres",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Physical Features"
+      ],
+      "question_markdown": "On the outline map of India provided:\n(i) Mark and label the Satpura.",
+      "solution_markdown": "Marked correctly on the outline map of India.",
+      "marking_breakdown": [
+        {
+          "step": "Correct marking and labeling of Satpura range",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Water Bodies"
+      ],
+      "question_markdown": "(ii) Shade and label the Gulf of Kutch.",
+      "solution_markdown": "Shaded and labeled correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct shading and labeling of Gulf of Kutch",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Rivers"
+      ],
+      "question_markdown": "(iii) Mark and label the River Chambal.",
+      "solution_markdown": "Marked and labeled correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct marking and labeling of River Chambal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Cities"
+      ],
+      "question_markdown": "(iv) Mark and label Delhi.",
+      "solution_markdown": "Marked and labeled correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct marking and labeling of Delhi",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(v)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Latitudes and Longitudes"
+      ],
+      "question_markdown": "(v) Mark and label $80^\\circ 30'$ E longitude.",
+      "solution_markdown": "Marked and labeled correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct marking of $80^\\circ 30'$ E meridian",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vi)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Mineral Resources"
+      ],
+      "question_markdown": "(vi) Mark and label Jharia coalfield.",
+      "solution_markdown": "Marked and labeled correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct marking and labeling of Jharia coalfield",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(vii)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Climate"
+      ],
+      "question_markdown": "(vii) Mark with arrows and name the Southwest Monsoon winds.",
+      "solution_markdown": "Marked with arrows and named correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct arrows and labeling for Southwest Monsoon winds",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(viii)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Physical Features"
+      ],
+      "question_markdown": "(viii) Mark and label the Karakoram Pass.",
+      "solution_markdown": "Marked and labeled correctly on the map.",
+      "marking_breakdown": [
+        {
+          "step": "Correct marking and labeling of Karakoram Pass",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ix)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Population"
+      ],
+      "question_markdown": "(ix) Shade and label a sparsely populated region in Western India.",
+      "solution_markdown": "Shaded and labeled correctly (e.g., Thar Desert region).",
+      "marking_breakdown": [
+        {
+          "step": "Correct shading and labeling of sparsely populated region",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(x)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Map of India",
+        "Soil Resources"
+      ],
+      "question_markdown": "(x) Shade an area having Alluvial soil.",
+      "solution_markdown": "Shaded correctly (e.g., Northern Plains or coastal plains).",
+      "marking_breakdown": [
+        {
+          "step": "Correct shading of Alluvial soil region",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Monsoons"
+      ],
+      "question_markdown": "(i) Which of the following area receives rain from the North East Monsoon?",
+      "solution_markdown": "(c) Coromandel coast",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Konkan coast",
+          "is_correct": false,
+          "explanation": "Receives rain from Southwest monsoons."
+        },
+        {
+          "label": "B",
+          "option_text": "Ganga basin",
+          "is_correct": false,
+          "explanation": "Receives rain from Southwest monsoons."
+        },
+        {
+          "label": "C",
+          "option_text": "Coromandel coast",
+          "is_correct": true,
+          "explanation": "Receives winter rainfall from retreating/Northeast monsoons."
+        },
+        {
+          "label": "D",
+          "option_text": "Malabar coast",
+          "is_correct": false,
+          "explanation": "Receives rain from Southwest monsoons."
+        }
+      ]
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Distribution of Soils"
+      ],
+      "question_markdown": "(ii) Which is the most widespread soil of India?",
+      "solution_markdown": "(b) Alluvial soil",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Red soil",
+          "is_correct": false,
+          "explanation": "Second largest soil group."
+        },
+        {
+          "label": "B",
+          "option_text": "Alluvial soil",
+          "is_correct": true,
+          "explanation": "Covers the largest area (about 43%) in India."
+        },
+        {
+          "label": "C",
+          "option_text": "Laterite soil",
+          "is_correct": false,
+          "explanation": "Found in regions with high temperature and heavy rainfall."
+        },
+        {
+          "label": "D",
+          "option_text": "Black soil",
+          "is_correct": false,
+          "explanation": "Found mainly in the Deccan trap region."
+        }
+      ]
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "natural-vegetation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Types of Forests"
+      ],
+      "question_markdown": "(iii) Which type of forest is found mostly in the coastal areas of India?",
+      "solution_markdown": "(c) Littoral Forest",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Tropical Evergreen Forest",
+          "is_correct": false,
+          "explanation": "Found in heavy rainfall regions like Western Ghats and NE India."
+        },
+        {
+          "label": "B",
+          "option_text": "Tropical Desert Forest",
+          "is_correct": false,
+          "explanation": "Found in arid and semi-arid regions."
+        },
+        {
+          "label": "C",
+          "option_text": "Littoral Forest",
+          "is_correct": true,
+          "explanation": "Found in coastal areas and river deltas (mangroves)."
+        },
+        {
+          "label": "D",
+          "option_text": "Tropical Deciduous Forest",
+          "is_correct": false,
+          "explanation": "Found in regions with moderate rainfall."
+        }
+      ]
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Sources of Water"
+      ],
+      "question_markdown": "(iv) Which of the following is a ground water source?",
+      "solution_markdown": "(c) Spring",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Pond",
+          "is_correct": false,
+          "explanation": "Surface water source."
+        },
+        {
+          "label": "B",
+          "option_text": "Lake",
+          "is_correct": false,
+          "explanation": "Surface water source."
+        },
+        {
+          "label": "C",
+          "option_text": "Spring",
+          "is_correct": true,
+          "explanation": "Natural outflow of groundwater."
+        },
+        {
+          "label": "D",
+          "option_text": "River",
+          "is_correct": false,
+          "explanation": "Surface water source."
+        }
+      ]
+    },
+    {
+      "question_number": "3(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Alloys"
+      ],
+      "question_markdown": "(v) Copper is alloyed with Zinc to form:",
+      "solution_markdown": "(b) Brass",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Stainless steel",
+          "is_correct": false,
+          "explanation": "Iron, chromium, nickel alloy."
+        },
+        {
+          "label": "B",
+          "option_text": "Brass",
+          "is_correct": true,
+          "explanation": "Alloy of copper and zinc."
+        },
+        {
+          "label": "C",
+          "option_text": "Bronze",
+          "is_correct": false,
+          "explanation": "Alloy of copper and tin."
+        },
+        {
+          "label": "D",
+          "option_text": "Aluminium",
+          "is_correct": false,
+          "explanation": "Base metal."
+        }
+      ]
+    },
+    {
+      "question_number": "3(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Dams"
+      ],
+      "question_markdown": "(vi) Hirakud dam is based on which of the following rivers?",
+      "solution_markdown": "(b) River Mahanadi",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "River Godavari",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "River Mahanadi",
+          "is_correct": true,
+          "explanation": "Hirakud Dam is built across the Mahanadi River in Odisha."
+        },
+        {
+          "label": "C",
+          "option_text": "River Krishna",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "River Narmada",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "3(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Problems of Indian Agriculture"
+      ],
+      "question_markdown": "(vii) Which of the following is NOT a problem of Indian agriculture?",
+      "solution_markdown": "(c) Two main cropping seasons",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Dependence on monsoon",
+          "is_correct": false,
+          "explanation": "It is a major problem (gamble of monsoons)."
+        },
+        {
+          "label": "B",
+          "option_text": "Small land holdings",
+          "is_correct": false,
+          "explanation": "It is a structural problem leading to fragmentation."
+        },
+        {
+          "label": "C",
+          "option_text": "Two main cropping seasons",
+          "is_correct": true,
+          "explanation": "Having multiple cropping seasons (Kharif, Rabi, Zaid) is an advantage, not a problem."
+        },
+        {
+          "label": "D",
+          "option_text": "Use of traditional methods of farming",
+          "is_correct": false,
+          "explanation": "It leads to low productivity."
+        }
+      ]
+    },
+    {
+      "question_number": "3(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "manufacturing-industries",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Classification"
+      ],
+      "question_markdown": "(viii) Which of the following is a basic / key industry?",
+      "solution_markdown": "(a) Iron and Steel Industry",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Iron and Steel Industry",
+          "is_correct": true,
+          "explanation": "Supplies raw materials to other industries, hence a basic/key industry."
+        },
+        {
+          "label": "B",
+          "option_text": "Silk Industry",
+          "is_correct": false,
+          "explanation": "Consumer/textile industry."
+        },
+        {
+          "label": "C",
+          "option_text": "Electronic Industry",
+          "is_correct": false,
+          "explanation": "Light/consumer/electronic industry."
+        },
+        {
+          "label": "D",
+          "option_text": "Cotton textile Industry",
+          "is_correct": false,
+          "explanation": "Consumer/agro-based industry."
+        }
+      ]
+    },
+    {
+      "question_number": "3(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Food Crops"
+      ],
+      "question_markdown": "(ix) Which of the following is a staple food grain of Indians?",
+      "solution_markdown": "(b) Rice",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Wheat",
+          "is_correct": false,
+          "explanation": "Staple in Northern India, but rice is the primary staple overall."
+        },
+        {
+          "label": "B",
+          "option_text": "Rice",
+          "is_correct": true,
+          "explanation": "Staple food grain for the majority of the Indian population."
+        },
+        {
+          "label": "C",
+          "option_text": "Gram",
+          "is_correct": false,
+          "explanation": "Pulse."
+        },
+        {
+          "label": "D",
+          "option_text": "Arhar",
+          "is_correct": false,
+          "explanation": "Pulse."
+        }
+      ]
+    },
+    {
+      "question_number": "3(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "waste-management",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Methods of Disposal"
+      ],
+      "question_markdown": "(x) Which of the following method of waste disposal is harmful?",
+      "solution_markdown": "(c) Dumping",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selected",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Composting",
+          "is_correct": false,
+          "explanation": "Eco-friendly method to convert organic waste into manure."
+        },
+        {
+          "label": "B",
+          "option_text": "Segregation",
+          "is_correct": false,
+          "explanation": "Safe practice of sorting waste."
+        },
+        {
+          "label": "C",
+          "option_text": "Dumping",
+          "is_correct": true,
+          "explanation": "Causes pollution, foul odour, and breeds disease vectors."
+        },
+        {
+          "label": "D",
+          "option_text": "Vermicomposting",
+          "is_correct": false,
+          "explanation": "Eco-friendly method using earthworms."
+        }
+      ]
+    },
+    {
+      "question_number": "4(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Seasons"
+      ],
+      "question_markdown": "Question 4\n(i) Name the seasons of India and mention the duration of each season.",
+      "solution_markdown": "1. The Hot Weather Season (March to May)\n2. The Southwest Monsoon Season / Rainy Season (June to September)\n3. The Retreating Monsoon Season (October and November)\n4. The Cold Weather Season / Winter (December to February)",
+      "marking_breakdown": [
+        {
+          "step": "Naming the four seasons (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning the duration of each season (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Monsoons"
+      ],
+      "question_markdown": "(ii) Why maximum rainfall in India occurs after the summer season?",
+      "solution_markdown": "By the end of summer, intense low pressure is created over the interior of the Indian subcontinent. This attracts the moisture-laden Southwest monsoon winds from the surrounding oceans across India, causing widespread rainfall.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning low pressure development / thermal attraction",
+          "marks": 1
+        },
+        {
+          "step": "Arrival of moisture-laden Southwest monsoon winds",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Rainfall Distribution"
+      ],
+      "question_markdown": "(iii) Give a geographical reason for each of the following:\n(a) The Malabar coast receives heavy rainfall in the month of July but the Coromandel coast during this time remains comparatively dry.",
+      "solution_markdown": "The Malabar coast lies on the windward side of the Western Ghats facing the Arabian Sea branch of the Southwest monsoon. In contrast, the Coromandel coast lies in the rain shadow area of the Western Ghats and is parallel to the Bay of Bengal branch.",
+      "marking_breakdown": [
+        {
+          "step": "Malabar on windward side and Coromandel in rain shadow / parallel winds",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Western Disturbances"
+      ],
+      "question_markdown": "(b) Punjab receives rainfall in winter season.",
+      "solution_markdown": "Punjab receives winter rainfall due to Temperate Cyclones or Western Disturbances originating in the Mediterranean Sea.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning Western Disturbances / temperate cyclones",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Temperature Factors"
+      ],
+      "question_markdown": "(c) Mumbai is warmer than Delhi in the month of December.",
+      "solution_markdown": "Mumbai is located closer to the equator and enjoys a maritime (moderating) influence of the Arabian Sea, whereas Delhi is landlocked and experiences a continental type of climate with extreme cold winters.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning maritime influence / moderating effect of sea or latitude",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)(a)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Climatic Data Analysis"
+      ],
+      "question_markdown": "(iv) Study the climate data of Station X and answer the questions that follow:\n(a) Calculate the annual range of temperature of Station X.",
+      "solution_markdown": "Maximum temperature = $28.0^\\circ\\text{C}$ (May)\nMinimum temperature = $21.0^\\circ\\text{C}$ (January) or $21.2^\\circ\\text{C}$ (December)\nAnnual range = $28.0 - 21.0 = 7.0^\\circ\\text{C}$ (or $6.8^\\circ\\text{C}$)",
+      "marking_breakdown": [
+        {
+          "step": "Correct calculation with formula (Max temp - Min temp)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Climatic Data Analysis"
+      ],
+      "question_markdown": "(b) Name the wind that brings most of the rainfall to this station.",
+      "solution_markdown": "North-East Monsoon / Retreating Monsoon (as maximum rainfall occurs in Oct, Nov, Dec).",
+      "marking_breakdown": [
+        {
+          "step": "Correct identification of Northeast / Retreating monsoon",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Climate of India",
+        "Climatic Data Analysis"
+      ],
+      "question_markdown": "(c) On which coast of India is Station X located?",
+      "solution_markdown": "Eastern Coast / Coromandel Coast",
+      "marking_breakdown": [
+        {
+          "step": "Correct coast identified",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Soil Erosion"
+      ],
+      "question_markdown": "Question 5\n(i) (a) Mention any two causes of soil erosion in India.",
+      "solution_markdown": "1. Deforestation\n2. Overgrazing\n3. Faulty methods of farming (e.g., ploughing up and down slopes)\n4. Heavy rainfall / Floods (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid causes of soil erosion (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Soil Conservation"
+      ],
+      "question_markdown": "(b) Name two soil conservation methods that may be practised in arid (dry) regions.",
+      "solution_markdown": "1. Shelter belts / Wind breaks\n2. Strip cropping\n3. Afforestation / Planting trees (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Any two appropriate soil conservation methods for dry regions (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Black Soil"
+      ],
+      "question_markdown": "(ii) Mention two characteristics of Black soil.",
+      "solution_markdown": "1. It is self-ploughing / develops wide cracks when dry.\n2. It has high moisture-retention capacity.\n3. It is rich in lime, iron, magnesium, and alumina, but deficient in nitrogen and humus.\n4. It is clayey in texture. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Two distinct characteristics of black soil (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Types of Soil"
+      ],
+      "question_markdown": "(iii) Name the soil:\n(a) That is found on the summits of Eastern and Western Ghats.",
+      "solution_markdown": "Laterite soil",
+      "marking_breakdown": [
+        {
+          "step": "Correct soil name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Types of Soil"
+      ],
+      "question_markdown": "(b) That is suitable for dry farming.",
+      "solution_markdown": "Red soil (or Black soil)",
+      "marking_breakdown": [
+        {
+          "step": "Correct soil name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Types of Soil"
+      ],
+      "question_markdown": "(c) That varies in texture.",
+      "solution_markdown": "Alluvial soil",
+      "marking_breakdown": [
+        {
+          "step": "Correct soil name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Soil Conservation"
+      ],
+      "question_markdown": "(iv) Give a geographical reason for each of the following:\n(a) Terrace farming is an ideal soil conservation method for hilly areas.",
+      "solution_markdown": "Terrace farming cuts slopes into steps, which slows down the flow of water, reduces the speed of runoff, and checks soil erosion on hill slopes.",
+      "marking_breakdown": [
+        {
+          "step": "Reduces speed of runoff / prevents washing away of soil on slopes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Alluvial Soil"
+      ],
+      "question_markdown": "(b) Khadar soils are preferred over Bhangar soils.",
+      "solution_markdown": "Khadar is new alluvium which is renewed every year by floods, making it more fertile, whereas Bhangar is older alluvium containing lime nodules (kankar) and is less fertile.",
+      "marking_breakdown": [
+        {
+          "step": "Khadar is new, fertile, and renewed annually by floods",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iv)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Soil Resources",
+        "Soil Erosion"
+      ],
+      "question_markdown": "(c) Foothills of Himalayas have been affected by soil erosion.",
+      "solution_markdown": "Due to indiscriminate deforestation, heavy rainfall, steep slopes, and jhum cultivation in the Himalayan foothills, soil erosion is rampant.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning deforestation / heavy rainfall / steep slopes",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Importance of Forests"
+      ],
+      "question_markdown": "Question 6\n(i) State two ways in which forests help in protecting the environment.",
+      "solution_markdown": "1. They absorb carbon dioxide and release oxygen, thus reducing global warming.\n2. They regulate the water cycle and enhance precipitation.\n3. They prevent soil erosion and check floods. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Two correct points on environmental protection by forests (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Adaptations"
+      ],
+      "question_markdown": "(ii) Mention two ways in which Tropical Desert vegetation has adapted to its environment.",
+      "solution_markdown": "1. Plants have long roots that go deep in search of water.\n2. Leaves are modified into thorns or spines to minimize transpiration.\n3. Stems are thick and succulent to store water. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Two correct adaptive features of desert vegetation (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Types of Forests"
+      ],
+      "question_markdown": "(iii) (a) In which natural vegetation belt is Sundari tree found?",
+      "solution_markdown": "Littoral / Tidal / Mangrove Forest (Ganga-Brahmaputra delta / Sundarbans)",
+      "marking_breakdown": [
+        {
+          "step": "Correct vegetation belt",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Commercial Exploitation"
+      ],
+      "question_markdown": "(b) Why is the Tropical Deciduous Forest commercially the most exploited forest belt of India? (Two points)",
+      "solution_markdown": "1. Trees grow in pure stands rather than dense mixed jungles, making logging easier.\n2. They yield valuable commercial timbers like teak, sal, and sandalwood which are in high demand for construction and furniture.",
+      "marking_breakdown": [
+        {
+          "step": "Two valid commercial reasons (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Tropical Evergreen Forests"
+      ],
+      "question_markdown": "(iv) (a) Name one region in India where Tropical Evergreen Forest is found.",
+      "solution_markdown": "Western Ghats / Andaman and Nicobar Islands / North-East India (Any one)",
+      "marking_breakdown": [
+        {
+          "step": "Correct region named",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Natural Vegetation",
+        "Climatic Requirements"
+      ],
+      "question_markdown": "(b) Mention the temperature and rainfall conditions found suitable for its growth.",
+      "solution_markdown": "Temperature: Above $22^\\circ\\text{C}$ to $27^\\circ\\text{C}$.\nRainfall: Above 200 cm annually.",
+      "marking_breakdown": [
+        {
+          "step": "Correct temperature range mentioned",
+          "marks": 1
+        },
+        {
+          "step": "Correct annual rainfall mentioned",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Need for Irrigation"
+      ],
+      "question_markdown": "Question 7\n(i) Give a reason for each of the following:\n(a) Agriculture sector in India needs the support of irrigation.",
+      "solution_markdown": "Indian rainfall is seasonal, uncertain, unequally distributed, and erratic, making artificial irrigation necessary during dry spells or for multiple cropping.",
+      "marking_breakdown": [
+        {
+          "step": "Monsoon is seasonal / uncertain / erratic",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Well Irrigation"
+      ],
+      "question_markdown": "(b) Well irrigation is a popular means of irrigation in Northern India.",
+      "solution_markdown": "The presence of soft, porous alluvial soil makes digging wells easy, and the perennial availability of abundant groundwater in the northern plains.",
+      "marking_breakdown": [
+        {
+          "step": "Soft alluvial soil / abundant groundwater",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Canal Irrigation"
+      ],
+      "question_markdown": "(ii) Distinguish between Inundation canal and Perennial canal.",
+      "solution_markdown": "Inundation canal: Drawn directly from rivers without a barrage, drawing water only when the river is in flood during the rainy season.\nPerennial canal: Fitted with dams and barrages to regulate water flow, providing water throughout the year.",
+      "marking_breakdown": [
+        {
+          "step": "Clear distinction based on water flow / barrage presence",
+          "marks": 1
+        },
+        {
+          "step": "Seasonal vs round-the-year availability",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Tank Irrigation"
+      ],
+      "question_markdown": "(iii) (a) Where in India is Tank irrigation most widely used?",
+      "solution_markdown": "Peninsular India (Deccan plateau, e.g., Telangana, Tamil Nadu, Andhra Pradesh)",
+      "marking_breakdown": [
+        {
+          "step": "Correct region specified",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Tank Irrigation"
+      ],
+      "question_markdown": "(b) Give one factor that has led to its popularity in the region mentioned by you.",
+      "solution_markdown": "Undulating terrain with natural hollows makes tank construction easy; hard rock base prevents seepage; hard impermeable rocks make canal digging difficult.",
+      "marking_breakdown": [
+        {
+          "step": "Any one valid geological/topographical factor",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Tank Irrigation"
+      ],
+      "question_markdown": "(c) Mention one advantage of using tank as a means of irrigation.",
+      "solution_markdown": "They are simple and cheap to construct, and can be used by local farmers individually or co-operatively.",
+      "marking_breakdown": [
+        {
+          "step": "Correct advantage",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Rainwater Harvesting"
+      ],
+      "question_markdown": "(iv) (a) What is Rainwater Harvesting?",
+      "solution_markdown": "Rainwater harvesting is the accumulation and storage of rainwater for reuse on-site, rather than allowing it to run off.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of rainwater harvesting",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Water Resources",
+        "Rainwater Harvesting"
+      ],
+      "question_markdown": "(b) Give two ways in which Rainwater Harvesting is important for India.",
+      "solution_markdown": "1. It recharges depleted groundwater tables and improves water quality.\n2. It meets domestic water demands in regions facing acute water scarcity.\n3. It reduces urban flooding and soil erosion.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct points on importance of rainwater harvesting (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Manganese"
+      ],
+      "question_markdown": "Question 8\n(i) (a) Name the state of India that leads in the production of Manganese.",
+      "solution_markdown": "Madhya Pradesh (or Odisha)",
+      "marking_breakdown": [
+        {
+          "step": "Correct state",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Manganese"
+      ],
+      "question_markdown": "(b) What is the importance of Manganese for the Iron and Steel industry?",
+      "solution_markdown": "It is used as a hardening agent to manufacture tough steel alloys, and for removing impurities (like sulfur and phosphorus) from steel.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning alloy making / removing impurities",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Energy Sources"
+      ],
+      "question_markdown": "(ii) Why is conventional source of energy not considered an ecofriendly source of energy?",
+      "solution_markdown": "Conventional sources (like coal, petroleum, and natural gas) release greenhouse gases ($CO_2$), toxic pollutants, and particulate matter on burning, leading to air pollution and global warming.",
+      "marking_breakdown": [
+        {
+          "step": "Release of harmful gases / greenhouse gases",
+          "marks": 1
+        },
+        {
+          "step": "Causes air pollution / global warming",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Dams and Hydro Power"
+      ],
+      "question_markdown": "(iii) (a) How is Bhakra Nangal dam beneficial for Punjab?",
+      "solution_markdown": "It provides perennial irrigation water and generates hydroelectricity for agricultural and industrial development in Punjab.",
+      "marking_breakdown": [
+        {
+          "step": "Provision of irrigation and hydroelectricity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Coal"
+      ],
+      "question_markdown": "(b) Name two states where coal is mined in abundance.",
+      "solution_markdown": "Jharkhand, Odisha, Chhattisgarh, West Bengal (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Any two correct coal-producing states (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Wind Energy"
+      ],
+      "question_markdown": "(c) Mention one advantage of using wind energy.",
+      "solution_markdown": "It is a renewable, clean, and pollution-free source of energy.",
+      "marking_breakdown": [
+        {
+          "step": "Renewable / clean / pollution-free",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Nuclear Energy"
+      ],
+      "question_markdown": "(iv) Name the following:\n(a) A mineral used to generate nuclear energy.",
+      "solution_markdown": "Uranium (or Thorium)",
+      "marking_breakdown": [
+        {
+          "step": "Correct mineral name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Non-conventional Energy"
+      ],
+      "question_markdown": "(b) The non-conventional energy source that has the most widespread potential usage in India.",
+      "solution_markdown": "Solar energy",
+      "marking_breakdown": [
+        {
+          "step": "Correct energy source",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(iv)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mineral & Energy Resources",
+        "Oil Fields"
+      ],
+      "question_markdown": "(c) An offshore oil field of India.",
+      "solution_markdown": "Mumbai High (or Bassein / Aliabet)",
+      "marking_breakdown": [
+        {
+          "step": "Correct oil field name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Types of Farming"
+      ],
+      "question_markdown": "Question 9\n(i) Differentiate between Intensive farming and Extensive farming.",
+      "solution_markdown": "Intensive farming: Practiced on small land holdings with high inputs of labor, capital, and fertilizers to obtain maximum yield per unit area.\nExtensive farming: Practiced on large land holdings with relatively low labor and capital input per unit area, resulting in lower yield per hectare but high total output.",
+      "marking_breakdown": [
+        {
+          "step": "Distinction in farm size and labor/capital intensity",
+          "marks": 1
+        },
+        {
+          "step": "Distinction in yield per unit area",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Problems of Indian Farmers"
+      ],
+      "question_markdown": "(ii) Mention two problems faced by the Indian farmers.",
+      "solution_markdown": "1. Dependence on erratic monsoon / lack of assured irrigation.\n2. Small and fragmented land holdings.\n3. Lack of capital and heavy indebtedness. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Two correct problems faced by Indian farmers (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Rice Cultivation"
+      ],
+      "question_markdown": "(iii) (a) Give one advantage of transplantation method of sowing rice.",
+      "solution_markdown": "It helps in selecting healthy seedlings and results in higher yield.",
+      "marking_breakdown": [
+        {
+          "step": "Better selection of healthy seedlings / higher yield",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Cotton Processing"
+      ],
+      "question_markdown": "(b) What is ‘Ginning’?",
+      "solution_markdown": "Ginning is the process of separating cotton fibers from cotton seeds.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of ginning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Pulses"
+      ],
+      "question_markdown": "(c) Name any two pulses grown in India.",
+      "solution_markdown": "Gram (chana), Tur (arhar), Moong, Masoor, Urad (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Any two correct pulses (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Jute Cultivation"
+      ],
+      "question_markdown": "(iv) (a) What is meant by ‘Retting’?",
+      "solution_markdown": "Retting is a microbiological process in which harvested jute plants are bundled and immersed in stagnant water to rot the stem so that fibers can be easily separated.",
+      "marking_breakdown": [
+        {
+          "step": "Process of soaking jute stalks in water to loosen fibers",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Tea Cultivation"
+      ],
+      "question_markdown": "(b) What kind of soil is required for the cultivation of tea?",
+      "solution_markdown": "Well-drained acidic soil rich in humus and iron (laterite soil).",
+      "marking_breakdown": [
+        {
+          "step": "Well-drained acidic soil / rich in humus",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(iv)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Agriculture",
+        "Tea Cultivation"
+      ],
+      "question_markdown": "(c) Why is pruning necessary for tea plant?",
+      "solution_markdown": "Pruning stimulates the growth of new lateral branches and tender leaves.",
+      "marking_breakdown": [
+        {
+          "step": "Promotes lateral growth / fresh leaves",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Importance"
+      ],
+      "question_markdown": "Question 10\n(i) How are the industries important for India? (Two points)",
+      "solution_markdown": "1. They provide large-scale employment opportunities, reducing unemployment.\n2. They help in earning valuable foreign exchange through exports.\n3. They contribute significantly to the GDP and economic growth.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct points on industrial importance (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Classification"
+      ],
+      "question_markdown": "(ii) State the difference between Agro based industry and Forest based industry. Give one example for each type of industry.",
+      "solution_markdown": "Agro-based industry: Derives raw materials from agriculture (e.g., Cotton textile industry, Sugar industry).\nForest-based industry: Derives raw materials from forests (e.g., Paper industry, Matchstick industry).",
+      "marking_breakdown": [
+        {
+          "step": "Difference based on raw material source (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "One correct example for each (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Cotton Textile"
+      ],
+      "question_markdown": "(iii) (a) What has made Mumbai an important centre for cotton textile production? (Write any two points)",
+      "solution_markdown": "1. Proximity to raw cotton-producing black soil areas of Maharashtra/Gujarat.\n2. Humid climate favorable for spinning without thread snapping.\n3. Availability of cheap hydroelectric power and port facilities.",
+      "marking_breakdown": [
+        {
+          "step": "Any two valid points (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Petrochemicals"
+      ],
+      "question_markdown": "(b) Why are the petrochemical products in great demand?",
+      "solution_markdown": "They are durable, lightweight, resistant to corrosion, cost-effective, and act as substitutes for natural materials like wood, metal, and glass.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning durability / versatility / cost-effectiveness",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Sugar Industry"
+      ],
+      "question_markdown": "(iv) (a) Mention two problems faced by the Sugar industry of India.",
+      "solution_markdown": "1. Short crushing season / seasonal nature.\n2. Old and obsolete machinery.\n3. High transportation cost of sugarcane.",
+      "marking_breakdown": [
+        {
+          "step": "Any two problems (0.5 mark each)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Iron and Steel"
+      ],
+      "question_markdown": "(b) Where is TATA STEEL located?",
+      "solution_markdown": "Jamshedpur (Sakchi) in Jharkhand",
+      "marking_breakdown": [
+        {
+          "step": "Correct location",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(iv)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Manufacturing Industries",
+        "Silk Industry"
+      ],
+      "question_markdown": "(c) Why is the Silk industry losing the market in recent times?",
+      "solution_markdown": "Competition from cheaper synthetic fibers (like nylon and polyester) and high cost of production.",
+      "marking_breakdown": [
+        {
+          "step": "Competition from synthetic fibers",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transport",
+        "Importance of Transport"
+      ],
+      "question_markdown": "Question 11\n(i) Why is it important to have a well developed means of transport in India?",
+      "solution_markdown": "1. For the movement of raw materials to industries and finished goods to markets.\n2. For national integration, defense, and mobility of people during emergencies.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct points on the importance of transport (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transport",
+        "Airways"
+      ],
+      "question_markdown": "(ii) “Though an expensive mode of transport, Airways is gaining popularity in India.” Explain giving two reasons.",
+      "solution_markdown": "1. It is the fastest mode of transport, saving valuable time over long distances.\n2. It is indispensable for reaching inaccessible, remote, or hilly terrain (like the North-East).",
+      "marking_breakdown": [
+        {
+          "step": "Two valid reasons for increasing popularity of airways (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transport",
+        "Waterways"
+      ],
+      "question_markdown": "(iii) (a) Why are South Indian rivers not ideal for inland water transport?",
+      "solution_markdown": "They are rain-fed, seasonal, swift-flowing, and have rocky beds with waterfalls.",
+      "marking_breakdown": [
+        {
+          "step": "Seasonal / non-perennial / rocky beds / waterfalls",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transport",
+        "Waterways"
+      ],
+      "question_markdown": "(b) Mention two advantages of waterways.",
+      "solution_markdown": "1. It is the cheapest mode of transport for bulky goods.\n2. It is eco-friendly and does not require track construction costs.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct advantages of waterways (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transport",
+        "Roadways"
+      ],
+      "question_markdown": "(iv) (a) Why are roadways considered more important than any other means of transport?",
+      "solution_markdown": "They provide door-to-door service and can negotiate steep slopes and sharp turns unlike railways.",
+      "marking_breakdown": [
+        {
+          "step": "Door-to-door service / flexibility",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "11(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transport",
+        "Railways"
+      ],
+      "question_markdown": "(b) Mention two advantages of using railways as means of transport.",
+      "solution_markdown": "1. Ideal for long-distance travel and carrying heavy, bulky goods.\n2. Operates efficiently in all weather conditions.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct advantages of railways (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "School Waste Management"
+      ],
+      "question_markdown": "Question 12\n(i) Why should Waste Management be practiced in every school?",
+      "solution_markdown": "1. To inculcate good habits and civic sense among students regarding cleanliness and recycling.\n2. To reduce campus waste and maintain a healthy, hygienic environment.",
+      "marking_breakdown": [
+        {
+          "step": "Two correct points on importance in school (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Dumping"
+      ],
+      "question_markdown": "(ii) Mention one advantage and one disadvantage of dumping of waste.",
+      "solution_markdown": "Advantage: It is a cheap and easy method of waste disposal.\nDisadvantage: It causes air, water, and soil pollution, and breeds disease vectors.",
+      "marking_breakdown": [
+        {
+          "step": "One correct advantage of dumping (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "One correct disadvantage of dumping (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Segregation"
+      ],
+      "question_markdown": "(iii) Briefly answer the following:\n(a) How is segregation of the waste helpful?",
+      "solution_markdown": "It separates biodegradable and non-biodegradable waste, making recycling, composting, and safe disposal easier.",
+      "marking_breakdown": [
+        {
+          "step": "Separation for easy recycling and composting",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Reuse"
+      ],
+      "question_markdown": "(b) Mention one way in which we can reuse waste.",
+      "solution_markdown": "Using jam jars or plastic bottles for storing items or growing small plants.",
+      "marking_breakdown": [
+        {
+          "step": "Any valid example of reuse",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Composting"
+      ],
+      "question_markdown": "(c) Mention one benefit of Composting.",
+      "solution_markdown": "It enriches soil with nutrients and organic matter, reducing the need for chemical fertilizers.",
+      "marking_breakdown": [
+        {
+          "step": "Enriches soil / organic manure produced",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(iv)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Recycling"
+      ],
+      "question_markdown": "(iv) (a) How is recycling of waste helpful? Give an example of recycling of waste.",
+      "solution_markdown": "Recycling reduces resource consumption, saves energy, and minimizes landfill waste.\nExample: Recycling old paper to make new paper or recycling plastic/glass bottles.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of how recycling helps (1 mark)",
+          "marks": 1
+        },
+        {
+          "step": "Valid example of recycling (1 mark)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "12(iv)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Waste Management",
+        "Government Initiatives"
+      ],
+      "question_markdown": "(b) Mention any one initiative taken by the Government to manage waste.",
+      "solution_markdown": "Swachh Bharat Abhiyan (Clean India Mission) or Plastic Waste Management Rules.",
+      "marking_breakdown": [
+        {
+          "step": "Any valid government initiative",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

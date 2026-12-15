@@ -156,16 +156,16 @@ export function ChapterBankClient({
             <SelectTrigger className="min-h-11 w-full bg-card">
               <SelectValue>
                 {yearFilter === 'all'
-                  ? '2016–2026 (All)'
+                  ? '2017–2026 (All)'
                   : yearFilter === 'recent'
                     ? '2021–2026 (Recent)'
-                    : '2016–2020 (Archive)'}
+                    : '2017–2020 (Archive)'}
               </SelectValue>
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">2016–2026 (All)</SelectItem>
+              <SelectItem value="all">2017–2026 (All)</SelectItem>
               <SelectItem value="recent">2021–2026 (NEP / Recent)</SelectItem>
-              <SelectItem value="older">2016–2020 (Archive)</SelectItem>
+              <SelectItem value="older">2017–2020 (Archive)</SelectItem>
             </SelectContent>
           </Select>
         </div>

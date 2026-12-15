@@ -1,0 +1,1051 @@
+{
+  "subject_slug": "english-language",
+  "year": 2024,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Narrative",
+        "Descriptive",
+        "Argumentative",
+        "Story Writing"
+      ],
+      "question_markdown": "Write a composition (300 - 350 words) on any one of the following:\n\n(i) Write an original short story entitled 'A Strange Visitor'.\n\n(ii) Narrate an incident from your experience in which your parents had entrusted you with a difficult task. Give details of the task, how you carried it out and your feelings at the end.\n\n(iii) Describe how you spend your time on a holiday afternoon. Why do you think it is necessary to have these times of quietness and solitude?\n\n(iv) Express your views either for or against the statement 'Junk food should be banned'.\n\n(v) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture, or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Answers may vary as these are open-ended composition topics. Students are expected to write within 300-350 words adhering to the chosen prompt, ensuring originality, correct grammar, and logical flow.",
+      "marking_breakdown": [
+        {
+          "step": "Content and Relevance",
+          "marks": 8
+        },
+        {
+          "step": "Organisation and Structure",
+          "marks": 4
+        },
+        {
+          "step": "Vocabulary and Expression",
+          "marks": 4
+        },
+        {
+          "step": "Grammar and Mechanics",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Students often exceed the word limit, which leads to loss of marks for lack of concise expression and increases grammatical errors.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Letter Writing",
+        "Formal Letter",
+        "Informal Letter"
+      ],
+      "question_markdown": "Select any one of the following:\n\n(i) Your friend was absent from school on a day when an unfortunate incident took place for which you were blamed. Write a letter to your friend giving details about the incident, your role in it and how the matter was finally resolved.\n\n(ii) You wish to stage a play to create awareness about the importance of saving electricity. Write a letter to the Manager of a nearby shopping mall/supermarket requesting permission to use the space in front of the shopping mall/supermarket to stage the play. Give him/her details about your requirements and state why the play will be beneficial to the shoppers.",
+      "solution_markdown": "Answers may vary based on whether the student chooses the informal letter (i) or formal letter (ii). Standard format for formal/informal letters must be followed.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, Date, Salutation, Subscription, etc.)",
+          "marks": 2
+        },
+        {
+          "step": "Content (All points covered)",
+          "marks": 4
+        },
+        {
+          "step": "Expression and Vocabulary",
+          "marks": 2
+        },
+        {
+          "step": "Grammar and Structure",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "In formal letters, mixing up formal and informal tones or writing incorrect formats for sender's address and subscription leads to deduction of marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing",
+        "Functional Writing"
+      ],
+      "question_markdown": "(i) Your school is hosting an Inter School Dance Competition. Write a notice to be put up on your school notice board informing the students about the event.",
+      "solution_markdown": "Notice must include: Name of the institution, Heading (NOTICE), Date of issuing notice, Title/Event name, Body containing details (date, time, venue, eligibility), and Signature with designation.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Heading, Notice, Date, Name of issuing authority, Designation)",
+          "marks": 1
+        },
+        {
+          "step": "Content (What, When, Where, Who)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Failure to put the notice inside a box or omitting key details like time and venue results in loss of marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Email Writing",
+        "Functional Writing"
+      ],
+      "question_markdown": "(ii) Write an email to the Principal of a neighbouring school to request him/her to send their dance teacher to act as a judge for the competition.",
+      "solution_markdown": "Email must include: To address, Subject line, Salutation, Body of the email with appropriate polite request and event details, Complimentary close, and Sender's name.",
+      "marking_breakdown": [
+        {
+          "step": "Format (To, Subject, Salutation, Complimentary close)",
+          "marks": 1
+        },
+        {
+          "step": "Content (Clear request, event details)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Forgetting the subject line or using an overly informal tone when writing to a Principal leads to a loss of marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\n1. perturbed (line 8)\n(a) frightened\n(b) unsettled\n(c) confused\n(d) mocked",
+      "solution_markdown": "The correct answer is (b) unsettled.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "frightened",
+          "is_correct": false,
+          "explanation": "Incorrect. 'Perturbed' means troubled or unsettled, not necessarily frightened."
+        },
+        {
+          "label": "B",
+          "option_text": "unsettled",
+          "is_correct": true,
+          "explanation": "Correct. In the context of the passage, it refers to something that disturbed or unsettled him."
+        },
+        {
+          "label": "C",
+          "option_text": "confused",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "mocked",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(i)2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "2. stunted (line 19)\n(a) prevented from growing\n(b) prepared for tricks\n(c) prevented from taking action\n(d) allowed to do stunts",
+      "solution_markdown": "The correct answer is (a) prevented from growing.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "prevented from growing",
+          "is_correct": true,
+          "explanation": "Correct. 'Stunted' describes a tree whose growth has been hindered."
+        },
+        {
+          "label": "B",
+          "option_text": "prepared for tricks",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "prevented from taking action",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "allowed to do stunts",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "Which word in the passage means the opposite of the word ‘expensive’?\n(a) carefree\n(b) ordinary\n(c) cheap\n(d) haggling",
+      "solution_markdown": "The correct answer is (c) cheap.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "carefree",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "ordinary",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "cheap",
+          "is_correct": true,
+          "explanation": "Correct. 'Cheap' is the direct antonym of 'expensive'."
+        },
+        {
+          "label": "D",
+          "option_text": "haggling",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "(a) What kept Ashamanja Babu happy?",
+      "solution_markdown": "Two Hindi films and fish twice a week kept Ashamanja Babu happy.",
+      "marking_breakdown": [
+        {
+          "step": "For mentioning both elements (Hindi films and fish twice a week)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Students sometimes mention only one of the two details, getting partial marks.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "(b) What does this tell you about him?",
+      "solution_markdown": "It tells us that he was a simple, easily contented person with modest desires who led a carefree life.",
+      "marking_breakdown": [
+        {
+          "step": "For appropriate inference about his simple and contented nature",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "(c) What is that one other thing he needed to complete his happiness?",
+      "solution_markdown": "He needed a dog to keep him company.",
+      "marking_breakdown": [
+        {
+          "step": "For stating he needed a dog for companionship",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "(d) Why did Ashamanja Babu think the man was a beggar?",
+      "solution_markdown": "Ashamanja Babu thought the man was a beggar because of his clothes which had at least five sewn-on patches on his trousers and jacket.",
+      "marking_breakdown": [
+        {
+          "step": "For mentioning his patched clothes",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(e)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Comprehension"
+      ],
+      "question_markdown": "(e) Why did Ashamanja Babu forget about his oranges?",
+      "solution_markdown": "Ashamanja Babu forgot about his oranges because he was completely distracted and excited by the little pup he had bought.",
+      "marking_breakdown": [
+        {
+          "step": "For explaining that his attention was entirely captured by the puppy",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary Writing",
+        "Comprehension"
+      ],
+      "question_markdown": "(iv) In not more than 50 words, narrate the series of events from the time the puppy was taken out of the box till it was paid for.",
+      "solution_markdown": "The man took the pup out of the box and placed it on the ground. The pup shook off raindrops and wagged its tail. Ashamanja Babu crouched, stretched his hand, and the pup licked his ring finger. After asking the price, haggling, and agreeing on seven rupees, Ashamanja Babu paid the man.",
+      "marking_breakdown": [
+        {
+          "step": "Content (All key points included within word limit)",
+          "marks": 6
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exceeding 50 words results in negative marking. Direct lifting of long sentences from the passage should be avoided.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Tenses",
+        "Verbs"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage but write in correct serial order the word or phrase appropriate to the blank space.\n\nHe (1) __________ (select) clothes for me, and my aunt (2) __________ (give) my face a scrub and (3) __________ (groom) me. My uncle (4) __________ (follow) me about (5) __________ (utter) several pieces of advice before (6) __________ (let) me out. ‘You must never scowl even if the sun (7) __________ (hit) you in the eyes. You must try (8) __________ (look) pleasant.’",
+      "solution_markdown": "(1) selected\n(2) gave\n(3) groomed\n(4) followed\n(5) uttering\n(6) letting\n(7) hits\n(8) to look",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for each correct answer (1 to 8)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Not writing answers in correct serial order or making spelling mistakes in verb forms.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Prepositions"
+      ],
+      "question_markdown": "Fill in the blanks with appropriate words.\n\n(a) There’s a black cat sitting __________ the wall.\n(b) The horse jumped __________ the hedge.\n(c) Mother goes __________ the market every day.\n(d) Several people have climbed Mount Everest __________ recent years.\n(e) I often go to school __________ my friend.\n(f) I have left my keys __________ home.\n(g) Instead of talking, prove your worth __________ doing something.\n(h) I have not slept __________ yesterday.",
+      "solution_markdown": "(a) on\n(b) over / across\n(c) to\n(d) in\n(e) with\n(f) at\n(g) by\n(h) since",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for each correct preposition (a to h)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Confusing prepositions like 'in' and 'on', or 'since' and 'for'.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Synthesis of Sentences"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using and, but or so.\n\n1. The magician took pity on the mouse. He turned it into a cat.\n(a) Showing pity on the mouse he turned it into a cat.\n(b) Taking pity on the mouse he turned it into a cat.\n(c) The magician turned the mouse into a cat by taking pity.\n(d) Taking pity on the mouse the magician turned it into a cat.",
+      "solution_markdown": "The correct answer is (d) Taking pity on the mouse the magician turned it into a cat.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Showing pity on the mouse he turned it into a cat.",
+          "is_correct": false,
+          "explanation": "Incorrect usage of participle phrase."
+        },
+        {
+          "label": "B",
+          "option_text": "Taking pity on the mouse he turned it into a cat.",
+          "is_correct": false,
+          "explanation": "Lacks the proper noun or clear subject reference at the beginning."
+        },
+        {
+          "label": "C",
+          "option_text": "The magician turned the mouse into a cat by taking pity.",
+          "is_correct": false,
+          "explanation": "Changes the meaning slightly."
+        },
+        {
+          "label": "D",
+          "option_text": "Taking pity on the mouse the magician turned it into a cat.",
+          "is_correct": true,
+          "explanation": "Correct use of participial phrase to synthesize the sentences."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Synthesis of Sentences"
+      ],
+      "question_markdown": "2. This work must be completed. There is a deadline.\n(a) Since this work must be completed, there is a deadline.\n(b) This work must be completed because there is a deadline.\n(c) This work must be completed though there is a deadline.\n(d) This work must be completed when there is a deadline.",
+      "solution_markdown": "The correct answer is (b) This work must be completed because there is a deadline.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Since this work must be completed, there is a deadline.",
+          "is_correct": false,
+          "explanation": "Incorrect cause-effect logic."
+        },
+        {
+          "label": "B",
+          "option_text": "This work must be completed because there is a deadline.",
+          "is_correct": true,
+          "explanation": "Correctly joins the sentences showing reason."
+        },
+        {
+          "label": "C",
+          "option_text": "This work must be completed though there is a deadline.",
+          "is_correct": false,
+          "explanation": "Incorrect concession."
+        },
+        {
+          "label": "D",
+          "option_text": "This work must be completed when there is a deadline.",
+          "is_correct": false,
+          "explanation": "Incorrect time relation."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)3",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Synthesis of Sentences"
+      ],
+      "question_markdown": "3. He fled somewhere. His pursuers could not follow him.\n(a) He fled where his pursuers could not follow him.\n(b) He pursued somewhere his followers could not flee.\n(c) He fled somewhere when his pursuers could not follow him.\n(d) He fled where his pursuers cannot follow him.",
+      "solution_markdown": "The correct answer is (a) He fled where his pursuers could not follow him.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He fled where his pursuers could not follow him.",
+          "is_correct": true,
+          "explanation": "Correct relative adverb clause usage matching past tense."
+        },
+        {
+          "label": "B",
+          "option_text": "He pursued somewhere his followers could not flee.",
+          "is_correct": false,
+          "explanation": "Distorts meaning completely."
+        },
+        {
+          "label": "C",
+          "option_text": "He fled somewhere when his pursuers could not follow him.",
+          "is_correct": false,
+          "explanation": "Incorrect conjunction 'when'."
+        },
+        {
+          "label": "D",
+          "option_text": "He fled where his pursuers cannot follow him.",
+          "is_correct": false,
+          "explanation": "Tense mismatch ('cannot' instead of 'could not')."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)4",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Synthesis of Sentences"
+      ],
+      "question_markdown": "4. He began late. He finished first.\n(a) He finished first and began late.\n(b) He began first but finished late.\n(c) Though he finished late, he began first.\n(d) Though he began late, he finished first.",
+      "solution_markdown": "The correct answer is (d) Though he began late, he finished first.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He finished first and began late.",
+          "is_correct": false,
+          "explanation": "Uses 'and'."
+        },
+        {
+          "label": "B",
+          "option_text": "He began first but finished late.",
+          "is_correct": false,
+          "explanation": "Uses 'but' and alters facts."
+        },
+        {
+          "label": "C",
+          "option_text": "Though he finished late, he began first.",
+          "is_correct": false,
+          "explanation": "Inverts facts."
+        },
+        {
+          "label": "D",
+          "option_text": "Though he began late, he finished first.",
+          "is_correct": true,
+          "explanation": "Correctly uses subordinating conjunction 'though'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)1",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences",
+        "Question Tags"
+      ],
+      "question_markdown": "1. Arun and Nikhil had climbed the mountain.\n(Add a question tag)\n(a) Arun and Nikhil had climbed the mountain, didn’t they?\n(b) Arun and Nikhil had climbed the mountain, had they?\n(c) Arun and Nikhil had climbed the mountain, hadn’t they?\n(d) Arun and Nikhil had climbed the mountain, did they?",
+      "solution_markdown": "The correct answer is (c) Arun and Nikhil had climbed the mountain, hadn’t they?",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Arun and Nikhil had climbed the mountain, didn’t they?",
+          "is_correct": false,
+          "explanation": "Incorrect auxiliary verb used in tag."
+        },
+        {
+          "label": "B",
+          "option_text": "Arun and Nikhil had climbed the mountain, had they?",
+          "is_correct": false,
+          "explanation": "Tag must be negative for an affirmative sentence."
+        },
+        {
+          "label": "C",
+          "option_text": "Arun and Nikhil had climbed the mountain, hadn’t they?",
+          "is_correct": true,
+          "explanation": "Correct question tag for past perfect tense affirmative statement."
+        },
+        {
+          "label": "D",
+          "option_text": "Arun and Nikhil had climbed the mountain, did they?",
+          "is_correct": false,
+          "explanation": "Incorrect auxiliary verb."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)2",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences",
+        "Active and Passive Voice"
+      ],
+      "question_markdown": "2. The children have broken the window pane.\n(Begin: The window pane…………)\n(a) The window pane had been broken by the children.\n(b) The window pane has been broken by the children.\n(c) The window pane has not been broken by the children.\n(d) The window pane had not been broken by the children.",
+      "solution_markdown": "The correct answer is (b) The window pane has been broken by the children.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The window pane had been broken by the children.",
+          "is_correct": false,
+          "explanation": "Incorrect tense (past perfect instead of present perfect)."
+        },
+        {
+          "label": "B",
+          "option_text": "The window pane has been broken by the children.",
+          "is_correct": true,
+          "explanation": "Correct passive voice transformation retaining present perfect tense."
+        },
+        {
+          "label": "C",
+          "option_text": "The window pane has not been broken by the children.",
+          "is_correct": false,
+          "explanation": "Makes the sentence negative unnecessarily."
+        },
+        {
+          "label": "D",
+          "option_text": "The window pane had not been broken by the children.",
+          "is_correct": false,
+          "explanation": "Incorrect tense and negativity."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)3",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "3. The apples are so cheap that they cannot be good.\n(Use: ‘too’)\n(a) The apples are too cheap and good.\n(b) The apples are too cheap as well as good.\n(c) The apples are too good to be cheap.\n(d) The apples are too cheap to be good.",
+      "solution_markdown": "The correct answer is (d) The apples are too cheap to be good.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The apples are too cheap and good.",
+          "is_correct": false,
+          "explanation": "Alters the meaning."
+        },
+        {
+          "label": "B",
+          "option_text": "The apples are too cheap as well as good.",
+          "is_correct": false,
+          "explanation": "Alters the meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "The apples are too good to be cheap.",
+          "is_correct": false,
+          "explanation": "Reverses the adjectives."
+        },
+        {
+          "label": "D",
+          "option_text": "The apples are too cheap to be good.",
+          "is_correct": true,
+          "explanation": "Correct transformation using 'too...to'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)4",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "4. She is very clever and beautiful.\n(Use: ‘not only’)\n(a) Not only is she very clever but also beautiful.\n(b) Not only was she beautiful and she was also clever.\n(c) Not only is she clever she was also very beautiful.\n(d) Not only was she very beautiful but is also clever.",
+      "solution_markdown": "The correct answer is (a) Not only is she very clever but also beautiful.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Not only is she very clever but also beautiful.",
+          "is_correct": true,
+          "explanation": "Correct tense consistency and use of 'not only... but also'."
+        },
+        {
+          "label": "B",
+          "option_text": "Not only was she beautiful and she was also clever.",
+          "is_correct": false,
+          "explanation": "Tense mismatch ('was') and incorrect correlative conjunction structure."
+        },
+        {
+          "label": "C",
+          "option_text": "Not only is she clever she was also very beautiful.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "Not only was she very beautiful but is also clever.",
+          "is_correct": false,
+          "explanation": "Tense inconsistency ('was' and 'is')."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)5",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "5. I prefer a simple vanilla ice cream to fancy desserts.\n(Begin: I would rather……)\n(a) I would rather have a simple vanilla ice cream to fancy desserts.\n(b) I would rather have a simple vanilla ice cream than fancy desserts.\n(c) I would rather prefer a simple vanilla ice cream than fancy desserts.\n(d) I would rather have a vanilla ice cream than a fancy dessert.",
+      "solution_markdown": "The correct answer is (b) I would rather have a simple vanilla ice cream than fancy desserts.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "I would rather have a simple vanilla ice cream to fancy desserts.",
+          "is_correct": false,
+          "explanation": "Incorrect pairing ('rather... to')."
+        },
+        {
+          "label": "B",
+          "option_text": "I would rather have a simple vanilla ice cream than fancy desserts.",
+          "is_correct": true,
+          "explanation": "Correct structure using 'would rather... than'."
+        },
+        {
+          "label": "C",
+          "option_text": "I would rather prefer a simple vanilla ice cream than fancy desserts.",
+          "is_correct": false,
+          "explanation": "Redundant use of 'rather' and 'prefer'."
+        },
+        {
+          "label": "D",
+          "option_text": "I would rather have a vanilla ice cream than a fancy dessert.",
+          "is_correct": false,
+          "explanation": "Omits the word 'simple'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)6",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences",
+        "Direct and Indirect Speech"
+      ],
+      "question_markdown": "6. He asked, “When do you intend to make the payment?”\n(Begin: He asked ……)\n(a) He asked when he did intend to make the payment.\n(b) He asked when she is intending to make the payment.\n(c) He asked when I intended to make the payment.\n(d) He asked when they are intending to make the payment.",
+      "solution_markdown": "The correct answer is (c) He asked when I intended to make the payment.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He asked when he did intend to make the payment.",
+          "is_correct": false,
+          "explanation": "Incorrect pronoun and auxiliary verb."
+        },
+        {
+          "label": "B",
+          "option_text": "He asked when she is intending to make the payment.",
+          "is_correct": false,
+          "explanation": "Tense not shifted properly."
+        },
+        {
+          "label": "C",
+          "option_text": "He asked when I intended to make the payment.",
+          "is_correct": true,
+          "explanation": "Correct indirect speech conversion with appropriate tense backshift."
+        },
+        {
+          "label": "D",
+          "option_text": "He asked when they are intending to make the payment.",
+          "is_correct": false,
+          "explanation": "Incorrect pronoun and tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)7",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences",
+        "Conditional Sentences"
+      ],
+      "question_markdown": "7. If the rain does not stop, Mariam will not be able to do the laundry.\n(Begin: Unless….)\n(a) Unless the rain does not stop, Mariam will not be able to do the laundry.\n(b) Unless Mariam does the laundry, the rain will not stop.\n(c) Unless the rain stop, Mariam will not be able to do the laundry.\n(d) Unless the rain stops, Mariam will not be able to do the laundry.",
+      "solution_markdown": "The correct answer is (d) Unless the rain stops, Mariam will not be able to do the laundry.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Unless the rain does not stop, Mariam will not be able to do the laundry.",
+          "is_correct": false,
+          "explanation": "Double negative error ('unless' already means 'if not')."
+        },
+        {
+          "label": "B",
+          "option_text": "Unless Mariam does the laundry, the rain will not stop.",
+          "is_correct": false,
+          "explanation": "Alters the logical condition."
+        },
+        {
+          "label": "C",
+          "option_text": "Unless the rain stop, Mariam will not be able to do the laundry.",
+          "is_correct": false,
+          "explanation": "Subject-verb agreement error ('stop' instead of 'stops')."
+        },
+        {
+          "label": "D",
+          "option_text": "Unless the rain stops, Mariam will not be able to do the laundry.",
+          "is_correct": true,
+          "explanation": "Correct replacement of 'If... not' with 'Unless'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)8",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Grammar",
+        "Transformation of Sentences",
+        "Inversion"
+      ],
+      "question_markdown": "8. This is the best movie I have ever seen.\n(Begin: Never….)\n(a) Never had I seen a good movie than this.\n(b) Never I have seen a better movie than this.\n(c) Never have I seen a better movie than this.\n(d) I have never seen a good movie as this.",
+      "solution_markdown": "The correct answer is (c) Never have I seen a better movie than this.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Never had I seen a good movie than this.",
+          "is_correct": false,
+          "explanation": "Incorrect tense and comparison word."
+        },
+        {
+          "label": "B",
+          "option_text": "Never I have seen a better movie than this.",
+          "is_correct": false,
+          "explanation": "Fails to invert subject and auxiliary verb after 'Never'."
+        },
+        {
+          "label": "C",
+          "option_text": "Never have I seen a better movie than this.",
+          "is_correct": true,
+          "explanation": "Correct inversion and comparative degree."
+        },
+        {
+          "label": "D",
+          "option_text": "I have never seen a good movie as this.",
+          "is_correct": false,
+          "explanation": "Does not begin with 'Never'."
+        }
+      ]
+    }
+  ]
+}

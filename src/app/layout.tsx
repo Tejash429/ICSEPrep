@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: '%s | ICSEPrep',
   },
   description:
-    'Open-access Class 10 ICSE revision platform with 2016–2026 board papers, direct PDF downloads, chapter-wise questions, Section A MCQ sprints, and CISCE marking scheme insights.',
+    'Open-access Class 10 ICSE revision platform with 2017–2026 board papers, direct PDF downloads, chapter-wise questions, Section A MCQ sprints, and CISCE marking scheme insights.',
 };
 
 export default function RootLayout({

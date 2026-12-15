@@ -1,6 +1,7 @@
 'use client';
 
 import { Download, FileCheck2, FileText } from 'lucide-react';
+import { MobilePdfViewer } from '@/components/papers/mobile-pdf-viewer';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
@@ -16,10 +17,12 @@ function PdfPane({
   title,
   pdfUrl,
   emptyMessage,
+  mobileCanvas = false,
 }: {
   title: string;
   pdfUrl: string | null;
   emptyMessage: string;
+  mobileCanvas?: boolean;
 }) {
   if (!pdfUrl) {
     return (
@@ -48,11 +51,15 @@ function PdfPane({
         </Button>
       </CardHeader>
       <CardContent className="p-0">
-        <iframe
-          src={`${pdfUrl}#toolbar=1&navpanes=0`}
-          title={title}
-          className="h-[72vh] w-full bg-muted/30"
-        />
+        {mobileCanvas ? (
+          <MobilePdfViewer url={pdfUrl} title={title} />
+        ) : (
+          <iframe
+            src={`${pdfUrl}#toolbar=1&navpanes=0`}
+            title={title}
+            className="h-[72vh] w-full bg-muted/30"
+          />
+        )}
       </CardContent>
     </Card>
   );
@@ -141,6 +148,7 @@ export function PaperReader({ subjectName, paper }: PaperReaderProps) {
               title="Question Paper"
               pdfUrl={questionViewUrl}
               emptyMessage="Upload this PDF to the papers-pdfs bucket in Supabase Storage and set question_pdf_path to preview and download instantly."
+              mobileCanvas
             />
           </TabsContent>
           <TabsContent value="marking" className="mt-4">
@@ -148,6 +156,7 @@ export function PaperReader({ subjectName, paper }: PaperReaderProps) {
               title="Official Marking Scheme"
               pdfUrl={markingViewUrl}
               emptyMessage="Upload the CISCE Marking Scheme / Pupil Performance PDF and link marking_scheme_path to view side-by-side."
+              mobileCanvas
             />
           </TabsContent>
         </Tabs>

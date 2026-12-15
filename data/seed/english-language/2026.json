@@ -1,0 +1,1038 @@
+{
+  "subject_slug": "english-language",
+  "year": 2026,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 20,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Creative Writing",
+        "Narrative",
+        "Descriptive",
+        "Argumentative",
+        "Picture Composition"
+      ],
+      "question_markdown": "Write a composition (300 - 350 words) on **any one** of the following:\n\n(i) Write an original short story beginning with the words: *It was midnight and the doorbell rang…*\n\n(ii) If you could change one period in your school timetable, which one would you choose? Why do you think it needs to be changed and with which subject or activity would you replace it?\n\n(iii) You and your family enjoy eating out. Give a description of your favourite restaurant or food stall, and the sights and smells that attract you to the place. Explain why you like eating here.\n\n(iv) *‘Homework is a necessary evil.’* Express your views either for or against this statement.\n\n(v) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture, or you may take suggestions from it. However, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Open-ended composition question evaluated based on content, organization, accuracy, and vocabulary.",
+      "marking_breakdown": [
+        {
+          "step": "Content and Originality",
+          "marks": 8
+        },
+        {
+          "step": "Organization and Structure",
+          "marks": 4
+        },
+        {
+          "step": "Grammar and Sentence Structure",
+          "marks": 5
+        },
+        {
+          "step": "Vocabulary and Spelling",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Ensure word limit is strictly followed (300-350 words). For the picture composition, the connection must be clear and explicit.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Formal Letter",
+        "Informal Letter"
+      ],
+      "question_markdown": "Select **any one** of the following:\n\n(i) Your examinations are drawing near, and you would like to form a study group. Write a letter to one of your classmates inviting him or her to join it. Give details of how you plan to revise and explain why it would be helpful.\n\n(ii) The drainage system in your locality needs repair. Write a letter to the Municipal Commissioner stating the problems caused due to this. Suggest solutions to improve the situation.",
+      "solution_markdown": "Open-ended letter writing question evaluated based on format, layout, content, and expression.",
+      "marking_breakdown": [
+        {
+          "step": "Format and Layout",
+          "marks": 3
+        },
+        {
+          "step": "Content and Details",
+          "marks": 4
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Ensure correct format is used (informal for part i, formal for part ii). Check proper salutations, subscriptions, and addressing.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Notice Writing"
+      ],
+      "question_markdown": "Your school is organising an Inter House Non-Flame Cooking Competition. Write a notice informing the students about the event.",
+      "solution_markdown": "Open-ended notice writing question following standard format (Heading, Date, Event details, Time, Venue, Signature/Designation enclosed in a box).",
+      "marking_breakdown": [
+        {
+          "step": "Format (Name of institution, Notice heading, Date, Heading of notice, Signature)",
+          "marks": 1
+        },
+        {
+          "step": "Content (What, When, Where, Who)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Must be enclosed in a box. Word limit (usually 50 words) should be adhered to.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "notice-email",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Email Writing"
+      ],
+      "question_markdown": "Write an email to a famous chef, inviting him/her to judge the event.",
+      "solution_markdown": "Open-ended email format including To, Subject, Salutation, Body of the email, and Complimentary close.",
+      "marking_breakdown": [
+        {
+          "step": "Format (To, Subject, Salutation, Subscription)",
+          "marks": 2
+        },
+        {
+          "step": "Content (Clear invitation details, event context)",
+          "marks": 2
+        },
+        {
+          "step": "Expression and Grammar",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure email addresses (even if fictional) are formatted correctly and subject lines are concise.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)(1)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "For each word given below choose the correct meaning (as used in the passage) from the options provided:\n\n**dilapidated** (line 6)\n\n(a) faded and yellow\n(b) new and shining\n(c) tightly wrapped\n(d) old and ragged",
+      "solution_markdown": "The correct option is **(d)** old and ragged.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "faded and yellow",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "new and shining",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "tightly wrapped",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "old and ragged",
+          "is_correct": true,
+          "explanation": "Dilapidated means in a state of disrepair or ruin as a result of age or neglect, matching 'old and ragged'."
+        }
+      ]
+    },
+    {
+      "question_number": "4(i)(2)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "**elementary** (line 21)\n\n(a) primary\n(b) special\n(c) secondary\n(d) village",
+      "solution_markdown": "The correct option is **(a)** primary.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "primary",
+          "is_correct": true,
+          "explanation": "Elementary refers to the lowest level of education, synonymous with primary."
+        },
+        {
+          "label": "B",
+          "option_text": "special",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "secondary",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "village",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Vocabulary",
+        "Comprehension"
+      ],
+      "question_markdown": "Which word in the passage is the opposite of ‘boring’?\n\n(a) important\n(b) nuisance\n(c) nourishment\n(d) interesting",
+      "solution_markdown": "The correct option is **(d)** interesting.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "important",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "B",
+          "option_text": "nuisance",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "C",
+          "option_text": "nourishment",
+          "is_correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "interesting",
+          "is_correct": true,
+          "explanation": "Interesting is the direct antonym of boring as used in the context of the passage."
+        }
+      ]
+    },
+    {
+      "question_number": "4(iii)(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "How was the new teacher dressed?",
+      "solution_markdown": "The new teacher wore a striped cotton jacket, had a towel hanging around his neck, wore trousers of dyed cotton full of patches, wore thick socks instead of shoes, and wore a rather dilapidated straw hat.",
+      "marking_breakdown": [
+        {
+          "step": "Accurate details from text",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Answers must be in candidates' own words as far as possible.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Which sentence in the passage tells us that Totto-chan had seen the new teacher before?",
+      "solution_markdown": "“Aren’t you the farmer who works in the field by the stream?” she asked him, delighted.",
+      "marking_breakdown": [
+        {
+          "step": "Correct sentence identification",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exact quote or precise reference required.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Why do you think the headmaster had to correct the farmer about his role?",
+      "solution_markdown": "The farmer humbly denied being a teacher and stated he was just a farmer, so the headmaster had to clarify that he was their farming teacher for the day.",
+      "marking_breakdown": [
+        {
+          "step": "Logical reasoning based on context",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "Why was the headmaster right in inviting the new teacher to take a class?",
+      "solution_markdown": "The headmaster believed it was important for children to learn by actually seeing things done rather than just possessing traditional teaching qualifications.",
+      "marking_breakdown": [
+        {
+          "step": "Correct rationale from text",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)(e)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension"
+      ],
+      "question_markdown": "What did the farmer say that proved that he knew a lot about snakes?",
+      "solution_markdown": "The farmer reassured the student by saying, \"The snakes here are not poisonous, and they won't hurt you if you don't hurt them.\"",
+      "marking_breakdown": [
+        {
+          "step": "Correct statement referenced",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary Writing"
+      ],
+      "question_markdown": "In not more than 50 words, give an account of what the farmer taught the children that day.",
+      "solution_markdown": "The farmer taught children how to remove hardy weeds, dig, make furrows, and spread fertilizer. He demonstrated practical farming techniques, shared insights about weather, insects, birds, butterflies, and reassured them about local non-poisonous snakes.",
+      "marking_breakdown": [
+        {
+          "step": "Content points included",
+          "marks": 4
+        },
+        {
+          "step": "Language, grammar, and sentence structure",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Strictly adhere to the 50-word limit. Penalize heavily for exceeding the limit.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tenses",
+        "Verb Forms",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage but write in correct serial order the word or phrase appropriate to the blank space.\n\nIt (1) __________ (glide) slowly over the ruts in the road ahead of me. It was seven or eight feet long and (2) __________ (hold) its flat spoon-shaped head six inches up in the air. I (3) __________ (stop) the car smartly so as not (4) __________ (run) over it. To be truthful, I was so (5) __________ (frighten), I (6) __________ (go) quickly into reverse and (7) __________ (keep) backing away. The fearsome thing (8) __________ (disappear) into the undergrowth.",
+      "solution_markdown": "(1) glided\n(2) held\n(3) stopped\n(4) to run\n(5) frightened\n(6) went\n(7) kept\n(8) disappeared",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct blank (8 blanks total)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Ensure correct tense consistency (past tense narrative).",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prepositions",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Fill in the blanks with appropriate words.\n\n(a) He acted according __________ my instructions.\n(b) They scaled up the wall __________ means of a rope.\n(c) Gina has a passion __________ music.\n(d) Father patted Jai __________ his back for his good results.\n(e) I have not seen Sonia __________ last May.\n(f) They worked __________ the night to complete the project on time.\n(g) Ms. Sharma refused to buy a new car because the cost was __________ her means.\n(h) Saif knew nothing about the event since it had happened _________ he was born.",
+      "solution_markdown": "(a) to\n(b) by\n(c) for\n(d) on\n(e) since\n(f) through / into\n(g) beyond\n(h) before",
+      "marking_breakdown": [
+        {
+          "step": "0.5 marks for each correct preposition/word",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Common prepositions must match standard usage.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(iii)(1)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Choose the correct option to make one complete sentence without using **and**, **but** or **so**.\n\nHe picked up the bundle. He walked away.\n\n(a) He picked up the bundle and walked away.\n(b) Packing up the bundle, he walked away.\n(c) Picking up the bundle, he walked away.\n(d) He walked away by picking up the bundle.",
+      "solution_markdown": "The correct option is **(c)** Picking up the bundle, he walked away.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He picked up the bundle and walked away.",
+          "is_correct": false,
+          "explanation": "Uses 'and'."
+        },
+        {
+          "label": "B",
+          "option_text": "Packing up the bundle, he walked away.",
+          "is_correct": false,
+          "explanation": "Changes the meaning (packing vs picking up)."
+        },
+        {
+          "label": "C",
+          "option_text": "Picking up the bundle, he walked away.",
+          "is_correct": true,
+          "explanation": "Combines sentences correctly using a participle phrase without forbidden conjunctions."
+        },
+        {
+          "label": "D",
+          "option_text": "He walked away by picking up the bundle.",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)(2)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Ravi is not a technician. Ravi is not a musician.\n\n(a) Ravi is both a technician also a musician.\n(b) Ravi is neither a technician nor a musician.\n(c) Besides not being a technician, Ravi is a musician.\n(d) Ravi is not a musician but a technician.",
+      "solution_markdown": "The correct option is **(b)** Ravi is neither a technician nor a musician.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Ravi is both a technician also a musician.",
+          "is_correct": false,
+          "explanation": "Incorrect grammar and meaning."
+        },
+        {
+          "label": "B",
+          "option_text": "Ravi is neither a technician nor a musician.",
+          "is_correct": true,
+          "explanation": "Accurately combines negative statements without using 'and', 'but', or 'so'."
+        },
+        {
+          "label": "C",
+          "option_text": "Besides not being a technician, Ravi is a musician.",
+          "is_correct": false,
+          "explanation": "Contradicts the second premise."
+        },
+        {
+          "label": "D",
+          "option_text": "Ravi is not a musician but a technician.",
+          "is_correct": false,
+          "explanation": "Contradicts the first premise."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)(3)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Tanya is extremely polite. We like her.\n\n(a) Tanya is extremely polite but we like her.\n(b) We like Tanya despite her being extremely polite.\n(c) Tanya’s extremely polite ways make us like her.\n(d) We like Tanya because she is extremely polite.",
+      "solution_markdown": "The correct option is **(d)** We like Tanya because she is extremely polite.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Tanya is extremely polite but we like her.",
+          "is_correct": false,
+          "explanation": "Uses 'but'."
+        },
+        {
+          "label": "B",
+          "option_text": "We like Tanya despite her being extremely polite.",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        },
+        {
+          "label": "C",
+          "option_text": "Tanya’s extremely polite ways make us like her.",
+          "is_correct": false,
+          "explanation": "Grammatically awkward compared to (d)."
+        },
+        {
+          "label": "D",
+          "option_text": "We like Tanya because she is extremely polite.",
+          "is_correct": true,
+          "explanation": "Combines the sentences logically without using 'and', 'but', or 'so'."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iii)(4)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Sentence Synthesis",
+        "Functional Grammar"
+      ],
+      "question_markdown": "The construction started on time. It was delayed due to the bad weather.\n\n(a) Although the construction started on time, it was delayed due to the bad weather.\n(b) Since the construction started on time, it was delayed due to the bad weather.\n(c) The construction started on time, so it was delayed due to the bad weather.\n(d) The construction started on time, as well as got delayed due to the bad weather.",
+      "solution_markdown": "The correct option is **(a)** Although the construction started on time, it was delayed due to the bad weather.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Although the construction started on time, it was delayed due to the bad weather.",
+          "is_correct": true,
+          "explanation": "Correctly shows contrast without using 'and', 'but', or 'so'."
+        },
+        {
+          "label": "B",
+          "option_text": "Since the construction started on time, it was delayed due to the bad weather.",
+          "is_correct": false,
+          "explanation": "Incorrect causal relation."
+        },
+        {
+          "label": "C",
+          "option_text": "The construction started on time, so it was delayed due to the bad weather.",
+          "is_correct": false,
+          "explanation": "Uses 'so'."
+        },
+        {
+          "label": "D",
+          "option_text": "The construction started on time, as well as got delayed due to the bad weather.",
+          "is_correct": false,
+          "explanation": "Incorrect structure."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(1)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Samudragupta was one of the greatest of the Indian kings.\n*(End with: …Samudragupta.)*\n\n(a) No other king is as great as Samudragupta.\n(b) All other kings are greater than Samudragupta.\n(c) Very few Indian kings were as great as Samudragupta.\n(d) Some Indian kings are greatest as Samudragupta.",
+      "solution_markdown": "The correct option is **(c)** Very few Indian kings were as great as Samudragupta.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "No other king is as great as Samudragupta.",
+          "is_correct": false,
+          "explanation": "Equivalent to superlative (greatest), not 'one of the greatest'."
+        },
+        {
+          "label": "B",
+          "option_text": "All other kings are greater than Samudragupta.",
+          "is_correct": false,
+          "explanation": "Factually incorrect meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "Very few Indian kings were as great as Samudragupta.",
+          "is_correct": true,
+          "explanation": "Correctly transforms 'one of the greatest' into positive degree ending with Samudragupta."
+        },
+        {
+          "label": "D",
+          "option_text": "Some Indian kings are greatest as Samudragupta.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(2)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "One should keep one’s promises.\n*(Begin with: Promises …)*\n\n(a) Promises should keep one.\n(b) One’s promises are not meant to be kept.\n(c) Promises should be kept.\n(d) Promises are one’s to keep.",
+      "solution_markdown": "The correct option is **(c)** Promises should be kept.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Promises should keep one.",
+          "is_correct": false,
+          "explanation": "Incorrect voice transformation."
+        },
+        {
+          "label": "B",
+          "option_text": "One’s promises are not meant to be kept.",
+          "is_correct": false,
+          "explanation": "Changes meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "Promises should be kept.",
+          "is_correct": true,
+          "explanation": "Correct passive transformation."
+        },
+        {
+          "label": "D",
+          "option_text": "Promises are one’s to keep.",
+          "is_correct": false,
+          "explanation": "Incorrect structure."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(3)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "He said, “I have passed the examination.”\n*(Begin: He said that………)*\n\n(a) He said that he had passed the examination.\n(b) He said that he passed the examination.\n(c) He said that he has passed the examination.\n(d) He said that he will pass the examination.",
+      "solution_markdown": "The correct option is **(a)** He said that he had passed the examination.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "He said that he had passed the examination.",
+          "is_correct": true,
+          "explanation": "Correct indirect speech conversion (present perfect changes to past perfect)."
+        },
+        {
+          "label": "B",
+          "option_text": "He said that he passed the examination.",
+          "is_correct": false,
+          "explanation": "Incomplete tense shift."
+        },
+        {
+          "label": "C",
+          "option_text": "He said that he has passed the examination.",
+          "is_correct": false,
+          "explanation": "Tense is not backshifted."
+        },
+        {
+          "label": "D",
+          "option_text": "He said that he will pass the examination.",
+          "is_correct": false,
+          "explanation": "Incorrect meaning and tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(4)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "He finished his exercise and put his books away.\n*(Begin: Having ……)*\n\n(a) Having his books put away, he exercised.\n(b) Having put his books away, he finished his exercise.\n(c) Having finished his exercise, he put his books away.\n(d) Having to finish his exercise, he put his books away.",
+      "solution_markdown": "The correct option is **(c)** Having finished his exercise, he put his books away.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Having his books put away, he exercised.",
+          "is_correct": false,
+          "explanation": "Incorrect sequence of events."
+        },
+        {
+          "label": "B",
+          "option_text": "Having put his books away, he finished his exercise.",
+          "is_correct": false,
+          "explanation": "Reverses the order of actions."
+        },
+        {
+          "label": "C",
+          "option_text": "Having finished his exercise, he put his books away.",
+          "is_correct": true,
+          "explanation": "Accurately uses participle construction maintaining chronological order."
+        },
+        {
+          "label": "D",
+          "option_text": "Having to finish his exercise, he put his books away.",
+          "is_correct": false,
+          "explanation": "Incorrect meaning."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(5)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Unless she practises every day, she will not be able to meet her goal.\n*(Begin with: If…)*\n\n(a) If she practises every day, she will be able to meet her goal.\n(b) If she practises every day, she will not be able to meet her goal.\n(c) If she does not practise every day, her goal will be met.\n(d) If she practises every day, her goal will not be met.",
+      "solution_markdown": "The correct option is **(a)** If she practises every day, she will be able to meet her goal.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "If she practises every day, she will be able to meet her goal.",
+          "is_correct": true,
+          "explanation": "Correctly replaces 'Unless' with 'If not' / 'If she practises...' and adjusts the negative consequence."
+        },
+        {
+          "label": "B",
+          "option_text": "If she practises every day, she will not be able to meet her goal.",
+          "is_correct": false,
+          "explanation": "Contradicts original condition."
+        },
+        {
+          "label": "C",
+          "option_text": "If she does not practise every day, her goal will be met.",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        },
+        {
+          "label": "D",
+          "option_text": "If she practises every day, her goal will not be met.",
+          "is_correct": false,
+          "explanation": "Incorrect logic."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(6)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Rashmi was too late to hear the first speech.\n*(Use: …so…that…)*\n\n(a) Rashmi was so late for the first speech.\n(b) Rashmi was so late that she could hear the first speech.\n(c) Rashmi is so late that she cannot hear the first speech.\n(d) Rashmi was so late that she could not hear the first speech.",
+      "solution_markdown": "The correct option is **(d)** Rashmi was so late that she could not hear the first speech.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Rashmi was so late for the first speech.",
+          "is_correct": false,
+          "explanation": "Incomplete sentence."
+        },
+        {
+          "label": "B",
+          "option_text": "Rashmi was so late that she could hear the first speech.",
+          "is_correct": false,
+          "explanation": "Changes the negative implication of 'too...to'."
+        },
+        {
+          "label": "C",
+          "option_text": "Rashmi is so late that she cannot hear the first speech.",
+          "is_correct": false,
+          "explanation": "Wrong tense (is instead of was)."
+        },
+        {
+          "label": "D",
+          "option_text": "Rashmi was so late that she could not hear the first speech.",
+          "is_correct": true,
+          "explanation": "Correctly transforms 'too...to' into 'so...that...could not' maintaining past tense."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(7)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "There is a slight difference between the two shades.\n*(Use: ‘different’)*\n\n(a) The slight difference is between two shades.\n(b) The two shades are slightly different.\n(c) The slightly different shades are between two.\n(d) The two different shades are slightly different.",
+      "solution_markdown": "The correct option is **(b)** The two shades are slightly different.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "The slight difference is between two shades.",
+          "is_correct": false,
+          "explanation": "Does not use 'different' correctly as requested."
+        },
+        {
+          "label": "B",
+          "option_text": "The two shades are slightly different.",
+          "is_correct": true,
+          "explanation": "Accurately uses the word 'different' to convey the same meaning."
+        },
+        {
+          "label": "C",
+          "option_text": "The slightly different shades are between two.",
+          "is_correct": false,
+          "explanation": "Grammatically incorrect."
+        },
+        {
+          "label": "D",
+          "option_text": "The two different shades are slightly different.",
+          "is_correct": false,
+          "explanation": "Redundant and alters meaning."
+        }
+      ]
+    },
+    {
+      "question_number": "5(iv)(8)",
+      "section": "B",
+      "question_type": "mcq",
+      "unit_slug": "functional-grammar",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Transformation of Sentences",
+        "Functional Grammar"
+      ],
+      "question_markdown": "Dr. Shetty is a professor and a research scientist.\n*(Begin with: Not only…….)*\n\n(a) Not only was Dr. Shetty a professor but also a research scientist.\n(b) Not only is Dr. Shetty a professor as well as a research scientist.\n(c) Dr. Shetty is both a professor and research scientist.\n(d) Not only is Dr. Shetty a professor but also a research scientist.",
+      "solution_markdown": "The correct option is **(d)** Not only is Dr. Shetty a professor but also a research scientist.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Watch out for tense consistency (is vs was) and correlative conjunction pairing (not only... but also).",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Not only was Dr. Shetty a professor but also a research scientist.",
+          "is_correct": false,
+          "explanation": "Wrong tense (was instead of is)."
+        },
+        {
+          "label": "B",
+          "option_text": "Not only is Dr. Shetty a professor as well as a research scientist.",
+          "is_correct": false,
+          "explanation": "Incorrect correlative conjunction pairing."
+        },
+        {
+          "label": "C",
+          "option_text": "Dr. Shetty is both a professor and research scientist.",
+          "is_correct": false,
+          "explanation": "Does not begin with 'Not only'."
+        },
+        {
+          "label": "D",
+          "option_text": "Not only is Dr. Shetty a professor but also a research scientist.",
+          "is_correct": true,
+          "explanation": "Correct tense and proper use of 'Not only... but also'."
+        }
+      ]
+    }
+  ]
+}

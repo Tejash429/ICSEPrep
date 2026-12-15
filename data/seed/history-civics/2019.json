@@ -1,0 +1,756 @@
+{
+  "subject_slug": "history-civics",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lok Sabha",
+        "Term of Office"
+      ],
+      "question_markdown": "What is the normal term of office of the Lok Sabha?",
+      "solution_markdown": "The normal term of office of the Lok Sabha is 5 years.",
+      "marking_breakdown": [
+        {
+          "step": "Correct duration mentioned",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse the term of the Lok Sabha (5 years) with the term of Rajya Sabha members (6 years).",
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Parliamentary Procedures",
+        "Question Hour"
+      ],
+      "question_markdown": "State the meaning of the term *Question Hour*.",
+      "solution_markdown": "The *Question Hour* is the first hour of every parliamentary sitting dedicated to asking questions from the government ministers by the members of the House.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Question Hour",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lok Sabha",
+        "Speaker"
+      ],
+      "question_markdown": "Name the Presiding officer of the Lok Sabha.",
+      "solution_markdown": "The Presiding officer of the Lok Sabha is the Speaker.",
+      "marking_breakdown": [
+        {
+          "step": "Correct designation mentioned",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-parliament",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Legislative Powers",
+        "State List"
+      ],
+      "question_markdown": "State any *one* condition when the Parliament can legislate on subjects in the State List.",
+      "solution_markdown": "The Parliament can legislate on subjects in the State List during a Proclamation of Emergency or if the Rajya Sabha passes a resolution by a two-thirds majority declaring a subject to be of national importance.",
+      "marking_breakdown": [
+        {
+          "step": "Any one valid condition",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President",
+        "Emergency Powers"
+      ],
+      "question_markdown": "Write any *one* circumstance when the President can declare a *National Emergency*.",
+      "solution_markdown": "The President can declare a National Emergency in the event of war, external aggression, or armed rebellion.",
+      "marking_breakdown": [
+        {
+          "step": "Any one valid circumstance",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure you use the specific terms like 'armed rebellion' as per the 44th Amendment, rather than 'internal disturbance'.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Council of Ministers",
+        "No-Confidence Motion"
+      ],
+      "question_markdown": "What happens when a motion of ‘No-Confidence’ is passed against a Minister?",
+      "solution_markdown": "When a motion of ‘No-Confidence’ is passed against a single Minister, the entire Council of Ministers must resign due to the principle of Collective Responsibility.",
+      "marking_breakdown": [
+        {
+          "step": "Mention of resignation of the entire Council of Ministers",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "A common mistake is to state that only the individual minister resigns. In the Indian parliamentary system, the whole ministry falls.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "union-executive",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "President",
+        "Council of Ministers"
+      ],
+      "question_markdown": "On whose advice can the President appoint the Council of Ministers?",
+      "solution_markdown": "The President appoints the Council of Ministers on the advice of the Prime Minister.",
+      "marking_breakdown": [
+        {
+          "step": "Correct authority mentioned",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supreme Court",
+        "Appellate Jurisdiction"
+      ],
+      "question_markdown": "What is meant by *Appellate Jurisdiction* of the Supreme Court?",
+      "solution_markdown": "Appellate Jurisdiction means the power of the Supreme Court to hear and review appeals against the judgments or orders passed by the High Courts and other lower courts.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of power to hear appeals",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supreme Court",
+        "Removal of Judges"
+      ],
+      "question_markdown": "On what grounds can a Supreme Court Judge be removed from office?",
+      "solution_markdown": "A Supreme Court Judge can be removed on the grounds of proved misbehaviour or incapacity.",
+      "marking_breakdown": [
+        {
+          "step": "Mention of misbehaviour and incapacity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Both 'misbehaviour' and 'incapacity' should ideally be mentioned for a complete answer.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(j)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "judiciary",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Subordinate Courts",
+        "District Judge"
+      ],
+      "question_markdown": "State *one* point of distinction between a District Judge and a Sessions Judge.",
+      "solution_markdown": "A District Judge presides over the District Court and deals with civil cases, whereas a Sessions Judge presides over the Sessions Court and deals with criminal cases.",
+      "marking_breakdown": [
+        {
+          "step": "Distinction based on type of cases (Civil vs Criminal)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "first-war-of-independence",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Causes of 1857",
+        "General Service Enlistment Act"
+      ],
+      "question_markdown": "What was the General Service Enlistment Act?",
+      "solution_markdown": "The General Service Enlistment Act (1856) was a law passed by the British which required Indian sepoys to be ready to serve overseas (across the seas) if required. This caused resentment as crossing the sea was considered a loss of caste by many Hindus.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of the act (overseas service)",
+          "marks": 1
+        },
+        {
+          "step": "Impact/Reason for resentment",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Dadabhai Naoroji",
+        "Drain Theory"
+      ],
+      "question_markdown": "Name the *two* books that Dadabhai Naoroji authored explaining the ‘Drain of India’s Wealth’.",
+      "solution_markdown": "The two books/works are:\n1. *Poverty and Un-British Rule in India*\n2. *Poverty of India*",
+      "marking_breakdown": [
+        {
+          "step": "Naming 'Poverty and Un-British Rule in India'",
+          "marks": 1
+        },
+        {
+          "step": "Naming 'Poverty of India'",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often only remember the first book; ensure both are noted.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Social Reformers",
+        "Organizations"
+      ],
+      "question_markdown": "Name each of the organizations founded by Jyothiba Phule and Raja Rammohan Roy.",
+      "solution_markdown": "1. Jyothiba Phule: Satyashodhak Samaj\n2. Raja Rammohan Roy: Brahmo Samaj",
+      "marking_breakdown": [
+        {
+          "step": "Correct organization for Phule",
+          "marks": 1
+        },
+        {
+          "step": "Correct organization for Roy",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Lala Lajpat Rai",
+        "Assertive Nationalists"
+      ],
+      "question_markdown": "Write any *two* contributions of Lala Lajpat Rai to the National Movement.",
+      "solution_markdown": "1. He joined the Indian National Congress and was a key leader of the Assertive Nationalists (Lal-Bal-Pal).\n2. He led the protest against the Simon Commission in 1928, where he was fatally injured during a lathi charge.",
+      "marking_breakdown": [
+        {
+          "step": "Contribution 1 (Assertive leadership/INC)",
+          "marks": 1
+        },
+        {
+          "step": "Contribution 2 (Simon Commission protest/Writing)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Indian Independence Act 1947",
+        "Princely States"
+      ],
+      "question_markdown": "State any *two* provisions of the Indian Independence Act of 1947 that was to decide the fate of the *Princely States*?",
+      "solution_markdown": "1. The suzerainty (paramountcy) of the British Crown over the Princely States would lapse.\n2. The Princely States were given the freedom to join either the Dominion of India or the Dominion of Pakistan, or to remain independent.",
+      "marking_breakdown": [
+        {
+          "step": "Lapse of Paramountcy",
+          "marks": 1
+        },
+        {
+          "step": "Freedom to join India/Pakistan or stay independent",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(f)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "gandhian-era",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Mountbatten Plan",
+        "Partition"
+      ],
+      "question_markdown": "Write any *two* reasons for the acceptance of the *Mountbatten Plan* by the Congress.",
+      "solution_markdown": "1. To put an end to the widespread communal riots and bloodshed.\n2. The Congress realized that a smaller India with a strong central authority was better than a larger India with a weak center and constant friction.",
+      "marking_breakdown": [
+        {
+          "step": "Reason 1 (Communal riots)",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2 (Strong center vs weak center)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(g)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Treaty of Versailles",
+        "World War I"
+      ],
+      "question_markdown": "State any *two* objections imposed by the *Treaty of Versailles* on the German military power.",
+      "solution_markdown": "1. The German army was restricted to a maximum of 100,000 men.\n2. Germany was forbidden from having an air force and its navy was restricted (no submarines).",
+      "marking_breakdown": [
+        {
+          "step": "Restriction on army size",
+          "marks": 1
+        },
+        {
+          "step": "Ban on air force/submarines",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(h)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Triple Alliance",
+        "World War I"
+      ],
+      "question_markdown": "Name the Signatory Countries of the Triple Alliance.",
+      "solution_markdown": "The signatory countries of the Triple Alliance were Germany, Austria-Hungary, and Italy.",
+      "marking_breakdown": [
+        {
+          "step": "Naming all three countries correctly",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Do not confuse the Triple Alliance with the Triple Entente (Britain, France, Russia).",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "united-nations",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "United Nations",
+        "Veto Power"
+      ],
+      "question_markdown": "What is meant by the term ‘Veto’ power?",
+      "solution_markdown": "‘Veto’ power is the negative vote of any of the five permanent members of the UN Security Council. If any permanent member casts a veto, the resolution cannot be passed, even if it has the required majority.",
+      "marking_breakdown": [
+        {
+          "step": "Definition as a negative vote",
+          "marks": 1
+        },
+        {
+          "step": "Context of Permanent Members of Security Council",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(j)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "League of Nations",
+        "World War I"
+      ],
+      "question_markdown": "Why was the League of Nations established?",
+      "solution_markdown": "The League of Nations was established to maintain international peace and security, to prevent future wars through collective security, and to promote international cooperation.",
+      "marking_breakdown": [
+        {
+          "step": "Maintenance of peace/security",
+          "marks": 1
+        },
+        {
+          "step": "Prevention of war/Cooperation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "union-parliament",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Rajya Sabha",
+        "Parliamentary Powers"
+      ],
+      "question_markdown": "The Parliament is the body of people’s representatives who have Supreme power in a democracy. With reference to the Union Legislature answer the following:\n\n(a) How are the members of the Rajya Sabha elected? [3]\n(b) Why is it called a *Permanent house*? [3]\n(c) State any two Financial and any two Legislative powers of the Indian Parliament. [4]",
+      "solution_markdown": "(a) Members of the Rajya Sabha are elected indirectly by the elected members of the Legislative Assemblies of each State (MLAs) in accordance with the system of proportional representation by means of the single transferable vote.\n\n(b) The Rajya Sabha is called a Permanent House because it is not subject to dissolution. While the Lok Sabha has a fixed term, the Rajya Sabha continues to function. One-third of its members retire every second year, and new members are elected to fill these seats.\n\n(c) **Financial Powers:**\n1. The Parliament passes the Union Budget containing the estimates of receipts and expenditure of the Government.\n2. No tax can be levied or collected, and no expenditure can be incurred by the Executive except under the authority of law passed by Parliament.\n\n**Legislative Powers:**\n1. The Parliament has the power to make laws on all subjects mentioned in the Union List and the Concurrent List.\n2. Under certain circumstances, it can also make laws on subjects in the State List (e.g., during Emergency).",
+      "marking_breakdown": [
+        {
+          "step": "Election process (Indirect, MLAs, PR-STV)",
+          "marks": 3
+        },
+        {
+          "step": "Explanation of permanence (No dissolution, 1/3 retire every 2 years)",
+          "marks": 3
+        },
+        {
+          "step": "Two Financial powers",
+          "marks": 2
+        },
+        {
+          "step": "Two Legislative powers",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "In part (b), ensure you mention both that it cannot be dissolved AND the rotation of members.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "union-executive",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Prime Minister",
+        "Cabinet"
+      ],
+      "question_markdown": "The Council of Ministers headed by the Prime Minister, is the most Powerful Institution in the Indian Polity. In this context, answer the following:\n\n(a) State briefly the position of the Prime Minister in the Parliamentary system of Government. State any *two* powers the Prime Minister has as a leader of the Nation. [3]\n(b) Distinguish between the Council of Ministers and the Cabinet. [3]\n(c) Write any *four* functions of the ‘Cabinet’. [4]",
+      "solution_markdown": "(a) **Position:** The Prime Minister is the real executive head of the country, the pivot of the whole administration, and the link between the President and the Legislature. \n**Powers as Leader of Nation:**\n1. He represents the country at international conferences and high-level meetings.\n2. He is the chief spokesperson of the Government and the nation on major policy issues.\n\n(b) **Distinction:**\n1. **Size:** The Council of Ministers is a larger body (60-80 ministers), while the Cabinet is a smaller, cohesive group of senior ministers (15-20).\n2. **Functions:** The Cabinet meets regularly to determine policies and take major decisions, whereas the Council of Ministers as a whole rarely meets.\n3. **Hierarchy:** The Cabinet is a part of the Council of Ministers; all Cabinet members are ministers, but not all ministers are in the Cabinet.\n\n(c) **Functions of the Cabinet:**\n1. **Policy Formulation:** It formulates both internal and external policies of the government.\n2. **Administrative Coordination:** It coordinates the working of various departments.\n3. **Legislative Role:** It prepares the legislative agenda and drafts government bills.\n4. **Financial Role:** It determines the fiscal policy and prepares the budget.",
+      "marking_breakdown": [
+        {
+          "step": "Position of PM and two powers as leader",
+          "marks": 3
+        },
+        {
+          "step": "Three points of distinction between CoM and Cabinet",
+          "marks": 3
+        },
+        {
+          "step": "Four functions of the Cabinet",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "judiciary",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "High Court",
+        "Writs"
+      ],
+      "question_markdown": "India has a single integrated judicial system that is Independent and Supreme. With reference to the Judiciary, answer the following:\n\n(a) (i) Who appoints the Judges of the High Court? \n(ii) State any *two* qualifications required for a person to be appointed as a High Court judge. [3]\n(b) Explain briefly the term ‘Court of Record’ with reference to the High Court. [3]\n(c) List any *four* writs that the High Court can issue for the enforcement of Fundamental Rights. [4]",
+      "solution_markdown": "(a) (i) The Judges of the High Court are appointed by the President of India.\n(ii) **Qualifications:**\n1. He/she must be a citizen of India.\n2. He/she must have held a judicial office in the territory of India for at least ten years OR must have been an advocate of a High Court for at least ten years.\n\n(b) **Court of Record:**\n1. The judgments and proceedings of the High Court are recorded for perpetual memory and testimony.\n2. These records are admitted to be of evidentiary value and cannot be questioned when produced before any subordinate court.\n3. It has the power to punish for contempt of itself.\n\n(c) **Writs:**\n1. Habeas Corpus\n2. Mandamus\n3. Prohibition\n4. Quo-Warranto (or Certiorari)",
+      "marking_breakdown": [
+        {
+          "step": "Appointing authority and two qualifications",
+          "marks": 3
+        },
+        {
+          "step": "Explanation of Court of Record (Records + Contempt power)",
+          "marks": 3
+        },
+        {
+          "step": "Listing four correct writs",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "In part (b), students often forget to mention the 'power to punish for contempt', which is a crucial aspect of being a Court of Record.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "6",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "national-movement-early-assertive",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Nationalism",
+        "Early Nationalists",
+        "Radicals"
+      ],
+      "question_markdown": "The Second half of the 19th century witnessed the growth of a strong feeling of Nationalism. With reference to the statement, answer the following:\n\n(a) Write any *three* repressive Colonial policies of the British. [3]\n(b) State any *three* ways in which the Press played an important role in developing nationalism amongst Indians. [3]\n(c) Explain briefly any *three* differences in the methods adopted between the Early Nationalists and Radicals, in the National Movement. [4]",
+      "solution_markdown": "(a) **Repressive Policies:**\n1. **Vernacular Press Act (1878):** Restricted the freedom of Indian language newspapers.\n2. **Arms Act (1878):** Made it a criminal offense for Indians to carry arms without a license, while exempting Europeans.\n3. **Ilbert Bill Controversy:** The withdrawal of the original bill which would have allowed Indian judges to try Europeans.\n\n(b) **Role of Press:**\n1. It spread the message of patriotism and modern liberal ideas like liberty and equality.\n2. It criticized the unjust policies of the British government and exposed their true nature.\n3. It helped in exchange of views among people from different parts of the country, creating a sense of unity.\n\n(c) **Differences in Methods:**\n1. **Early Nationalists** believed in constitutional agitation and the 3Ps (Petitions, Prayers, and Protests), whereas **Radicals** believed in self-reliance and mass action.\n2. **Early Nationalists** wanted to achieve self-government within the British Empire, while **Radicals** aimed for Purna Swaraj (Complete Independence).\n3. **Early Nationalists** relied on the sense of justice of the British, while **Radicals** used methods like Swadeshi, Boycott, and Passive Resistance.",
+      "marking_breakdown": [
+        {
+          "step": "Three repressive policies",
+          "marks": 3
+        },
+        {
+          "step": "Three roles of the Press",
+          "marks": 3
+        },
+        {
+          "step": "Three clear differences in methods",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "gandhian-era",
+      "marks": 10,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Jallianwala Bagh",
+        "Non-Cooperation Movement"
+      ],
+      "question_markdown": "With reference to the picture given below, answer the following questions:\n\n![Jallianwala Bagh Memorial](https://example.com/jallianwala_bagh.jpg)\n\n(a) (i) Identify the Memorial built for those who were killed in this incident. \n(ii) Where did this incident take place? \n(iii) Name the movement launched by Gandhi in 1920 as a consequence. [3]\n(b) Explain briefly the reason for the suspension of this particular movement by Gandhi in 1922. [3]\n(c) State any *four* impacts of the movement. [4]",
+      "solution_markdown": "(a) (i) The memorial is the **Jallianwala Bagh Memorial** (Flame of Liberty).\n(ii) The incident took place at **Amritsar**, Punjab.\n(iii) The movement launched was the **Non-Cooperation Movement**.\n\n(b) The movement was suspended due to the **Chauri Chaura incident** in February 1922. A mob of Congress and Khilafat activists set fire to a police station, killing 22 policemen. Gandhi, being a firm believer in non-violence (Ahimsa), felt that the movement was turning violent and that the people were not yet ready for a non-violent struggle.\n\n(c) **Impacts of the Non-Cooperation Movement:**\n1. It transformed the national movement into a mass movement involving all sections of society.\n2. It fostered great Hindu-Muslim unity as it merged with the Khilafat movement.\n3. It promoted social reforms like the removal of untouchability and the promotion of Khadi.\n4. It gave Indians a new sense of self-confidence and fearlessness against British rule.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of memorial, place, and movement",
+          "marks": 3
+        },
+        {
+          "step": "Explanation of Chauri Chaura and suspension",
+          "marks": 3
+        },
+        {
+          "step": "Four valid impacts",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "In part (b), ensure you mention the specific location (Chauri Chaura) and Gandhi's commitment to non-violence.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "8",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "gandhian-era",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Civil Disobedience Movement",
+        "Cabinet Mission Plan"
+      ],
+      "question_markdown": "With reference to the National Movement from 1930 to 1947, answer the following:\n\n(a) State any *three* features of the Programme of the Civil Disobedience Movement launched in 1930. [3]\n(b) What was the significance of the Second Round Table Conference held in 1931? [3]\n(c) State any *four* clauses of the Cabinet Mission Plan of 1946. [4]",
+      "solution_markdown": "(a) **Programme of Civil Disobedience Movement:**\n1. Defiance of Salt Laws by manufacturing salt from sea water.\n2. Boycott of foreign cloth and picketing of liquor shops.\n3. Refusal to pay taxes, especially the land revenue and chowkidari tax.\n\n(b) **Significance of Second Round Table Conference:**\n1. It was the only conference attended by Mahatma Gandhi as the sole representative of the Indian National Congress.\n2. It highlighted the deadlock over the issue of communal representation for minorities.\n3. Although it failed to reach a constitutional settlement, it established the Congress as the premier political organization representing India.\n\n(c) **Clauses of Cabinet Mission Plan:**\n1. **Federal Union:** There would be a Union of India comprising both British India and the Princely States.\n2. **Constituent Assembly:** A Constituent Assembly would be elected to frame a new Constitution for India.\n3. **Interim Government:** An Interim Government would be formed at the Center representing major political parties.\n4. **Grouping of Provinces:** Provinces would be grouped into three sections (A, B, and C) based on religious majorities.",
+      "marking_breakdown": [
+        {
+          "step": "Three features of the programme",
+          "marks": 3
+        },
+        {
+          "step": "Significance of the 2nd RTC",
+          "marks": 3
+        },
+        {
+          "step": "Four clauses of the Cabinet Mission Plan",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "world-wars-dictatorships",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Fascism",
+        "World War II"
+      ],
+      "question_markdown": "With reference to the Rise of Dictatorships and the Second World War, answer the following:\n\n(a) State any *three* reasons for the Rise of Fascism in Italy. [3]\n(b) Explain any *three* consequences of World War II. [3]\n(c) Name the *two* rival blocs that fought against each other during World War II and state its signatory countries. [4]",
+      "solution_markdown": "(a) **Reasons for Rise of Fascism:**\n1. **Discontent after WWI:** Italy felt cheated by the Treaty of Versailles as it did not get the promised territories.\n2. **Economic Crisis:** High unemployment, inflation, and industrial unrest created instability.\n3. **Fear of Communism:** The wealthy classes and the Church feared a communist revolution and supported Mussolini as a bulwark against it.\n\n(b) **Consequences of World War II:**\n1. **End of Dictatorships:** The war led to the total defeat and collapse of Nazi Germany and Fascist Italy.\n2. **Formation of the UN:** The United Nations was established in 1945 to maintain future world peace.\n3. **Cold War:** The emergence of the USA and USSR as superpowers led to a period of global tension known as the Cold War.\n\n(c) **Rival Blocs:**\n1. **Axis Powers:** Germany, Italy, and Japan.\n2. **Allied Powers:** Britain, France, the USA, and the USSR.",
+      "marking_breakdown": [
+        {
+          "step": "Three reasons for Fascism",
+          "marks": 3
+        },
+        {
+          "step": "Three consequences of WWII",
+          "marks": 3
+        },
+        {
+          "step": "Naming both blocs and their main countries",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "united-nations",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "UNESCO",
+        "Security Council",
+        "General Assembly"
+      ],
+      "question_markdown": "The necessity to maintain International peace led to the establishment of the United Nations Organisation. With reference to the statement, answer the following:\n\n(a) Write any *three* functions of UNESCO that preserves our ‘Cultural Heritage’. [3]\n(b) State the Composition of the Security Council. [3]\n(c) Write any *four* functions of the General Assembly. [4]",
+      "solution_markdown": "(a) **Functions of UNESCO (Cultural Heritage):**\n1. It identifies and protects World Heritage Sites of outstanding cultural or natural importance.\n2. It provides technical and financial assistance for the restoration of ancient monuments.\n3. It promotes cultural exchange and the preservation of diverse cultural traditions and languages.\n\n(b) **Composition of Security Council:**\nThe Security Council consists of 15 members. There are 5 Permanent Members (USA, UK, France, Russia, and China) who have veto power. The remaining 10 are Non-permanent members elected by the General Assembly for a two-year term.\n\n(c) **Functions of General Assembly:**\n1. It discusses any matter within the scope of the UN Charter.\n2. It considers and approves the budget of the United Nations.\n3. It elects the non-permanent members of the Security Council.\n4. It appoints the Secretary-General on the recommendation of the Security Council.",
+      "marking_breakdown": [
+        {
+          "step": "Three UNESCO functions",
+          "marks": 3
+        },
+        {
+          "step": "Correct composition (5 Perm + 10 Non-perm)",
+          "marks": 3
+        },
+        {
+          "step": "Four General Assembly functions",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "For the Security Council composition, you must specify the number of permanent and non-permanent members to get full marks.",
+      "mcq_options": []
+    }
+  ]
+}

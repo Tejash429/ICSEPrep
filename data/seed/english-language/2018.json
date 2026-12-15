@@ -1,0 +1,273 @@
+{
+  "subject_slug": "english-language",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "composition",
+      "marks": 25,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Composition",
+        "Story Writing",
+        "Argumentative Writing",
+        "Narrative",
+        "Descriptive"
+      ],
+      "question_markdown": "Write a composition (350 - 400 words) on any one of the following:\n\n(a) Write an original short story entitled 'The Gift'.\n\n(b) \"Money is important for happiness.\" Express your views either for or against this statement.\n\n(c) Narrate an incident from your own experience when you helped to prepare a meal. Explain what you did and what you gained from the experience.\n\n(d) You had been waiting outside the examination hall. Describe what you saw and the sounds you heard when you arrived at the place. What were your feelings? Describe how the scene changed once you entered the hall and the examination started.\n\n(e) Study the picture given below. Write a story or a description or an account of what it suggests to you. Your composition may be about the subject of the picture or you may take suggestions from it; however, there must be a clear connection between the picture and your composition.",
+      "solution_markdown": "Open-ended composition question. Students are expected to write a structured essay of 350-400 words based on their chosen option, maintaining correct grammar, coherence, and appropriate style.",
+      "marking_breakdown": [
+        {
+          "step": "Content and relevance to the topic",
+          "marks": 10
+        },
+        {
+          "step": "Organization and paragraphing",
+          "marks": 5
+        },
+        {
+          "step": "Vocabulary and expression",
+          "marks": 5
+        },
+        {
+          "step": "Grammar and spelling mechanics",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": "Students often exceed the word limit significantly or fail to maintain a clear connection to the picture prompt in option (e).",
+      "mcq_options": []
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "essay",
+      "unit_slug": "letter-writing",
+      "marks": 10,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Letter Writing",
+        "Informal Letter",
+        "Formal Letter"
+      ],
+      "question_markdown": "Select any one of the following:\n\n(a) Your uncle has offered to get you a pet for your birthday. Write a letter to him telling him what you would like, give reasons for your choice and tell him how you would take care of your pet.\n\n(b) The traffic outside your school is very heavy and chaotic. Write a letter to the Deputy Commissioner of Police (Traffic) pointing out the danger of such heavy and chaotic traffic in a school zone. Suggest possible solutions for the problem.",
+      "solution_markdown": "Open-ended letter writing. Format must strictly adhere to either informal (for Uncle) or formal (for Deputy Commissioner of Police) letter conventions, including proper salutation, body paragraphs, and subscription/sign-off.",
+      "marking_breakdown": [
+        {
+          "step": "Format (Sender's address, Date, Salutation, Subscription)",
+          "marks": 2
+        },
+        {
+          "step": "Content (Addressing all parts of the prompt)",
+          "marks": 4
+        },
+        {
+          "step": "Expression and Organization",
+          "marks": 2
+        },
+        {
+          "step": "Grammar and Usage",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Mixing up formal and informal formats or missing key contact details/sub-points requested in the prompt.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Vocabulary"
+      ],
+      "question_markdown": "Give the meaning of the following words as used in the passage:\nOne word answers or short phrases will be accepted.\n\n(i) battered (line 7)\n(ii) mused (line 15)\n(iii) emerged (line 48)",
+      "solution_markdown": "(i) battered: Damaged, worn out, bruised, or dilapidated.\n(ii) mused: Thought over, pondered, meditated, or reflected.\n(iii) emerged: Came out, appeared, or surfaced.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct meaning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Giving dictionary meanings that do not fit the context of the passage.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 12,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Reading Comprehension",
+        "Short Answers"
+      ],
+      "question_markdown": "Answer the following questions briefly in your own words.\n\n(i) Why did Granny hope Uncle Ken would keep his job at Firpo’s hotel? [2]\n\n(ii) When Uncle Ken arrived with his luggage, Granny remarked that she hoped the hotel had not closed down because of him. What does this remark tell you about Uncle Ken? [2]\n\n(iii) Why did Uncle Ken think that driving a taxi in Dehra would be profitable? [2]\n\n(iv) Which sentence tells you that the narrator and his friend were waiting to be invited for a drive in a car? [2]\n\n(v) Why did Miss Kellner run indoors when she saw Uncle Ken at the wheel of the car? [2]\n\n(vi) What was Uncle Ken’s intention at the roundabout? [2]",
+      "solution_markdown": "(i) Granny hoped Uncle Ken would keep his job because the salary was very good and it was a steady job.\n(ii) The remark tells us that Uncle Ken was prone to losing jobs frequently, unreliable, or had a history of getting fired or causing places to shut down.\n(iii) Uncle Ken thought it would be profitable because there was only one taxi in the whole of Dehra, so there was clear business potential for another.\n(iv) The sentence is: 'Mohan and I needed no urging.' or 'After tea, Uncle Ken said, 'Come along, Ruskin, hop in and I will give you a ride. Bring Mohan along too.''\n(v) Miss Kellner ran indoors because she knew Uncle Ken was driving without a license/experience and feared for her safety.\n(vi) Uncle Ken's intention was to turn round the roundabout and then drive back again.",
+      "marking_breakdown": [
+        {
+          "step": "Each sub-question carries 2 marks (1 mark for correct identification, 1 mark for expression/own words)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Lifting sentences directly from the passage instead of answering in one's own words where required.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary",
+        "Reading Comprehension"
+      ],
+      "question_markdown": "In not more than 60 words, describe what happened after the car went through the wall.",
+      "solution_markdown": "Uncle Ken brought the car to a halt in the middle of the Maharaja's lawn. The Maharaja ran across the grass and beamed with pleasure upon seeing Uncle Ken. Delighted to see him again, the Maharaja warmly welcomed him and cheerfully invited him for a game of tennis.",
+      "marking_breakdown": [
+        {
+          "step": "Content points included (stopping the car, Maharaja's reaction/greeting, tennis invitation)",
+          "marks": 6
+        },
+        {
+          "step": "Adherence to word limit (within 60 words)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Exceeding the word limit results in negative marking. Inclusion of irrelevant details from before breaking the wall.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "comprehension",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Summary",
+        "Title and Justification"
+      ],
+      "question_markdown": "Give a title to your summary in 3(c)(i). Give a reason to justify your choice of the title.",
+      "solution_markdown": "Title: Uncle Ken's Unexpected Meeting / A Fortunate Crash\nJustification: The title reflects how Uncle Ken's reckless driving and crashing into the Maharaja's lawn unexpectedly led to a pleasant reunion and an invitation to play tennis.",
+      "marking_breakdown": [
+        {
+          "step": "Appropriate Title",
+          "marks": 1
+        },
+        {
+          "step": "Valid Justification",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Choosing a title completely unrelated to the summary portion.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Tenses",
+        "Verbs"
+      ],
+      "question_markdown": "Fill in each of the numbered blanks with the correct form of the word given in brackets. Do not copy the passage, but write in correct serial order the word or phrase appropriate to the blank space.\n\nAlice was (0) beginning (begin) to get very tired of (1) ____________ (sit) by her sister on the bank and of having nothing to do: once or twice she had (2) ____________ (peep) into the book her sister was reading, but it (3) ____________ (have) no pictures or conversations in it, \"and what is the use of a book,\" (4) ____________ (think) Alice, \"without pictures or conversations?\"\n\nAlice wondered whether the pleasure of (5) ____________ (make) a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes (6) ____________ (run) close by her. Alice did not think this was very remarkable, until the Rabbit actually (7) ____________ (take) a watch out of its waistcoat-pocket, and (8) ____________ (load/look) at it, and then hurried on.",
+      "solution_markdown": "(1) sitting\n(2) peeped\n(3) had\n(4) thought\n(5) making\n(6) ran\n(7) took\n(8) looked",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for each correct verb form from (1) to (8)",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Failure to maintain consistent past tense narrative where required.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Prepositions"
+      ],
+      "question_markdown": "Fill in each blank with an appropriate word:\n\n(i) The poet’s mother was stung ____________ a scorpion.\n(ii) “Please write ____________ what I tell you otherwise you will forget,” the teacher said.\n(iii) The dog was hiding ____________ the bed, barking at the stranger.\n(iv) Sheila’s grandmother found it difficult to climb ____________ the steep staircase.\n(v) The soldier fought bravely ____________ his country.\n(vi) There is no use crying ____________ spilt milk.\n(vii) I don’t know what they were arguing ____________ but I could hear angry voices.\n(viii) The school playground is out ____________ bounds for the pupils of the primary school.",
+      "solution_markdown": "(i) by\n(ii) down\n(iii) under\n(iv) up\n(v) for\n(vi) over / about\n(vii) about\n(viii) of",
+      "marking_breakdown": [
+        {
+          "step": "0.5 mark for each correct preposition/word",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": "Confusing 'by' with 'with' in passive agent constructions (stung by a scorpion).",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 4,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Sentence Combination"
+      ],
+      "question_markdown": "Join the following sentences to make one complete sentence without using **and**, **but** or **so**:\n\n(i) They have to go to bed early every night. They are allowed to stay up late on Saturdays.\n(ii) The children were delighted. The exams had been cancelled.\n(iii) We are not allowed to play in the sun. We are not allowed to play in the rain.\n(iv) This is the place. The dog was rescued from its cruel owner.",
+      "solution_markdown": "(i) Although they have to go to bed early every night, they are allowed to stay up late on Saturdays. / Except for Saturdays, when they are allowed to stay up late, they have to go to bed early every night.\n(ii) The children were delighted because the exams had been cancelled. / The children were delighted at the cancellation of the exams.\n(iii) We are not allowed to play in the sun or in the rain. / Neither in the sun nor in the rain are we allowed to play.\n(iv) This is the place where the dog was rescued from its cruel owner.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correctly combined sentence without using and/but/so",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Accidental usage of forbidden conjunctions (and, but, so) or failing to form a single grammatically correct sentence.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "functional-grammar",
+      "marks": 8,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functional Grammar",
+        "Transformation of Sentences"
+      ],
+      "question_markdown": "Re-write the following sentences according to the instructions given after each. Make other changes that may be necessary, but do not change the meaning of each sentence.\n\n(i) She laid the table after she had finished the cooking.\n(Begin: When………………………)\n\n(ii) He is old but still he works hard.\n(Begin: Despite………………………)\n\n(iii) The delivery boy was requested to bring the parcel the next day.\n(Rewrite using direct speech)\n\n(iv) I prefer playing a game to watching television.\n(Begin: I would rather………………………)\n\n(v) Every family has a black sheep.\n(Begin: There is no………………………)\n\n(vi) I have never worn a more ill-fitting suit.\n(End: ……………………… ever worn.)\n\n(vii) Anil is too fast a runner not to come first in the race.\n(Begin: Anil is so………………………)\n\n(viii) As soon as the sports meet ended, the children ran on the field.\n(Begin: Hardly………………………)",
+      "solution_markdown": "(i) When she had finished the cooking, she laid the table.\n(ii) Despite being old, he works hard. / Despite his age, he works hard. / Despite the fact that he is old, he works hard.\n(iii) \"Please bring the parcel tomorrow,\" the customer/person requested the delivery boy.\n(iv) I would rather play a game than watch television.\n(v) There is no family without a black sheep.\n(vi) This is the most ill-fitting suit I have ever worn.\n(vii) Anil is so fast a runner that he is bound to come first in the race. / Anil is so fast a runner that he will come first in the race.\n(viii) Hardly had the sports meet ended when the children ran on the field.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each correctly transformed sentence maintaining original meaning",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Incorrect inversion with 'Hardly' or incorrect verb form usage in direct speech conversions.",
+      "mcq_options": []
+    }
+  ]
+}

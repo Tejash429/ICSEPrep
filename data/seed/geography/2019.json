@@ -1,0 +1,409 @@
+{
+  "subject_slug": "geography",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "grid reference",
+        "settlements"
+      ],
+      "question_markdown": "(i) Give the six-figure grid reference for the temple that is located to the south west of Pithapura settlement.\n(ii) Give the four-figure grid reference for a settlement where people of the region meet socially and for trade at least once in a year.",
+      "solution_markdown": "(i) The six-figure grid reference for the temple south west of Pithapura is **214183** (approximate based on Sheet 45D/10).\n(ii) The four-figure grid reference for the settlement with an annual fair (indicated by the word 'Annual Fair' or 'Mela') is **1724** (Anadra).",
+      "marking_breakdown": [
+        {
+          "step": "Correct six-figure grid reference",
+          "marks": 1
+        },
+        {
+          "step": "Correct four-figure grid reference for settlement with fair",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse Eastings and Northings. Remember: 'Along the corridor and up the stairs'."
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "drainage pattern",
+        "settlement pattern"
+      ],
+      "question_markdown": "(i) What is the pattern of drainage seen in the grid square 2118?\n(ii) What is the pattern of settlement seen in the grid square 1923?",
+      "solution_markdown": "(i) The drainage pattern in grid square 2118 is **Dendritic** (resembling tree branches).\n(ii) The settlement pattern in grid square 1923 is **Nucleated** or **Clustered**.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of drainage pattern",
+          "marks": 1
+        },
+        {
+          "step": "Identification of settlement pattern",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure the specific grid square is looked at, as patterns can change in adjacent squares."
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "toposheet",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "conventional symbols"
+      ],
+      "question_markdown": "What do each of the two numbers (281 printed in black colour and 20 printed in red colour) in the grid square 1818 indicate?",
+      "solution_markdown": "1. **281 (Black):** This indicates a **Spot Height** of 281 metres above mean sea level.\n2. **20 (Red):** This indicates the **contour interval** or the relative height of a sand dune (if associated with a dot) or a specific distance marker.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of 281 (Spot Height)",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of 20 (Relative height/distance)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Black numbers usually refer to heights or survey points, while red numbers often refer to grid distances or relative heights of features like dunes."
+    },
+    {
+      "question_number": "1(f)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "toposheet",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "area calculation"
+      ],
+      "question_markdown": "Calculate the area of the region between 16 and 19 Eastings and 18 and 22 Northings. Give your answer in kilometre square.",
+      "solution_markdown": "1. Difference in Eastings: $19 - 16 = 3$ units.\n2. Difference in Northings: $22 - 18 = 4$ units.\n3. Since each grid square represents $1 \\text{ km} \\times 1 \\text{ km} = 1 \\text{ km}^2$, the total area is $3 \\times 4 = 12 \\text{ km}^2$.",
+      "marking_breakdown": [
+        {
+          "step": "Correct calculation of units",
+          "marks": 1
+        },
+        {
+          "step": "Final answer with correct unit (km²)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Forgetting to write the unit 'km²' or 'sq. km' will lead to a loss of marks."
+    },
+    {
+      "question_number": "2",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "map-of-india",
+      "marks": 10,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "map work",
+        "india"
+      ],
+      "question_markdown": "On the outline map of India provided:\n(a) Shade and label the Gangetic Plain.\n(b) Shade and label an area of laterite soil in North India.\n(c) Mark and label the Karakoram Mountains.\n(d) Mark and name the Palk Strait.\n(e) Shade and label the river Cauveri.\n(f) Mark and name Mumbai.\n(g) Mark and name the Nathu La Pass.\n(h) Mark and name Digboi.\n(i) Shade and name the Deccan Plateau.\n(j) Shade and label the river Jhelum.",
+      "solution_markdown": "The map should be marked as follows:\n(a) Gangetic Plain: Area between Himalayas and Peninsular plateau.\n(b) Laterite Soil (North): Small patches in Meghalaya or Chota Nagpur plateau.\n(c) Karakoram: Northernmost range in J&K/Ladakh.\n(d) Palk Strait: Water body between India and Sri Lanka.\n(e) Cauveri: River in South India flowing through Karnataka and Tamil Nadu.\n(f) Mumbai: On the western coast (Salsette Island).\n(g) Nathu La: Pass in Sikkim on the border with China.\n(h) Digboi: Oil field in upper Assam.\n(i) Deccan Plateau: Triangular landmass south of Narmada.\n(j) Jhelum: Tributary of Indus in J&K.",
+      "marking_breakdown": [
+        {
+          "step": "Each correct marking and labeling",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Rivers must be drawn with precision showing the source and mouth. Labels should be written clearly, preferably in block letters."
+    },
+    {
+      "question_number": "3(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "climate-of-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "monsoon",
+        "winds"
+      ],
+      "question_markdown": "(i) What type of wind is ‘Monsoon’? What is its direction during summer?\n(ii) Mention two characteristics of the Indian monsoon.",
+      "solution_markdown": "(i) Monsoon is a **periodic** or **seasonal** wind. During summer, its direction is from **South-West** to North-East.\n(ii) Characteristics:\n1. It is erratic and unpredictable in nature.\n2. It is orographic in nature (influenced by relief/mountains).",
+      "marking_breakdown": [
+        {
+          "step": "Type and direction of wind",
+          "marks": 1
+        },
+        {
+          "step": "Two characteristics",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse the direction of Summer Monsoon (SW) with Winter Monsoon (NE)."
+    },
+    {
+      "question_number": "3(d)",
+      "section": "B",
+      "question_type": "numerical",
+      "unit_slug": "climate-of-india",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "data analysis",
+        "temperature",
+        "rainfall"
+      ],
+      "question_markdown": "Study the data of distribution of temperature and rain for Station X and answer the questions that follow:\n\n| Month | JAN | FEB | MAR | APR | MAY | JUN | JUL | AUG | SEP | OCT | NOV | DEC |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Temp. °C | 10 | 11 | 23 | 35 | 39 | 42 | 40 | 33 | 30 | 25 | 13 | 11 |\n| Rainfall Cm | 2 | 1 | 0 | 5 | 15 | 62 | 71 | 81 | 59 | 12 | 10 | 3 |\n\n(i) Is Station X in the coastal area or in the interior of the country?\n(ii) Calculate the total annual rainfall for Station X.\n(iii) Name the wind that brings most of the rainfall to Station X.",
+      "solution_markdown": "(i) Station X is in the **interior** of the country because it has a high annual range of temperature ($42^\\circ C - 10^\\circ C = 32^\\circ C$).\n(ii) Total annual rainfall = $2+1+0+5+15+62+71+81+59+12+10+3 = 321$ cm.\n(iii) The **South-West Monsoon** winds.",
+      "marking_breakdown": [
+        {
+          "step": "Correct location with reason",
+          "marks": 1
+        },
+        {
+          "step": "Correct sum of rainfall",
+          "marks": 1
+        },
+        {
+          "step": "Correct wind name",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "To determine if a station is coastal or interior, always calculate the range of temperature. A range above $10-12^\\circ C$ usually indicates an interior location."
+    },
+    {
+      "question_number": "4(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "soil-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "black soil",
+        "weathering"
+      ],
+      "question_markdown": "(i) Name the Indian soil which is formed due to the weathering of basic igneous rocks.\n(ii) Name two states of India where this type of soil is found.",
+      "solution_markdown": "(i) **Black Soil** (also known as Regur soil).\n(ii) Maharashtra and Gujarat.",
+      "marking_breakdown": [
+        {
+          "step": "Name of soil",
+          "marks": 1
+        },
+        {
+          "step": "Two states",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "natural-vegetation",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "tropical evergreen forest"
+      ],
+      "question_markdown": "(i) Give two reasons to explain as to why the Tropical Evergreen Forests are difficult to exploit for commercial purpose.\n(ii) Name any two trees found in Tropical Evergreen forests.",
+      "solution_markdown": "(i) Reasons:\n1. The forests are very dense with thick undergrowth, making movement difficult.\n2. Different species of trees are found mixed together, making pure-stand logging impossible.\n(ii) Rosewood and Ebony.",
+      "marking_breakdown": [
+        {
+          "step": "Two reasons for difficulty in exploitation",
+          "marks": 2
+        },
+        {
+          "step": "Two tree names",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often forget the 'mixed species' point, which is crucial for commercial viability."
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "water-resources",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "tube well",
+        "punjab"
+      ],
+      "question_markdown": "Mention two factors that favour the development of tube well irrigation in Punjab.",
+      "solution_markdown": "1. The presence of a high water table in the alluvial plains.\n2. Availability of cheap hydroelectric power from the Bhakra-Nangal project.",
+      "marking_breakdown": [
+        {
+          "step": "Factor 1 (Water table/Soft soil)",
+          "marks": 1
+        },
+        {
+          "step": "Factor 2 (Power availability)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(d)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "mineral-energy-resources",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "nuclear power",
+        "petroleum",
+        "coal"
+      ],
+      "question_markdown": "Briefly answer the following:\n(i) Name a mineral used to generate nuclear power.\n(ii) Why is petroleum often referred to as “liquid gold”?\n(iii) State one disadvantage of using coal as a source of power.",
+      "solution_markdown": "(i) Uranium or Thorium.\n(ii) Petroleum is called 'liquid gold' because of its high commercial value and its diverse uses in various industries (transport, plastics, fertilizers).\n(iii) Coal is a bulky and heavy mineral, making its transportation expensive; it also causes high levels of air pollution.",
+      "marking_breakdown": [
+        {
+          "step": "Mineral name",
+          "marks": 1
+        },
+        {
+          "step": "Reason for 'liquid gold'",
+          "marks": 1
+        },
+        {
+          "step": "Disadvantage of coal",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "agriculture",
+      "marks": 3,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "cotton",
+        "cash crops"
+      ],
+      "question_markdown": "Study the picture given below and answer the questions that follow:\n(i) Mention the climatic condition that is suitable for the cultivation of this crop.\n(ii) Name the state that produces the largest amount of this crop.\n(iii) In which cropping season is this crop grown in India?",
+      "solution_markdown": "The picture shows **Cotton**.\n(i) Climatic conditions: Temperature of $21^\\circ C$ to $30^\\circ C$ and at least 210 frost-free days.\n(ii) Gujarat.\n(iii) Kharif season.",
+      "marking_breakdown": [
+        {
+          "step": "Climatic condition (Temp/Frost-free days)",
+          "marks": 1
+        },
+        {
+          "step": "Largest producing state",
+          "marks": 1
+        },
+        {
+          "step": "Cropping season",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Identify the crop correctly from the picture first. Cotton is easily identified by its white bolls."
+    },
+    {
+      "question_number": "9(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "manufacturing-industries",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "sugar industry"
+      ],
+      "question_markdown": "With reference to sugar industries answer the following questions:\n(i) Why should these industries be located close to the sugarcane growing areas?\n(ii) Name two by-products of the sugar industry.\n(iii) Mention one leading sugar producing state in North India and one in South India.",
+      "solution_markdown": "(i) Sugarcane is a weight-losing crop; its sucrose content begins to decline within 24 hours of harvest, so it must be crushed immediately.\n(ii) Molasses and Bagasse.\n(iii) North India: Uttar Pradesh; South India: Maharashtra.",
+      "marking_breakdown": [
+        {
+          "step": "Reason for location (perishable/weight-losing)",
+          "marks": 1
+        },
+        {
+          "step": "Two by-products",
+          "marks": 1
+        },
+        {
+          "step": "Two states (North and South)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Ensure you specify which state is for North and which is for South."
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "transport",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "roadways"
+      ],
+      "question_markdown": "“Roadways are an important means of transport in India”. Give two reasons to justify this statement.",
+      "solution_markdown": "1. Roadways provide door-to-door service.\n2. They are easier and cheaper to construct and maintain in hilly and difficult terrains compared to railways.",
+      "marking_breakdown": [
+        {
+          "step": "Reason 1 (Door-to-door)",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2 (Terrain/Cost)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "11(c)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "waste-management",
+      "marks": 3,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "waste reduction",
+        "composting"
+      ],
+      "question_markdown": "(i) What can an individual do to reduce waste at home?\n(ii) Why must segregation of waste be done before disposal?\n(iii) How has composting proven to be a great help in managing waste?",
+      "solution_markdown": "(i) An individual can follow the 3Rs (Reduce, Reuse, Recycle), such as using cloth bags instead of plastic.\n(ii) Segregation is necessary to separate biodegradable waste from non-biodegradable waste so they can be treated appropriately (e.g., composting vs recycling).\n(iii) Composting converts organic waste into nutrient-rich manure, reducing the volume of waste sent to landfills and preventing soil pollution.",
+      "marking_breakdown": [
+        {
+          "step": "Method to reduce waste",
+          "marks": 1
+        },
+        {
+          "step": "Reason for segregation",
+          "marks": 1
+        },
+        {
+          "step": "Benefit of composting",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    }
+  ]
+}
