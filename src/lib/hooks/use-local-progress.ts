@@ -118,10 +118,15 @@ export function useLocalProgress() {
     [progress, updateStorage]
   );
 
+  const clearBookmarks = useCallback(() => {
+    updateStorage({ ...progress, bookmarkedQuestionIds: [] });
+  }, [progress, updateStorage]);
+
   return {
     progress,
     toggleQuestionCompleted,
     toggleQuestionBookmark,
+    clearBookmarks,
     recordMcqAttempts,
   };
 }

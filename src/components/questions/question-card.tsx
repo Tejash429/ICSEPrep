@@ -67,13 +67,17 @@ export function QuestionCard({
           {onToggleBookmark && (
             <Button
               type="button"
-              variant={isBookmarked ? 'default' : 'outline'}
+              variant="outline"
               size="sm"
               onClick={() => onToggleBookmark(question.id)}
-              className="min-h-11 gap-1.5"
+              className={cn(
+                'min-h-11 gap-1.5 transition-colors',
+                isBookmarked &&
+                  'border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 hover:text-amber-900'
+              )}
               aria-label={isBookmarked ? 'Remove bookmark' : 'Bookmark question'}
             >
-              <Bookmark className="size-4" />
+              <Bookmark className={cn('size-4', isBookmarked && 'fill-current')} />
               <span className="sr-only sm:not-sr-only">
                 {isBookmarked ? 'Saved' : 'Save'}
               </span>
@@ -106,6 +110,8 @@ export function QuestionCard({
             <img
               src={diagramUrl}
               alt={`Diagram for ${question.question_number}`}
+              loading="lazy"
+              decoding="async"
               className="mx-auto max-h-72 w-auto object-contain"
             />
           </div>

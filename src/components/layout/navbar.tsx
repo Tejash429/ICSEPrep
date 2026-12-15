@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
+  Bookmark,
   BookOpen,
   ScrollText,
 } from 'lucide-react';
@@ -11,6 +12,7 @@ import { cn } from '@/lib/utils';
 const NAV_LINKS = [
   { href: '/', label: 'Subjects', icon: BookOpen },
   { href: '/cheat-sheets', label: 'Cheat Sheets', icon: ScrollText },
+  { href: '/bookmarks', label: 'Bookmarks', icon: Bookmark },
 ];
 
 function isNavItemActive(pathname: string, href: string) {
@@ -67,7 +69,7 @@ export function Navbar() {
         className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur supports-[backdrop-filter]:bg-card/85 md:hidden print:hidden"
         aria-label="Mobile navigation"
       >
-        <div className="grid grid-cols-2">
+        <div className="grid grid-cols-3">
           {NAV_LINKS.map((item) => {
             const isActive = isNavItemActive(pathname, item.href);
             const Icon = item.icon;
