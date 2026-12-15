@@ -1,0 +1,1364 @@
+{
+  "subject_slug": "economics",
+  "year": 2024,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation",
+        "Regressive Tax"
+      ],
+      "question_markdown": "If the rate of tax falls with an increase in income, it is called as:",
+      "solution_markdown": "Regressive tax is a tax system where the rate of taxation decreases as the income of the taxpayer increases.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Regressive",
+          "is_correct": true,
+          "explanation": "In a regressive tax system, the tax rate decreases as the tax base (income) increases."
+        },
+        {
+          "label": "B",
+          "option_text": "Progressive",
+          "is_correct": false,
+          "explanation": "In progressive tax, the rate increases with income."
+        },
+        {
+          "label": "C",
+          "option_text": "Digressive",
+          "is_correct": false,
+          "explanation": "Digressive tax is a mix of progressive and proportional."
+        },
+        {
+          "label": "D",
+          "option_text": "Proportional",
+          "is_correct": false,
+          "explanation": "In proportional tax, the rate remains constant regardless of income."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Law of Demand",
+        "Assumptions"
+      ],
+      "question_markdown": "Which is an assumption to law of demand?",
+      "solution_markdown": "The law of demand assumes 'ceteris paribus' (other things remaining constant), including the size and composition of the population.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "No change in price of factor input",
+          "is_correct": false,
+          "explanation": "This is an assumption for the Law of Supply."
+        },
+        {
+          "label": "B",
+          "option_text": "No change in size and composition of population",
+          "is_correct": true,
+          "explanation": "Population size is a determinant of demand that must remain constant for the law of demand to hold."
+        },
+        {
+          "label": "C",
+          "option_text": "No change in number of firms operating in a market",
+          "is_correct": false,
+          "explanation": "This relates to market supply."
+        },
+        {
+          "label": "D",
+          "option_text": "No change in goal of a firm",
+          "is_correct": false,
+          "explanation": "This relates to the supply side."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking-in-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Barter System",
+        "Money"
+      ],
+      "question_markdown": "Which is an essential feature of barter system?",
+      "solution_markdown": "The barter system relies on the simultaneous requirement of goods by two parties, known as the double coincidence of wants.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "It is based on transfer of value",
+          "is_correct": false,
+          "explanation": "Transfer of value is a function of money."
+        },
+        {
+          "label": "B",
+          "option_text": "It is based on double coincidence of wants",
+          "is_correct": true,
+          "explanation": "Barter requires both parties to want exactly what the other is offering."
+        },
+        {
+          "label": "C",
+          "option_text": "It is based on unit of account",
+          "is_correct": false,
+          "explanation": "Unit of account is a function of money."
+        },
+        {
+          "label": "D",
+          "option_text": "It is based on store of value",
+          "is_correct": false,
+          "explanation": "Store of value is a function of money."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Labour",
+        "Characteristics of Labour"
+      ],
+      "question_markdown": "If a labourer does not work for a day, his one day’s work will be lost forever. It implies:",
+      "solution_markdown": "Labour cannot be stored; if it is not used today, it is lost forever. This characteristic is known as perishability.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Labour is less mobile",
+          "is_correct": false,
+          "explanation": "Mobility refers to movement between jobs or locations."
+        },
+        {
+          "label": "B",
+          "option_text": "Labour is perishable",
+          "is_correct": true,
+          "explanation": "Perishability means labour cannot be stored for future use."
+        },
+        {
+          "label": "C",
+          "option_text": "Labour is less efficient",
+          "is_correct": false,
+          "explanation": "Efficiency refers to productivity per unit."
+        },
+        {
+          "label": "D",
+          "option_text": "Labour is sensitive in nature",
+          "is_correct": false,
+          "explanation": "Sensitivity refers to the human element of labour."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Perfect Competition",
+        "Market Structures"
+      ],
+      "question_markdown": "With reference to Perfect competition form of market, choose the odd one out.",
+      "solution_markdown": "Perfect competition is characterized by free entry and exit. Restricted entry is a feature of Monopoly or Oligopoly.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Restricted entry",
+          "is_correct": true,
+          "explanation": "Perfect competition has free entry and exit, not restricted entry."
+        },
+        {
+          "label": "B",
+          "option_text": "Perfect knowledge",
+          "is_correct": false,
+          "explanation": "This is a standard feature of perfect competition."
+        },
+        {
+          "label": "C",
+          "option_text": "Homogeneous products",
+          "is_correct": false,
+          "explanation": "This is a standard feature of perfect competition."
+        },
+        {
+          "label": "D",
+          "option_text": "Perfect mobility",
+          "is_correct": false,
+          "explanation": "This is a standard feature of perfect competition."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-supply",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Supply",
+        "Unitary Elasticity"
+      ],
+      "question_markdown": "Identify the degree of elasticity of supply from the following graph:\n(The graph shows a straight line supply curve 'S' starting from the origin 'O' and moving upwards between the Price (y) and Supply (x) axes.)",
+      "solution_markdown": "Any straight-line supply curve passing through the origin has a price elasticity of supply equal to one ($E_s = 1$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "ES > 1",
+          "is_correct": false,
+          "explanation": "Elastic supply curves intersect the Y-axis."
+        },
+        {
+          "label": "B",
+          "option_text": "ES < 1",
+          "is_correct": false,
+          "explanation": "Inelastic supply curves intersect the X-axis."
+        },
+        {
+          "label": "C",
+          "option_text": "ES = 1",
+          "is_correct": true,
+          "explanation": "A supply curve starting from the origin always represents unitary elasticity."
+        },
+        {
+          "label": "D",
+          "option_text": "ES = 0",
+          "is_correct": false,
+          "explanation": "Perfectly inelastic supply is a vertical line."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Oligopoly",
+        "Market Structures"
+      ],
+      "question_markdown": "Maruti, Tata and Hyundai are examples of which form of market?",
+      "solution_markdown": "The automobile industry in India is dominated by a few large firms, which is a characteristic of an Oligopoly.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Perfect competition",
+          "is_correct": false,
+          "explanation": "Requires many small sellers and homogeneous products."
+        },
+        {
+          "label": "B",
+          "option_text": "Oligopoly",
+          "is_correct": true,
+          "explanation": "A market structure with a few large sellers."
+        },
+        {
+          "label": "C",
+          "option_text": "Monopoly",
+          "is_correct": false,
+          "explanation": "A market with only one seller."
+        },
+        {
+          "label": "D",
+          "option_text": "Duopoly",
+          "is_correct": false,
+          "explanation": "A market with only two sellers."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-supply",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supply Curve",
+        "Shifts in Supply"
+      ],
+      "question_markdown": "With price being same an increase in the price of inputs will lead to __________ in the supply curve.",
+      "solution_markdown": "An increase in input prices increases the cost of production, leading to a decrease in supply, which is represented by a leftward shift of the supply curve.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Upward movement",
+          "is_correct": false,
+          "explanation": "Movement occurs due to change in the price of the commodity itself."
+        },
+        {
+          "label": "B",
+          "option_text": "Rightward shift",
+          "is_correct": false,
+          "explanation": "Rightward shift indicates an increase in supply."
+        },
+        {
+          "label": "C",
+          "option_text": "Downward movement",
+          "is_correct": false,
+          "explanation": "Movement occurs due to change in the price of the commodity itself."
+        },
+        {
+          "label": "D",
+          "option_text": "Leftward shift",
+          "is_correct": true,
+          "explanation": "A leftward shift represents a decrease in supply at the same price."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Division of Labour"
+      ],
+      "question_markdown": "Which of the following is not an advantage of division of labour?",
+      "solution_markdown": "Division of labour generally improves quality through specialization. Low quality goods would be a disadvantage or a result of monotony, not a primary advantage.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Reduces cost of production",
+          "is_correct": false,
+          "explanation": "This is an advantage."
+        },
+        {
+          "label": "B",
+          "option_text": "Expansion of employment",
+          "is_correct": false,
+          "explanation": "This is an advantage."
+        },
+        {
+          "label": "C",
+          "option_text": "Low quality goods",
+          "is_correct": true,
+          "explanation": "This is a disadvantage, not an advantage."
+        },
+        {
+          "label": "D",
+          "option_text": "Inventions",
+          "is_correct": false,
+          "explanation": "Specialization often leads to the invention of better tools/machines."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Monopoly",
+        "Price Discrimination"
+      ],
+      "question_markdown": "The State Electricity Board sells electricity at cheaper rates for domestic use than for commercial use. Given statement shows an act of:",
+      "solution_markdown": "Charging different prices from different consumers for the same product is called price discrimination.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Product differentiation",
+          "is_correct": false,
+          "explanation": "Refers to making products look different (Monopolistic Competition)."
+        },
+        {
+          "label": "B",
+          "option_text": "Price discrimination",
+          "is_correct": true,
+          "explanation": "Charging different prices for the same service based on usage or consumer type."
+        },
+        {
+          "label": "C",
+          "option_text": "Consumer exploitation",
+          "is_correct": false,
+          "explanation": "While it may feel like it, the economic term is price discrimination."
+        },
+        {
+          "label": "D",
+          "option_text": "Price determination",
+          "is_correct": false,
+          "explanation": "Refers to how price is set by demand and supply."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-supply",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supply Curve",
+        "Subsidies"
+      ],
+      "question_markdown": "The year 2023 was celebrated as ‘International Year of Millets’ and the government decided to subsidize the production of millets. In such case the supply curve will:",
+      "solution_markdown": "Subsidies reduce the cost of production for producers, encouraging them to supply more at the same price, shifting the supply curve to the right.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Shift to the right",
+          "is_correct": true,
+          "explanation": "Subsidies increase supply, causing a rightward shift."
+        },
+        {
+          "label": "B",
+          "option_text": "Shift to the left",
+          "is_correct": false,
+          "explanation": "Leftward shift indicates a decrease in supply."
+        },
+        {
+          "label": "C",
+          "option_text": "Be horizontal",
+          "is_correct": false,
+          "explanation": "Horizontal supply is perfectly elastic."
+        },
+        {
+          "label": "D",
+          "option_text": "Be vertical",
+          "is_correct": false,
+          "explanation": "Vertical supply is perfectly inelastic."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Revenue",
+        "Non-tax Revenue"
+      ],
+      "question_markdown": "Mr. Rao needs to pay license fee to the government to start his electric vehicle shop and some documents to meet the safety norms. The revenue earned by the government from this process will be called as __________ revenue.",
+      "solution_markdown": "Fees, fines, and licenses are part of the administrative revenue of the government.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Commercial",
+          "is_correct": false,
+          "explanation": "Revenue from public sector undertakings."
+        },
+        {
+          "label": "B",
+          "option_text": "Central",
+          "is_correct": false,
+          "explanation": "Not a specific category of revenue type."
+        },
+        {
+          "label": "C",
+          "option_text": "GST",
+          "is_correct": false,
+          "explanation": "GST is a tax, not a license fee."
+        },
+        {
+          "label": "D",
+          "option_text": "Administrative",
+          "is_correct": true,
+          "explanation": "Fees for licenses and permits are administrative non-tax revenues."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "consumer-awareness",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Rights"
+      ],
+      "question_markdown": "The ‘Right’ which allows the consumer to receive due consideration at appropriate forum relating to his / her welfare is:",
+      "solution_markdown": "The Right to be Heard ensures that consumers' interests will receive due consideration at appropriate forums.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Right to education",
+          "is_correct": false,
+          "explanation": "Refers to consumer awareness/education."
+        },
+        {
+          "label": "B",
+          "option_text": "Right to seek redressal",
+          "is_correct": false,
+          "explanation": "Refers to the right to get compensation for unfair trade practices."
+        },
+        {
+          "label": "C",
+          "option_text": "Right to be heard",
+          "is_correct": true,
+          "explanation": "This right ensures consumers can voice their complaints and be heard by authorities."
+        },
+        {
+          "label": "D",
+          "option_text": "Right to be informed",
+          "is_correct": false,
+          "explanation": "Refers to information about product quality, quantity, etc."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Demand"
+      ],
+      "question_markdown": "The elasticity of demand for school bag will be __________.",
+      "solution_markdown": "School bags are essential items for students, making their demand relatively inelastic as changes in price do not significantly change the quantity demanded.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Elastic",
+          "is_correct": false,
+          "explanation": "Elastic demand applies to luxuries."
+        },
+        {
+          "label": "B",
+          "option_text": "Perfectly elastic",
+          "is_correct": false,
+          "explanation": "Theoretical extreme."
+        },
+        {
+          "label": "C",
+          "option_text": "Unitary elastic",
+          "is_correct": false,
+          "explanation": "Proportional change."
+        },
+        {
+          "label": "D",
+          "option_text": "Inelastic",
+          "is_correct": true,
+          "explanation": "Necessities or essential items have inelastic demand."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking-in-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Central Bank",
+        "Monetary Policy"
+      ],
+      "question_markdown": "When State Bank of India is under financial crisis and borrows money from Central Bank at a certain rate against approved securities, it will be called as:",
+      "solution_markdown": "The rate at which the Central Bank lends money to commercial banks is known as the Bank Rate.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Interest rate",
+          "is_correct": false,
+          "explanation": "General term for cost of borrowing."
+        },
+        {
+          "label": "B",
+          "option_text": "Lending rate",
+          "is_correct": false,
+          "explanation": "Rate at which commercial banks lend to public."
+        },
+        {
+          "label": "C",
+          "option_text": "Reverse lending",
+          "is_correct": false,
+          "explanation": "Not a standard term (Reverse Repo is the standard term)."
+        },
+        {
+          "label": "D",
+          "option_text": "Bank rate",
+          "is_correct": true,
+          "explanation": "The standard rate at which the RBI buys or rediscounts bills of exchange or other commercial papers."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Determinants of Demand",
+        "Substitute Goods"
+      ],
+      "question_markdown": "If Coke and Fanta are close substitutes to each other, a rise in price of Coke will lead to ________ for Fanta.",
+      "solution_markdown": "For substitute goods, an increase in the price of one leads to an increase in the demand for the other.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Decrease in demand",
+          "is_correct": false,
+          "explanation": "Occurs for complementary goods."
+        },
+        {
+          "label": "B",
+          "option_text": "Increase in demand",
+          "is_correct": true,
+          "explanation": "Consumers switch to the cheaper substitute."
+        },
+        {
+          "label": "C",
+          "option_text": "Increase in quantity supplied",
+          "is_correct": false,
+          "explanation": "This is a supply-side reaction."
+        },
+        {
+          "label": "D",
+          "option_text": "No change in demand",
+          "is_correct": false,
+          "explanation": "Incorrect as substitutes are related."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Expenditure"
+      ],
+      "question_markdown": "Explain any two causes for the growth of public expenditure.",
+      "solution_markdown": "Two causes for the growth of public expenditure are:\n1. **Defense Expenditure:** Increasing global tensions and the need for modernizing the military lead to higher spending.\n2. **Welfare Activities:** Governments spend more on education, health, and social security to improve the standard of living.",
+      "marking_breakdown": [
+        {
+          "step": "First cause with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Second cause with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "What are funded debts?",
+      "solution_markdown": "Funded debts are long-term public debts for which the government makes a provision for a separate fund (like a sinking fund) to repay the principal amount after a specific period. They usually carry a fixed rate of interest.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of funded debt",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic (long-term/fund provision)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "market-forms",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Market"
+      ],
+      "question_markdown": "How can we define the term market in economics?",
+      "solution_markdown": "In economics, a market does not necessarily refer to a physical place. It is a mechanism or an arrangement where buyers and sellers come into contact with each other to settle the price and exchange goods and services.",
+      "marking_breakdown": [
+        {
+          "step": "Definition as a mechanism/arrangement",
+          "marks": 1
+        },
+        {
+          "step": "Mention of buyers, sellers, and price settlement",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Hyperinflation"
+      ],
+      "question_markdown": "‘A state of running or hyperinflation in any economy is very harmful for production.’ Justify the statement with two reasons.",
+      "solution_markdown": "Hyperinflation is harmful because:\n1. **Uncertainty:** Rapidly rising prices create uncertainty, making it difficult for producers to plan future production or investment.\n2. **Hoarding:** Producers may stop selling goods in the market and start hoarding them in anticipation of even higher prices, leading to a breakdown of the supply chain.",
+      "marking_breakdown": [
+        {
+          "step": "First reason (Uncertainty/Planning)",
+          "marks": 1
+        },
+        {
+          "step": "Second reason (Hoarding/Investment)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "numerical",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Supply"
+      ],
+      "question_markdown": "What is the formula for percentage method of calculating price elasticity of supply?",
+      "solution_markdown": "The formula for the percentage method is:\n$$E_s = \\frac{\\text{Percentage change in quantity supplied}}{\\text{Percentage change in price}}$$\nAlternatively:\n$$E_s = \\frac{\\Delta Q}{\\Delta P} \\times \\frac{P}{Q}$$\nWhere $\\Delta Q$ is change in quantity, $\\Delta P$ is change in price, $P$ is original price, and $Q$ is original quantity.",
+      "marking_breakdown": [
+        {
+          "step": "Correct formula in words or symbols",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Types of Inflation"
+      ],
+      "question_markdown": "What is walking inflation?",
+      "solution_markdown": "Walking inflation occurs when the rise in prices is moderate, typically in the range of 3% to 10% per annum. It is a warning signal for the government to control inflation before it turns into running inflation.",
+      "marking_breakdown": [
+        {
+          "step": "Definition with percentage range",
+          "marks": 1
+        },
+        {
+          "step": "Significance (warning signal)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "RTI Act"
+      ],
+      "question_markdown": "What does RTI stand for? What provision is provided under this Act to the citizens of the country?",
+      "solution_markdown": "RTI stands for **Right to Information**. \n**Provision:** It empowers citizens to request information from any public authority about its activities, and the authority is mandated to provide that information within a specified time (usually 30 days).",
+      "marking_breakdown": [
+        {
+          "step": "Full form of RTI",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of the provision",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Demand"
+      ],
+      "question_markdown": "Analyse the given graphs and identify the type of elasticity of demand of:\n(a) Picture 1 (Horizontal demand curve parallel to X-axis)\n(b) Picture 2 (Vertical demand curve parallel to Y-axis)",
+      "solution_markdown": "(a) **Picture 1:** Perfectly Elastic Demand ($E_d = \\infty$). At a particular price, demand is infinite.\n(b) **Picture 2:** Perfectly Inelastic Demand ($E_d = 0$). Quantity demanded does not change regardless of the price.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of Picture 1",
+          "marks": 1
+        },
+        {
+          "step": "Identification of Picture 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Money"
+      ],
+      "question_markdown": "What is the legal definition of money?",
+      "solution_markdown": "Legally, money is anything that the law of the land declares as money. It has legal tender power, meaning it must be accepted by everyone in the country for the discharge of debts and payments.",
+      "marking_breakdown": [
+        {
+          "step": "Definition based on law",
+          "marks": 1
+        },
+        {
+          "step": "Mention of legal tender power",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "How is internal debt different from external debt? (One point)",
+      "solution_markdown": "Internal debt is borrowed by the government from sources within the country (like citizens or commercial banks), whereas external debt is borrowed from foreign countries or international organizations (like the IMF or World Bank).",
+      "marking_breakdown": [
+        {
+          "step": "Clear point of difference",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital",
+        "Depreciation"
+      ],
+      "question_markdown": "State whether the following statement is true or false. Give reason for your answer.\n\nThe capital like printing machines, tools when used in process of production are subject to depreciation.",
+      "solution_markdown": "**True.** \n**Reason:** Fixed capital assets like machines and tools undergo wear and tear over time due to constant use in the production process, leading to a reduction in their value, which is called depreciation.",
+      "marking_breakdown": [
+        {
+          "step": "True/False identification",
+          "marks": 1
+        },
+        {
+          "step": "Valid reason (wear and tear)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Finance"
+      ],
+      "question_markdown": "Define the term public finance.",
+      "solution_markdown": "Public finance is the branch of economics that deals with the income (revenue) and expenditure of public authorities (government) and the adjustment of one to the other.",
+      "marking_breakdown": [
+        {
+          "step": "Definition mentioning revenue and expenditure",
+          "marks": 1
+        },
+        {
+          "step": "Mention of public authorities/government",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Productivity of Land"
+      ],
+      "question_markdown": "(a) Define productivity of land.\n(b) Explain any three factors affecting productivity of land.",
+      "solution_markdown": "(a) **Productivity of Land:** It refers to the average yield per unit area of land. It is the capacity of a piece of land to produce a certain amount of crop.\n\n(b) **Factors affecting productivity of land:**\n1. **Natural Factors:** Fertility of soil, climate, rainfall, and geographical location significantly determine how much a piece of land can produce.\n2. **Human Factors:** The skill, hard work, and knowledge of the farmer using the land affect its output.\n3. **Improvements on Land:** Use of modern technology, irrigation facilities, quality seeds (HYV), and fertilizers increase the productivity of land.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of productivity",
+          "marks": 2
+        },
+        {
+          "step": "Three factors explained (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Bank",
+        "Central Bank"
+      ],
+      "question_markdown": "Give five points of difference between Commercial and Central Bank.",
+      "solution_markdown": "| Feature | Central Bank | Commercial Bank |\n| :--- | :--- | :--- |\n| **Objective** | Public interest and economic stability. | Profit maximization. |\n| **Note Issue** | Has the monopoly of issuing currency notes. | Does not have the power to issue currency. |\n| **Public Dealing** | Does not deal directly with the general public. | Deals directly with the general public. |\n| **Ownership** | Generally owned by the government. | Can be owned by government or private individuals. |\n| **Number** | There is only one central bank in a country. | There are many commercial banks in a country. |",
+      "marking_breakdown": [
+        {
+          "step": "Five distinct points of difference",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Creeping Inflation",
+        "Demand-pull Inflation"
+      ],
+      "question_markdown": "(a) What is the meaning of creeping inflation?\n(b) Explain any three causes of demand-pull inflation.",
+      "solution_markdown": "(a) **Creeping Inflation:** It is a mild form of inflation where prices rise very slowly (usually less than 3% per annum) over a long period. It is generally considered helpful for economic growth.\n\n(b) **Causes of Demand-pull Inflation:**\n1. **Increase in Public Expenditure:** When the government spends more on infrastructure or welfare, it increases the money supply and demand in the economy.\n2. **Reduction in Taxes:** Lower taxes leave more disposable income with people, leading to higher consumer spending.\n3. **Increase in Population:** A growing population increases the total demand for goods and services, pushing prices up if supply doesn't keep pace.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of creeping inflation",
+          "marks": 2
+        },
+        {
+          "step": "Three causes explained (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Banking Services",
+        "Deposits"
+      ],
+      "question_markdown": "(a) What is an overdraft facility?\n(b) Differentiate between demand deposits and fixed deposits. (Three points)",
+      "solution_markdown": "(a) **Overdraft Facility:** It is a credit facility offered by banks to current account holders, allowing them to withdraw more money than what is available in their account up to a certain limit.\n\n(b) **Differences:**\n1. **Withdrawal:** Demand deposits can be withdrawn at any time via cheques/ATMs, whereas fixed deposits are withdrawn only after the expiry of a specific period.\n2. **Interest:** Demand deposits usually carry very low or no interest, while fixed deposits offer a higher rate of interest.\n3. **Nature:** Demand deposits are highly liquid (money), whereas fixed deposits are less liquid and act as an investment.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of overdraft",
+          "marks": 2
+        },
+        {
+          "step": "Three points of difference (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Law of Demand"
+      ],
+      "question_markdown": "State and explain the law of demand with the help of a hypothetical schedule and graph.",
+      "solution_markdown": "**Law of Demand:** Other things remaining constant, there is an inverse relationship between the price of a commodity and its quantity demanded. When price rises, demand falls, and vice versa.\n\n**Hypothetical Schedule:**\n| Price (₹) | Quantity Demanded (Units) |\n| :--- | :--- |\n| 10 | 50 |\n| 20 | 40 |\n| 30 | 30 |\n\n**Graph:** A downward sloping curve (DD) plotted with Price on the Y-axis and Quantity on the X-axis, showing that as price increases from 10 to 30, quantity decreases from 50 to 30.",
+      "marking_breakdown": [
+        {
+          "step": "Statement of Law",
+          "marks": 1
+        },
+        {
+          "step": "Hypothetical Schedule",
+          "marks": 2
+        },
+        {
+          "step": "Graph with labeling",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Demand"
+      ],
+      "question_markdown": "Read the following statements: State whether demand will be Elastic or Inelastic. Give reasons for your answer.\n(a) The demand for salt by households.\n(b) A consumer prefers to postpone the purchase of a car to avail more of year ending discount.",
+      "solution_markdown": "(a) **Salt:** **Inelastic.** \n**Reason:** Salt is a necessity and has no close substitutes. Also, it accounts for a very small fraction of a consumer's total expenditure, so price changes do not affect its consumption.\n\n(b) **Car:** **Elastic.** \n**Reason:** A car is a luxury item and its purchase can be postponed. Goods whose consumption can be delayed usually have elastic demand as consumers wait for better prices or discounts.",
+      "marking_breakdown": [
+        {
+          "step": "Identification for salt + reason",
+          "marks": 2.5
+        },
+        {
+          "step": "Identification for car + reason",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Labour",
+        "Entrepreneur"
+      ],
+      "question_markdown": "(a) Define labour as a factor of production.\n(b) Mention any three decision making functions of an entrepreneur.",
+      "solution_markdown": "(a) **Labour:** It refers to any mental or physical exertion undertaken with a view to earn an income (reward). It is a human factor of production.\n\n(b) **Decision making functions of an entrepreneur:**\n1. **Selection of Business:** Deciding what product to produce or what service to provide.\n2. **Scale of Production:** Deciding the size of the firm and the quantity of output to be produced.\n3. **Selection of Site:** Deciding the location where the production unit will be established.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of labour",
+          "marks": 2
+        },
+        {
+          "step": "Three functions (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Exploitation"
+      ],
+      "question_markdown": "How are consumers exploited by producers and retailers?",
+      "solution_markdown": "Consumers are exploited in several ways:\n1. **Adulteration:** Mixing inferior or harmful substances with food items.\n2. **Underweight and Under-measurement:** Using faulty weights or measures to give less quantity than paid for.\n3. **False Advertising:** Making misleading claims about the quality or benefits of a product.\n4. **Overcharging:** Selling goods above the Maximum Retail Price (MRP).\n5. **Substandard Quality:** Selling expired or poor-quality goods that do not meet safety standards.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of at least 5 points",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Direct Tax",
+        "Indirect Tax"
+      ],
+      "question_markdown": "Give any five points of differences between direct and indirect tax.",
+      "solution_markdown": "| Feature | Direct Tax | Indirect Tax |\n| :--- | :--- | :--- |\n| **Impact and Incidence** | Fall on the same person. | Fall on different persons. |\n| **Shifting** | Cannot be shifted to others. | Can be shifted (e.g., from seller to buyer). |\n| **Nature** | Generally progressive. | Generally regressive. |\n| **Evasion** | Tax evasion is more likely. | Tax evasion is difficult as it's included in price. |\n| **Examples** | Income Tax, Wealth Tax. | GST, Customs Duty. |",
+      "marking_breakdown": [
+        {
+          "step": "Five distinct points of difference",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Proportional Tax",
+        "Monopoly"
+      ],
+      "question_markdown": "(a) What are proportional taxes?\n(b) Explain any three features of a monopoly market.",
+      "solution_markdown": "(a) **Proportional Taxes:** A tax system where the rate of tax remains constant regardless of the size of the income. Every taxpayer pays the same percentage of their income as tax.\n\n(b) **Features of a Monopoly Market:**\n1. **Single Seller:** There is only one producer or seller of the commodity in the entire market.\n2. **No Close Substitutes:** The product sold by the monopolist has no close substitutes available in the market.\n3. **Barriers to Entry:** There are strong legal, natural, or institutional barriers that prevent new firms from entering the market.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of proportional tax",
+          "marks": 2
+        },
+        {
+          "step": "Three features of monopoly (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-supply",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Market Supply"
+      ],
+      "question_markdown": "(a) What do you mean by market supply?\n(b) Briefly explain any three factors that affect supply of a commodity.",
+      "solution_markdown": "(a) **Market Supply:** It is the total quantity of a commodity that all the producers/sellers in the market are willing to offer for sale at a particular price during a given period of time.\n\n(b) **Factors affecting supply:**\n1. **Price of the Commodity:** Higher prices generally lead to an increase in supply as it becomes more profitable for producers.\n2. **Cost of Production:** If the price of inputs (labour, raw materials) increases, the cost of production rises, leading to a decrease in supply.\n3. **Technological Advancement:** Improvement in technology reduces the cost of production and increases the efficiency, leading to an increase in supply.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of market supply",
+          "marks": 2
+        },
+        {
+          "step": "Three factors explained (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Duties",
+        "Food Adulteration"
+      ],
+      "question_markdown": "Read the extract and answer the following questions:\n\nFood adulteration is a complex issue that requires a multi-pronged approach involving government intervention, industry cooperation, and consumer awareness. In Country X, addressing food adulteration is an ongoing challenge, but with a concerted effort from all stakeholders, there is hope for creating a safer and more trustworthy food supply chain in the future.\n\n(a) In order to secure consumer rights what duties should the consumers fulfil?\n(b) Mention any two harmful effects of food adulteration.",
+      "solution_markdown": "(a) **Consumer Duties:**\n1. **Ask for Cash Memo:** Always demand a bill or receipt for purchases to have proof of transaction.\n2. **Check Labels:** Carefully read labels for expiry dates, ingredients, and quality marks like ISI or Agmark.\n3. **Report Malpractices:** File a complaint if any adulteration or unfair trade practice is observed.\n\n(b) **Harmful effects of food adulteration:**\n1. **Health Hazards:** It can lead to serious health issues like food poisoning, organ damage, or chronic diseases.\n2. **Economic Loss:** Consumers pay for high-quality goods but receive inferior, low-quality, or harmful substitutes.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of consumer duties",
+          "marks": 3
+        },
+        {
+          "step": "Two harmful effects (1 mark each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    }
+  ]
+}

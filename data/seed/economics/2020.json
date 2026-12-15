@@ -1,0 +1,594 @@
+{
+  "subject_slug": "economics",
+  "year": 2020,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "banking",
+        "fixed deposits",
+        "saving deposits"
+      ],
+      "question_markdown": "Give any two points of differences between fixed and saving deposits.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "productive-mechanism",
+        "land",
+        "productivity"
+      ],
+      "question_markdown": "Explain the meaning of Productivity of Land.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "government revenue"
+      ],
+      "question_markdown": "Mention the two sources of revenue for the government.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "consumer-awareness",
+        "duties of a consumer"
+      ],
+      "question_markdown": "Explain any two duties of a consumer.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "productive-mechanism",
+        "capital"
+      ],
+      "question_markdown": "Define the term capital as a factor of production.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "taxation",
+        "proportional tax"
+      ],
+      "question_markdown": "What is meant by proportional tax?",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "inflation",
+        "creeping inflation",
+        "running inflation"
+      ],
+      "question_markdown": "Give any two points of differentiation between creeping inflation and running inflation.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "theory-of-supply",
+        "price and supply"
+      ],
+      "question_markdown": "How does the price of a commodity affect the supply of a commodity?",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "money",
+        "evolution of money"
+      ],
+      "question_markdown": "Mention the first four stages of evolution of money.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "barter system",
+        "money"
+      ],
+      "question_markdown": "Explain any one disadvantage of the barter system of exchange.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "consumer-awareness"
+      ],
+      "question_markdown": "What is consumer awareness?",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "market-forms",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "market-forms",
+        "market definition"
+      ],
+      "question_markdown": "Define the term market.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "public debt"
+      ],
+      "question_markdown": "Explain any one type of public debt.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance"
+      ],
+      "question_markdown": "What does public finance mean?",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "market-forms",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "market-forms",
+        "perfect competition",
+        "monopolistic competition"
+      ],
+      "question_markdown": "Give any two points of differentiation between perfect and monopolistic competition.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "theory-of-demand",
+        "composite demand"
+      ],
+      "question_markdown": "Explain the meaning of Composite Demand with the help of an example.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "money"
+      ],
+      "question_markdown": "Define the term Money.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "demonetisation",
+        "money"
+      ],
+      "question_markdown": "What is demonetisation?",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "GST",
+        "taxes"
+      ],
+      "question_markdown": "Mention any two objectives of Goods & Services Tax (GST).",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "revenue expenditure",
+        "capital expenditure"
+      ],
+      "question_markdown": "State two points of difference between revenue expenditure and capital expenditure.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "productive-mechanism",
+        "labour",
+        "efficiency of labour"
+      ],
+      "question_markdown": "(i) What is meant by Efficiency of labour?\n(ii) State any four reasons for low efficiency of labour in India.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "consumer-awareness",
+        "consumer exploitation"
+      ],
+      "question_markdown": "Explain any five ways by which consumers are exploited in India.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "theory-of-demand",
+        "law of demand",
+        "demand curve"
+      ],
+      "question_markdown": "With reference to demand:\n(i) Explain the law of demand.\n(ii) Draw a diagram representing law of demand.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "theory-of-demand",
+        "factors affecting demand"
+      ],
+      "question_markdown": "Explain any five factors affecting the demand for a commodity.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "productive-mechanism",
+        "land",
+        "characteristics of land"
+      ],
+      "question_markdown": "Define land. Explain any four characteristics of land.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "consumer-awareness",
+        "rights of a consumer"
+      ],
+      "question_markdown": "Briefly explain any five rights of a consumer.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "indirect taxes",
+        "merits of indirect taxes"
+      ],
+      "question_markdown": "Explain briefly any five merits of Indirect taxes.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-finance",
+        "public expenditure"
+      ],
+      "question_markdown": "What are the reasons for growth of public expenditure in India?",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "productive-mechanism",
+        "labour",
+        "characteristics of labour"
+      ],
+      "question_markdown": "Explain any five characteristics of labour as a factor of production.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "banking-in-india",
+        "commercial bank",
+        "central bank"
+      ],
+      "question_markdown": "Mention five points of difference between a commercial and a central bank.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "theory-of-demand",
+        "elasticity of demand",
+        "relatively inelastic demand"
+      ],
+      "question_markdown": "(i) What do you understand by relatively inelastic demand?\n(ii) Draw a well labelled diagram to show relatively inelastic demand.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "inflation",
+        "demand pull inflation",
+        "causes of inflation"
+      ],
+      "question_markdown": "(i) What is the meaning of demand pull inflation?\n(ii) Explain any three causes of demand pull inflation.",
+      "solution_markdown": "",
+      "marking_breakdown": [],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

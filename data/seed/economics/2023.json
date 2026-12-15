@@ -1,0 +1,1486 @@
+{
+  "subject_slug": "economics",
+  "year": 2023,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors of Production",
+        "Land"
+      ],
+      "question_markdown": "Land is a ___________ factor of production.",
+      "solution_markdown": "(b) primary",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "slow",
+          "is_correct": false,
+          "explanation": "Land is not classified as slow."
+        },
+        {
+          "label": "B",
+          "option_text": "primary",
+          "is_correct": true,
+          "explanation": "Land is a primary factor of production given by nature."
+        },
+        {
+          "label": "C",
+          "option_text": "secondary",
+          "is_correct": false,
+          "explanation": "Secondary factors are man-made like capital."
+        },
+        {
+          "label": "D",
+          "option_text": "perishable",
+          "is_correct": false,
+          "explanation": "Land is permanent and indestructible in its original powers."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Demand",
+        "Law of Demand"
+      ],
+      "question_markdown": "There is a __________ relationship between demand and price.",
+      "solution_markdown": "(b) inverse",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "direct",
+          "is_correct": false,
+          "explanation": "Direct relationship applies to supply and price."
+        },
+        {
+          "label": "B",
+          "option_text": "inverse",
+          "is_correct": true,
+          "explanation": "When price rises, demand falls, and vice versa."
+        },
+        {
+          "label": "C",
+          "option_text": "positive",
+          "is_correct": false,
+          "explanation": "Positive means direct relationship."
+        },
+        {
+          "label": "D",
+          "option_text": "substitute",
+          "is_correct": false,
+          "explanation": "Substitute is a type of good, not a relationship."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Market Structures",
+        "Perfect Competition"
+      ],
+      "question_markdown": "The products which are identical in design, shape quality, size, colour, packing, etc. are __________.",
+      "solution_markdown": "(c) Homogeneous products",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Heterogeneous products",
+          "is_correct": false,
+          "explanation": "Heterogeneous products are different from each other."
+        },
+        {
+          "label": "B",
+          "option_text": "Differentiated products",
+          "is_correct": false,
+          "explanation": "Differentiated products have distinguishing features."
+        },
+        {
+          "label": "C",
+          "option_text": "Homogeneous products",
+          "is_correct": true,
+          "explanation": "Homogeneous products are identical in all respects."
+        },
+        {
+          "label": "D",
+          "option_text": "Progressive products",
+          "is_correct": false,
+          "explanation": "Not a standard economic product classification term."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "consumer-awareness",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Exploitation"
+      ],
+      "question_markdown": "Which of the following is a form of consumer exploitation?",
+      "solution_markdown": "(c) Food adulteration",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Limited competition",
+          "is_correct": false,
+          "explanation": "A market condition, not direct consumer exploitation."
+        },
+        {
+          "label": "B",
+          "option_text": "Illiteracy",
+          "is_correct": false,
+          "explanation": "A social issue/cause, not a form of exploitation."
+        },
+        {
+          "label": "C",
+          "option_text": "Food adulteration",
+          "is_correct": true,
+          "explanation": "Adulteration directly harms and exploits consumers."
+        },
+        {
+          "label": "D",
+          "option_text": "Consumer forum",
+          "is_correct": false,
+          "explanation": "Consumer forum protects consumers."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking-in-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Central Bank",
+        "Commercial Banks"
+      ],
+      "question_markdown": "The apex bank which controls, regulates, and supervises the activities of commercial banks is the __________.",
+      "solution_markdown": "(a) Central Bank",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Central Bank",
+          "is_correct": true,
+          "explanation": "Central bank is the apex financial institution of a country."
+        },
+        {
+          "label": "B",
+          "option_text": "Scheduled Banks",
+          "is_correct": false,
+          "explanation": "These are commercial banks included in the second schedule."
+        },
+        {
+          "label": "C",
+          "option_text": "State Bank of India",
+          "is_correct": false,
+          "explanation": "SBI is a commercial bank."
+        },
+        {
+          "label": "D",
+          "option_text": "State Government",
+          "is_correct": false,
+          "explanation": "Not a bank."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Finance"
+      ],
+      "question_markdown": "The study about the revenue and expenditure operations of the government is also known as __________.",
+      "solution_markdown": "(d) public finance",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "public revenue",
+          "is_correct": false,
+          "explanation": "Only deals with government income."
+        },
+        {
+          "label": "B",
+          "option_text": "public expenditure",
+          "is_correct": false,
+          "explanation": "Only deals with government spending."
+        },
+        {
+          "label": "C",
+          "option_text": "public debt",
+          "is_correct": false,
+          "explanation": "Only deals with government borrowings."
+        },
+        {
+          "label": "D",
+          "option_text": "public finance",
+          "is_correct": true,
+          "explanation": "Public finance studies both revenue and expenditure operations."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Monopoly"
+      ],
+      "question_markdown": "Which market structure has only one seller?",
+      "solution_markdown": "(c) Monopoly",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Oligopoly",
+          "is_correct": false,
+          "explanation": "Oligopoly has a few sellers."
+        },
+        {
+          "label": "B",
+          "option_text": "Monopolistic competition",
+          "is_correct": false,
+          "explanation": "Has many sellers with differentiated products."
+        },
+        {
+          "label": "C",
+          "option_text": "Monopoly",
+          "is_correct": true,
+          "explanation": "Monopoly is characterized by a single seller."
+        },
+        {
+          "label": "D",
+          "option_text": "Perfect competition",
+          "is_correct": false,
+          "explanation": "Has a large number of buyers and sellers."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Labour",
+        "Characteristics of Labour"
+      ],
+      "question_markdown": "Labour cannot be separated from the ___________.",
+      "solution_markdown": "(a) labourer",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "labourer",
+          "is_correct": true,
+          "explanation": "Labour and labourer are inseparable; labour is embodied in the labourer."
+        },
+        {
+          "label": "B",
+          "option_text": "contractor",
+          "is_correct": false,
+          "explanation": "Contractor is distinct from labour."
+        },
+        {
+          "label": "C",
+          "option_text": "entrepreneur",
+          "is_correct": false,
+          "explanation": "Entrepreneur hires labour, but they are separate entities."
+        },
+        {
+          "label": "D",
+          "option_text": "occupation",
+          "is_correct": false,
+          "explanation": "Labour can change occupations."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Perfect Competition"
+      ],
+      "question_markdown": "The firm under perfect competition is a ___________.",
+      "solution_markdown": "(b) price taker",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "price maker",
+          "is_correct": false,
+          "explanation": "Monopolist is a price maker."
+        },
+        {
+          "label": "B",
+          "option_text": "price taker",
+          "is_correct": true,
+          "explanation": "A firm under perfect competition accepts the market price determined by industry demand and supply."
+        },
+        {
+          "label": "C",
+          "option_text": "price stabilizer",
+          "is_correct": false,
+          "explanation": "Not a standard term."
+        },
+        {
+          "label": "D",
+          "option_text": "price controller",
+          "is_correct": false,
+          "explanation": "Not a standard term."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking-in-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Money",
+        "Evolution of Money"
+      ],
+      "question_markdown": "The evolution of money started with __________ stage.",
+      "solution_markdown": "(a) commodity money",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "commodity money",
+          "is_correct": true,
+          "explanation": "Before metallic and bank money, commodities were used as money."
+        },
+        {
+          "label": "B",
+          "option_text": "metallic money",
+          "is_correct": false,
+          "explanation": "Evolved after commodity money."
+        },
+        {
+          "label": "C",
+          "option_text": "bank money",
+          "is_correct": false,
+          "explanation": "Evolved much later."
+        },
+        {
+          "label": "D",
+          "option_text": "animal money",
+          "is_correct": false,
+          "explanation": "Animals were a form of commodity money, but commodity money is the broader historical category."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Market Demand"
+      ],
+      "question_markdown": "The demand for rice by all the people in your area will be called as __________ demand.",
+      "solution_markdown": "(c) market",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "individual",
+          "is_correct": false,
+          "explanation": "Individual demand is by a single consumer."
+        },
+        {
+          "label": "B",
+          "option_text": "social",
+          "is_correct": false,
+          "explanation": "Not standard terminology for demand aggregation."
+        },
+        {
+          "label": "C",
+          "option_text": "market",
+          "is_correct": true,
+          "explanation": "Total demand by all consumers in a market/area is market demand."
+        },
+        {
+          "label": "D",
+          "option_text": "society",
+          "is_correct": false,
+          "explanation": "Not standard terminology."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking-in-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Banks",
+        "Bank Deposits"
+      ],
+      "question_markdown": "__________ deposits earn very low rate of interest on it.",
+      "solution_markdown": "(a) Demand",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Demand",
+          "is_correct": true,
+          "explanation": "Current account / demand deposits generally earn no or very low interest."
+        },
+        {
+          "label": "B",
+          "option_text": "Saving",
+          "is_correct": false,
+          "explanation": "Saving deposits earn moderate interest compared to demand/current deposits."
+        },
+        {
+          "label": "C",
+          "option_text": "Recurring",
+          "is_correct": false,
+          "explanation": "Earn higher interest rates."
+        },
+        {
+          "label": "D",
+          "option_text": "Cumulative",
+          "is_correct": false,
+          "explanation": "Earn higher interest rates."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Types of Demand",
+        "Joint Demand"
+      ],
+      "question_markdown": "Printers and ink cartridges are an example of ___________ demand.",
+      "solution_markdown": "(c) joint",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "competitive",
+          "is_correct": false,
+          "explanation": "Competitive demand is for substitutes."
+        },
+        {
+          "label": "B",
+          "option_text": "composite",
+          "is_correct": false,
+          "explanation": "Composite demand is when a good has multiple uses."
+        },
+        {
+          "label": "C",
+          "option_text": "joint",
+          "is_correct": true,
+          "explanation": "Printers and ink cartridges are demanded together (joint demand)."
+        },
+        {
+          "label": "D",
+          "option_text": "office",
+          "is_correct": false,
+          "explanation": "Not a valid type of demand."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt",
+        "Internal Debt"
+      ],
+      "question_markdown": "The debt borrowed by the government from within the boundaries of the country is called as __________ debt.",
+      "solution_markdown": "(a) internal",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "internal",
+          "is_correct": true,
+          "explanation": "Internal debt is raised within the country."
+        },
+        {
+          "label": "B",
+          "option_text": "external",
+          "is_correct": false,
+          "explanation": "External debt is raised from outside the country."
+        },
+        {
+          "label": "C",
+          "option_text": "wholesale",
+          "is_correct": false,
+          "explanation": "Not a type of public debt."
+        },
+        {
+          "label": "D",
+          "option_text": "retail",
+          "is_correct": false,
+          "explanation": "Not a type of public debt."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-supply",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Supply"
+      ],
+      "question_markdown": "When percentage change in quantity supplied is equal to percentage change in price then it is __________ supply.",
+      "solution_markdown": "(a) unit elastic",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "unit elastic",
+          "is_correct": true,
+          "explanation": "Elasticity equal to 1 means percentage change in quantity equals percentage change in price."
+        },
+        {
+          "label": "B",
+          "option_text": "perfectly elastic",
+          "is_correct": false,
+          "explanation": "Elasticity is infinity."
+        },
+        {
+          "label": "C",
+          "option_text": "perfectly inelastic",
+          "is_correct": false,
+          "explanation": "Elasticity is zero."
+        },
+        {
+          "label": "D",
+          "option_text": "normal elastic",
+          "is_correct": false,
+          "explanation": "Not standard terminology."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Revenue",
+        "Administrative Revenue"
+      ],
+      "question_markdown": "Toll tax is an example of __________ revenue of the government.",
+      "solution_markdown": "(a) administrative",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "administrative",
+          "is_correct": true,
+          "explanation": "Fees, fines, and tolls are administrative revenues."
+        },
+        {
+          "label": "B",
+          "option_text": "commercial",
+          "is_correct": false,
+          "explanation": "Revenue earned from commercial undertakings like railways."
+        },
+        {
+          "label": "C",
+          "option_text": "fee",
+          "is_correct": false,
+          "explanation": "Fee is a specific category under administrative revenue."
+        },
+        {
+          "label": "D",
+          "option_text": "direct",
+          "is_correct": false,
+          "explanation": "Classification of tax burden, not administrative."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Labour"
+      ],
+      "question_markdown": "How is labour defined in economics?",
+      "solution_markdown": "In economics, labour is defined as any physical or mental effort exerted by human beings in order to earn economic reward or income.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning physical or mental effort",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning motive of earning income/reward",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Bank",
+        "Central Bank"
+      ],
+      "question_markdown": "Give any one difference between Commercial bank and Central bank.",
+      "solution_markdown": "Central Bank is the apex financial institution that regulates the entire banking system and has the monopoly of note issue, whereas a Commercial Bank deals with the general public, accepts deposits, and grants loans with the motive of profit.",
+      "marking_breakdown": [
+        {
+          "step": "Clear distinction based on function or status",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Protection Act"
+      ],
+      "question_markdown": "Mention any two features of Consumer Protection Act.",
+      "solution_markdown": "1. It applies to all goods and services unless specifically exempted.\n2. It provides for a three-tier quasi-judicial machinery (District Forum, State Commission, and National Commission) for speedy redressal of consumer disputes.",
+      "marking_breakdown": [
+        {
+          "step": "Feature 1",
+          "marks": 1
+        },
+        {
+          "step": "Feature 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Labour",
+        "Efficiency of Labour"
+      ],
+      "question_markdown": "What do you mean by efficiency of labour?",
+      "solution_markdown": "Efficiency of labour refers to the productive capacity or capability of a worker to produce more and better quality output in a given period of time.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of productive capacity/output quality",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "Define the term public debt.",
+      "solution_markdown": "Public debt refers to the loans raised by the government (internal or external) from individuals, banks, financial institutions, and foreign governments to finance its budget deficits or developmental activities.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of government borrowings",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "GST",
+        "Taxation"
+      ],
+      "question_markdown": "Mention any two objectives of GST.",
+      "solution_markdown": "1. To eliminate the cascading effect of taxes ('tax on tax') across the value chain.\n2. To create a unified common national market across India.",
+      "marking_breakdown": [
+        {
+          "step": "Objective 1",
+          "marks": 1
+        },
+        {
+          "step": "Objective 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt",
+        "Voluntary Debt"
+      ],
+      "question_markdown": "Explain the term voluntary debt.",
+      "solution_markdown": "Voluntary debt is a loan raised by the government where citizens or institutions lend money to the government out of their own free will without any compulsion, such as investment in government bonds or treasury bills.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of debt raised without compulsion",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Productivity of Land"
+      ],
+      "question_markdown": "What is the meaning of productivity of land?",
+      "solution_markdown": "Productivity of land refers to the output yield per unit of land over a given period of time.",
+      "marking_breakdown": [
+        {
+          "step": "Definition linking output per unit of land",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Law of Demand",
+        "Exceptions to Law of Demand"
+      ],
+      "question_markdown": "Explain any one exception to the law of demand.",
+      "solution_markdown": "Giffen goods: These are inferior goods for which an increase in price leads to an increase in demand, violating the law of demand because consumers spend a major share of their income on them and substitute superior goods when their price falls.",
+      "marking_breakdown": [
+        {
+          "step": "Naming/stating exception",
+          "marks": 1
+        },
+        {
+          "step": "Brief explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Awareness"
+      ],
+      "question_markdown": "What is the meaning of consumer awareness?",
+      "solution_markdown": "Consumer awareness refers to educating and making consumers conscious of their rights, responsibilities, quality standards, and remedies available against exploitation in the market.",
+      "marking_breakdown": [
+        {
+          "step": "Definition covering consumer rights/responsibilities",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Types of Demand",
+        "Composite Demand"
+      ],
+      "question_markdown": "Mention any two examples of composite demand.",
+      "solution_markdown": "1. Electricity (used for lighting, heating, running appliances, etc.)\n2. Coal (used for power generation, heating, industrial processes, etc.)",
+      "marking_breakdown": [
+        {
+          "step": "Example 1",
+          "marks": 1
+        },
+        {
+          "step": "Example 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation",
+        "Progressive Tax"
+      ],
+      "question_markdown": "Define progressive tax.",
+      "solution_markdown": "A progressive tax is a tax in which the rate of taxation increases as the income of the taxpayer increases, so that rich people pay a higher percentage of their income as tax compared to poor people.",
+      "marking_breakdown": [
+        {
+          "step": "Definition linking tax rate increase with income increase",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Entrepreneur"
+      ],
+      "question_markdown": "Discuss any five important qualities of an entrepreneur.",
+      "solution_markdown": "1. **Initiative:** Ability to take the first step in setting up and running a business.\n2. **Risk-bearing capacity:** Willingness to bear uncertainties and potential financial losses.\n3. **Organizing ability:** Skill to combine various factors of production efficiently.\n4. **Leadership and decision-making:** Ability to guide subordinates and make prompt, sound business decisions.\n5. **Innovativeness:** Capacity to introduce new products, methods of production, or find new markets.",
+      "marking_breakdown": [
+        {
+          "step": "Quality 1 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Quality 2 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Quality 3 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Quality 4 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Quality 5 with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Exploitation"
+      ],
+      "question_markdown": "Explain any five ways of exploitation of consumers in a market.",
+      "solution_markdown": "1. **Adulteration:** Mixing inferior or harmful substances into pure food products.\n2. **Under-weighing and under-measuring:** Giving less quantity than what is paid for by tampering with weights and measures.\n3. **Substandard quality:** Selling defective, poor quality, or expired goods.\n4. **High prices:** Charging exorbitant prices above the maximum retail price (MRP).\n5. **False and misleading advertisements:** Making exaggerated or untrue claims about the benefits and features of a product.",
+      "marking_breakdown": [
+        {
+          "step": "Way 1 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Way 2 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Way 3 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Way 4 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Way 5 with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Characteristics of Land"
+      ],
+      "question_markdown": "Explain any five characteristics of land.",
+      "solution_markdown": "1. **Free gift of nature:** Land is not man-made; it is a natural resource available without any production cost.\n2. **Fixed supply:** The total supply of land is inelastic and cannot be increased or decreased by human effort.\n3. **Immobile:** Land cannot be physically shifted from one place to another.\n4. **Indestructible:** While fertility can be exhausted, land as a physical entity cannot be destroyed.\n5. **Heterogeneous:** No two pieces of land are identical in terms of fertility, location, or climatic conditions.",
+      "marking_breakdown": [
+        {
+          "step": "Characteristic 1 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic 2 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic 3 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic 4 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic 5 with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital Formation"
+      ],
+      "question_markdown": "(a) What is the meaning of capital formation?\n(b) Explain any three significances of capital formation in an economy.",
+      "solution_markdown": "(a) Capital formation refers to the net addition to the existing stock of capital goods (such as machinery, equipment, factories, infrastructure) in a country during a period of time.\n(b) Significance:\n1. **Increases production and productivity:** Helps in adopting modern techniques and producing goods on a large scale.\n2. **Generates employment opportunities:** Creation of new capital assets opens up jobs in construction, manufacturing, and allied sectors.\n3. **Accelerates economic growth:** Higher capital formation leads to a higher rate of GDP growth and overall national income.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of capital formation",
+          "marks": 2
+        },
+        {
+          "step": "Significance 1",
+          "marks": 1
+        },
+        {
+          "step": "Significance 2",
+          "marks": 1
+        },
+        {
+          "step": "Significance 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "market-forms",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Oligopoly"
+      ],
+      "question_markdown": "(a) Define the term oligopoly market.\n(b) Mention any three features of an oligopoly market.",
+      "solution_markdown": "(a) Oligopoly is a market structure in which there are a few large firms competing with one another, dominating the total market supply of a product.\n(b) Features:\n1. **Few large firms:** A small number of firms account for the major share of total output.\n2. **Interdependence:** Due to the fewness of firms, the price and output decision of one firm significantly affects other rival firms.\n3. **Barriers to entry:** There are strong legal, technical, or financial barriers preventing new firms from entering the industry easily.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of oligopoly",
+          "marks": 2
+        },
+        {
+          "step": "Feature 1",
+          "marks": 1
+        },
+        {
+          "step": "Feature 2",
+          "marks": 1
+        },
+        {
+          "step": "Feature 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Expenditure"
+      ],
+      "question_markdown": "(a) What is the meaning of revenue expenditure?\n(b) Explain any three reasons for the growth of public expenditure.",
+      "solution_markdown": "(a) Revenue expenditure refers to government expenditure that neither creates any physical or financial assets nor reduces any liabilities of the government (e.g., salaries, pensions, interest payments, subsidies).\n(b) Reasons for growth of public expenditure:\n1. **Increase in defense expenditure:** Modern defense equipment and maintenance require massive spending by the government.\n2. **Population growth:** Rapid rise in population necessitates higher expenditure on public utilities like health, sanitation, education, and water supply.\n3. **Welfare state activities:** Governments in modern times spend heavily on poverty alleviation, social security, and welfare schemes for citizens.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of revenue expenditure",
+          "marks": 2
+        },
+        {
+          "step": "Reason 1",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2",
+          "marks": 1
+        },
+        {
+          "step": "Reason 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Duties"
+      ],
+      "question_markdown": "What are the duties of a consumer? (Any five points)",
+      "solution_markdown": "1. **Check quality marks:** Insist on quality certification marks like ISI, AGMARK, Hallmark before purchasing.\n2. **Ask for cash memo / bill:** Always obtain a cash memo and warranty card as proof of purchase.\n3. **Read labels carefully:** Check manufacturing date, expiry date, ingredients, and instructions for use.\n4. **Exercise consumer rights:** Be aware of rights and raise voice against exploitation or defective goods.\n5. **File a complaint against exploitation:** Lodge complaints with consumer forums or appropriate authorities in case of fraud or deficiency in service.",
+      "marking_breakdown": [
+        {
+          "step": "Duty 1",
+          "marks": 1
+        },
+        {
+          "step": "Duty 2",
+          "marks": 1
+        },
+        {
+          "step": "Duty 3",
+          "marks": 1
+        },
+        {
+          "step": "Duty 4",
+          "marks": 1
+        },
+        {
+          "step": "Duty 5",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation",
+        "Labour"
+      ],
+      "question_markdown": "(a) Define inflation.\n(b) Why is the efficiency of labour low in India? (Any three points)",
+      "solution_markdown": "(a) Inflation is a persistent and appreciable rise in the general price level of goods and services in an economy over a period of time, leading to a fall in the purchasing power of money.\n(b) Reasons for low efficiency of labour in India:\n1. **Unfavorable climatic conditions:** Hot and humid climate in many parts of India causes fatigue and reduces working capacity.\n2. **Poor health and malnutrition:** Low standard of living and lack of nutritious food result in lower stamina and frequent illnesses.\n3. **Inadequate training and education:** Lack of proper technical education and vocational training keeps skill levels low.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of inflation",
+          "marks": 2
+        },
+        {
+          "step": "Reason 1",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2",
+          "marks": 1
+        },
+        {
+          "step": "Reason 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-supply",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supply",
+        "Contraction of Supply"
+      ],
+      "question_markdown": "With the help of a suitable diagram, explain contraction of supply.",
+      "solution_markdown": "Contraction of supply refers to a fall in the quantity supplied of a commodity due to a fall in its price, other things remaining constant (ceteris paribus). It is represented by a downward movement along the same supply curve.\n\n[Diagram Description: A supply curve sloping upwards from left to right. When price falls from $P_1$ to $P_0$, quantity supplied contracts from $Q_1$ to $Q_0$ along the same supply curve SS, moving downwards.]",
+      "marking_breakdown": [
+        {
+          "step": "Definition of contraction of supply",
+          "marks": 2
+        },
+        {
+          "step": "Properly labeled diagram",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of movement along supply curve",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse contraction of supply with decrease in supply (shift in supply curve). Contraction happens due to a fall in price along the same curve.",
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Demand",
+        "Inferior Goods",
+        "Determinants of Demand"
+      ],
+      "question_markdown": "(a) What are inferior goods?\n(b) Explain any three determinants or factors affecting demand.",
+      "solution_markdown": "(a) Inferior goods are those goods whose demand decreases when the income of the consumer increases, and vice versa (negative income elasticity of demand).\n(b) Determinants affecting demand:\n1. **Price of the commodity:** Inverse relationship exists between price and quantity demanded.\n2. **Income of the consumer:** Direct relationship for normal goods; increase in income raises demand.\n3. **Prices of related goods (substitutes and complements):** A rise in the price of a substitute increases the demand for the given good, while a rise in the price of a complement decreases it.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of inferior goods",
+          "marks": 2
+        },
+        {
+          "step": "Determinant 1 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Determinant 2 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Determinant 3 with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(i)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Entrepreneur"
+      ],
+      "question_markdown": "(a) Define an entrepreneur.\n(b) Explain any three roles of an entrepreneur in economic development of the country.",
+      "solution_markdown": "(a) An entrepreneur is an organizer, risk-bearer, and innovator who combines factors of production to produce goods and services for commercial profit.\n(b) Role in economic development:\n1. **Capital formation:** Mobilizes idle savings of people and invests them in productive ventures.\n2. **Employment generation:** Sets up industries and business enterprises, creating direct and indirect jobs.\n3. **Regional development:** Establishes industries in backward and rural areas, promoting balanced regional growth.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of entrepreneur",
+          "marks": 2
+        },
+        {
+          "step": "Role 1",
+          "marks": 1
+        },
+        {
+          "step": "Role 2",
+          "marks": 1
+        },
+        {
+          "step": "Role 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(ii)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation",
+        "Cost Push Inflation"
+      ],
+      "question_markdown": "(a) What is the meaning of cost push inflation?\n(b) Explain any three causes of cost push inflation.",
+      "solution_markdown": "(a) Cost push inflation refers to the rise in general price level caused by an increase in the cost of production of goods and services (such as wages, raw material prices).\n(b) Causes of cost push inflation:\n1. **Increase in wage rates:** Higher wages demanded by trade unions raise production costs, forcing producers to raise prices.\n2. **Increase in price of raw materials:** Rise in global or domestic prices of essential inputs like crude oil, steel, or coal.\n3. **Imposition of heavy taxes:** High indirect taxes (like excise duty or GST) imposed by the government increase the cost of production and final prices.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of cost push inflation",
+          "marks": 2
+        },
+        {
+          "step": "Cause 1",
+          "marks": 1
+        },
+        {
+          "step": "Cause 2",
+          "marks": 1
+        },
+        {
+          "step": "Cause 3",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

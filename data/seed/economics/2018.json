@@ -1,0 +1,802 @@
+{
+  "subject_slug": "economics",
+  "year": 2018,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Division of Labour"
+      ],
+      "question_markdown": "Give two reasons as to why the division of labour is an advantage to the producer?",
+      "solution_markdown": "Two advantages of division of labour to the producer are:\n1. **Increase in production:** Due to specialization, output per worker increases, leading to mass production.\n2. **Better quality of goods:** Continuous practice of the same task makes workers more skilled, improving the quality of the product.",
+      "marking_breakdown": [
+        {
+          "step": "Reason 1",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Awareness"
+      ],
+      "question_markdown": "Define the term consumer awareness.",
+      "solution_markdown": "Consumer awareness refers to being conscious and informed about the rights, duties, safety, and remedies available to a consumer regarding the goods and services they purchase in the market.",
+      "marking_breakdown": [
+        {
+          "step": "Accurate definition covering rights and responsibilities/safety",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation"
+      ],
+      "question_markdown": "Why do small farmers suffer during inflation?",
+      "solution_markdown": "Small farmers suffer during inflation because:\n1. The prices of inputs (like fertilizers, seeds, and fuel) rise faster than the prices they receive for their agricultural produce.\n2. They often have to borrow money at high interest rates, increasing their debt burden.",
+      "marking_breakdown": [
+        {
+          "step": "Point 1: Rise in cost of inputs vs output price",
+          "marks": 1
+        },
+        {
+          "step": "Point 2: Increase in debt/borrowing costs",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Revenue"
+      ],
+      "question_markdown": "Which are the two sources of public revenue?",
+      "solution_markdown": "The two main sources of public revenue are:\n1. **Tax revenue** (e.g., direct taxes and indirect taxes)\n2. **Non-tax revenue** (e.g., fees, fines, penalties, grants, gifts, and profits from public sector enterprises)",
+      "marking_breakdown": [
+        {
+          "step": "Tax revenue",
+          "marks": 1
+        },
+        {
+          "step": "Non-tax revenue",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors of Production",
+        "Labour"
+      ],
+      "question_markdown": "Define the term labour as a factor of production.",
+      "solution_markdown": "In economics, labour refers to any physical or mental effort exerted by human beings with the objective of earning economic rewards (income), excluding purely recreational or voluntary activities.",
+      "marking_breakdown": [
+        {
+          "step": "Physical/mental effort",
+          "marks": 1
+        },
+        {
+          "step": "Done with an economic motive/reward",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supply"
+      ],
+      "question_markdown": "Explain any one factor that affects the supply of a commodity.",
+      "solution_markdown": "One factor affecting supply is the **price of the commodity**: There is a direct relationship between the price of a commodity and its quantity supplied. Higher prices incentivize producers to supply more to increase profits.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the factor",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of its effect on supply",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Near Money"
+      ],
+      "question_markdown": "What do you understand by the term ‘near money’?",
+      "solution_markdown": "'Near money' refers to highly liquid financial assets that are not cash themselves but can be easily and quickly converted into cash with little or no loss in value (e.g., treasury bills, government bonds, savings deposits, and bills of exchange).",
+      "marking_breakdown": [
+        {
+          "step": "Definition/meaning of near money",
+          "marks": 1
+        },
+        {
+          "step": "Giving an example or highlighting high liquidity",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital"
+      ],
+      "question_markdown": "A list of goods are given below. \nState whether it is fixed capital or circulating capital.\n(i) Machines\n(ii) Raw material\n(iii) Fuel\n(iv) Office furniture",
+      "solution_markdown": "(i) Machines: Fixed capital\n(ii) Raw material: Circulating capital\n(iii) Fuel: Circulating capital\n(iv) Office furniture: Fixed capital",
+      "marking_breakdown": [
+        {
+          "step": "Each correct identification (0.5 marks each)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "With the help of an example explain the term productive debt.",
+      "solution_markdown": "Productive debt refers to loans raised by the government that are utilized for creation of income-yielding capital assets, such as the construction of railways, dams, or power plants, which generate revenue to repay the principal and interest.\n\n*Example:* Loans taken to build a national highway that collects tolls.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of productive debt",
+          "marks": 1
+        },
+        {
+          "step": "Appropriate example",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital"
+      ],
+      "question_markdown": "Explain any two characteristics of capital.",
+      "solution_markdown": "Two characteristics of capital are:\n1. **Man-made factor:** Unlike land, capital is not a gift of nature; it is produced by man in combination with nature.\n2. **Geographically mobile:** Capital can be easily transferred from one place to another compared to land.",
+      "marking_breakdown": [
+        {
+          "step": "Characteristic 1 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic 2 with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Labour"
+      ],
+      "question_markdown": "How is land different from labour?",
+      "solution_markdown": "1. Land is a free and permanent gift of nature, whereas labour is a human factor of production requiring physical/mental effort.\n2. Land is completely immobile geographically, whereas labour is geographically mobile to some extent.",
+      "marking_breakdown": [
+        {
+          "step": "Difference 1",
+          "marks": 1
+        },
+        {
+          "step": "Difference 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Demand Curve",
+        "Elasticity of Demand"
+      ],
+      "question_markdown": "Draw a diagram showing a perfectly elastic demand curve.",
+      "solution_markdown": "A perfectly elastic demand curve is a horizontal straight line parallel to the X-axis, indicating that infinite quantity is demanded at a particular price.",
+      "marking_breakdown": [
+        {
+          "step": "Correct labeling of axes (Price on Y-axis, Quantity on X-axis)",
+          "marks": 1
+        },
+        {
+          "step": "Drawing a horizontal demand line parallel to X-axis ($Ed = \\infty$)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Complementary Goods"
+      ],
+      "question_markdown": "With help of an example explain the term complementary goods.",
+      "solution_markdown": "Complementary goods are those goods that are used together to satisfy a single want. An increase in the price of one leads to a decrease in the demand for the other.\n\n*Example:* Cars and petrol, or pens and ink.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of complementary goods",
+          "marks": 1
+        },
+        {
+          "step": "Appropriate example",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "Name any two sources of external debt for India.",
+      "solution_markdown": "Two sources of external debt for India are:\n1. International financial institutions (e.g., World Bank, IMF, Asian Development Bank).\n2. Foreign governments (bilateral loans) and foreign commercial borrowings.",
+      "marking_breakdown": [
+        {
+          "step": "Source 1",
+          "marks": 1
+        },
+        {
+          "step": "Source 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation Types"
+      ],
+      "question_markdown": "Differentiate between creeping and running inflation.",
+      "solution_markdown": "- **Creeping inflation:** When prices rise very slowly at a mild rate (usually less than 3% per annum), it is called creeping inflation. It is considered harmless or even beneficial to economic growth.\n- **Running inflation:** When prices rise at a much faster rate (typically between 3% to 10% per annum or double-digit rates), it is called running inflation. It requires urgent control measures as it disrupts the economy.",
+      "marking_breakdown": [
+        {
+          "step": "Definition/rate for creeping inflation",
+          "marks": 1
+        },
+        {
+          "step": "Definition/rate for running inflation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Efficiency of Labour"
+      ],
+      "question_markdown": "Mention two ways by which efficiency of labour can be improved.",
+      "solution_markdown": "Two ways to improve the efficiency of labour are:\n1. Providing proper education, training, and skill development programs.\n2. Improving working conditions, fair wages, and health/safety measures at the workplace.",
+      "marking_breakdown": [
+        {
+          "step": "Way 1",
+          "marks": 1
+        },
+        {
+          "step": "Way 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Banks"
+      ],
+      "question_markdown": "What does the term ‘nationalisation of banks’ mean?",
+      "solution_markdown": "Nationalisation of banks refers to the process by which privately owned commercial banks are taken over and brought under the ownership and control of the government.",
+      "marking_breakdown": [
+        {
+          "step": "Transfer of private banks to government ownership and control",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "Why is India considered to be in a virtual debt trap?",
+      "solution_markdown": "India is considered to be in a virtual debt trap because a large portion of fresh borrowings is utilized merely to pay interest on past loans rather than on productive investments, creating a continuous cycle of borrowing.",
+      "marking_breakdown": [
+        {
+          "step": "Borrowing primarily to pay interest on past loans",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Central Bank"
+      ],
+      "question_markdown": "Give any two reasons for giving the monopoly right of note issue to the Central Bank.",
+      "solution_markdown": "Two reasons are:\n1. It ensures uniformity in the supply and circulation of currency throughout the country.\n2. It enables the central bank to maintain better control over the money supply and credit creation in the economy.",
+      "marking_breakdown": [
+        {
+          "step": "Reason 1",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Awareness"
+      ],
+      "question_markdown": "Mention any two duties of a consumer.",
+      "solution_markdown": "Two duties of a consumer are:\n1. To ask for cash memos and purchase standardized goods carrying certification marks like ISI, Agmark, or Hallmark.\n2. To read product labels carefully and follow instructions regarding usage and safety.",
+      "marking_breakdown": [
+        {
+          "step": "Duty 1",
+          "marks": 1
+        },
+        {
+          "step": "Duty 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Division of Labour"
+      ],
+      "question_markdown": "Give any five differences between product and process based division of labour.",
+      "solution_markdown": "1. **Definition:** In product-based division of labour, different workers or firms specialize in producing different distinct products. In process-based division of labour, the production of a single product is split into sequential stages, and workers specialize in different processes.\n2. **Scope:** Product-based division of labour operates at a macro/industry level, whereas process-based division operates within a single factory or production unit.\n3. **Interdependence:** In process-based, workers are highly interdependent as one stage's output feeds the next. In product-based, workers/firms produce independent final goods.\n4. **Example:** In product-based, one worker makes shoes while another makes clothes. In process-based, one worker cuts leather, another stitches, and another attaches soles for making shoes.\n5. **Complexity of machinery:** Process-based division often requires specialized, complex machinery for specific tasks, whereas product-based utilizes general assembly lines for distinct goods.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid difference (Total 5 differences)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Rights"
+      ],
+      "question_markdown": "Explain any five rights of the consumers as accepted by the Indian law.",
+      "solution_markdown": "Five consumer rights under the Consumer Protection Act include:\n1. **Right to Safety:** Protection against products, production processes, and services that are hazardous to health or life.\n2. **Right to be Informed:** Access to information about the quality, quantity, potency, purity, standard, and price of goods to protect against unfair trade practices.\n3. **Right to Choose:** Assurance of access to a variety of goods and services at competitive prices.\n4. **Right to be Heard:** Assurance that consumer interests will receive due consideration in appropriate forums.\n5. **Right to Seek Redressal:** Right to get compensation against unfair trade practices or exploitation, including replacement of goods or refund.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid right with a brief explanation",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Exploitation"
+      ],
+      "question_markdown": "How do the manufacturers and traders exploit the consumers?",
+      "solution_markdown": "Manufacturers and traders exploit consumers in several ways:\n1. **Adulteration:** Mixing inferior, harmful, or duplicate substances into pure food items or goods.\n2. **Underweight and Under-measurement:** Using faulty weights and measures to cheat consumers on the quantity.\n3. **High Prices:** Charging exorbitant prices above the Maximum Retail Price (MRP).\n4. **Substandard Quality:** Selling defective, poor quality, or expired goods without safety standards.\n5. **Misleading Advertisements:** Making false or exaggerated claims regarding the utility, quality, or benefits of a product to deceive buyers.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each point of exploitation with brief explanation",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Entrepreneur"
+      ],
+      "question_markdown": "Explain the role of an entrepreneur in the economic development of the country.",
+      "solution_markdown": "An entrepreneur plays a crucial role in economic development:\n1. **Initiation of Business:** They combine factors of production to start new business ventures, driving production.\n2. **Employment Generation:** By establishing new industries and businesses, they create direct and indirect job opportunities.\n3. **Capital Formation:** They mobilize savings and invest them in productive ventures, increasing the nation's capital.\n4. **Innovation and Technological Progress:** Entrepreneurs introduce new products, production methods, and open new markets, boosting efficiency.\n5. **Balanced Regional Development:** They often set up industries in backward or rural areas, promoting balanced growth across regions.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid point explained clearly",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Bank",
+        "Central Bank"
+      ],
+      "question_markdown": "How is a commercial bank different from a central bank?",
+      "solution_markdown": "1. **Status:** A central bank is the apex financial institution of the country, whereas a commercial bank is one of many normal banking units serving the public.\n2. **Note Issue:** The central bank has the monopoly right to issue currency notes. Commercial banks cannot issue currency notes.\n3. **Objective:** The central bank's primary objective is economic stability, control of money supply, and national welfare, whereas commercial banks aim to earn profit.\n4. **Government's Bank:** The central bank acts as banker, agent, and advisor to the government, while commercial banks deal with the general public and private businesses.\n5. **Lender of Last Resort:** The central bank acts as the lender of last resort to commercial banks, whereas commercial banks do not provide such a role for the central bank.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each distinct difference (Total 5 differences)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation",
+        "Indirect Tax"
+      ],
+      "question_markdown": "What are the merits of an indirect tax?",
+      "solution_markdown": "The merits of an indirect tax include:\n1. **Convenient:** They are included in the price of the commodity, so taxpayers do not feel the direct pinch of paying them.\n2. **Broad-based:** Everyone who buys goods and services contributes to tax revenue, including the poor who may be exempt from direct taxes.\n3. **Progressive (if selective):** Higher taxes can be levied on luxury goods consumed by the rich, making it equitable.\n4. **Check on Harmful Consumption:** High indirect taxes on harmful goods like alcohol and tobacco discourage their consumption.\n5. **Elastic/Revenue-productive:** Since consumption is continuous, governments receive a steady and elastic flow of revenue.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each merit with explanation",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Demand",
+        "Demand Curve"
+      ],
+      "question_markdown": "With the help of a graph explain relatively inelastic demand for a commodity.",
+      "solution_markdown": "Relatively inelastic demand means that a percentage change in price leads to a smaller percentage change in quantity demanded ($Ed < 1$). The demand curve is steeper.\n\n*Graph explanation:* \n- X-axis measures Quantity, Y-axis measures Price.\n- When price changes significantly from $P_1$ to $P_2$, the quantity demanded changes by a smaller proportion from $Q_1$ to $Q_2$.\n- The demand curve is steeply downward sloping.",
+      "marking_breakdown": [
+        {
+          "step": "Definition and mathematical condition ($Ed < 1$)",
+          "marks": 2
+        },
+        {
+          "step": "Correct graph with labeled axes, demand curve, and price/quantity changes",
+          "marks": 2
+        },
+        {
+          "step": "Brief explanation of the graph",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Banks"
+      ],
+      "question_markdown": "Discuss any five advantages of having a bank account.",
+      "solution_markdown": "Five advantages of having a bank account are:\n1. **Safe custody of money:** Keeps savings secure from theft, loss, or fire at home.\n2. **Interest earnings:** Account holders earn interest on their deposits (savings/fixed deposits).\n3. **Easy payments and transfers:** Facilitates cashless transactions through cheques, demand drafts, NEFT, RTGS, and UPI.\n4. **Access to credit/loans:** Banks provide overdraft facilities and loans to account holders when needed.\n5. **Convenience in financial management:** Bank statements act as a systematic record of all financial transactions and income/expenditure.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each advantage with explanation",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation"
+      ],
+      "question_markdown": "Explain any five characteristics of tax.",
+      "solution_markdown": "Five characteristics of a tax are:\n1. **Compulsory contribution:** A tax is a legally binding payment imposed by the government; refusal to pay is a punishable offense.\n2. **No direct quid pro quo:** A taxpayer does not receive a direct, proportional benefit or service in return for the tax paid.\n3. **Paid out of income/wealth:** Taxes are paid from the individual's income, profits, or property.\n4. **Common benefit:** Revenue collected from taxes is utilized for general public welfare and administrative purposes.\n5. **Regular and periodic:** Taxes are generally paid periodically (e.g., annually or monthly) as mandated by law.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each characteristic with explanation",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation",
+        "Demand Pull Inflation"
+      ],
+      "question_markdown": "(i) What is meant by the term demand pull inflation? \n(ii) Discuss any three causes of demand pull inflation.",
+      "solution_markdown": "(i) **Demand-pull inflation** occurs when aggregate demand for goods and services in an economy outpaces aggregate supply, leading to a rise in the general price level (\"too much money chasing too few goods\").\n\n(ii) **Three causes:**\n1. **Increase in money supply:** An increase in currency circulation increases people's purchasing power, driving up demand.\n2. **Increase in government expenditure:** High public spending on infrastructure and welfare puts more money in the hands of citizens, raising demand.\n3. **Increase in population:** Rapid population growth raises aggregate demand for essential goods and services.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of demand pull inflation",
+          "marks": 2
+        },
+        {
+          "step": "3 causes with 1 mark each",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Demand",
+        "Exception to Law of Demand"
+      ],
+      "question_markdown": "(i) Define the term demand.\n(ii) Explain any three factors that affect the demand for a commodity.\n(iii) Why are articles of distinction or the Veblen effect an exception to the law of demand?",
+      "solution_markdown": "(i) **Definition of Demand:** In economics, demand refers to the desire for a commodity backed by the willingness and ability to pay for it at various given prices over a given period of time.\n\n(ii) **Three factors affecting demand:**\n1. **Price of the commodity:** Inverse relationship with demand.\n2. **Income of the consumer:** Direct relationship for normal goods.\n3. **Tastes and preferences:** Favorable changes increase demand.\n\n(iii) **Veblen effect:** Articles of distinction (luxury cars, diamonds) are purchased by rich people primarily to display their wealth and status. Higher prices make these goods more desirable as status symbols, violating the law of demand.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of demand",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of 3 factors",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of Veblen effect/articles of distinction",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Expenditure"
+      ],
+      "question_markdown": "Discuss any five reasons for growth of public expenditure in India.",
+      "solution_markdown": "Five reasons for the growth of public expenditure in India are:\n1. **Defense Expenditure:** Rising security needs and modernization of defense forces require massive spending.\n2. **Developmental Activities:** Increase in government investment in infrastructure (roads, railways, power, dams).\n3. **Population Growth:** Rapidly growing population necessitates higher expenditure on education, health, and sanitation.\n4. **Social Welfare Schemes:** Increased government spending on poverty alleviation, subsidies, and pension schemes.\n5. **Servicing of Public Debt:** Huge past borrowings require the government to spend substantial amounts on interest and principal repayments.",
+      "marking_breakdown": [
+        {
+          "step": "1 mark for each valid reason with explanation",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

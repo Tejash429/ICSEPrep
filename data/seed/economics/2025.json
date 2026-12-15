@@ -1,0 +1,1350 @@
+{
+  "subject_slug": "economics",
+  "year": 2025,
+  "questions": [
+    {
+      "question_number": "1(i)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors of Production",
+        "Capital"
+      ],
+      "question_markdown": "In economics, what does the *capital* earn as income?",
+      "solution_markdown": "In economics, the reward or income earned by capital is interest.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Wages",
+          "is_correct": false,
+          "explanation": "Wages are the reward for labour."
+        },
+        {
+          "label": "B",
+          "option_text": "Rent",
+          "is_correct": false,
+          "explanation": "Rent is the reward for land."
+        },
+        {
+          "label": "C",
+          "option_text": "Profit",
+          "is_correct": false,
+          "explanation": "Profit is the reward for entrepreneurship."
+        },
+        {
+          "label": "D",
+          "option_text": "Interest",
+          "is_correct": true,
+          "explanation": "Interest is the reward for capital."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Types of Goods",
+        "Substitutes"
+      ],
+      "question_markdown": "Which of the following are examples of *substitute* goods?",
+      "solution_markdown": "Substitute goods are those that can be used in place of each other, such as Coke and Coffee.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Coke and Coffee",
+          "is_correct": true,
+          "explanation": "These are substitutes as they satisfy the same want."
+        },
+        {
+          "label": "B",
+          "option_text": "Pencil and Eraser",
+          "is_correct": false,
+          "explanation": "These are complementary goods."
+        },
+        {
+          "label": "C",
+          "option_text": "Tea and Sugar",
+          "is_correct": false,
+          "explanation": "These are complementary goods."
+        },
+        {
+          "label": "D",
+          "option_text": "Apple iPhones and Samsung Smart Phones",
+          "is_correct": false,
+          "explanation": "While these are substitutes, Coke and Coffee is the more standard textbook example for this level."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "inflation",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Effects of Inflation"
+      ],
+      "question_markdown": "Assertion (A): Mr. Gupta earns a fixed income every month, but he tends to get adversely affected during inflation.\nReason (R): The prices of goods, services and the cost of living, does not rise in the same proportion as income, during inflation.",
+      "solution_markdown": "Fixed income earners are hurt by inflation because their purchasing power falls as prices rise while their income remains stagnant.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "is_correct": true,
+          "explanation": "Inflation reduces the real value of fixed income because prices rise faster than income."
+        },
+        {
+          "label": "B",
+          "option_text": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "is_correct": false,
+          "explanation": "Reason R directly explains why fixed income earners are affected."
+        },
+        {
+          "label": "C",
+          "option_text": "Both (A) and (R) are false.",
+          "is_correct": false,
+          "explanation": "Both statements are economically sound."
+        },
+        {
+          "label": "D",
+          "option_text": "(A) is false and (R) is true.",
+          "is_correct": false,
+          "explanation": "Assertion A is true."
+        }
+      ]
+    },
+    {
+      "question_number": "1(iv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Movement along Demand Curve",
+        "Expansion of Demand"
+      ],
+      "question_markdown": "Amit buys 1 kg of mangoes at $\\text{₹}120$ per kg. Other things remaining constant, when the price of mangoes falls to $\\text{₹}90$ per kg, he buys 2 kg of mangoes. Amit’s choice in the given situation shows which concept?",
+      "solution_markdown": "A rise in quantity demanded due to a fall in price, keeping other factors constant, is called expansion of demand.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Demand schedule",
+          "is_correct": false,
+          "explanation": "A schedule is a table, not the concept of change itself."
+        },
+        {
+          "label": "B",
+          "option_text": "Market demand",
+          "is_correct": false,
+          "explanation": "This refers to the sum of individual demands."
+        },
+        {
+          "label": "C",
+          "option_text": "Contraction of demand",
+          "is_correct": false,
+          "explanation": "Contraction occurs when price rises."
+        },
+        {
+          "label": "D",
+          "option_text": "Expansion of demand",
+          "is_correct": true,
+          "explanation": "Expansion is the increase in quantity demanded due to a decrease in price."
+        }
+      ]
+    },
+    {
+      "question_number": "1(v)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation",
+        "Proportional Tax"
+      ],
+      "question_markdown": "The rate of tax, which is *uniform* for all the taxpayers, is termed as:",
+      "solution_markdown": "A proportional tax is one where the rate of tax remains constant regardless of the level of income.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Progressive",
+          "is_correct": false,
+          "explanation": "Rate increases with income."
+        },
+        {
+          "label": "B",
+          "option_text": "Proportional",
+          "is_correct": true,
+          "explanation": "Rate remains uniform for all."
+        },
+        {
+          "label": "C",
+          "option_text": "Regressive",
+          "is_correct": false,
+          "explanation": "Rate decreases as income increases."
+        },
+        {
+          "label": "D",
+          "option_text": "Direct",
+          "is_correct": false,
+          "explanation": "This is a category of tax, not a rate structure."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors of Production",
+        "Entrepreneur"
+      ],
+      "question_markdown": "Which factor will be responsible for ‘product diversification’ through innovation?",
+      "solution_markdown": "The entrepreneur is the factor of production responsible for innovation and taking risks.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Labour",
+          "is_correct": false,
+          "explanation": "Labour executes tasks but doesn't drive innovation/diversification."
+        },
+        {
+          "label": "B",
+          "option_text": "Entrepreneur",
+          "is_correct": true,
+          "explanation": "Innovation is a primary function of an entrepreneur."
+        },
+        {
+          "label": "C",
+          "option_text": "Capital",
+          "is_correct": false,
+          "explanation": "Capital is a passive factor."
+        },
+        {
+          "label": "D",
+          "option_text": "Landowner",
+          "is_correct": false,
+          "explanation": "Landowners provide natural resources."
+        }
+      ]
+    },
+    {
+      "question_number": "1(vii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "banking-in-india",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Functions of Money"
+      ],
+      "question_markdown": "Statement 1: The *primary function* of money is to act as a ‘store of value’.\nStatement 2: Money helps in *monetary expression* of the market value of the commodity.",
+      "solution_markdown": "The primary functions of money are Medium of Exchange and Measure of Value. Store of Value is a secondary function.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Students often confuse primary and secondary functions of money.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Both Statement 1 and Statement 2 are true.",
+          "is_correct": false,
+          "explanation": "Statement 1 is false as Store of Value is a secondary function."
+        },
+        {
+          "label": "B",
+          "option_text": "Both Statement 1 and Statement 2 are false.",
+          "is_correct": false,
+          "explanation": "Statement 2 is true."
+        },
+        {
+          "label": "C",
+          "option_text": "Statement 1 is true and Statement 2 is false.",
+          "is_correct": false,
+          "explanation": "Statement 1 is false."
+        },
+        {
+          "label": "D",
+          "option_text": "Statement 1 is false and Statement 2 is true.",
+          "is_correct": true,
+          "explanation": "Store of value is secondary; Measure of value (monetary expression) is primary."
+        }
+      ]
+    },
+    {
+      "question_number": "1(viii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "consumer-awareness",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Protection",
+        "Standardization Marks"
+      ],
+      "question_markdown": "BIS stands for:",
+      "solution_markdown": "BIS stands for Bureau of Indian Standards, which is the national standards body of India.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Bureau of Indian States",
+          "is_correct": false,
+          "explanation": "Incorrect expansion."
+        },
+        {
+          "label": "B",
+          "option_text": "Bureau of Indian Standards",
+          "is_correct": true,
+          "explanation": "Correct expansion."
+        },
+        {
+          "label": "C",
+          "option_text": "Bureau of Indian System",
+          "is_correct": false,
+          "explanation": "Incorrect expansion."
+        },
+        {
+          "label": "D",
+          "option_text": "Bureau of Indian Solutions",
+          "is_correct": false,
+          "explanation": "Incorrect expansion."
+        }
+      ]
+    },
+    {
+      "question_number": "1(ix)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-supply",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Law of Supply"
+      ],
+      "question_markdown": "Study the table and examine the relation between price and quantity supplied:\n\n| Price ($\\text{₹}$) | Quantity supplied (kgs) |\n| :--- | :--- |\n| 10 | 5 |\n| 12 | 7 |\n| 14 | 9 |",
+      "solution_markdown": "As the price increases (10 to 14), the quantity supplied also increases (5 to 9), indicating a positive relationship.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Positive",
+          "is_correct": true,
+          "explanation": "Price and supply move in the same direction."
+        },
+        {
+          "label": "B",
+          "option_text": "Negative",
+          "is_correct": false,
+          "explanation": "This would mean they move in opposite directions."
+        },
+        {
+          "label": "C",
+          "option_text": "Indirect",
+          "is_correct": false,
+          "explanation": "Indirect is another term for negative."
+        },
+        {
+          "label": "D",
+          "option_text": "Proportional",
+          "is_correct": false,
+          "explanation": "While positive, it is not necessarily strictly proportional in a mathematical sense here."
+        }
+      ]
+    },
+    {
+      "question_number": "1(x)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "market-forms",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Market Structures",
+        "Oligopoly"
+      ],
+      "question_markdown": "Which market structure has the least number of sellers?",
+      "solution_markdown": "Among the given options, Oligopoly (few sellers) has fewer sellers than Monopolistic or Perfect competition. Monopsony refers to a single buyer, not sellers.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Monopsony is a trap; it refers to one buyer, not sellers.",
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Oligopoly",
+          "is_correct": true,
+          "explanation": "Oligopoly consists of a few large sellers."
+        },
+        {
+          "label": "B",
+          "option_text": "Monopolistic competition",
+          "is_correct": false,
+          "explanation": "Has a large number of sellers."
+        },
+        {
+          "label": "C",
+          "option_text": "Monopsony",
+          "is_correct": false,
+          "explanation": "Refers to a single buyer market."
+        },
+        {
+          "label": "D",
+          "option_text": "Perfect competition",
+          "is_correct": false,
+          "explanation": "Has a very large number of sellers."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation",
+        "Direct Tax"
+      ],
+      "question_markdown": "Direct taxes are *regressive* in nature.",
+      "solution_markdown": "Direct taxes like income tax are generally progressive, meaning the rate increases as income increases. Indirect taxes are often considered regressive.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "True",
+          "is_correct": false,
+          "explanation": "Direct taxes are progressive."
+        },
+        {
+          "label": "B",
+          "option_text": "False",
+          "is_correct": true,
+          "explanation": "Direct taxes are progressive, not regressive."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital Formation"
+      ],
+      "question_markdown": "The above image depicts stages of ___________. \n(Image shows: Savings $\\rightarrow$ Mobilisation of savings $\\rightarrow$ Investment)",
+      "solution_markdown": "The process of converting savings into investment to create capital assets is known as capital formation.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Capital formation",
+          "is_correct": true,
+          "explanation": "These are the three essential stages of capital formation."
+        },
+        {
+          "label": "B",
+          "option_text": "Capital returns",
+          "is_correct": false,
+          "explanation": "This refers to income from capital."
+        },
+        {
+          "label": "C",
+          "option_text": "Capital movement",
+          "is_correct": false,
+          "explanation": "Refers to flow of capital between regions/sectors."
+        },
+        {
+          "label": "D",
+          "option_text": "Investment of savings",
+          "is_correct": false,
+          "explanation": "This is only one part of the depicted process."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiii)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "theory-of-demand",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Demand"
+      ],
+      "question_markdown": "Radhika cannot postpone her demand for woollen clothes during winter season but at the same time can postpone her demand for a car. This is because her demand for woollen clothes is:",
+      "solution_markdown": "Demand for necessities that cannot be postponed is inelastic.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Elastic",
+          "is_correct": false,
+          "explanation": "Elastic demand can be postponed easily."
+        },
+        {
+          "label": "B",
+          "option_text": "Inelastic",
+          "is_correct": true,
+          "explanation": "Necessities like winter clothes have inelastic demand as they are urgent."
+        },
+        {
+          "label": "C",
+          "option_text": "Highly Elastic",
+          "is_correct": false,
+          "explanation": "This applies to luxuries like cars."
+        },
+        {
+          "label": "D",
+          "option_text": "Unit Elastic",
+          "is_correct": false,
+          "explanation": "Refers to proportional change."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xiv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Revenue",
+        "Non-tax Revenue"
+      ],
+      "question_markdown": "Study the relationship in the first pair of words and complete the second pair.\n1. Revenue earned by the government through railway fares : Commercial revenue\n2. Revenue earned through Special Assessment : ___________",
+      "solution_markdown": "Special assessment is a type of administrative revenue levied on property owners for improvements made by the government.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Direct tax",
+          "is_correct": false,
+          "explanation": "Special assessment is not a tax."
+        },
+        {
+          "label": "B",
+          "option_text": "Indirect tax",
+          "is_correct": false,
+          "explanation": "Special assessment is not a tax."
+        },
+        {
+          "label": "C",
+          "option_text": "Administrative",
+          "is_correct": true,
+          "explanation": "Special assessment falls under administrative non-tax revenue."
+        },
+        {
+          "label": "D",
+          "option_text": "Commercial",
+          "is_correct": false,
+          "explanation": "Commercial revenue comes from prices of goods/services sold by govt."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xv)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "productive-mechanism",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Division of Labour"
+      ],
+      "question_markdown": "Efficiency of labour shows the *productive capacity* of a labourer, whereas *division of labour* shows __________ of labour.",
+      "solution_markdown": "Division of labour involves breaking down production into specialized tasks, leading to specialization.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Specialisation",
+          "is_correct": true,
+          "explanation": "Division of labour leads to specialization of tasks."
+        },
+        {
+          "label": "B",
+          "option_text": "Utilisation",
+          "is_correct": false,
+          "explanation": "Incorrect term."
+        },
+        {
+          "label": "C",
+          "option_text": "Quantity",
+          "is_correct": false,
+          "explanation": "Incorrect term."
+        },
+        {
+          "label": "D",
+          "option_text": "Perishability",
+          "is_correct": false,
+          "explanation": "This is a characteristic of labour, not a result of division."
+        }
+      ]
+    },
+    {
+      "question_number": "1(xvi)",
+      "section": "A",
+      "question_type": "mcq",
+      "unit_slug": "public-finance",
+      "marks": 1,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt"
+      ],
+      "question_markdown": "Identify the *type of debt* raised by the government for organising relief camps during natural disasters.",
+      "solution_markdown": "Debt raised for purposes that do not create income-generating assets (like disaster relief) is called unproductive debt.",
+      "marking_breakdown": [
+        {
+          "step": "Correct option selection",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": [
+        {
+          "label": "A",
+          "option_text": "Productive",
+          "is_correct": false,
+          "explanation": "Productive debt creates income-generating assets."
+        },
+        {
+          "label": "B",
+          "option_text": "Unproductive",
+          "is_correct": true,
+          "explanation": "Relief camps do not generate income to repay the debt."
+        },
+        {
+          "label": "C",
+          "option_text": "Gross",
+          "is_correct": false,
+          "explanation": "Refers to total debt."
+        },
+        {
+          "label": "D",
+          "option_text": "Funded",
+          "is_correct": false,
+          "explanation": "Refers to long-term debt with a sinking fund."
+        }
+      ]
+    },
+    {
+      "question_number": "2(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors of Production",
+        "Capital"
+      ],
+      "question_markdown": "Explain *capital* as a factor of production.",
+      "solution_markdown": "Capital refers to all man-made goods used for further production of wealth. It includes machinery, tools, factories, and raw materials. Unlike land, it is a passive and produced factor of production.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of capital",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of its role in production",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Entrepreneurship"
+      ],
+      "question_markdown": "There is a positive correlation between entrepreneurship and economic development. Justify the statement with two suitable reasons.",
+      "solution_markdown": "1. **Innovation:** Entrepreneurs introduce new products and technologies, increasing productivity.\n2. **Employment Generation:** By starting new ventures, they create jobs, which increases national income and standard of living.",
+      "marking_breakdown": [
+        {
+          "step": "Reason 1 (e.g., Innovation/Risk taking)",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2 (e.g., Employment/Resource mobilization)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "2(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Movement along Supply Curve"
+      ],
+      "question_markdown": "What is *extension of supply*?",
+      "solution_markdown": "Extension of supply refers to an increase in the quantity supplied of a commodity due to an increase in its own price, while other factors remain constant. It is represented by an upward movement along the same supply curve.",
+      "marking_breakdown": [
+        {
+          "step": "Definition (increase in quantity due to price)",
+          "marks": 1
+        },
+        {
+          "step": "Mentioning 'other things remaining constant'",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": "Do not confuse extension (price change) with increase in supply (other factors change)."
+    },
+    {
+      "question_number": "2(iv)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Division of Labour"
+      ],
+      "question_markdown": "Identify and explain the type of division of labour shown in the above images. (Images show: Cotton Textile and Sugarcane Industry in India)",
+      "solution_markdown": "The images depict **Territorial Division of Labour** (also known as Localization of Industries). This occurs when a particular industry is concentrated in a specific geographical area or region due to favorable conditions like availability of raw materials or climate.",
+      "marking_breakdown": [
+        {
+          "step": "Identification (Territorial Division of Labour)",
+          "marks": 1
+        },
+        {
+          "step": "Explanation (Concentration in a region)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Barter System"
+      ],
+      "question_markdown": "How was *Standard of Deferred payment* a problem for Barter System of Exchange?",
+      "solution_markdown": "In a barter system, it was difficult to make future payments (deferred payments) because the value of goods could change over time, or the goods themselves (like perishables) might deteriorate, making it hard to agree on a fair future repayment.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of difficulty in future contracts",
+          "marks": 1
+        },
+        {
+          "step": "Mention of perishability or value fluctuation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Revenue",
+        "Non-tax Revenue"
+      ],
+      "question_markdown": "The following image shows, ‘Tolls as a source of revenue for State as well as Central government.’ Identify and explain the type of revenue mentioned in the above statement.",
+      "solution_markdown": "Tolls are a type of **Administrative Revenue** (specifically a **Fee** or **Price** for a government service). It is a payment made by the user to the government for the use of specific infrastructure like roads or bridges.",
+      "marking_breakdown": [
+        {
+          "step": "Identification (Administrative Revenue/Fee)",
+          "marks": 1
+        },
+        {
+          "step": "Explanation (Payment for specific service/infrastructure)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Monetary Policy",
+        "CRR",
+        "SLR"
+      ],
+      "question_markdown": "State *one* difference between Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR).",
+      "solution_markdown": "CRR is the percentage of a bank's total deposits that must be kept with the Central Bank (RBI) in cash, whereas SLR is the percentage of deposits that banks must maintain with themselves in the form of liquid assets like cash, gold, or unencumbered securities.",
+      "marking_breakdown": [
+        {
+          "step": "Difference based on where funds are kept",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "3(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Expenditure"
+      ],
+      "question_markdown": "Explain the term *revenue expenditure*.",
+      "solution_markdown": "Revenue expenditure is the expenditure incurred by the government for the day-to-day running of government departments and various services. It does not create any physical or financial assets (e.g., salaries, interest payments).",
+      "marking_breakdown": [
+        {
+          "step": "Definition (day-to-day running)",
+          "marks": 1
+        },
+        {
+          "step": "Characteristic (no asset creation)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(i)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Types of Demand"
+      ],
+      "question_markdown": "‘Mobile phone and laptop are examples of composite demand.’ Justify the statement with a suitable reason.",
+      "solution_markdown": "Composite demand refers to the demand for a commodity that can be put to several uses. Mobile phones and laptops are examples because they can be used for communication, entertainment, education, and business work.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of composite demand",
+          "marks": 1
+        },
+        {
+          "step": "Application to mobile/laptop (multiple uses)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(ii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital"
+      ],
+      "question_markdown": "Why is capital considered to be ‘result of past savings’?",
+      "solution_markdown": "Capital is created when people do not consume their entire income but save a part of it. These savings are then invested to produce capital goods like machinery. Thus, without past savings, capital cannot be formed.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of saving vs consumption",
+          "marks": 1
+        },
+        {
+          "step": "Link between saving and investment/capital",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(iii)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "market-forms",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Monopoly"
+      ],
+      "question_markdown": "What is the implication of ‘restricted entry of new firms’ in a monopoly market?",
+      "solution_markdown": "Restricted entry ensures that the monopolist remains the sole seller in the market. This allows the firm to earn abnormal profits in the long run and exercise significant control over the price or supply of the product.",
+      "marking_breakdown": [
+        {
+          "step": "Sole seller status",
+          "marks": 1
+        },
+        {
+          "step": "Abnormal profits/Price control",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "4(iv)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Rights",
+        "Exploitation"
+      ],
+      "question_markdown": "A shopkeeper adds brick powder to chilli powder and he colours different vegetables with harmful dyes to make them look bright and fresh. Identify the concept expressed in the above statement and mention the consumer right which has been violated.",
+      "solution_markdown": "The concept is **Consumer Exploitation** (specifically **Adulteration**). The consumer right violated is the **Right to Safety**, as harmful dyes and brick powder pose a threat to health.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of concept (Adulteration/Exploitation)",
+          "marks": 1
+        },
+        {
+          "step": "Identification of Right (Right to Safety)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation",
+        "Cost-Push Inflation"
+      ],
+      "question_markdown": "(a) Define *inflation*.\n(b) Write any three causes of ‘Cost Push Inflation’.",
+      "solution_markdown": "(a) Inflation is a state of persistent and appreciable rise in the general price level of goods and services in an economy over a period of time.\n(b) Three causes of Cost-Push Inflation:\n1. **Increase in Wages:** When trade unions successfully negotiate higher wages without a corresponding increase in productivity.\n2. **Increase in Raw Material Prices:** Rise in prices of basic inputs like oil or electricity increases production costs.\n3. **Higher Taxes:** Increase in indirect taxes like GST increases the cost of production which is passed to consumers.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of inflation",
+          "marks": 2
+        },
+        {
+          "step": "Three causes of cost-push inflation",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "5(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Taxation",
+        "Indirect Tax"
+      ],
+      "question_markdown": "State and explain any five merits of Indirect taxes.",
+      "solution_markdown": "1. **Convenient:** They are wrapped in the price of the commodity, so the taxpayer doesn't feel the burden while paying.\n2. **Broad-based:** They can be levied on a wide range of goods, reaching even the poorest sections who don't pay income tax.\n3. **Difficult to Evade:** Since they are included in the price, it is hard for consumers to avoid paying them.\n4. **Social Welfare:** High taxes on harmful goods (demerit goods) like liquor or tobacco discourage their consumption.\n5. **Elastic:** Government can increase revenue easily by increasing rates on commodities with inelastic demand.",
+      "marking_breakdown": [
+        {
+          "step": "Five merits explained (1 mark each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "6(i)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Shift in Demand"
+      ],
+      "question_markdown": "The following table represents increase in demand, answer the following questions:\n\n| Price ($\\text{₹}$) | Quantity demanded (kgs) |\n| :--- | :--- |\n| 10 | 5 |\n| 10 | 7 |\n\n(a) Give a diagrammatic representation based on the above data.\n(b) Explain any two factors that affect increase in demand.",
+      "solution_markdown": "(a) The diagram should show a horizontal shift of the demand curve to the right from $D_1$ to $D_2$ at the constant price of $\\text{₹}10$.\n(b) Two factors:\n1. **Increase in Income:** For normal goods, an increase in consumer income leads to an increase in demand.\n2. **Change in Tastes and Preferences:** If a product becomes fashionable or preferred by consumers, its demand increases even if the price remains the same.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram (axes, labels, shift)",
+          "marks": 3
+        },
+        {
+          "step": "Two factors explained",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": "Ensure the price remains constant in the diagram to show an 'increase' (shift) rather than 'expansion' (movement)."
+    },
+    {
+      "question_number": "6(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "COPRA 2019",
+        "Consumer Exploitation"
+      ],
+      "question_markdown": "(a) Mention any two features of COPRA 2019.\n(b) State and explain any three reasons why consumers are exploited by retailers or producers.",
+      "solution_markdown": "(a) Features of COPRA 2019:\n1. Inclusion of E-commerce transactions.\n2. Establishment of Central Consumer Protection Authority (CCPA).\n(b) Reasons for exploitation:\n1. **Consumer Ignorance:** Lack of knowledge about rights and quality standards.\n2. **Limited Information:** Producers often provide misleading information through advertisements.\n3. **Lack of Organization:** Consumers are often unorganized, making it difficult to fight against powerful producers.",
+      "marking_breakdown": [
+        {
+          "step": "Two features of COPRA",
+          "marks": 2
+        },
+        {
+          "step": "Three reasons for exploitation",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Demonetisation"
+      ],
+      "question_markdown": "RBI's latest demonetisation measure was declared on 19th May 2023. As per RBI’s 'clean note' policy, it withdrew all $\\text{₹}2,000$ notes from circulation.\nIn context of the above statement answer the following questions:\n(a) What is *demonetisation*?\n(b) State any three objectives of demonetisation.",
+      "solution_markdown": "(a) Demonetisation is the act of stripping a currency unit of its status as legal tender. The old unit is retired and replaced with a new currency unit.\n(b) Objectives:\n1. To curb black money and corruption.\n2. To stop the circulation of counterfeit (fake) currency.\n3. To promote a formal, digital, and cashless economy.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of demonetisation",
+          "marks": 2
+        },
+        {
+          "step": "Three objectives",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "7(ii)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "market-forms",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Monopolistic Competition"
+      ],
+      "question_markdown": "(a) Identify and define the *market structure* depicted in the above image. (Image shows various fast food brand logos like McDonald's, Subway, etc.)\n(b) Give three differences between Perfect Competition Market and Oligopoly market.",
+      "solution_markdown": "(a) **Monopolistic Competition.** It is a market structure where there are many sellers selling differentiated products which are close substitutes for each other.\n(b) Differences:\n1. **Number of Sellers:** Perfect competition has a very large number of sellers, while Oligopoly has a few large sellers.\n2. **Nature of Product:** Products are homogeneous in perfect competition, whereas they can be homogeneous or differentiated in Oligopoly.\n3. **Interdependence:** There is no interdependence in perfect competition, but firms are highly interdependent in Oligopoly.",
+      "marking_breakdown": [
+        {
+          "step": "Identification and Definition",
+          "marks": 2
+        },
+        {
+          "step": "Three differences",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "8(i)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-supply",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supply",
+        "Elasticity of Supply"
+      ],
+      "question_markdown": "(a) Explain the term *supply*.\n(b) Give a diagrammatic representation of Relatively Elastic Supply.",
+      "solution_markdown": "(a) Supply refers to the quantity of a commodity that a seller is willing and able to offer for sale at a given price during a specific period of time.\n(b) A relatively elastic supply curve ($E_s > 1$) is flatter and starts from the Y-axis. It shows that a small change in price leads to a more than proportionate change in quantity supplied.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of supply",
+          "marks": 2
+        },
+        {
+          "step": "Correct diagram of relatively elastic supply",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": "Ensure the supply curve for relatively elastic supply intersects the Y-axis."
+    },
+    {
+      "question_number": "8(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Factors of Production",
+        "Land"
+      ],
+      "question_markdown": "Explain any five characteristics of land.",
+      "solution_markdown": "1. **Free gift of nature:** Land is not man-made.\n2. **Fixed in quantity:** The total supply of land is perfectly inelastic.\n3. **Permanent:** Land is indestructible and cannot be destroyed.\n4. **Immobile:** Land cannot be moved from one place to another.\n5. **Heterogeneous:** No two pieces of land are exactly the same in fertility or location.",
+      "marking_breakdown": [
+        {
+          "step": "Five characteristics explained (1 mark each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Banks",
+        "Deposits"
+      ],
+      "question_markdown": "(a) Explain the *overdraft facility* given by a commercial bank.\n(b) State any three differences between Demand deposits and Fixed deposits.",
+      "solution_markdown": "(a) Overdraft is a facility where a customer (usually current account holders) is allowed to withdraw more than the balance available in their account up to a certain specified limit. Interest is charged only on the amount overdrawn.\n(b) Differences:\n1. **Withdrawal:** Demand deposits can be withdrawn anytime; Fixed deposits are for a specific period.\n2. **Interest:** Demand deposits carry low or no interest; Fixed deposits carry high interest.\n3. **Cheque Facility:** Cheques can be issued against demand deposits but not against fixed deposits.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of overdraft",
+          "marks": 2
+        },
+        {
+          "step": "Three differences",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "9(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Determinants of Demand"
+      ],
+      "question_markdown": "Explain any five determinants affecting demand for goods.",
+      "solution_markdown": "1. **Price of the commodity:** Generally, demand falls as price rises.\n2. **Income of the consumer:** Demand for normal goods increases with income.\n3. **Price of related goods:** Demand is affected by prices of substitutes and complements.\n4. **Tastes and Preferences:** Favorable changes increase demand.\n5. **Expectations of future price changes:** If prices are expected to rise, current demand increases.",
+      "marking_breakdown": [
+        {
+          "step": "Five determinants explained (1 mark each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(i)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Labour Efficiency"
+      ],
+      "question_markdown": "What factors contribute to the *lower efficiency* of labour in India as compared to the developed nations?",
+      "solution_markdown": "1. **Poor Health and Nutrition:** Low standard of living leads to physical weakness.\n2. **Lack of Education and Training:** High illiteracy and lack of vocational training.\n3. **Obsolete Technology:** Use of outdated machinery reduces output per worker.\n4. **Poor Working Conditions:** Unhygienic environments and long hours reduce productivity.\n5. **Social Factors:** Caste system or fatalistic attitudes can hinder mobility and motivation.",
+      "marking_breakdown": [
+        {
+          "step": "Five factors explained (1 mark each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null
+    },
+    {
+      "question_number": "10(ii)",
+      "section": "B",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Central Bank Functions"
+      ],
+      "question_markdown": "Read the extract and answer the following questions.\n\n(a) ‘RBI provides a convenient and economical device for settling interbank claims.’ Justify the statement with a valid reason.\n(b) Why is Central Bank called as a ‘Lender of last resort’?\n(c) What is *bank rate*?",
+      "solution_markdown": "(a) This refers to the **Clearing House Function**. Since all commercial banks have accounts with the RBI, the RBI can settle inter-bank claims by simple transfer entries in their books, avoiding the physical movement of cash.\n(b) It is called the 'Lender of Last Resort' because when commercial banks face a financial crisis and fail to get funds from other sources, the Central Bank comes to their rescue by providing credit against eligible securities.\n(c) Bank rate is the standard rate at which the Central Bank is prepared to buy or rediscount bills of exchange or other commercial paper from commercial banks.",
+      "marking_breakdown": [
+        {
+          "step": "Justification of interbank claims (Clearing house)",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of Lender of last resort",
+          "marks": 2
+        },
+        {
+          "step": "Definition of bank rate",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "subject_slug": "economics",
+  "year": 2019,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Normal Goods",
+        "Types of Goods"
+      ],
+      "question_markdown": "What are normal goods? Give two examples.",
+      "solution_markdown": "Normal goods are those goods whose demand increases as the income of the consumer increases. Examples: Clothes, shoes, television, etc. (Any two valid examples).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of normal goods",
+          "marks": 1
+        },
+        {
+          "step": "Two examples",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Consumer Protection Act"
+      ],
+      "question_markdown": "State any two features of the Consumer Protection Act.",
+      "solution_markdown": "Two features of the Consumer Protection Act (COPRA): \n1. It applies to all goods and services, unless specifically exempted.\n2. It covers all sectors—private, public, and cooperative.\n3. It provides for a three-tier quasi-judicial machinery at the District, State, and National levels.",
+      "marking_breakdown": [
+        {
+          "step": "Feature 1",
+          "marks": 1
+        },
+        {
+          "step": "Feature 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Production",
+        "Time Utility"
+      ],
+      "question_markdown": "A businessman stocks potatoes in the cold storage during the winter and releases that stock during summer. Will this be considered as production? Give a reason for your answer.",
+      "solution_markdown": "Yes, this will be considered as production. Reason: It creates 'time utility' by storing goods when they are abundant and making them available when they are scarce.",
+      "marking_breakdown": [
+        {
+          "step": "Yes (State whether it is production)",
+          "marks": 1
+        },
+        {
+          "step": "Reason (creation of time utility)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Division of Labour"
+      ],
+      "question_markdown": "Mention two ways by which a worker benefits from division of labour.",
+      "solution_markdown": "Two ways a worker benefits from division of labour:\n1. Increase in skill and efficiency due to repetition of the same task.\n2. Saves time as the worker does not need to switch tools or tasks frequently.\n3. Increase in earning capacity due to higher efficiency.",
+      "marking_breakdown": [
+        {
+          "step": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "step": "Benefit 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Law of Supply"
+      ],
+      "question_markdown": "Give two assumptions of the law of supply.",
+      "solution_markdown": "Two assumptions of the law of supply:\n1. No change in the cost of production.\n2. No change in the technique of production.\n3. No change in the prices of related goods. (Any two)",
+      "marking_breakdown": [
+        {
+          "step": "Assumption 1",
+          "marks": 1
+        },
+        {
+          "step": "Assumption 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Direct Taxes",
+        "Merits"
+      ],
+      "question_markdown": "Briefly explain any two merits of direct taxes.",
+      "solution_markdown": "Two merits of direct taxes:\n1. Equity: Direct taxes are based on the ability to pay, so rich people pay more tax compared to poor people.\n2. Certainty: The taxpayer knows how much tax they have to pay and the government knows the exact revenue it will collect.",
+      "marking_breakdown": [
+        {
+          "step": "Merit 1 with explanation",
+          "marks": 1
+        },
+        {
+          "step": "Merit 2 with explanation",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "RTI"
+      ],
+      "question_markdown": "Expand the term RTI. How does this help a citizen of India?",
+      "solution_markdown": "Expansion: Right to Information.\nHow it helps: It empowers citizens to secure access to information under the control of public authorities, promoting transparency and accountability in the working of the government.",
+      "marking_breakdown": [
+        {
+          "step": "Expansion of RTI",
+          "marks": 1
+        },
+        {
+          "step": "How it helps a citizen",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Demand"
+      ],
+      "question_markdown": "Define price elasticity of demand.",
+      "solution_markdown": "Price elasticity of demand measures the degree of responsiveness of quantity demanded of a commodity to a change in its price. Mathematically, it is the percentage change in quantity demanded divided by the percentage change in price ($e_d = \\frac{\\% \\Delta QD}{\\% \\Delta P}$).",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Food Adulteration"
+      ],
+      "question_markdown": "What is food adulteration? Mention any one harmful effect of food adulteration.",
+      "solution_markdown": "Food adulteration is the practice of adding foreign, inferior, harmful, or sub-standard substances to food items. Harmful effect: It can cause serious health issues such as food poisoning, stomach disorders, cancer, or even death.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of food adulteration",
+          "marks": 1
+        },
+        {
+          "step": "Harmful effect",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Degressive Tax"
+      ],
+      "question_markdown": "What is degressivetax?",
+      "solution_markdown": "A degressive tax is a tax in which the rate of taxation increases up to a certain limit, after which a uniform (flat) rate is charged irrespective of the income level.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition of degressive tax",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Demand Curve",
+        "Shift in Demand"
+      ],
+      "question_markdown": "If a buyer buys less of a commodity when his income falls, how will his demand curve change? Illustrate your answer with a diagram",
+      "solution_markdown": "When a buyer's income falls, the demand for a normal good decreases. This causes a leftward shift in the demand curve (from $DD$ to $D_1D_1$).",
+      "marking_breakdown": [
+        {
+          "step": "State leftward shift",
+          "marks": 1
+        },
+        {
+          "step": "Correct diagram showing leftward shift",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Productivity"
+      ],
+      "question_markdown": "State two factors which affect productivity of land.",
+      "solution_markdown": "Two factors affecting productivity of land:\n1. Natural factors: Fertility of soil, climate, and topography.\n2. Human factors: Use of advanced technology, skill of the farmers, and proper management.",
+      "marking_breakdown": [
+        {
+          "step": "Factor 1",
+          "marks": 1
+        },
+        {
+          "step": "Factor 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Banks",
+        "Recurring Deposits",
+        "Fixed Deposits"
+      ],
+      "question_markdown": "Give two differences between recurring deposits and fixed deposits.",
+      "solution_markdown": "Differences:\n1. Recurring Deposit: Depositor deposits a fixed amount of money every month for a specified period. Fixed Deposit: A lump sum amount is deposited once for a fixed period.\n2. Liquidity/Withdrawal: Recurring deposits cannot be easily withdrawn before maturity without penalty. Fixed deposits also have lock-in periods but are deposited as a single lump sum.",
+      "marking_breakdown": [
+        {
+          "step": "Difference 1",
+          "marks": 1
+        },
+        {
+          "step": "Difference 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Commercial Banks",
+        "Overdraft Facility"
+      ],
+      "question_markdown": "What is overdraft facility?",
+      "solution_markdown": "An overdraft facility is a credit facility granted by a commercial bank to current account holders, allowing them to withdraw money in excess of the actual balance in their account up to a specified limit.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Expenditure"
+      ],
+      "question_markdown": "State any two reasons for the growth of public expenditure in a country like India in recent times.",
+      "solution_markdown": "Two reasons for growth of public expenditure:\n1. Increase in population requiring more administrative, educational, and health services.\n2. Defense expenditure: Increasing costs of maintaining and modernizing defense forces.",
+      "marking_breakdown": [
+        {
+          "step": "Reason 1",
+          "marks": 1
+        },
+        {
+          "step": "Reason 2",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Supply",
+        "Diagram"
+      ],
+      "question_markdown": "Draw a well labelled diagram showing the price elasticity of supply of a commodity starting from the origin.",
+      "solution_markdown": "A straight-line supply curve starting from the origin has unitary elasticity ($e_s = 1$). Diagram should show axes labeled $P$ and $Q$, and a 45-degree ray from the origin.",
+      "marking_breakdown": [
+        {
+          "step": "Correct diagram with labels (axes, curve starting from origin)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Factors of Production"
+      ],
+      "question_markdown": "What is land in Economics?",
+      "solution_markdown": "In Economics, land refers to all free gifts of nature that include all natural resources available on, above, and below the surface of the earth, such as soil, minerals, rivers, forests, and climate.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition mentioning free gifts of nature",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Supply"
+      ],
+      "question_markdown": "Define supply.",
+      "solution_markdown": "Supply refers to the total quantity of a commodity that a producer is willing and able to offer for sale at various given prices during a given period of time.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition including price and time period",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Indirect Taxes",
+        "Regressive Tax"
+      ],
+      "question_markdown": "Indirect taxes are regressive in nature. How can they be made progressive?",
+      "solution_markdown": "Indirect taxes can be made progressive by exempting luxury goods consumed by the rich from higher taxes or by levying heavy taxes on luxury items used by the rich while keeping essential goods consumed by the poor tax-free or lightly taxed.",
+      "marking_breakdown": [
+        {
+          "step": "Correct explanation (e.g., exempting essentials, heavy taxation on luxuries)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Entrepreneur",
+        "Reward"
+      ],
+      "question_markdown": "The income earned by an entrepreneur is residual in nature. Explain.",
+      "solution_markdown": "An entrepreneur pays all other factors of production (rent for land, wages for labour, interest for capital) out of total revenue. Whatever is left over after making all these payments is the entrepreneur's profit, which is why it is called residual income.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of residual nature (payment after all other factors are paid)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Law of Demand"
+      ],
+      "question_markdown": "(i) State the law of demand. \n(ii) Briefly explain any two reasons for its occurrence.",
+      "solution_markdown": "(i) Law of Demand states that, other things remaining constant (ceteris paribus), there is an inverse relationship between the price of a commodity and its quantity demanded.\n(ii) Reasons for its occurrence (any two):\n1. Law of Diminishing Marginal Utility: As a consumer consumes more units of a commodity, the marginal utility derived from each successive unit goes on diminishing, so the consumer is willing to pay less for extra units.\n2. Income effect: When the price of a commodity falls, the real income (purchasing power) of the consumer increases, enabling them to buy more of the commodity.",
+      "marking_breakdown": [
+        {
+          "step": "State the law of demand",
+          "marks": 2
+        },
+        {
+          "step": "Reason 1 with explanation",
+          "marks": 1.5
+        },
+        {
+          "step": "Reason 2 with explanation",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Inflation",
+        "Impact of Inflation"
+      ],
+      "question_markdown": "Define inflation. Explain its impact on the producers and salaried class.",
+      "solution_markdown": "Inflation is a persistent and appreciable rise in the general price level of goods and services in an economy over a period of time, leading to a fall in the purchasing power of money.\n\nImpact on Producers:\nProducers generally benefit from inflation. As prices rise faster than costs, their profit margins increase, which encourages them to produce more and invest.\n\nImpact on Salaried Class:\nSalaried classes are adversely affected during inflation. Since their wages/salaries are generally fixed in the short run while prices of goods rise, their real income and purchasing power decrease.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of inflation",
+          "marks": 2
+        },
+        {
+          "step": "Impact on producers",
+          "marks": 1.5
+        },
+        {
+          "step": "Impact on salaried class",
+          "marks": 1.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Public Debt",
+        "Redeemable Debt",
+        "Unproductive Debt"
+      ],
+      "question_markdown": "(i) Define Public debt.\n(ii) What are Redeemable debts?\n(iii) Mention two examples of unproductive debt.",
+      "solution_markdown": "(i) Public debt refers to the loans raised by the government from internal sources (within the country) and external sources (foreign countries, international organizations).\n(ii) Redeemable debts are those loans which the government promises to pay back to the lenders on a specified future date.\n(iii) Two examples of unproductive debt:\n1. Loans taken for war.\n2. Loans taken for relief operations during natural calamities or consumption expenditure.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of public debt",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of redeemable debts",
+          "marks": 2
+        },
+        {
+          "step": "Two examples of unproductive debt",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Barter System"
+      ],
+      "question_markdown": "Briefly explain the following with reference to the barter system of exchange:\n(i) Lack of common measure of value.\n(ii) Lack of standard of deferred payments.",
+      "solution_markdown": "(i) Lack of common measure of value: In a barter system, there was no common unit of account or standard measure in which the values of all goods and services could be expressed. It was difficult to determine exchange ratios between different goods (e.g., how many kg of wheat for a pair of shoes).\n(ii) Lack of standard of deferred payments: Under barter, future payments or credit transactions were extremely difficult because goods could deteriorate in quality over time or disagreement could arise over which commodity should be used for repayment.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of lack of common measure of value",
+          "marks": 2.5
+        },
+        {
+          "step": "Explanation of lack of standard of deferred payments",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Central Bank",
+        "Functions of Central Bank"
+      ],
+      "question_markdown": "Explain the following functions of the Central Bank:\n(i) Fiscal agent of the government.\n(ii) Advisor to the government.",
+      "solution_markdown": "(i) Fiscal agent of the government: The Central Bank acts as a banker, agent, and adviser to the government. It manages government accounts, receives payments on behalf of the government, makes disbursements, and manages public debt.\n(ii) Advisor to the government: The Central Bank advises the government on economic and financial policies, monetary matters, budgeting, and international finance.",
+      "marking_breakdown": [
+        {
+          "step": "Fiscal agent function explained",
+          "marks": 2.5
+        },
+        {
+          "step": "Advisor function explained",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Land",
+        "Characteristics of Land"
+      ],
+      "question_markdown": "Explain any five characteristics of land.",
+      "solution_markdown": "Five characteristics of land:\n1. Free gift of nature: Land is not man-made; it is a natural resource available without any cost of production.\n2. Fixed supply: The total supply of land is inelastic and cannot be increased or decreased by human effort.\n3. Land is immobile: Unlike other factors of production, land cannot be shifted physically from one place to another.\n4. Land has indestructible powers: The original powers of the soil cannot be completely destroyed permanently.\n5. Heterogeneous: No two plots of land are identical; they differ in fertility, location, and climate.",
+      "marking_breakdown": [
+        {
+          "step": "Five characteristics explained (1 mark each)",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Entrepreneur",
+        "Functions of Entrepreneur"
+      ],
+      "question_markdown": "Discuss the risk bearing and decision-making functions of an entrepreneur.",
+      "solution_markdown": "1. Risk-bearing function: Business involves uncertainties. The entrepreneur bears all the risks of loss arising from changes in consumer demand, competition, or government policies. They organize production despite these uncertainties in anticipation of profits.\n2. Decision-making function: The entrepreneur takes crucial decisions regarding the nature and scale of business, choice of technology, location of the enterprise, and combination of various factors of production.",
+      "marking_breakdown": [
+        {
+          "step": "Risk bearing function explained",
+          "marks": 2.5
+        },
+        {
+          "step": "Decision making function explained",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Cost Push Inflation",
+        "Inflation Causes"
+      ],
+      "question_markdown": "What is Cost Push inflation? Briefly explain three causes of cost push inflation.",
+      "solution_markdown": "Cost-push inflation refers to inflation caused by an increase in the cost of production, such as wages, raw materials, or energy, which forces producers to raise prices to maintain profit margins.\nCauses (any three):\n1. Increase in wages: Strong trade unions demanding higher wages raise the cost of production.\n2. Increase in prices of raw materials: Rise in international oil prices or imported inputs increases production costs.\n3. Indirect taxation: Imposition of heavy indirect taxes increases the final price of goods.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of Cost Push inflation",
+          "marks": 2
+        },
+        {
+          "step": "Three causes explained (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Tax",
+        "Direct and Indirect Taxes"
+      ],
+      "question_markdown": "(i) Define Tax.\n(ii) Give three differences between direct taxes and indirect taxes.",
+      "solution_markdown": "(i) A tax is a compulsory financial charge or other type of levy imposed upon a taxpayer (an individual or legal entity) by a government to fund public expenditures and government programs.\n(ii) Differences:\n1. Incidence and Impact: Direct tax burden falls on the same person (impact and incidence are on the same person), whereas indirect tax burden can be shifted to another person.\n2. Nature: Direct taxes are generally progressive, while indirect taxes are regressive.\n3. Evasion: Tax evasion is easier with direct taxes, whereas it is difficult with indirect taxes as they are included in the price of goods.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of tax",
+          "marks": 2
+        },
+        {
+          "step": "Three differences (1 mark each)",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Capital Formation"
+      ],
+      "question_markdown": "(i) Define capital formation.\n(ii) Briefly discuss the process of capital formation.",
+      "solution_markdown": "(i) Capital formation refers to the net addition to the existing stock of capital goods (such as machinery, tools, factories, transport equipment) in an economy during a period of time.\n(ii) Process of capital formation consists of three stages:\n1. Creation of savings: The ability and willingness of people to save from their current income.\n2. Mobilization of savings: Channeling individual savings through financial institutions (banks, capital markets) to productive sectors.\n3. Investment: Utilization of mobilized savings by entrepreneurs to purchase capital goods and establish productive enterprises.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of capital formation",
+          "marks": 2
+        },
+        {
+          "step": "Discussion of the three stages of the process",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-supply",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Elasticity of Supply",
+        "Elasticity of Demand",
+        "Diagram"
+      ],
+      "question_markdown": "Define and draw the following:\n(i) Relatively elastic supply.\n(ii) Relatively inelastic demand.",
+      "solution_markdown": "(i) Relatively elastic supply: When a percentage change in price leads to a greater percentage change in quantity supplied ($e_s > 1$). The supply curve is flatter and originates from the vertical axis ($Y$-axis).\n(ii) Relatively inelastic demand: When a percentage change in price leads to a smaller percentage change in quantity demanded ($e_d < 1$). The demand curve is steeper.",
+      "marking_breakdown": [
+        {
+          "step": "Definition and diagram of relatively elastic supply",
+          "marks": 2.5
+        },
+        {
+          "step": "Definition and diagram of relatively inelastic demand",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "Central Bank",
+        "Quantitative Credit Control"
+      ],
+      "question_markdown": "Briefly discuss any two quantitative measures adopted by the Reserve Bank of India to control credit.",
+      "solution_markdown": "Two quantitative measures of credit control:\n1. Bank Rate Policy: The rate at which the Central Bank discounts bills of exchange or lends money to commercial banks. Raising the bank rate makes borrowing costly for commercial banks, thereby reducing credit creation.\n2. Open Market Operations (OMO): The buying and selling of government securities by the Central Bank in the open market to regulate the money supply in the economy.",
+      "marking_breakdown": [
+        {
+          "step": "Measure 1 (e.g., Bank Rate) with explanation",
+          "marks": 2.5
+        },
+        {
+          "step": "Measure 2 (e.g., Open Market Operations) with explanation",
+          "marks": 2.5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

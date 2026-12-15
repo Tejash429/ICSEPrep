@@ -1,0 +1,864 @@
+{
+  "subject_slug": "economics",
+  "year": 2017,
+  "questions": [
+    {
+      "question_number": "1(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "land",
+        "factors-of-production",
+        "supply"
+      ],
+      "question_markdown": "How does land differ from other factors of production with respect to its supply?",
+      "solution_markdown": "Land has a perfectly inelastic supply (fixed in quantity) for the economy as a whole, whereas other factors of production like labour and capital can have elastic supplies that can be increased or decreased over time.",
+      "marking_breakdown": [
+        {
+          "step": "State that land is fixed/inelastic in supply for the economy",
+          "marks": 1
+        },
+        {
+          "step": "Contrast with other factors whose supply can be varied",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "inflation",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "inflation",
+        "cost-push-inflation"
+      ],
+      "question_markdown": "What is meant by cost push inflation?",
+      "solution_markdown": "Cost-push inflation refers to the general price levels rising (inflation) due to increases in the cost of wages and raw materials, usually driven by supply-side factors.",
+      "marking_breakdown": [
+        {
+          "step": "Definition mentioning increase in cost of production (wages, raw materials, etc.) leading to rise in price level",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(c)",
+      "section": "A",
+      "question_type": "diagram",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "elasticity-of-demand",
+        "perfectly-elastic-demand",
+        "diagram"
+      ],
+      "question_markdown": "With the help of a diagram define perfectly elastic demand.",
+      "solution_markdown": "Perfectly elastic demand refers to a situation where a slight or zero change in price leads to an infinite change in quantity demanded ($e_d = \\infty$). The demand curve is a horizontal straight line parallel to the X-axis.",
+      "marking_breakdown": [
+        {
+          "step": "Correct definition ($e_d = \\infty$ or infinite change in demand at a constant price)",
+          "marks": 1
+        },
+        {
+          "step": "Correct diagram showing horizontal demand curve parallel to X-axis",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "division-of-labour",
+        "types-of-division-of-labour"
+      ],
+      "question_markdown": "Identify the type of division of labour in an automobile industry. Explain.",
+      "solution_markdown": "Division of labour by processes or complex division of labour. In an automobile industry, the production process is broken down into various distinct sub-processes (such as manufacturing engines, body design, painting, assembly, etc.), and different workers or departments specialize in each specific process.",
+      "marking_breakdown": [
+        {
+          "step": "Identification of division by processes/complex division",
+          "marks": 1
+        },
+        {
+          "step": "Brief explanation with reference to automobile manufacturing steps",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "1(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "complementary-goods",
+        "substitute-goods",
+        "demand"
+      ],
+      "question_markdown": "With suitable examples differentiate between complementary goods and substitute goods.",
+      "solution_markdown": "Complementary goods are those goods which are used together to satisfy a want (e.g., car and petrol, pen and ink). Substitute goods are those goods which can be used in place of each other to satisfy the same want (e.g., tea and coffee, ink pen and ball pen).",
+      "marking_breakdown": [
+        {
+          "step": "Definition/differentiation of complementary goods with example",
+          "marks": 1
+        },
+        {
+          "step": "Definition/differentiation of substitute goods with example",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "supply",
+        "law-of-supply"
+      ],
+      "question_markdown": "Why is supply directly proportional to price?",
+      "solution_markdown": "Supply is directly proportional to price because producers aim to maximize profit. When the price of a good rises, other things remaining constant, the profit margin increases, encouraging producers to produce and sell more of that good.",
+      "marking_breakdown": [
+        {
+          "step": "Mention of profit motive of producers",
+          "marks": 1
+        },
+        {
+          "step": "Explanation that higher price leads to higher profit margin, hence more supply",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-demand",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "exceptional-demand-curve",
+        "determinants"
+      ],
+      "question_markdown": "Explain briefly any one determinant of an exceptional demand curve.",
+      "solution_markdown": "Giffen goods: For inferior goods known as Giffen goods, as price falls, consumers buy less because their real purchasing power falls, or status symbols (Veblen goods) where higher price increases the demand for luxury prestige items.",
+      "marking_breakdown": [
+        {
+          "step": "Naming any one determinant (Giffen goods / Veblen goods / Fear of shortage)",
+          "marks": 1
+        },
+        {
+          "step": "Brief explanation of how it causes an upward sloping demand curve",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-debt",
+        "unproductive-public-debt"
+      ],
+      "question_markdown": "What is meant by unproductive public debt?",
+      "solution_markdown": "Unproductive public debt refers to loans raised by the government which are utilized for purposes that do not create any productive assets or generate any direct income (e.g., loans taken for war or relief during natural calamities).",
+      "marking_breakdown": [
+        {
+          "step": "Definition stating debt does not create productive assets/income",
+          "marks": 1
+        },
+        {
+          "step": "Appropriate example (war, consumption expenditure)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "money",
+        "contingent-functions-of-money"
+      ],
+      "question_markdown": "Mention one contingent function of money.",
+      "solution_markdown": "Measurement of national income, basis of credit, distribution of national income, or employment of marginal productivity.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning any one valid contingent function",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "2(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "theory-of-supply",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "elasticity-of-supply",
+        "cost-of-production"
+      ],
+      "question_markdown": "Explain briefly the impact of cost of production on elasticity of supply.",
+      "solution_markdown": "If the cost of production rises rapidly with an increase in output, the supply is relatively inelastic. Conversely, if the cost of production rises slowly or remains constant as output increases, the supply is relatively elastic.",
+      "marking_breakdown": [
+        {
+          "step": "Relating rapid rise in cost to inelastic supply",
+          "marks": 1
+        },
+        {
+          "step": "Relating slow rise in cost to elastic supply",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "taxation",
+        "proportional-tax",
+        "progressive-tax"
+      ],
+      "question_markdown": "How does proportional tax differ from progressive tax?",
+      "solution_markdown": "In a proportional tax, the rate of tax remains constant regardless of the taxpayer's income level. In a progressive tax, the rate of tax increases as the taxpayer's income increases.",
+      "marking_breakdown": [
+        {
+          "step": "Definition/feature of proportional tax (constant rate)",
+          "marks": 1
+        },
+        {
+          "step": "Definition/feature of progressive tax (increasing rate with income)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "capital",
+        "capital-depreciation"
+      ],
+      "question_markdown": "Capital depreciates. Explain.",
+      "solution_markdown": "Capital depreciation refers to the reduction in the value of fixed capital assets (like machinery, buildings, tools) due to normal wear and tear, obsolescence, or accidental damage over time through continuous use.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of capital depreciation (loss in value of fixed assets)",
+          "marks": 1
+        },
+        {
+          "step": "Causes (wear and tear, obsolescence)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "money",
+        "barter-system",
+        "double-coincidence-of-wants"
+      ],
+      "question_markdown": "What is meant by double coincidence of wants? How does money overcome this problem?",
+      "solution_markdown": "Double coincidence of wants means that what one person wants to sell must exactly match what the other person wants to buy. Money overcomes this by acting as a medium of exchange; a person can sell their goods for money and use that money to buy whatever they want from anyone else.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of double coincidence of wants",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of how money acts as a medium of exchange to solve it",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "copra",
+        "consumer-protection"
+      ],
+      "question_markdown": "Expand COPRA. What is its objective?",
+      "solution_markdown": "Expansion: Consumer Protection Act. Objective: To provide for better protection of the interests of consumers and to establish consumer councils and other authorities for the settlement of consumer disputes.",
+      "marking_breakdown": [
+        {
+          "step": "Correct expansion (Consumer Protection Act)",
+          "marks": 1
+        },
+        {
+          "step": "Correct objective (protection of consumer interests / redressal mechanism)",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "3(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "indirect-taxes",
+        "social-reforms"
+      ],
+      "question_markdown": "Indirect taxes sometimes help in social reforms. Explain.",
+      "solution_markdown": "Governments levy very high indirect taxes (sin taxes) on harmful goods like liquor, tobacco, and cigarettes to discourage their consumption, thereby promoting public health and social welfare.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning heavy taxation on harmful goods (sin goods)",
+          "marks": 1
+        },
+        {
+          "step": "Explanation that it discourages consumption and promotes social welfare",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(a)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "productive-mechanism",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "capital",
+        "fixed-capital",
+        "floating-capital"
+      ],
+      "question_markdown": "Distinguish between fixed capital and floating capital.",
+      "solution_markdown": "Fixed capital refers to durable goods used in production that last for a long time and are used repeatedly (e.g., machinery, factory building). Floating (circulating) capital refers to funds or goods that are used up in a single production cycle or change their form (e.g., raw materials, money kept for day-to-day expenses).",
+      "marking_breakdown": [
+        {
+          "step": "Definition and example of fixed capital",
+          "marks": 1
+        },
+        {
+          "step": "Definition and example of floating/circulating capital",
+          "marks": 1
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(b)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "money",
+        "standard-of-deferred-payment"
+      ],
+      "question_markdown": "How does money act as a standard of deferred payment?",
+      "solution_markdown": "Money acts as a standard of deferred payment by serving as a convenient unit in which future payments, loans, and credit transactions can be expressed and settled securely over time.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation that future payments/loans/credit are measured and settled in terms of money",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(c)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "public-finance",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-expenditure"
+      ],
+      "question_markdown": "Define public expenditure?",
+      "solution_markdown": "Public expenditure refers to the expenditure incurred by public authorities (Central, State, and local governments) for the maintenance of government itself as well as for the promotion of the economic and social welfare of the citizens.",
+      "marking_breakdown": [
+        {
+          "step": "Definition mentioning government spending for administration and social/economic welfare",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(d)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "consumer-awareness",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "consumer-awareness"
+      ],
+      "question_markdown": "What is meant by consumer awareness?",
+      "solution_markdown": "Consumer awareness refers to making a consumer aware of their rights, duties, safety standards, product information, and legal remedies available against exploitation in the market.",
+      "marking_breakdown": [
+        {
+          "step": "Definition covering awareness of consumer rights, responsibilities, and market protection",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "4(e)",
+      "section": "A",
+      "question_type": "short",
+      "unit_slug": "banking-in-india",
+      "marks": 2,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "commercial-banks",
+        "demand-deposits",
+        "time-deposits"
+      ],
+      "question_markdown": "Mention one difference between demand deposits and time deposits.",
+      "solution_markdown": "Demand deposits can be withdrawn by the depositor at any time on demand (e.g., current and savings account deposits), whereas time deposits (fixed deposits) are repayable only after the expiry of a specified period.",
+      "marking_breakdown": [
+        {
+          "step": "Clearly distinguishing withdrawal terms (on demand vs. after a fixed period)",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "labour",
+        "efficiency-of-labour"
+      ],
+      "question_markdown": "Define labour. Suggest three methods to improve the efficiency of Indian labour.",
+      "solution_markdown": "Definition: Labour refers to any physical or mental effort exerted by human beings in exchange for an economic reward (wage or salary) with a view to production of goods and services.\nMethods to improve efficiency:\n1. Better education and vocational training.\n2. Provision of better working conditions and proper health facilities.\n3. Fair wages and social security benefits (incentives).",
+      "marking_breakdown": [
+        {
+          "step": "Definition of labour",
+          "marks": 2
+        },
+        {
+          "step": "Three methods to improve efficiency with brief explanations",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "5(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "capital-formation",
+        "causes-of-low-capital-formation"
+      ],
+      "question_markdown": "What is meant by capital formation? Explain three causes of low capital formation in India.",
+      "solution_markdown": "Capital formation refers to the net addition to the existing stock of capital goods (machinery, equipment, buildings) in an economy over a period.\nCauses of low capital formation in India:\n1. Low per capita income leading to low saving capacity.\n2. Massive poverty and widespread unemployment.\n3. Inefficient financial and banking infrastructure in rural areas / high propensity to consume due to social customs.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of capital formation",
+          "marks": 2
+        },
+        {
+          "step": "Three distinct causes of low capital formation in India with explanation",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "commercial-bank",
+        "central-bank",
+        "credit-creation"
+      ],
+      "question_markdown": "Mention an important difference between a Commercial Bank and the Central Bank. Explain briefly three methods adopted by Commercial Banks to advance credit to borrowers.",
+      "solution_markdown": "Difference: A Central Bank is the apex institution of a country that regulates the monetary system and has the monopoly of note issue, whereas a Commercial Bank is a financial institution that deals with the general public, accepts deposits, and advances loans for profit.\nMethods to advance credit:\n1. Term loans / Cash credit.\n2. Overdraft facility.\n3. Discounting of bills of exchange.",
+      "marking_breakdown": [
+        {
+          "step": "Clear distinction between Commercial Bank and Central Bank",
+          "marks": 2
+        },
+        {
+          "step": "Three methods to advance credit with brief explanations",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "6(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "entrepreneur",
+        "economic-growth"
+      ],
+      "question_markdown": "Define the term ‘Entrepreneur’. Discuss three ways by which an entrepreneur promotes economic growth.",
+      "solution_markdown": "Definition: An entrepreneur is a person who combines the other three factors of production (land, labour, capital), bears uncertainty and risks, and organizes production.\nWays of promoting economic growth:\n1. Innovation: Introducing new products, techniques, or markets.\n2. Capital formation: Mobilizing savings and investing in productive ventures.\n3. Employment generation: Creating jobs through setting up new industries and businesses.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of entrepreneur",
+          "marks": 2
+        },
+        {
+          "step": "Three ways explaining contribution to economic growth",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-demand",
+      "marks": 5,
+      "has_diagram": true,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "demand",
+        "shift-in-demand",
+        "determinants-of-demand"
+      ],
+      "question_markdown": "With the help of a suitable diagram explain the meaning of rightward shift in the demand curve. Explain briefly any two of its determinants.",
+      "solution_markdown": "Rightward shift in demand means an increase in demand at every given price due to factors other than the price of the commodity. Diagram shows demand curve shifting from $D_0D_0$ to $D_1D_1$.\nDeterminants:\n1. Increase in consumer's income (for normal goods).\n2. Increase in the price of substitute goods.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning of rightward shift in demand",
+          "marks": 2
+        },
+        {
+          "step": "Correctly labeled diagram showing rightward shift",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of any two determinants",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "7(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "banking-in-india",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "central-bank",
+        "bankers-bank",
+        "banker-to-government"
+      ],
+      "question_markdown": "Name the institution which enjoys the monopoly of note issue. Explain the following functions of this institution:\n(i) Bankers Bank\n(ii) Banker to the Government",
+      "solution_markdown": "Institution: Central Bank (e.g., Reserve Bank of India).\n(i) Bankers Bank: The Central Bank holds a portion of commercial banks' reserves, supervises and regulates them, and acts as a lender of last resort.\n(ii) Banker to the Government: It manages government accounts, buys and sells government securities, gives short-term loans/advances, and acts as a financial advisor to the government.",
+      "marking_breakdown": [
+        {
+          "step": "Naming the Central Bank correctly",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of Bankers Bank function",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of Banker to the Government function",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "theory-of-supply",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "law-of-supply",
+        "determinants-of-supply"
+      ],
+      "question_markdown": "State the law of supply. Explain any three factors other than price which determine supply in the market.",
+      "solution_markdown": "Law of Supply: Other things remaining constant (ceteris paribus), there is a direct relationship between the price of a commodity and its quantity supplied, i.e., higher the price, higher the supply, and lower the price, lower the supply.\nThree factors other than price:\n1. Cost of production: Lower cost increases supply.\n2. State of technology: Advanced technology increases supply.\n3. Government policy (taxes/subsidies): High taxes reduce supply, while subsidies increase supply.",
+      "marking_breakdown": [
+        {
+          "step": "Statement of the law of supply with ceteris paribus condition",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of any three non-price factors determining supply",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "8(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "taxation",
+        "impact-shifting-incidence",
+        "merits-demerits"
+      ],
+      "question_markdown": "Explain the meaning of the following terms:\n(i) Impact\n(ii) Shifting\n(iii) Incidence\nTo which tax are these terms relevant? Explain any one merit and two demerits of this tax.",
+      "solution_markdown": "Meanings:\n(i) Impact: The initial burden or monetary point where a tax is levied.\n(ii) Shifting: The transfer of the tax burden from one person to another.\n(iii) Incidence: The final money burden of the tax on the person who ultimately pays it.\nRelevant tax: Indirect tax.\nMerit of indirect tax: Convenient (collected in small amounts) or progressive/social welfare impact.\nDemerits of indirect tax: Regressive in nature (hurts the poor more) or uncertain revenue yield.",
+      "marking_breakdown": [
+        {
+          "step": "Explanation of Impact, Shifting, and Incidence",
+          "marks": 2
+        },
+        {
+          "step": "Identifying the tax type (Indirect tax)",
+          "marks": 1
+        },
+        {
+          "step": "One merit and two demerits of indirect tax",
+          "marks": 2
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "consumer-awareness",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "consumer-exploitation",
+        "reasons-for-exploitation"
+      ],
+      "question_markdown": "Mention one way by which consumers are exploited in the market. Explain clearly three reasons as to why consumers are exploited.",
+      "solution_markdown": "Way of exploitation: Selling adulterated or sub-standard goods, under-weighing, or charging higher prices.\nReasons for exploitation:\n1. Widespread ignorance / lack of consumer awareness regarding rights and standards.\n2. Lack of information about product quality, ingredients, and prices.\n3. Limited competition / monopolistic practices leading to lack of choices.",
+      "marking_breakdown": [
+        {
+          "step": "Mentioning one way of consumer exploitation",
+          "marks": 1
+        },
+        {
+          "step": "Explanation of three distinct reasons for exploitation",
+          "marks": 4
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "9(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "public-finance",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "public-expenditure",
+        "causes-of-increase-in-public-expenditure"
+      ],
+      "question_markdown": "Public expenditure in India has increased over the years. Explain four principle reasons for its increase.",
+      "solution_markdown": "Four principle reasons for increase in public expenditure in India:\n1. Increase in administrative responsibilities and defense spending due to security needs.\n2. Rapid growth of population requiring more social overhead capital (health, education, sanitation).\n3. Implementation of welfare state programs, poverty alleviation schemes, and subsidies.\n4. Public debt servicing (payment of interest and principal on domestic and foreign loans).",
+      "marking_breakdown": [
+        {
+          "step": "Four distinct reasons with clear explanations",
+          "marks": 5
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(a)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "inflation",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "inflation",
+        "types-of-inflation",
+        "impact-on-debtors"
+      ],
+      "question_markdown": "(i) What is meant by the term ‘Inflation’? What is its impact on debtors?\n(ii) Explain the following:\n1. Creeping inflation\n2. Walking inflation\n3. Hyper inflation",
+      "solution_markdown": "(i) Inflation refers to a sustained and continuous rise in the general price level of goods and services in an economy over time. Impact on debtors: Debtors generally gain during inflation because the real value of money falls, meaning they repay less in real terms.\n(ii) Types of inflation:\n1. Creeping inflation: Very slow and mild price rise (below 3% annually).\n2. Walking inflation: Moderate price rise (3% to 7% annually), noticeable.\n3. Hyper inflation: Extremely rapid, runaway price rise (double or triple digits per month), completely disrupting the monetary system.",
+      "marking_breakdown": [
+        {
+          "step": "Definition of inflation and impact on debtors",
+          "marks": 2
+        },
+        {
+          "step": "Explanation of Creeping, Walking, and Hyper inflation",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    },
+    {
+      "question_number": "10(b)",
+      "section": "B",
+      "question_type": "essay",
+      "unit_slug": "productive-mechanism",
+      "marks": 5,
+      "has_diagram": false,
+      "is_out_of_syllabus": false,
+      "topic_tags": [
+        "division-of-labour",
+        "geographical-division-of-labour"
+      ],
+      "question_markdown": "With the help a suitable example explain the meaning of geographical or territorial division of labour. Discuss any three advantages of division of labour.",
+      "solution_markdown": "Geographical/Territorial division of labour refers to the specialization of different regions or countries in the production of specific commodities based on natural endowments, climate, or resources (e.g., Assam specializing in tea production, Mumbai in cotton textiles).\nAdvantages of division of labour:\n1. Increases productivity and efficiency of workers.\n2. Saves time and capital tools as workers repeat specific tasks.\n3. Encourages the use of machinery and inventions.",
+      "marking_breakdown": [
+        {
+          "step": "Meaning and example of geographical/territorial division of labour",
+          "marks": 2
+        },
+        {
+          "step": "Three advantages of division of labour with explanations",
+          "marks": 3
+        }
+      ],
+      "examiner_trap_note": null,
+      "mcq_options": []
+    }
+  ]
+}

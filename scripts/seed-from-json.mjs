@@ -117,9 +117,12 @@ async function main() {
 
     const existing = existingByNumber.get(q.question_number);
     if (existing) {
-      if (unitId && existing.unit_id !== unitId) {
-        await supabase.from('questions').update({ unit_id: unitId }).eq('id', existing.id);
-        repairedUnits += 1;
+      const patch = {};
+      if (unitId && existing.unit_id !== unitId) patch.unit_id = unitId;
+      if (q.diagram_path) patch.diagram_path = q.diagram_path;
+      if (Object.keys(patch).length > 0) {
+        await supabase.from('questions').update(patch).eq('id', existing.id);
+        if (patch.unit_id) repairedUnits += 1;
       }
       skipped += 1;
       continue;
@@ -135,6 +138,7 @@ async function main() {
         question_type: normalizeQuestionType(q.question_type),
         marks: Math.max(1, Math.round(Number(q.marks) || 1)),
         question_markdown: q.question_markdown,
+        diagram_path: q.diagram_path ?? null,
         solution_markdown: q.solution_markdown ?? null,
         marking_breakdown: q.marking_breakdown ?? [],
         examiner_trap_note: q.examiner_trap_note ?? null,
