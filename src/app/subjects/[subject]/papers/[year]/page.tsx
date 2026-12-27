@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
-import { AlertTriangle, ArrowLeft } from 'lucide-react';
+import { AlertTriangle, ArrowLeft, ExternalLink, FileText } from 'lucide-react';
 import { PaperReader } from '@/components/papers/paper-reader';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
 import { getPaperTypeLabel } from '@/lib/papers';
 import { getPaperByYearSlug } from '@/lib/queries/subjects';
 
@@ -37,10 +38,11 @@ async function PaperViewerContent({
   }
 
   const { subject, paper } = data;
+  const isComputerApplications = subject.slug === 'computer-applications';
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <div className="mb-6">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <Link
           href={`/subjects/${subject.slug}`}
           className="inline-flex min-h-10 items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-foreground"
@@ -48,6 +50,26 @@ async function PaperViewerContent({
           <ArrowLeft className="size-4" />
           Back to {subject.name} Archive
         </Link>
+
+        {isComputerApplications && (
+          <Button
+            nativeButton={false}
+            render={
+              <a
+                href="/pdfs/icse-class-10-computer-theory.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              />
+            }
+            variant="outline"
+            size="sm"
+            className="min-h-10 gap-1.5"
+          >
+            <FileText className="size-4 text-primary" />
+            Theory Notes PDF
+            <ExternalLink className="size-3.5 text-muted-foreground" />
+          </Button>
+        )}
       </div>
 
       <div className="mb-6 space-y-2">

@@ -8,6 +8,8 @@ import {
   ArrowRight,
   BookOpen,
   CheckCircle2,
+  Download,
+  ExternalLink,
   FileText,
 } from 'lucide-react';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
@@ -46,6 +48,8 @@ async function SubjectHubContent({
   }
 
   const { subject, papers, units } = data;
+  const isComputerApplications = subject.slug === 'computer-applications';
+  const theoryPdfUrl = '/pdfs/icse-class-10-computer-theory.pdf';
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
@@ -103,6 +107,59 @@ async function SubjectHubContent({
             {subject.syllabus_notes}
           </AlertDescription>
         </Alert>
+      )}
+
+      {/* Featured Theory Notes PDF Banner for Computer Applications */}
+      {isComputerApplications && (
+        <Card className="mt-5 border-primary/25 bg-primary/5 py-0">
+          <CardContent className="flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+            <div className="flex items-start gap-3">
+              <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <FileText className="size-5" />
+              </div>
+              <div className="space-y-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <h2 className="text-sm font-semibold text-foreground sm:text-base">
+                    Complete Theory &amp; Revision Handbook (PDF)
+                  </h2>
+                  <Badge variant="secondary" className="text-xs font-medium">
+                    14 Pages · Exam Ready
+                  </Badge>
+                </div>
+                <p className="text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                  All ICSE Class 10 Java definitions, OOP concepts, Math/Character/String method tables,
+                  16 &ldquo;Differentiate Between&rdquo; pairs, ASCII codes &amp; VDT format.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2 sm:shrink-0">
+              <Button
+                nativeButton={false}
+                render={
+                  <a href={theoryPdfUrl} target="_blank" rel="noopener noreferrer" />
+                }
+                size="sm"
+                className="min-h-10 gap-1.5"
+              >
+                <ExternalLink className="size-4" />
+                Open Theory PDF
+              </Button>
+              <Button
+                nativeButton={false}
+                render={
+                  <a href={theoryPdfUrl} download="ICSE-Class-10-Computer-Theory.pdf" />
+                }
+                variant="outline"
+                size="sm"
+                className="min-h-10 gap-1.5"
+              >
+                <Download className="size-4" />
+                Download
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
       )}
 
       {/* Year Archive & Chapter Weightage Tabs */}
